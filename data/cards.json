@@ -1,7 +1,1128 @@
 {
-  "generatedAt": "2026-11-22T16:04:23.996Z",
+  "generatedAt": "2026-11-23T19:58:58.273Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:LvbY6",
+      "type": "chess",
+      "title": "White to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 1888. Find the best line for white.",
+      "body": "Solution, from → to: c5→b5, e5→e4, b5→c4, f6→e5, b4→b5, e4→e3, f2→e3, f4→f3, c4→d3. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "8/8/5k1p/1pK1p3/1P3p2/8/5P1P/8 w - - 0 1",
+        "lastMove": "e6e5"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/LvbY6",
+        "trustTier": "community",
+        "date": "Mon, 23 Nov 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "verylong",
+        "endgame",
+        "crushing",
+        "quietmove"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-11-23T19:58:55.405Z",
+      "hash": "577b4f4bea2b5a98"
+    },
+    {
+      "id": "game:712a4758e4f7c535",
+      "type": "game",
+      "title": "Devs can now utilize the high-end ambient occlusion technique seen in EVE: Frontier",
+      "summary": "CORTAO, a personal programming project by Fenris Creations developer Daniel Isheden, is being used for EVE: Frontier, and maybe your next game.",
+      "body": "CORTAO, a personal programming project by Fenris Creations developer Daniel Isheden, is being used for EVE: Frontier, and maybe your next game.",
+      "image": {
+        "src": "data/images/915aff09ef99aad5.jpg",
+        "alt": "Devs can now utilize the high-end ambient occlusion technique seen in EVE: Frontier",
+        "credit": "Game Developer"
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/programming/devs-can-now-utilize-high-end-ambient-occlusion-technique-seen-in-eve-frontier",
+        "trustTier": "publication",
+        "author": "Bryant Francis",
+        "date": "Mon, 23 Nov 2026 15:10:0"
+      },
+      "tags": [
+        "game design",
+        "games",
+        "industry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:55.102Z",
+      "hash": "712a4758e4f7c535",
+      "expires": "2027-02-21T19:58:55.102Z"
+    },
+    {
+      "id": "game:e731dd02eecfee0e",
+      "type": "game",
+      "title": "Epic Games no longer plans to include Blueprints or Actor Gameplay Framework in Unreal Engine 6",
+      "summary": "Until recently Epic had maintained that both features would initially remain options in Unreal Engine with plans to wind down the features over time, but now Blueprints and the Actor Gameplay Framework have been dropped in favor of support for AI driven tools.",
+      "body": "Until recently Epic had maintained that both features would initially remain options in Unreal Engine with plans to wind down the features over time, but now Blueprints and the Actor Gameplay Framework have been dropped in favor of support for AI driven tools.",
+      "image": {
+        "src": "data/images/8f2f8af9c8bbb386.jpg",
+        "alt": "Epic Games no longer plans to include Blueprints or Actor Gameplay Framework in Unreal Engine 6",
+        "credit": "Game Developer"
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/programming/unreal-engine-6-to-remove-blueprints-and-actor-gameplay-framework-from-the-beginning",
+        "trustTier": "publication",
+        "author": "Imran Khan",
+        "date": "Mon, 23 Nov 2026 19:50:3"
+      },
+      "tags": [
+        "game design",
+        "games",
+        "industry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:55.102Z",
+      "hash": "e731dd02eecfee0e",
+      "expires": "2027-02-21T19:58:55.102Z"
+    },
+    {
+      "id": "trivia:ef40915524d67ff3",
+      "type": "trivia",
+      "title": "What is the historical name of Sri Lanka?",
+      "summary": "Is it: Ceylon · Badulla · Colombo · Myanmar?",
+      "body": "Answer: Ceylon.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:52.470Z",
+      "hash": "ef40915524d67ff3"
+    },
+    {
+      "id": "trivia:459d9c032d5332a6",
+      "type": "trivia",
+      "title": "What are the chances of being dealt a Royal Flush within Poker/Video Poker?",
+      "summary": "Is it: 1 in 649,740 · 1 in 763,302 · 1 in 311,875,200 · 1 in 499,304?",
+      "body": "Answer: 1 in 649,740.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "video games"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-11-23T19:58:52.470Z",
+      "hash": "459d9c032d5332a6"
+    },
+    {
+      "id": "trivia:9817c17ac9dcb282",
+      "type": "trivia",
+      "title": "In the 1992 film \"Army of Darkness\", what name does Ash give to his double-barreled shotgun?",
+      "summary": "Is it: Blastbranch · Bloomstick · Boomstick · 2-Pump Chump?",
+      "body": "Answer: Boomstick.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "film"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:52.470Z",
+      "hash": "9817c17ac9dcb282"
+    },
+    {
+      "id": "trivia:d761b1be06c8f44c",
+      "type": "trivia",
+      "title": "Which group performs the song \"Crash into Me\"?",
+      "summary": "Is it: Dave Matthews Band · The Grateful Dead · Phish · Destiny's Child?",
+      "body": "Answer: Dave Matthews Band.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "music"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:52.470Z",
+      "hash": "d761b1be06c8f44c"
+    },
+    {
+      "id": "comic:smbc:33adee5bc19d1254",
+      "type": "comic",
+      "title": "Order",
+      "summary": "I hate when the bonus panel is better than the comic.",
+      "image": {
+        "src": "data/images/4e3d9088e896ffdd.jpg",
+        "alt": "I hate when the bonus panel is better than the comic.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/order-4",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Sun, 22 Nov 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-23T19:58:42.277Z",
+      "hash": "33adee5bc19d1254"
+    },
+    {
+      "id": "comic:smbc:62cb14f87f230d74",
+      "type": "comic",
+      "title": "See",
+      "summary": "Sorry.",
+      "image": {
+        "src": "data/images/708954b296bd30e8.png",
+        "alt": "Sorry.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/see-2",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Mon, 23 Nov 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-23T19:58:42.276Z",
+      "hash": "62cb14f87f230d74"
+    },
+    {
+      "id": "comic:xkcd:1391",
+      "type": "comic",
+      "title": "Darkness",
+      "summary": "This was actually wish #406. Wish #2 was for him to lose the ability to remember that each new wish wasn't my first.",
+      "body": "[[A news anchor with a ponytail sits at a news desk while a correspondent is inset in a black box on the screen next to her.]] Anchor: ...getting reports that the darkness has spread as far west as Texas. Let's go live to our reporter in Houston. Correspondent: It's been thirty minutes since the sun vanished... \"Genie, for my last wish, make everyone in the media forget about the day-night cycle.\" {{Title text: This was actually wish #406. Wish #2 was for him to lose the ability to remember that each new wish wasn't my first.}}",
+      "image": {
+        "src": "data/images/ae7079eac6ba429d.png",
+        "alt": "This was actually wish #406. Wish #2 was for him to lose the ability to remember that each new wish wasn't my first.",
+        "credit": "xkcd #1391 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/1391/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2014-07-07"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-23T19:58:42.201Z",
+      "hash": "57b0cb2ebeb470e4"
+    },
+    {
+      "id": "craft:f656cde2be1341a6",
+      "type": "craft",
+      "title": "Dance into the Week with an Entirely Hand-Drawn Animation for the Osees",
+      "summary": "Get your groove on.",
+      "body": "Get your groove on.",
+      "image": {
+        "src": "data/images/66b5b464229af9e1.gif",
+        "alt": "Dance into the Week with an Entirely Hand-Drawn Animation for the Osees",
+        "credit": "Colossal"
+      },
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/11/catherine-lepage-dancing-on-osees/",
+        "trustTier": "publication",
+        "author": "Grace Ebert",
+        "date": "Mon, 23 Nov 2026 15:27:5"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "animation",
+        "music",
+        "catherine lepage",
+        "dance",
+        "humor",
+        "stop motion",
+        "video"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:41.780Z",
+      "hash": "f656cde2be1341a6"
+    },
+    {
+      "id": "word:3d01476289dfe66b",
+      "type": "word",
+      "title": "ephemeral",
+      "summary": "Adjective: Lasting for a short period of time.",
+      "body": "1. Lasting for a short period of time.\n2. Existing for only one day, as with some flowers, insects, and diseases.\n3. Usually dry, but filling with water for brief periods during and after precipitation.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/ephemeral",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Adjective"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:41.441Z",
+      "hash": "3d01476289dfe66b"
+    },
+    {
+      "id": "word:1d1eb04abcf86a7e",
+      "type": "word",
+      "title": "ethos",
+      "summary": "Noun: The character or fundamental values of a person, people, culture, or movement.",
+      "body": "1. The character or fundamental values of a person, people, culture, or movement.\n2. A form of rhetoric in which the writer or speaker invokes their authority, competence or expertise in an attempt to persuade others that their view is correct.\n3. The traits in a work of art which express the ideal or typic character, as influenced by the ethos (character or fundamental values) of a people, rather than emotional situations or individual character traits in a narrow sense; opposed to pathos.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/ethos",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:41.037Z",
+      "hash": "1d1eb04abcf86a7e"
+    },
+    {
+      "id": "quote:c71088899a4f4423",
+      "type": "quote",
+      "title": "“Nothing ever happened in the past that can prevent you from being present now; and if the past cannot prevent you from being present now, what power does it have?”",
+      "summary": "— Eckhart Tolle",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Eckhart_Tolle",
+        "trustTier": "community",
+        "author": "Eckhart Tolle"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:38.354Z",
+      "hash": "c71088899a4f4423"
+    },
+    {
+      "id": "quote:000f318e7cb926a1",
+      "type": "quote",
+      "title": "“The chief cause of failure and unhappiness is trading what you want most for what you want right now.”",
+      "summary": "— Zig Ziglar",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Zig_Ziglar",
+        "trustTier": "community",
+        "author": "Zig Ziglar"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:38.354Z",
+      "hash": "000f318e7cb926a1"
+    },
+    {
+      "id": "quote:08a828d5120f4f8d",
+      "type": "quote",
+      "title": "“Not why the addiction but why the pain.”",
+      "summary": "— Gabor Mate",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Gabor_Mate",
+        "trustTier": "community",
+        "author": "Gabor Mate"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:38.354Z",
+      "hash": "08a828d5120f4f8d"
+    },
+    {
+      "id": "book-review:a0df5a9ba6f50b81",
+      "type": "book-review",
+      "title": "The Museum Is Burning from the Outside In: On Jeremy Frey’s “Ash”",
+      "summary": "“There is a deeper concern that surfaces in ‘Ash,’ one which points toward the connections between the settler colonial project of Native dispossession—of land, of objects, of life—and the art museum—its modes of display, its categories of presentation, and its complicity in the destruction of the…",
+      "body": "“There is a deeper concern that surfaces in ‘Ash,’ one which points toward the connections between the settler colonial project of Native dispossession—of land, of objects, of life—and the art museum—its modes of display, its categories of presentation, and its complicity in the destruction of the earth.” The post The Museum Is Burning from the Outside In: On Jeremy Frey’s “Ash” appeared first on Public Books.",
+      "source": {
+        "name": "Public Books",
+        "url": "https://www.publicbooks.org/the-museum-is-burning-from-the-outside-in-on-jeremy-freys-ash/",
+        "trustTier": "publication",
+        "author": "Morgan Barry",
+        "date": "Mon, 23 Nov 2026 16:00:0"
+      },
+      "tags": [
+        "books",
+        "review",
+        "ideas",
+        "reviews",
+        "art",
+        "chicago",
+        "dispossession",
+        "museums",
+        "native",
+        "performance art"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:38.243Z",
+      "hash": "a0df5a9ba6f50b81"
+    },
+    {
+      "id": "article:d14fd1953a9e749f",
+      "type": "article",
+      "title": "This Is How To Give A Great Presentation: 5 Secrets From Neuroscience",
+      "summary": "Okay, so you have to give a presentation at work… First of all, I’m sorry. I truly am. Public speaking is a punishment Dante forgot to include in “Inferno” because he lacked imagination. The thing I find weird is that people think presentations are terrifying because everyone’s staring at you.…",
+      "body": "Okay, so you have to give a presentation at work… First of all, I’m sorry. I truly am. Public speaking is a punishment Dante forgot to include in “Inferno” because he lacked imagination. The thing I find weird is that people think presentations are terrifying because everyone’s staring at you. Wrong. They’re terrifying because nobody […] Reading this in a feed reader? My free newsletter gets you every post plus email-only extras, and a free PDF of the opening of my bestseller Plays Well With Others. Sign up here. (Prefer to keep it in your reader? Feedly and Inoreader can receive newsletters…",
+      "image": {
+        "src": "data/images/3621a1faad9a1c69.jpg",
+        "alt": "This Is How To Give A Great Presentation: 5 Secrets From Neuroscience",
+        "credit": "Barking Up the Wrong Tree"
+      },
+      "source": {
+        "name": "Barking Up the Wrong Tree",
+        "url": "https://bakadesuyo.com/2026/11/give-a-great-presentation/",
+        "trustTier": "community",
+        "author": "Eric Barker",
+        "date": "Mon, 23 Nov 2026 06:33:0"
+      },
+      "tags": [
+        "psychology",
+        "self-improvement",
+        "science",
+        "persuasion and conversation",
+        "success and work"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:31.416Z",
+      "hash": "d14fd1953a9e749f"
+    },
+    {
+      "id": "article:2b7e1a309324e223",
+      "type": "article",
+      "title": "Make Learning Permanent",
+      "summary": "How much can you remember from your high school classes? If I gave you one of your final exams today, could you still pass it? In their now-famous study, Harry Bahrick and Lynda Hall asked this question of nearly two thousand people. Unsurprisingly, they found what most of us expect: a few years…",
+      "body": "How much can you remember from your high school classes? If I gave you one of your final exams today, could you still pass it? In their now-famous study, Harry Bahrick and Lynda Hall asked this question of nearly two thousand people. Unsurprisingly, they found what most of us expect: a few years out from […] The post Make Learning Permanent appeared first on Scott H Young.",
+      "image": {
+        "src": "data/images/98add243f7d4b622.jpg",
+        "alt": "Make Learning Permanent",
+        "credit": "Scott H. Young"
+      },
+      "source": {
+        "name": "Scott H. Young",
+        "url": "https://www.scotthyoung.com/blog/2026/11/18/make-learning-permanent/",
+        "trustTier": "community",
+        "author": "Scott Young",
+        "date": "Wed, 18 Nov 2026 17:31:5"
+      },
+      "tags": [
+        "learning",
+        "productivity",
+        "ideas",
+        "general"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:30.718Z",
+      "hash": "2b7e1a309324e223"
+    },
+    {
+      "id": "article:2b0ab462bc3f6d31",
+      "type": "article",
+      "title": "Bing Gordon: Learning From Bezos, Jobs, and Spielberg",
+      "summary": "Bing Gordon is the former Chief Creative Officer of Electronic Arts and a partner at Kleiner Perkins. He served on Amazon’s board for more than a decade, a seat he earned after giving Jeff Bezos five ideas. The first was Amazon Prime. Bing describes the week two directors told him they wanted to…",
+      "body": "Bing Gordon is the former Chief Creative Officer of Electronic Arts and a partner at Kleiner Perkins. He served on Amazon’s board for more than a decade, a seat he earned after giving Jeff Bezos five ideas. The first was Amazon Prime. Bing describes the week two directors told him they wanted to resign, and … The post Bing Gordon: Learning From Bezos, Jobs, and Spielberg appeared first on Farnam Street.",
+      "source": {
+        "name": "Farnam Street",
+        "url": "https://fs.blog/knowledge-project-podcast/bing-gordon/",
+        "trustTier": "community",
+        "author": "Craig",
+        "date": "Thu, 19 Nov 2026 10:55:0"
+      },
+      "tags": [
+        "ideas",
+        "psychology",
+        "decision-making"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:30.180Z",
+      "hash": "2b0ab462bc3f6d31"
+    },
+    {
+      "id": "article:006577af37fb5c3a",
+      "type": "article",
+      "title": "Dreams Ancient and Modern",
+      "summary": "D.P. CURTIN What to make of our nocturnal fancies? Continue reading Dreams Ancient and Modern",
+      "body": "D.P. CURTIN What to make of our nocturnal fancies? Continue reading Dreams Ancient and Modern",
+      "image": {
+        "src": "data/images/f454ba59fb934c70.png",
+        "alt": "Dreams Ancient and Modern",
+        "credit": "Antigone Journal"
+      },
+      "source": {
+        "name": "Antigone Journal",
+        "url": "https://antigonejournal.com/2026/11/dreams-ancient-and-modern/",
+        "trustTier": "publication",
+        "author": "Antigone",
+        "date": "Sun, 22 Nov 2026 19:20:1"
+      },
+      "tags": [
+        "classics",
+        "greek",
+        "antiquity",
+        "history",
+        "ancient religion",
+        "greek literature",
+        "latin literature",
+        "philosophy",
+        "the classical tradition"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:30.004Z",
+      "hash": "006577af37fb5c3a"
+    },
+    {
+      "id": "article:00fdd4d79c0c2e49",
+      "type": "article",
+      "title": "The Most Powerful Attitude You Can Take Toward Your Life and the Life of the World",
+      "summary": "\"This fluke, single, huge, cross-indexed, thermodynamic experiment of a story that the world has been inventing to tell itself at bedtime is still in embryo. It's not even the outline of a synopsis of notes toward a rough draft yet.\"",
+      "body": "\"This fluke, single, huge, cross-indexed, thermodynamic experiment of a story that the world has been inventing to tell itself at bedtime is still in embryo. It's not even the outline of a synopsis of notes toward a rough draft yet.\"",
+      "image": {
+        "src": "data/images/0d617502499f3dc7.jpg",
+        "alt": "The Most Powerful Attitude You Can Take Toward Your Life and the Life of the World",
+        "credit": "The Marginalian"
+      },
+      "source": {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/11/22/richard-powers-advice/",
+        "trustTier": "publication",
+        "author": "Maria Popova",
+        "date": "Sun, 22 Nov 2026 05:45:4"
+      },
+      "tags": [
+        "ideas",
+        "literature",
+        "art",
+        "philosophy",
+        "culture",
+        "psychology",
+        "books",
+        "richard powers"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:29.972Z",
+      "hash": "00fdd4d79c0c2e49"
+    },
+    {
+      "id": "article:74b0d990648512bd",
+      "type": "article",
+      "title": "Is Everything We Think About Antidepressants Wrong?",
+      "summary": "This week on Conversations with Coleman, Dr. Mark Horowitz breaks down why he thinks depression is better explained by the circumstances of our lives than the chemistry of our brains.",
+      "body": "This week on Conversations with Coleman, Dr. Mark Horowitz breaks down why he thinks depression is better explained by the circumstances of our lives than the chemistry of our brains.",
+      "image": {
+        "src": "data/images/13138d473cf15407.jpg",
+        "alt": "Is Everything We Think About Antidepressants Wrong?",
+        "credit": "The Free Press"
+      },
+      "source": {
+        "name": "The Free Press",
+        "url": "https://www.thefp.com/p/is-everything-we-think-about-antidepressants-wrong",
+        "trustTier": "publication",
+        "author": "Coleman Hughes",
+        "date": "Mon, 23 Nov 2026 10:02:4"
+      },
+      "tags": [
+        "news",
+        "culture",
+        "opinion"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:29.541Z",
+      "hash": "74b0d990648512bd",
+      "expires": "2026-12-23T19:58:29.541Z"
+    },
+    {
+      "id": "article:823a2ea1e4c3204c",
+      "type": "article",
+      "title": "Summit House/Prospect House in Hadley, Massachusetts",
+      "summary": "The 400-plus-acre Skinner State Park adjoins the 3,000-acre Mount Holyoke Range State Park, where visitors can enjoy scenic vistas, picnic areas, and more than 40 miles of trails open year-round. At the heart of Skinner State Park stands the Prospect House, better known as the Summit House, a…",
+      "body": "The 400-plus-acre Skinner State Park adjoins the 3,000-acre Mount Holyoke Range State Park, where visitors can enjoy scenic vistas, picnic areas, and more than 40 miles of trails open year-round. At the heart of Skinner State Park stands the Prospect House, better known as the Summit House, a hotel that opened in 1851 and quickly became a fashionable destination for wealthy travelers from eastern Massachusetts and New York City. During its heyday, the hotel welcomed an impressive array of notable guests. Jenny Lind, the celebrated opera singer known as the “Swedish Nightingale,” visited in…",
+      "image": {
+        "src": "data/images/7690d51fa1b421d0.jpg",
+        "alt": "Summit House/Prospect House in Hadley, Massachusetts",
+        "credit": "Atlas Obscura"
+      },
+      "source": {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/summit-house-prospect-house",
+        "trustTier": "publication",
+        "date": "Mon, 23 Nov 2026 12:00:0"
+      },
+      "tags": [
+        "curiosities",
+        "places",
+        "history",
+        "mountains",
+        "railroads",
+        "funicular",
+        "state parks",
+        "parks"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:29.330Z",
+      "hash": "823a2ea1e4c3204c"
+    },
+    {
+      "id": "article:fee9317168849474",
+      "type": "article",
+      "title": "Indianola in Port Lavaca, Texas",
+      "summary": "Indianola, Texas a coastal town that was once the second largest port in Texas next to at the time Galveston.In 1956 the port received a shipment of camels as part of the United States Camel Corps experiment to replace horses and mules as the primary work animal for southwestern America. During…",
+      "body": "Indianola, Texas a coastal town that was once the second largest port in Texas next to at the time Galveston.In 1956 the port received a shipment of camels as part of the United States Camel Corps experiment to replace horses and mules as the primary work animal for southwestern America. During the Civil War, it was occupied by the Union army, once in 1862, then again a year later. Part of that regiment later drowned moving from Indianola to Matagorda island. The island was later hit twice again, this time by hurricanes, in 1876 and 1886. The second hurricane was accompanied by a major fire…",
+      "image": {
+        "src": "data/images/b27ce984638cda05.jpg",
+        "alt": "Indianola in Port Lavaca, Texas",
+        "credit": "Atlas Obscura"
+      },
+      "source": {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/indianola",
+        "trustTier": "publication",
+        "date": "Mon, 23 Nov 2026 14:00:0"
+      },
+      "tags": [
+        "curiosities",
+        "places",
+        "history",
+        "abandoned",
+        "ghost towns"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:29.329Z",
+      "hash": "fee9317168849474"
+    },
+    {
+      "id": "poetry:2c7ae529cfc3d36b",
+      "type": "poem",
+      "title": "\"I have heard the sunset song of the birches,\"",
+      "summary": "\"I have heard the sunset song of the birches,\nA white melody in the silence,\nI have seen a quarrel of the pines.\nAt nightfall",
+      "body": "\"I have heard the sunset song of the birches,\nA white melody in the silence,\nI have seen a quarrel of the pines.\nAt nightfall\nThe little grasses have rushed by me\nWith the wind men.\nThese things have I lived,\" quoth the maniac,\n\"Possessing only eyes and ears.\nBut you --\nYou don green spectacles before you look at roses.\"",
+      "source": {
+        "name": "Stephen Crane · PoetryDB",
+        "url": "https://poetrydb.org/title/%22I%20have%20heard%20the%20sunset%20song%20of%20the%20birches%2C%22",
+        "trustTier": "community",
+        "author": "Stephen Crane"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:27.414Z",
+      "hash": "2c7ae529cfc3d36b"
+    },
+    {
+      "id": "poetry:91833423bbfde8af",
+      "type": "poem",
+      "title": "To----",
+      "summary": "I heed not that my earthly lot\n  Hath--little of Earth in it--\nThat years of love have been forgot\n  In the hatred of a minute:--",
+      "body": "I heed not that my earthly lot\n  Hath--little of Earth in it--\nThat years of love have been forgot\n  In the hatred of a minute:--\nI mourn not that the desolate\n  Are happier, sweet, than I,\nBut that _you_ sorrow for _my_ fate\n  Who am a passer-by.",
+      "source": {
+        "name": "Edgar Allan Poe · PoetryDB",
+        "url": "https://poetrydb.org/title/To----",
+        "trustTier": "community",
+        "author": "Edgar Allan Poe"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-23T19:58:27.414Z",
+      "hash": "91833423bbfde8af"
+    },
+    {
+      "id": "art:si:ld1-1721734507487-1721734556293-0",
+      "type": "art",
+      "title": "Trochilidae",
+      "summary": "NMNH - Vertebrate Zoology - Birds Division · 1960s",
+      "body": "NMNH - Vertebrate Zoology - Birds Division\n1960s",
+      "image": {
+        "src": "data/images/ecf05457dedd24e1.jpg",
+        "alt": "Trochilidae",
+        "credit": "NMNH - Vertebrate Zoology - Birds Division · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "http://n2t.net/ark:/65665/377e75f39-4138-4034-81fd-efd7ec9c21a6",
+        "trustTier": "encyclopedic",
+        "date": "1960s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "bird"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-23T19:58:26.899Z",
+      "hash": "e9a5eab29fe42cfd"
+    },
+    {
+      "id": "art:si:ld1-1643413142180-1643413177872-0",
+      "type": "art",
+      "title": "Lampornis castaneoventris",
+      "summary": "NMNH - Vertebrate Zoology - Birds Division · 1990s",
+      "body": "NMNH - Vertebrate Zoology - Birds Division\n1990s",
+      "image": {
+        "src": "data/images/af089b90d0848d95.jpg",
+        "alt": "Lampornis castaneoventris",
+        "credit": "NMNH - Vertebrate Zoology - Birds Division · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "http://n2t.net/ark:/65665/37ed42580-4e33-40f7-9fe3-2c4f58d091c8",
+        "trustTier": "encyclopedic",
+        "date": "1990s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "bird"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-23T19:58:26.899Z",
+      "hash": "003d3194f089afba"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399940080-0",
+      "type": "art",
+      "title": "Designs for Wallpaper and Textiles: Flowers and Birds",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1800s · Design drawings",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1800s · Design drawings",
+      "image": {
+        "src": "data/images/899b822c927ab442.jpg",
+        "alt": "Designs for Wallpaper and Textiles: Flowers and Birds",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/141160",
+        "trustTier": "encyclopedic",
+        "date": "1800s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "bird",
+        "design drawings"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-23T19:58:26.899Z",
+      "hash": "acd1053b1d07391b"
+    },
+    {
+      "id": "apod:2006-02-08",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap060208.html",
+        "trustTier": "encyclopedic",
+        "date": "2006-02-08"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:23.031Z",
+      "hash": "c2c922f86a32f6fe"
+    },
+    {
+      "id": "apod:2012-02-07",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap120207.html",
+        "trustTier": "encyclopedic",
+        "date": "2012-02-07"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:23.031Z",
+      "hash": "2550558146adc189"
+    },
+    {
+      "id": "apod:2004-01-07",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap040107.html",
+        "trustTier": "encyclopedic",
+        "date": "2004-01-07"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:23.031Z",
+      "hash": "08ea9fe96a6f2908"
+    },
+    {
+      "id": "apod:2014-10-17",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "© CARA Project"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap141017.html",
+        "trustTier": "encyclopedic",
+        "date": "2014-10-17"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:23.031Z",
+      "hash": "788647d3a3c39d59"
+    },
+    {
+      "id": "apod:2020-08-22",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "© IMP Team"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap200822.html",
+        "trustTier": "encyclopedic",
+        "date": "2020-08-22"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:23.031Z",
+      "hash": "271c82186f4a01d1"
+    },
+    {
+      "id": "onthisday:11-23:2003:80a5607f573bd981",
+      "type": "history",
+      "title": "2003: Rose Revolution",
+      "summary": "Rose Revolution: Eduard Shevardnadze resigned as President of Georgia following weeks of mass protests over disputed election results.",
+      "body": "Rose Revolution: Eduard Shevardnadze resigned as President of Georgia following weeks of mass protests over disputed election results.",
+      "image": {
+        "src": "data/images/6e98f178e72c4cb3.jpg",
+        "alt": "Rose Revolution",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Rose_Revolution",
+        "trustTier": "encyclopedic",
+        "date": "11-23"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:15.609Z",
+      "hash": "76b9bece909f2ba3",
+      "expires": "2026-11-26T19:58:15.609Z"
+    },
+    {
+      "id": "onthisday:11-23:1867:0a232ac7f7953446",
+      "type": "history",
+      "title": "1867: Manchester Martyrs",
+      "summary": "The Manchester Martyrs were hanged in Manchester, England, for involvement in a scheme to free two Irish nationalists from custody in which a police officer was killed.",
+      "body": "The Manchester Martyrs were hanged in Manchester, England, for involvement in a scheme to free two Irish nationalists from custody in which a police officer was killed.",
+      "image": {
+        "src": "data/images/a6756f58e6704e21.jpg",
+        "alt": "Manchester Martyrs",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Manchester_Martyrs",
+        "trustTier": "encyclopedic",
+        "date": "11-23"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:15.609Z",
+      "hash": "a494b38ea858f47d",
+      "expires": "2026-11-26T19:58:15.609Z"
+    },
+    {
+      "id": "onthisday:11-23:2007:04e942fa4aa4352a",
+      "type": "history",
+      "title": "2007: MV Explorer (1969)",
+      "summary": "MS Explorer became the first cruise ship to sink in the Southern Ocean.",
+      "body": "MS Explorer became the first cruise ship to sink in the Southern Ocean.",
+      "image": {
+        "src": "data/images/49d1b10cf1383e83.jpg",
+        "alt": "MV Explorer (1969)",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/MV_Explorer_(1969)",
+        "trustTier": "encyclopedic",
+        "date": "11-23"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:15.609Z",
+      "hash": "cb0783b24dd17484",
+      "expires": "2026-11-26T19:58:15.609Z"
+    },
+    {
+      "id": "wikipedia:59639707",
+      "type": "wiki",
+      "title": "Daguao, Naguabo, Puerto Rico",
+      "summary": "Daguao is a barrio in the municipality of Naguabo, Puerto Rico. Its population in 2010 was 2,273.",
+      "body": "Daguao is a barrio in the municipality of Naguabo, Puerto Rico. Its population in 2010 was 2,273.",
+      "image": {
+        "src": "data/images/7ad67cdc19993e3f.jpg",
+        "alt": "Daguao, Naguabo, Puerto Rico",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Daguao%2C_Naguabo%2C_Puerto_Rico",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:15.600Z",
+      "hash": "859ba7a2d741f61b"
+    },
+    {
+      "id": "wikipedia:7717291",
+      "type": "wiki",
+      "title": "Liechtenstein at the 1936 Summer Olympics",
+      "summary": "Liechtenstein competed at the 1936 Summer Olympics in Berlin, Germany, which took place from 1 to 16 August 1936. It was the first Summer Olympics in which Liechtenstein competed, as the Liechtenstein Olympic Committee had been founded the year prior. Six male competitors took part in five events in three sports.…",
+      "body": "Liechtenstein competed at the 1936 Summer Olympics in Berlin, Germany, which took place from 1 to 16 August 1936. It was the first Summer Olympics in which Liechtenstein competed, as the Liechtenstein Olympic Committee had been founded the year prior. Six male competitors took part in five events in three sports. None of them won medals.",
+      "image": {
+        "src": "data/images/27e0f8ef44b56a5e.png",
+        "alt": "Liechtenstein at the 1936 Summer Olympics",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Liechtenstein_at_the_1936_Summer_Olympics",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:15.502Z",
+      "hash": "72347b3284d5aa30"
+    },
+    {
+      "id": "wikipedia:17889702",
+      "type": "wiki",
+      "title": "Kunming University of Science and Technology",
+      "summary": "Kunming University of Science and Technology (KUST) (昆明理工大学) is in Kunming, the capital city of Yunnan Province, Southwestern China.",
+      "body": "Kunming University of Science and Technology (KUST) (昆明理工大学) is in Kunming, the capital city of Yunnan Province, Southwestern China.",
+      "image": {
+        "src": "data/images/3006aa8f96b553fb.png",
+        "alt": "Kunming University of Science and Technology",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kunming_University_of_Science_and_Technology",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:14.432Z",
+      "hash": "545d7063ede35a6d"
+    },
+    {
+      "id": "wikipedia:43483454",
+      "type": "wiki",
+      "title": "Aart den Boer",
+      "summary": "Aart den Boer was a Dutch architect and contractor.",
+      "body": "Aart den Boer was a Dutch architect and contractor.",
+      "image": {
+        "src": "data/images/f1d8bcb049bc3396.jpg",
+        "alt": "Aart den Boer",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aart_den_Boer",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-23T19:58:14.317Z",
+      "hash": "8adaf9bf311d5700"
+    },
     {
       "id": "chess:IxupU",
       "type": "chess",
@@ -11332,1110 +12453,6 @@
       "difficulty": 3,
       "fetchedAt": "2026-11-12T16:41:03.891Z",
       "hash": "be039c7637d0bf99"
-    },
-    {
-      "id": "article:8f4bd695e5e44f54",
-      "type": "article",
-      "title": "More Than Numbers: Portraits of U.S. Citizens Detained by Immigration Agents",
-      "summary": "The post More Than Numbers: Portraits of U.S. Citizens Detained by Immigration Agents appeared first on ProPublica.",
-      "body": "The post More Than Numbers: Portraits of U.S. Citizens Detained by Immigration Agents appeared first on ProPublica.",
-      "image": {
-        "src": "data/images/2095c9befa970599.jpg",
-        "alt": "More Than Numbers: Portraits of U.S. Citizens Detained by Immigration Agents",
-        "credit": "ProPublica"
-      },
-      "source": {
-        "name": "ProPublica",
-        "url": "https://projects.propublica.org/us-citizens-detained-immigration-photo-essay/",
-        "trustTier": "publication",
-        "author": "Sarahbeth Maney",
-        "date": "Thu, 12 Nov 2026 10:00:0"
-      },
-      "tags": [
-        "investigative",
-        "news",
-        "accountability",
-        "immigration",
-        "trump administration"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:02.941Z",
-      "hash": "8f4bd695e5e44f54",
-      "expires": "2027-02-10T16:41:02.941Z"
-    },
-    {
-      "id": "article:f4cc3bc3b663c05a",
-      "type": "article",
-      "title": "St. Patrick’s Church in Sydney, Nova Scotia",
-      "summary": "Standing in the historic North End of Sydney, Nova Scotia, St. Patrick's Church is the oldest surviving Catholic church on Cape Breton Island. Behind its stone walls lies an unusual history of forbidden religious practices, forgotten burials, and reported paranormal encounters. The story begins in…",
-      "body": "Standing in the historic North End of Sydney, Nova Scotia, St. Patrick's Church is the oldest surviving Catholic church on Cape Breton Island. Behind its stone walls lies an unusual history of forbidden religious practices, forgotten burials, and reported paranormal encounters. The story begins in 1785, when Captain John Butler Wilson arrived in Sydney as the first captain of the Sydney Garrison. Although Wilson was Anglican, his wife, Margaret Coverly, was an Irish Catholic. When their infant son died, the couple faced a difficult situation: Sydney had no Catholic cemetery in which to bury…",
-      "image": {
-        "src": "data/images/a09b766fbf6781a1.jpg",
-        "alt": "St. Patrick’s Church in Sydney, Nova Scotia",
-        "credit": "Atlas Obscura"
-      },
-      "source": {
-        "name": "Atlas Obscura",
-        "url": "https://www.atlasobscura.com/places/st-patrick-s-church",
-        "trustTier": "publication",
-        "date": "Thu, 12 Nov 2026 10:00:0"
-      },
-      "tags": [
-        "curiosities",
-        "places",
-        "history",
-        "catholic",
-        "churches"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:02.664Z",
-      "hash": "f4cc3bc3b663c05a"
-    },
-    {
-      "id": "article:fe4519f69a09b33b",
-      "type": "article",
-      "title": "Why anything exists",
-      "summary": "Here’s a new answer to the old question ‘why is there something rather than nothing?’ (It’s neither simple nor easy)- by Andrew T BrennerRead on Aeon",
-      "body": "Here’s a new answer to the old question ‘why is there something rather than nothing?’ (It’s neither simple nor easy)- by Andrew T BrennerRead on Aeon",
-      "image": {
-        "src": "data/images/f9d4e763379c8859.jpg",
-        "alt": "Why anything exists",
-        "credit": "Aeon"
-      },
-      "source": {
-        "name": "Aeon",
-        "url": "https://aeon.co/essays/a-new-answer-to-why-there-is-something-rather-than-nothing",
-        "trustTier": "publication",
-        "author": "Andrew T Brenner",
-        "date": "Thu, 12 Nov 2026 11:00:0"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "philosophy"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:01.184Z",
-      "hash": "fe4519f69a09b33b"
-    },
-    {
-      "id": "greek:514725f5fd86f09f",
-      "type": "greek",
-      "title": "ἐγώ",
-      "summary": "ἐγώ — “I” · pronoun",
-      "body": "Note: 1st person singular nominative\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%E1%BC%90%CE%B3%CF%8E#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "pronoun",
-        "function_word"
-      ],
-      "lang": "grc",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-12T16:41:01.047Z",
-      "hash": "514725f5fd86f09f"
-    },
-    {
-      "id": "greek:fd18039c95c245aa",
-      "type": "greek",
-      "title": "λόγος",
-      "summary": "λόγος — “word” · noun",
-      "body": "Note: ὁ λόγος; also \"message, reason, account\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%BB%CF%8C%CE%B3%CE%BF%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_masc_2nd"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:41:01.047Z",
-      "hash": "fd18039c95c245aa"
-    },
-    {
-      "id": "poetry:5613b337afb1e1d2",
-      "type": "poem",
-      "title": "Fragment: 'I Would Not Be a King'",
-      "summary": "I would not be a king--enough\nOf woe it is to love;\nThe path to power is steep and rough,\nAnd tempests reign above.",
-      "body": "I would not be a king--enough\nOf woe it is to love;\nThe path to power is steep and rough,\nAnd tempests reign above.\nI would not climb the imperial throne;\n'Tis built on ice which fortune's sun\nThaws in the height of noon.\nThen farewell, king, yet were I one,\nCare would not come so soon.\nWould he and I were far away\nKeeping flocks on Himalay!",
-      "source": {
-        "name": "Percy Bysshe Shelley · PoetryDB",
-        "url": "https://poetrydb.org/title/Fragment%3A%20'I%20Would%20Not%20Be%20a%20King'",
-        "trustTier": "community",
-        "author": "Percy Bysshe Shelley"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:01.045Z",
-      "hash": "5613b337afb1e1d2"
-    },
-    {
-      "id": "poetry:ed038c336cea48d4",
-      "type": "poem",
-      "title": "The Blues: A Literary Eclogue",
-      "summary": "\"Nimium ne crede colori.\"--Virgil,\nECLOGUE THE FIRST.\n          _London.--Before the Door of a Lecture Room_.\n                 _Enter_ TRACY, _meeting_ INKEL.",
-      "body": "\"Nimium ne crede colori.\"--Virgil,\n\nECLOGUE THE FIRST.\n\n          _London.--Before the Door of a Lecture Room_.\n\n                 _Enter_ TRACY, _meeting_ INKEL.\n\n_Ink_. You're too late.\n\n_Tra_.                  Is it over?\n\n_Ink_.                              Nor will be this hour.\nBut the benches are crammed, like a garden in flower.\nWith the pride of our belles, who have made it the fashion;\nSo, instead of \"beaux arts,\" we may say \"la _belle_ passion\"\nFor learning, which lately has taken the lead in\nThe world, and set all the fine gentlemen reading.\n\n_Tra_. I know it too well, and have worn out my patience\nWith studying to study your new publications.\nThere's Vamp, Scamp, and Mouthy, and Wordswords and Co.\nWith their damnable----\n\n_Ink_.                  Hold, my good friend, do you know\nWhom you speak to?\n\n_Tra_.            Right well, boy, and so does \"the Row:\"\nYou're an author--a poet--\n\n_Ink_.                     And think you that I\nCan stand tamely in silence, to hear you decry\nThe Muses?\n\n_Tra_.    Excuse me: I meant no offence\nTo the Nine; though the number who make some pretence\nTo their favours is such----but the subject to drop,\nI am just piping hot from a publisher's shop,\n(Next door to the pastry-cook's; so that when I\nCannot find the new volume I wanted to buy\nOn the bibliopole's shelves, it is only two paces,\nAs one finds every author in one of those places:)\nWhere I just had been skimming a charming critique,\nSo studded with wit, and so sprinkled with Greek!\nWhere your friend--you know who--has just got such a threshing,\nThat it is, as the phrase goes, extremely \"_refreshing._\"\nWhat a beautiful word!\n\n_Ink_.                Very true; 'tis so soft\nAnd so cooling--they use it a little too oft;\nAnd the papers have got it at last--but no matter.\nSo they've cut up our friend then?\n\n_Tra_.                            Not left him a tatter--\nNot a rag of his present or past reputation,\nWhich they call a disgrace to the age, and the nation.\n\n_Ink_. I'm sorry to hear this! for friendship, you know--\nOur poor friend!--but I thought it would terminate so.\nOur friendship is such, I'll read nothing to shock it.\nYou don't happen to have the Review in your pocket?\n\n_Tra_. No; I left a round dozen of authors and others\n(Very sorry, no doubt, since the cause is a brother's)\nAll scrambling and jostling, like so many imps,\nAnd on fire with impatience to get the next glimpse.\n\n_Ink_. Let us join them.\n\n_Tra_.                  What, won't you return to the lecture?\n\n_Ink_. Why the place is so crammed, there's not room for a spectre.\nBesides, our friend Scamp is to-day so absurd--\n\n_Tra_. How can you know that till you hear him?\n\n_Ink_.                                          I heard\nQuite enough; and, to tell you the truth, my retreat\nWas from his vile nonsense, no less than the heat.\n\n_Tra_. I have had no great loss then?\n\n_Ink_.                                Loss!--such a palaver!\nI'd inoculate sooner my wife with the slaver\nOf a dog when gone rabid, than listen two hours\nTo the torrent of trash which around him he pours,\nPumped up with such effort, disgorged with such labour,\nThat----come--do not make me speak ill of one's neighbour.\n\n_Tra_. _I_ make you!\n\n_Ink_.                   Yes, you! I said nothing until\nYou compelled me, by speaking the truth----\n\n_Tra_.                               _To speak ill?_\nIs that your deduction?\n\n_Ink_.                 When speaking of Scamp ill,\nI certainly _follow, not set_ an example.\nThe fellow's a fool, an impostor, a zany.\n\n_Tra_. And the crowd of to-day shows that one fool makes many.\nBut we two will be wise.\n\n_Ink_.                  Pray, then, let us retire.\n\n_Tra_. I would, but----\n\n_Ink_.                There must be attraction much higher\nThan Scamp, or the Jew's harp he nicknames his lyre,\nTo call you to this hotbed.\n\n_Tra_.                     I own it--'tis true--\nA fair lady----\n\n_Ink_.       A spinster?\n\n_Tra_.                  Miss Lilac.\n\n_Ink_.                               The Blue!\n\n_Tra_. The heiress! The angel!\n\n_Ink_.                         The devil! why, man,\nPray get out of this hobble as fast as you can.\n_You_ wed with Miss Lilac! 'twould be your perdition:\nShe's a poet, a chymist, a mathematician.\n\n_Tra_. I say she's an angel.\n\n_Ink_.                      Say rather an angle.\nIf you and she marry, you'll certainly wrangle.\nI say she's a Blue, man, as blue as the ether.\n\n_Tra_. And is that any cause for not coming together?\n\n_Ink_. Humph! I can't say I know any happy alliance\nWhich has lately sprung up from a wedlock with science.\nShe's so learnéd in all things, and fond of concerning\nHerself in all matters connected with learning,\nThat----\n\n_Tra_.  What?\n\n_Ink_.        I perhaps may as well hold my tongue;\nBut there's five hundred people can tell you you're\nwrong.\n\n_Tra_. You forget Lady Lilac's as rich as a Jew.\n\n_Ink_. Is it miss or the cash of mamma you pursue?\n\n_Tra_. Why, Jack, I'll be frank with you--something of both.\nThe girl's a fine girl.\n\n_Ink_.                 And you feel nothing loth\nTo her good lady-mother's reversion; and yet\nHer life is as good as your own, I will bet.\n\n_Tra_. Let her live, and as long as she likes; I demand\nNothing more than the heart of her daughter and hand.\n\n_Ink_. Why, that heart's in the inkstand--that hand on the pen.\n\n_Tra_. A propos--Will you write me a song now and then?\n\n_Ink_. To what purpose?\n\n_Tra_.                 You know, my dear friend, that in prose\nMy talent is decent, as far as it goes;\nBut in rhyme----\n\n_Ink_.         You're a terrible stick, to be sure.\n\n_Tra_. I own it; and yet, in these times, there's no lure\nFor the heart of the fair like a stanza or two;\nAnd so, as I can't, will you furnish a few?\n\n_Ink_. In your name?\n\n_Tra_.               In my name. I will copy them out,\nTo slip into her hand at the very next rout.\n\n_Ink_. Are you so far advanced as to hazard this?\n\n_Tra_.                                            Why,\nDo you think me subdued by a Blue-stocking's eye,\nSo far as to tremble to tell her in rhyme\nWhat I've told her in prose, at the least, as sublime?\n\n_Ink_. _As sublime!_ If i be so, no need of my Muse.\n\n_Tra_. But consider, dear Inkel, she's one of the \"Blues.\"\n\n_Ink_. As sublime!--Mr. Tracy--I've nothing to say.\nStick to prose--As sublime!!--but I wish you good day.\n\n_Tra_. Nay, stay, my dear fellow--consider--I'm wrong;\nI own it; but, prithee, compose me the song.\n\n_Ink_. _As_ sublime!!\n\n_Tra_.                 I but used the expression in haste.\n\n_Ink_. That may be, Mr. Tracy, but shows damned bad taste.\n\n_Tra_. I own it, I know it, acknowledge it--what\nCan I say to you more?\n\n_Ink_.                 I see what you'd be at:\nYou disparage my parts with insidious abuse,\nTill you think you can turn them best to your own use.\n\n_Tra_. And is that not a sign I respect them?\n\n_Ink_.                                        Why that\nTo be sure makes a difference.\n\n_Tra_.                        I know what is what:\nAnd you, who're a man of the gay world, no less\nThan a poet of t'other, may easily guess\nThat I never could mean, by a word, to offend\nA genius like you, and, moreover, my friend.\n\n_Ink_. No doubt; you by this time should know what is due\nTo a man of----but come--let us shake hands.\n\n_Tra_.                                      You knew,\nAnd you _know_, my dear fellow, how heartily I,\nWhatever you publish, am ready to buy.\n\n_Ink_. That's my bookseller's business; I care not for sale;\nIndeed the best poems at first rather fail.\nThere were Renegade's epics, and Botherby's plays,\nAnd my own grand romance--\n\n_Tra_.                     Had its full share of praise.\nI myself saw it puffed in the \"Old Girl's Review.\"\n\n_Ink_. What Review?\n\n_Tra_.              Tis the English \"Journal de Trevoux;\"\nA clerical work of our Jesuits at home.\nHave you never yet seen it?\n\n_Ink_.                     That pleasure's to come.\n\n_Tra_. Make haste then.\n\n_Ink_.                  Why so?\n\n_Tra_.                         I have heard people say\nThat it threatened to give up the _ghost_ t'other day.\n\n_Ink_. Well, that is a sign of some _spirit_.\n\n_Tra_.                                            No doubt.\nShall you be at the Countess of Fiddlecome's rout?\n\n_Ink_. I've a card, and shall go: but at present, as soon\nAs friend Scamp shall be pleased to step down from the moon,\n(Where he seems to be soaring in search of his wits),\nAnd an interval grants from his lecturing fits,\nI'm engaged to the Lady Bluebottle's collation,\nTo partake of a luncheon and learn'd conversation:\n'Tis a sort of reunion for Scamp, on the days\nOf his lecture, to treat him with cold tongue and praise.\nAnd I own, for my own part, that 'tis not unpleasant.\nWill you go? There's Miss Lilac will also be present.\n\n_Tra_. That \"metal's attractive.\"\n\n_Ink_.                           No doubt--to the pocket.\n\n_Tra_. You should rather encourage my passion than shock it.\nBut let us proceed; for I think by the hum----\n\n_Ink_. Very true; let us go, then, before they can come,\nOr else we'll be kept here an hour at their levee,\nOn the rack of cross questions, by all the blue bevy.\nHark! Zounds, they'll be on us; I know by the drone\nOf old Botherby's spouting ex-cathedrâ tone.\nAye! there he is at it. Poor Scamp! better join\nYour friends, or he'll pay you back in your own coin.\n\n_Tra_. All fair; 'tis but lecture for lecture.\n\n_Ink_.                                         That's clear.\nBut for God's sake let's go, or the Bore will be here.\nCome, come: nay, I'm off.\n                                                        [_Exit_ INKEL.\n\n_Tra_.                     You are right, and I'll follow;\n'Tis high time for a \"_Sic me servavit Apollo_.\"\nAnd yet we shall have the whole crew on our kibes,\nBlues, dandies, and dowagers, and second-hand scribes,\nAll flocking to moisten their exquisite throttles\nWith a glass of Madeira at Lady Bluebottle's.\n                                                        [_Exit_ TRACY.\n\nECLOGUE THE SECOND.\n\n   _An Apartment in the House of_ LADY BLUEBOTTLE.--_A Table prepared._\n\n                 SIR RICHARD BLUEBOTTLE _solus_.\n\nWas there ever a man who was married so sorry?\nLike a fool, I must needs do the thing in a hurry.\nMy life is reversed, and my quiet destroyed;\nMy days, which once passed in so gentle a void,\nMust now, every hour of the twelve, be employed;\nThe twelve, do I say?--of the whole twenty-four,\nIs there one which I dare call my own any more?\nWhat with driving and visiting, dancing and dining,\nWhat with learning, and teaching, and scribbling, and shining,\nIn science and art, I'll be cursed if I know\nMyself from my wife; for although we are two,\nYet she somehow contrives that all things shall be done\nIn a style which proclaims us eternally one.\nBut the thing of all things which distresses me more\nThan the bills of the week (though they trouble me sore)\nIs the numerous, humorous, backbiting crew\nOf scribblers, wits, lecturers, white, black, and blue,\nWho are brought to my house as an inn, to my cost--\nFor the bill here, it seems, is defrayed by the host--\nNo pleasure! no leisure! no thought for my pains,\nBut to hear a vile jargon which addles my brains;\nA smatter and chatter, gleaned out of reviews,\nBy the rag, tag, and bobtail, of those they call \"Blues;\"\nA rabble who know not----But soft, here they come!\nWould to God I were deaf! as I'm not, I'll be dumb.\n\n_Enter_ LADY BLUEBOTTLE, MISS LILAC, LADY BLUEMOUNT, MR. BOTHERBY,\n   INKEL, TRACY, MISS MAZARINE, _and others, with_ SCAMP _the Lecturer,\n                           etc., etc._\n\n_Lady Blueb_.\nAh! Sir Richard, good morning: I've brought you some friends.\n\n_Sir Rich_. (_bows, and afterwards aside_).\nIf friends, they're the first.\n\n_Lady Blueb_.                 But the luncheon attends.\nI pray ye be seated, \"_sans cérémonie_.\"\nMr. Scamp, you're fatigued; take your chair there, next me.\n                                                      [_They all sit._\n\n_Sir Rich_. (_aside_). If he does, his fatigue is to come.\n\n_Lady Blueb_.                                             Mr. Tracy--\nLady Bluemount--Miss Lilac--be pleased, pray, to place ye;\nAnd you, Mr. Botherby--\n\n_Both_.                 Oh, my dear Lady,\nI obey.\n\n_Lady Blueb_. Mr. Inkel, I ought to upbraid ye:\nYou were not at the lecture.\n\n_Ink_.                      Excuse me, I was;\nBut the heat forced me out in the best part--alas!\nAnd when--\n\n_Lady Blueb_. To be sure it was broiling; but then\nYou have lost such a lecture!\n\n_Both_.                      The best of the ten.\n\n_Tra_. How can you know that? there are two more.\n\n_Both_.                                          Because\nI defy him to beat this day's wondrous applause.\nThe very walls shook.\n\n_Ink_.               Oh, if that be the test,\nI allow our friend Scamp has this day done his best.\nMiss Lilac, permit me to help you;--a wing?\n\n_Miss Lil_. No more, sir, I thank you. Who lectures next spring?\n\n_Both_. Dick Dunder.\n\n_Ink_.               That is, if he lives.\n\n_Miss Lil_.                               And why not?\n\n_Ink_. No reason whatever, save that he's a sot.\nLady Bluemount! a glass of Madeira?\n\n_Lady Bluem_.                      With pleasure.\n\n_Ink_. How does your friend Wordswords, that Windermere treasure?\nDoes he stick to his lakes, like the leeches he sings,\nAnd their gatherers, as Homer sung warriors and kings?\n\n_Lady Bluem_. He has just got a place.\n\n_Ink_.                                 As a footman?\n\n_Lady Bluem_.                                       For shame!\nNor profane with your sneers so poetic a name.\n\n_Ink_. Nay, I meant him no evil, but pitied his master;\nFor the poet of pedlers 'twere, sure, no disaster\nTo wear a new livery; the more, as 'tis not\nThe first time he has turned both his creed and his coat.\n\n_Lady Bluem_. For shame! I repeat. If Sir George could but hear--\n\n_Lady Blueb_. Never mind our friend Inkel; we all know, my dear,\n'Tis his way.\n\n_Sir Rich_.    But this place--\n\n_Ink_.                          Is perhaps like friend Scamp's,\nA lecturer's.\n\n_Lady Bluem_. Excuse me--'tis one in the \"Stamps:\"\nHe is made a collector.\n\n_Tra_.                 Collector!\n\n_Sir Rich_.                       How?\n\n_Miss Lil_.                            What?\n\n_Ink_. I shall think of him oft when I buy a new hat:\nThere his works will appear--\n\n_Lady Bluem_.                Sir, they reach to the Ganges.\n\n_Ink_. I sha'n't go so far--I can have them at Grange's.\n\n_Lady Bluem_. Oh fie!\n\n_Miss Lil_.          And for shame!\n\n_Lady Bluem_.                      You're too bad.\n\n_Both_.                                           Very good!\n\n_Lady Bluem_. How good?\n\n_Lady Blueb_.          He means nought--'tis his phrase.\n\n_Lady Bluem_.                                          He grows rude.\n\n_Lady Blueb_. He means nothing; nay, ask him.\n\n_Lady Bluem_.                                Pray, Sir! did you mean\nWhat you say?\n\n_Ink_.        Never mind if he did; 'twill be seen\nThat whatever he means won't alloy what he says.\n\n_Both_. Sir!\n\n_Ink_.      Pray be content with your portion of praise;\n'Twas in your defence.\n\n_Both_.               If you please, with submission\nI can make out my own.\n\n_Ink_.                 It would be your perdition.\nWhile you live, my dear Botherby, never defend\nYourself or your works; but leave both to a friend.\nApropos--Is your play then accepted at last?\n\n_Both_. At last?\n\n_Ink_. Why I thought--that's to say--there had passed\nA few green-room whispers, which hinted,--you know\nThat the taste of the actors at best is so so.\n\n_Both_. Sir, the green-room's in rapture, and so's the Committee.\n\n_Ink_. Aye--yours are the plays for exciting our \"pity\nAnd fear,\" as the Greek says: for \"purging the mind,\"\nI doubt if you'll leave us an equal behind.\n\n_Both_. I have written the prologue, and meant to have prayed\nFor a spice of your wit in an epilogue's aid.\n\n_Ink_. Well, time enough yet, when the play's to be played.\nIs it cast yet?\n\n_Both_.         The actors are fighting for parts,\nAs is usual in that most litigious of arts.\n\n_Lady Blueb_. We'll all make a party, and go the _first_ night.\n\n_Tra_. And you promised the epilogue, Inkel.\n\n_Ink_.                                       Not quite.\nHowever, to save my friend Botherby trouble,\nI'll do what I can, though my pains must be double.\n\n_Tra_. Why so?\n\n_Ink_.          To do justice to what goes before.\n\n_Both_. Sir, I'm happy to say, I've no fears on that score.\nYour parts, Mr. Inkel, are----\n\n_Ink_.                    Never mind _mine_;\nStick to those of your play, which is quite your own line.\n\n_Lady Bluem_. You're a fugitive writer, I think, sir, of rhymes?\n\n_Ink_. Yes, ma'am; and a fugitive reader sometimes.\nOn Wordswords, for instance, I seldom alight,\nOr on Mouthey, his friend, without taking to flight.\n\n_Lady Bluem_. Sir, your taste is too common; but time and posterity\nWill right these great men, and this age's severity\nBecome its reproach.\n\n_Ink_.               I've no sort of objection,\nSo I'm not of the party to take the infection.\n\n_Lady Blueb_. Perhaps you have doubts that they ever will _take_?\n\n_Ink_. Not at all; on the contrary, those of the lake\nHave taken already, and still will continue\nTo take--what they can, from a groat to a guinea,\nOf pension or place;--but the subject's a bore.\n\n_Lady Bluem_. Well, sir, the time's coming.\n\n_Ink_.                                   Scamp! don't you feel sore?\nWhat say you to this?\n\n_Scamp_.             They have merit, I own;\nThough their system's absurdity keeps it unknown,\n\n_Ink_. Then why not unearth it in one of your lectures?\n\n_Scamp_. It is only time past which comes under my strictures.\n\n_Lady Blueb_. Come, a truce with all tartness;--the joy of my heart\nIs to see Nature's triumph o'er all that is art.\nWild Nature!--Grand Shakespeare!\n\n_Both_.                         And down Aristotle!\n\n_Lady Bluem_. Sir George thinks exactly with Lady Bluebottle:\nAnd my Lord Seventy-four, who protects our dear Bard,\nAnd who gave him his place, has the greatest regard\nFor the poet, who, singing of pedlers and asses,\nHas found out the way to dispense with Parnassus.\n\n_Tra_. And you, Scamp!--\n\n_Scamp_.                I needs must confess I'm embarrassed.\n\n_Ink_. Don't call upon Scamp, who's already so harassed\nWith old _schools_, and new _schools_,\n                         and no _schools_, and all _schools_.\n\n_Tra_. Well, one thing is certain, that _some_ must be fools.\nI should like to know who.\n\n_Ink_.                   And I should not be sorry\nTo know who are _not_:--it would save us some worry.\n\n_Lady Blueb_. A truce with remark, and let nothing control\nThis \"feast of our reason, and flow of the soul.\"\nOh! my dear Mr. Botherby! sympathise!--I\nNow feel such a rapture, I'm ready to fly,\nI feel so elastic--\"_so buoyant--so buoyant!_\"\n\n_Ink_. Tracy! open the window.\n\n_Tra_.                         I wish her much joy on't.\n\n_Both_. For God's sake, my Lady Bluebottle, check not\nThis gentle emotion, so seldom our lot\nUpon earth. Give it way: 'tis an impulse which lifts\nOur spirits from earth--the sublimest of gifts;\nFor which poor Prometheus was chained to his mountain:\n'Tis the source of all sentiment--feeling's true fountain;\n'Tis the Vision of Heaven upon Earth: 'tis the gas\nOf the soul: 'tis the seizing of shades as they pass,\nAnd making them substance: 'tis something divine:--\n\n_Ink_. Shall I help you, my friend, to a little more wine?\n\n_Both_. I thank you: not any more, sir, till I dine.\n\n_Ink_. Apropos--Do you dine with Sir Humphry to day?\n\n_Tra_. I should think with _Duke_ Humphry was more in your way.\n\n_Ink_. It might be of yore; but we authors now look\nTo the Knight, as a landlord, much more than the Duke.\nThe truth is, each writer now quite at his ease is,\nAnd (except with his publisher) dines where he pleases.\nBut 'tis now nearly five, and I must to the Park.\n\n_Tra_. And I'll take a turn with you there till 'tis dark.\nAnd you, Scamp--\n\n_Scamp_.          Excuse me! I must to my notes,\nFor my lecture next week.\n\n_Ink_. He must mind whom he quotes\nOut of \"Elegant Extracts.\"\n\n_Lady Blueb_.             Well, now we break up;\nBut remember Miss Diddle invites us to sup.\n\n_Ink_. Then at two hours past midnight we all meet again,\nFor the sciences, sandwiches, hock, and champagne!\n\n_Tra_. And the sweet lobster salad!\n\n_Both_.                               I honour that meal;\nFor 'tis then that our feelings most genuinely--feel.\n\n_Ink_. True; feeling is truest _then_, far beyond question:\nI wish to the gods 'twas the same with digestion!\n\n_Lady Blueb_. Pshaw!--never mind that; for one moment of feeling\nIs worth--God knows what.\n\n_Ink_.                  'Tis at least worth concealing\nFor itself, or what follows--But here comes your carriage.\n\n_Sir Rich_. (_aside_).\nI wish all these people were d----d with _my_ marriage!\n                                                            [_Exeunt._",
-      "source": {
-        "name": "George Gordon, Lord Byron · PoetryDB",
-        "url": "https://poetrydb.org/title/The%20Blues%3A%20A%20Literary%20Eclogue",
-        "trustTier": "community",
-        "author": "George Gordon, Lord Byron"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:01.045Z",
-      "hash": "ed038c336cea48d4"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399941500-0",
-      "type": "art",
-      "title": "Study of landscape",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1850s · Drawings",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1850s · Drawings",
-      "image": {
-        "src": "data/images/d5e3ccca80871aee.jpg",
-        "alt": "Study of landscape",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/144721",
-        "trustTier": "encyclopedic",
-        "date": "1850s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "landscape",
-        "drawings"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-12T16:41:00.468Z",
-      "hash": "683cef87b7d24ec6"
-    },
-    {
-      "id": "art:si:ld1-1643381040022-1643381046551-0",
-      "type": "art",
-      "title": "Landscape",
-      "summary": "Smithsonian American Art Museum · 1910s · Drawings",
-      "body": "Smithsonian American Art Museum\n1910s · Drawings",
-      "image": {
-        "src": "data/images/c072456fa2af49ab.jpg",
-        "alt": "Landscape",
-        "credit": "Smithsonian American Art Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://americanart.si.edu/collections/search/artwork/?id=9968",
-        "trustTier": "encyclopedic",
-        "date": "1910s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "landscape",
-        "drawings"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-12T16:41:00.468Z",
-      "hash": "c4b31357aef49d51"
-    },
-    {
-      "id": "art:si:ld1-1643381040022-1643381049653-0",
-      "type": "art",
-      "title": "Landscape",
-      "summary": "Smithsonian American Art Museum · 1910s · Drawings",
-      "body": "Smithsonian American Art Museum\n1910s · Drawings",
-      "image": {
-        "src": "data/images/1771b2c5e4390c49.jpg",
-        "alt": "Landscape",
-        "credit": "Smithsonian American Art Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://americanart.si.edu/collections/search/artwork/?id=15242",
-        "trustTier": "encyclopedic",
-        "date": "1910s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "landscape",
-        "drawings"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-12T16:41:00.468Z",
-      "hash": "4a81c2a80de497de"
-    },
-    {
-      "id": "apod:1999-06-29",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap990629.html",
-        "trustTier": "encyclopedic",
-        "date": "1999-06-29"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:40:56.917Z",
-      "hash": "721362af9890f922"
-    },
-    {
-      "id": "apod:2020-10-12",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap201012.html",
-        "trustTier": "encyclopedic",
-        "date": "2020-10-12"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:40:56.917Z",
-      "hash": "48d751c933f1854f"
-    },
-    {
-      "id": "apod:2021-10-01",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© Gabriel Rodrigues Santos"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap211001.html",
-        "trustTier": "encyclopedic",
-        "date": "2021-10-01"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:40:56.916Z",
-      "hash": "b5b0ab7303daddfa"
-    },
-    {
-      "id": "apod:2005-03-04",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap050304.html",
-        "trustTier": "encyclopedic",
-        "date": "2005-03-04"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:40:56.916Z",
-      "hash": "01bf1511dbe94f30"
-    },
-    {
-      "id": "apod:2023-10-01",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap231001.html",
-        "trustTier": "encyclopedic",
-        "date": "2023-10-01"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:40:56.916Z",
-      "hash": "8090ffd8fd619316"
-    },
-    {
-      "id": "onthisday:11-12:2006:5195e36dc3efe44c",
-      "type": "history",
-      "title": "2006: South Ossetia",
-      "summary": "South Ossetia held a referendum on independence from Georgia; more than 99 percent of voters were in favour of maintaining the region's status as a de facto independent state.",
-      "body": "South Ossetia held a referendum on independence from Georgia; more than 99 percent of voters were in favour of maintaining the region's status as a de facto independent state.",
-      "image": {
-        "src": "data/images/db83db338861ebbc.png",
-        "alt": "South Ossetia",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/South_Ossetia",
-        "trustTier": "encyclopedic",
-        "date": "11-12"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:40:49.076Z",
-      "hash": "ae9956b7d940ab7c",
-      "expires": "2026-11-15T16:40:49.076Z"
-    },
-    {
-      "id": "onthisday:11-12:1912:30a46de98a9033a8",
-      "type": "history",
-      "title": "1912: Terra Nova Expedition",
-      "summary": "Eight months after perishing during the ill-fated Terra Nova Expedition, the bodies of Robert Falcon Scott (pictured) and his companions were discovered on the Ross Ice Shelf in Antarctica.",
-      "body": "Eight months after perishing during the ill-fated Terra Nova Expedition, the bodies of Robert Falcon Scott (pictured) and his companions were discovered on the Ross Ice Shelf in Antarctica.",
-      "image": {
-        "src": "data/images/39834ea52e6b5182.jpg",
-        "alt": "Terra Nova Expedition",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Terra_Nova_Expedition",
-        "trustTier": "encyclopedic",
-        "date": "11-12"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:40:49.076Z",
-      "hash": "dc0397517abcc60d",
-      "expires": "2026-11-15T16:40:49.076Z"
-    },
-    {
-      "id": "onthisday:11-12:1932:cd1ce8ced9420eb0",
-      "type": "history",
-      "title": "1932: Government of Western Australia",
-      "summary": "At the request of the Government of Western Australia, the Australian military officially resumed fighting the Emu War after their prior withdrawal.",
-      "body": "At the request of the Government of Western Australia, the Australian military officially resumed fighting the Emu War after their prior withdrawal.",
-      "image": {
-        "src": "data/images/c7978591443877a7.png",
-        "alt": "Government of Western Australia",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Government_of_Western_Australia",
-        "trustTier": "encyclopedic",
-        "date": "11-12"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:40:49.076Z",
-      "hash": "0a6dcf8d935cfa2a",
-      "expires": "2026-11-15T16:40:49.076Z"
-    },
-    {
-      "id": "wikipedia:6333126",
-      "type": "wiki",
-      "title": "No. 21 Squadron RAF",
-      "summary": "No. 21 Squadron is a dormant squadron of the Royal Air Force. It was formed in 1915 and was disbanded for the last time in 1979. The squadron is famous for Operation Jericho on 18 February 1944, when the crews of de Havilland Mosquitoes breached the walls of a Gestapo prison at Amiens, France, allowing members of the…",
-      "body": "No. 21 Squadron is a dormant squadron of the Royal Air Force. It was formed in 1915 and was disbanded for the last time in 1979. The squadron is famous for Operation Jericho on 18 February 1944, when the crews of de Havilland Mosquitoes breached the walls of a Gestapo prison at Amiens, France, allowing members of the French Resistance to escape.",
-      "image": {
-        "src": "data/images/0ba546050a26c5ee.png",
-        "alt": "No. 21 Squadron RAF",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/No._21_Squadron_RAF",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:40:49.063Z",
-      "hash": "6dfbc091fb4e42f3"
-    },
-    {
-      "id": "wikipedia:63129264",
-      "type": "wiki",
-      "title": "2020 Abilene Christian Wildcats football team",
-      "summary": "The 2020 Abilene Christian Wildcats football team represented Abilene Christian University in the 2020–21 NCAA Division I FCS football season as a member of the Southland Conference. The Wildcats were led by fourth-year head coach Adam Dorrel and played their home games at Anthony Field at Wildcat Stadium. The…",
-      "body": "The 2020 Abilene Christian Wildcats football team represented Abilene Christian University in the 2020–21 NCAA Division I FCS football season as a member of the Southland Conference. The Wildcats were led by fourth-year head coach Adam Dorrel and played their home games at Anthony Field at Wildcat Stadium. The Wildcats finished the season with a 1–5 overall record.",
-      "image": {
-        "src": "data/images/398b1268ca7bccef.png",
-        "alt": "2020 Abilene Christian Wildcats football team",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/2020_Abilene_Christian_Wildcats_football_team",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:40:48.951Z",
-      "hash": "14a2797d075b57c2"
-    },
-    {
-      "id": "wikipedia:63183043",
-      "type": "wiki",
-      "title": "Isabelle Rosabrunetto",
-      "summary": "Isabelle Rosabrunetto is a Monegasque diplomat. As of 2015, she serves as Director General of the Ministry of Foreign Affairs and Cooperation of the Principality of Monaco.",
-      "body": "Isabelle Rosabrunetto is a Monegasque diplomat. As of 2015, she serves as Director General of the Ministry of Foreign Affairs and Cooperation of the Principality of Monaco.",
-      "image": {
-        "src": "data/images/4ec464f2575b5208.jpg",
-        "alt": "Isabelle Rosabrunetto",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Isabelle_Rosabrunetto",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:40:47.601Z",
-      "hash": "0b7ec4eae23e9f61"
-    },
-    {
-      "id": "wikipedia:122624",
-      "type": "wiki",
-      "title": "Claycomo, Missouri",
-      "summary": "Claycomo is a village in Clay County, Missouri, United States, as part of the Kansas City metropolitan area. Its name is a portmanteau of \"Clay County, MO\". The population was 1,343 at the 2020 census. Ford Motor Company owns the Kansas City Assembly Plant (KCAP) in Claycomo.",
-      "body": "Claycomo is a village in Clay County, Missouri, United States, as part of the Kansas City metropolitan area. Its name is a portmanteau of \"Clay County, MO\". The population was 1,343 at the 2020 census. Ford Motor Company owns the Kansas City Assembly Plant (KCAP) in Claycomo.",
-      "image": {
-        "src": "data/images/7e97bb41c10ac40e.png",
-        "alt": "Claycomo, Missouri",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Claycomo%2C_Missouri",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:40:47.096Z",
-      "hash": "1d849ed9f9e1e775"
-    },
-    {
-      "id": "chess:BngAa",
-      "type": "chess",
-      "title": "Black to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 2008. Find the best line for black.",
-      "body": "Solution, from → to: e1→e2, e3→e2, b5→c6. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "8/6pp/4P3/1k6/8/p3K3/4RPPP/4r3 b - - 1 1",
-        "lastMove": "d2e2"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/BngAa",
-        "trustTier": "community",
-        "date": "Wed, 11 Nov 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "endgame",
-        "short",
-        "crushing",
-        "rookendgame"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-11T15:58:08.440Z",
-      "hash": "51ad100fb5e65e45"
-    },
-    {
-      "id": "game:6d781367bc1ceb28",
-      "type": "game",
-      "title": "Take-Two CEO: Grand Theft Auto VI pre-orders are exceeding expectations",
-      "summary": "It's not entirely clear what those expectations were, but Take-Two Interactive CEO Strauss Zelnick is boasting about the game's sales on the eve of its long-anticipated release.",
-      "body": "It's not entirely clear what those expectations were, but Take-Two Interactive CEO Strauss Zelnick is boasting about the game's sales on the eve of its long-anticipated release.",
-      "image": {
-        "src": "data/images/1087fc36e2ae46ed.png",
-        "alt": "Take-Two CEO: Grand Theft Auto VI pre-orders are exceeding expectations",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/take-two-financials-are-steady-while-the-ceo-claims-that-grand-theft-auto-vi-pre-orders-are-exceeding-expectations",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Tue, 10 Nov 2026 17:49:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-11T15:58:08.168Z",
-      "hash": "6d781367bc1ceb28",
-      "expires": "2027-02-09T15:58:08.168Z"
-    },
-    {
-      "id": "trivia:03851e1671543f47",
-      "type": "trivia",
-      "title": "In Monster Hunter Generations, guild style is a type of hunting style.",
-      "summary": "True — or false?",
-      "body": "Answer: True.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "video games"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-11T15:58:05.862Z",
-      "hash": "03851e1671543f47"
-    },
-    {
-      "id": "trivia:2f251893d51ade72",
-      "type": "trivia",
-      "title": "Who in this list is one of the co-founders of Valve?",
-      "summary": "Is it: Gabe Newell · Robin Walker · Marc Laidlaw · Ray Ueno?",
-      "body": "Answer: Gabe Newell.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "video games"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-11T15:58:05.862Z",
-      "hash": "2f251893d51ade72"
-    },
-    {
-      "id": "trivia:4a4d040d39795ab8",
-      "type": "trivia",
-      "title": "In the TV show \"Cheers\", Sam Malone was a former relief pitcher for which baseball team?",
-      "summary": "Is it: New York Mets · Baltimore Orioles · Boston Red Sox · Milwaukee Brewers?",
-      "body": "Answer: Boston Red Sox.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "television"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-11T15:58:05.862Z",
-      "hash": "4a4d040d39795ab8"
-    },
-    {
-      "id": "trivia:cc8bf6627f3a7ebe",
-      "type": "trivia",
-      "title": "Who recorded the 1975 album 'Captain Fantastic and the Brown Dirt Cowboy'?",
-      "summary": "Is it: Elton John · Joe Cocker · Billy Joel · John Denver?",
-      "body": "Answer: Elton John.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "music"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-11T15:58:05.862Z",
-      "hash": "cc8bf6627f3a7ebe"
-    },
-    {
-      "id": "passage:gutenberg:55",
-      "type": "passage",
-      "title": "The Wonderful Wizard of Oz",
-      "summary": "Dorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who was a farmer, and Aunt Em, who was the farmer’s wife. Their house was small, for the lumber to build it had to be carried by wagon many miles. There were four walls, a floor and a roof, which made one room; and this room contained a rusty looking cookstove, a cupboard for the…",
-      "body": "Dorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who was a farmer, and Aunt Em, who was the farmer’s wife. Their house was small, for the lumber to build it had to be carried by wagon many miles. There were four walls, a floor and a roof, which made one room; and this room contained a rusty looking cookstove, a cupboard for the dishes, a table, three or four chairs, and the beds. Uncle Henry and Aunt Em had a big bed in one corner, and Dorothy a little bed in another corner. There was no garret at all, and no cellar—except a small hole dug in the ground, called a cyclone cellar, where the family could go in case one of those great whirlwinds arose, mighty enough…",
-      "source": {
-        "name": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/55",
-        "trustTier": "publication",
-        "author": "L. Frank Baum",
-        "date": "1900"
-      },
-      "tags": [
-        "classic",
-        "literature",
-        "fantasy",
-        "childrens",
-        "adventure"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-11T15:58:05.648Z",
-      "hash": "7baef76d70f6712b"
-    },
-    {
-      "id": "comic:smbc:5487a44805e94862",
-      "type": "comic",
-      "title": "Mega",
-      "summary": "There could've been 400 kinds of avocado you maniacs!",
-      "image": {
-        "src": "data/images/5752598bc6931ba0.png",
-        "alt": "There could've been 400 kinds of avocado you maniacs!",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/mega",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Tue, 10 Nov 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-11T15:58:04.722Z",
-      "hash": "5487a44805e94862"
-    },
-    {
-      "id": "comic:xkcd:1959",
-      "type": "comic",
-      "title": "The Simpsons",
-      "summary": "In-universe, Bart Simpson and Harry Potter were the same age in 1990. Bart is perpetually 10 years old because of a spell put on his town by someone trying to keep him from getting his Hogwarts letter.",
-      "image": {
-        "src": "data/images/e28f60523928f44f.png",
-        "alt": "In-universe, Bart Simpson and Harry Potter were the same age in 1990. Bart is perpetually 10 years old because of a spell put on his town by someone trying to keep him from getting his Hogwarts letter.",
-        "credit": "xkcd #1959 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/1959/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2018-02-23"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-11T15:58:04.514Z",
-      "hash": "7560f55b83baff2f"
-    },
-    {
-      "id": "food:ad09d5c122338ae7",
-      "type": "food",
-      "title": "Roasted Vegetable Recipes",
-      "summary": "A collection of roasted vegetables rooted in a favorite cooking technique. Roasting is one of the easiest ways to coax great flavor and tender textures from a wide range of ingredients. Nail the basics, then play around from there. Continue reading Roasted Vegetable Recipes on 101 Cookbooks",
-      "body": "A collection of roasted vegetables rooted in a favorite cooking technique. Roasting is one of the easiest ways to coax great flavor and tender textures from a wide range of ingredients. Nail the basics, then play around from there. Continue reading Roasted Vegetable Recipes on 101 Cookbooks",
-      "image": {
-        "src": "data/images/97e31656037ed91a.jpg",
-        "alt": "Roasted Vegetable Recipes",
-        "credit": "101 Cookbooks"
-      },
-      "source": {
-        "name": "101 Cookbooks",
-        "url": "https://www.101cookbooks.com/roasted-vegetable-recipes/",
-        "trustTier": "community",
-        "author": "Heidi Swanson",
-        "date": "Tue, 13 Oct 2026 02:57:5"
-      },
-      "tags": [
-        "cooking",
-        "recipe",
-        "food",
-        "100+ vegetarian recipes",
-        "baking recipes",
-        "fall",
-        "side dish recipes",
-        "winter"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-11T15:58:04.372Z",
-      "hash": "ad09d5c122338ae7"
-    },
-    {
-      "id": "craft:9006208562080475",
-      "type": "craft",
-      "title": "Amy Genser’s Elaborate Mulberry Paper Assemblages Undulate Like the Sea",
-      "summary": "Genser's undulating abstractions evoke marine swells, reefs, and the topography of the sea floor.",
-      "body": "Genser's undulating abstractions evoke marine swells, reefs, and the topography of the sea floor.",
-      "image": {
-        "src": "data/images/e9904a04b77f1e22.jpg",
-        "alt": "Amy Genser’s Elaborate Mulberry Paper Assemblages Undulate Like the Sea",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/11/amy-genser-paper-wall-sculptures/",
-        "trustTier": "publication",
-        "author": "Kate Mothes",
-        "date": "Tue, 10 Nov 2026 16:22:4"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "abstract",
-        "amy genser",
-        "mixed media",
-        "ocean",
-        "paper",
-        "relief",
-        "sculpture"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-11T15:58:04.266Z",
-      "hash": "9006208562080475"
-    },
-    {
-      "id": "word:357de8f622ff2aae",
-      "type": "word",
-      "title": "labyrinth",
-      "summary": "Noun: A maze-like structure built by Daedalus in Knossos, containing the Minotaur. A complicated irregular network of passages or paths, especially underground or covered, in which it is difficult to find one's way.",
-      "body": "1. A maze-like structure built by Daedalus in Knossos, containing the Minotaur. A complicated irregular network of passages or paths, especially underground or covered, in which it is difficult to find one's way.\n2. A complicated irregular network of passages or paths, especially underground or covered, in which it is difficult to find one's way.\n3. A maze formed by paths separated by high hedges.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/labyrinth",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-11T15:58:03.815Z",
-      "hash": "357de8f622ff2aae"
-    },
-    {
-      "id": "word:9cba55b6449cccb2",
-      "type": "word",
-      "title": "kairos",
-      "summary": "Noun: A time when conditions are right for the accomplishment of a crucial action; the opportune and decisive moment.",
-      "body": "1. A time when conditions are right for the accomplishment of a crucial action; the opportune and decisive moment.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/kairos",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-11T15:58:03.150Z",
-      "hash": "9cba55b6449cccb2"
-    },
-    {
-      "id": "word:d8e9d17c544494ff",
-      "type": "word",
-      "title": "logos",
-      "summary": "Noun: A form of rhetoric in which the writer or speaker uses logical argument as the main form of persuasion.",
-      "body": "1. A form of rhetoric in which the writer or speaker uses logical argument as the main form of persuasion.\n2. Alternative letter-case form of Logos.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/logos",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-11T15:58:02.276Z",
-      "hash": "d8e9d17c544494ff"
-    },
-    {
-      "id": "quote:e259fa43fcb4a1ba",
-      "type": "quote",
-      "title": "“Don't give up on your dreams, or your dreams will give up on you.”",
-      "summary": "— John Wooden",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/John_Wooden",
-        "trustTier": "community",
-        "author": "John Wooden"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-11T15:58:02.245Z",
-      "hash": "e259fa43fcb4a1ba"
-    },
-    {
-      "id": "quote:b44fa4a4e69deaac",
-      "type": "quote",
-      "title": "“If you see a get rich quick scheme, that's someone else trying to get rich off of you.”",
-      "summary": "— Naval Ravikant",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Naval_Ravikant",
-        "trustTier": "community",
-        "author": "Naval Ravikant"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-11T15:58:02.245Z",
-      "hash": "b44fa4a4e69deaac"
-    },
-    {
-      "id": "quote:879fa921106561ed",
-      "type": "quote",
-      "title": "“Confuse them with your silence and amaze them with your actions.”",
-      "summary": "— Unknown",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-11T15:58:02.245Z",
-      "hash": "879fa921106561ed"
-    },
-    {
-      "id": "article:3052dfaf6a1edb42",
-      "type": "article",
-      "title": "The Temperamental Nature of Alligator Gender-Reveal Parties",
-      "summary": "With just a degree or two determining gator sex ratios The post The Temperamental Nature of Alligator Gender-Reveal Parties appeared first on Nautilus.",
-      "body": "With just a degree or two determining gator sex ratios The post The Temperamental Nature of Alligator Gender-Reveal Parties appeared first on Nautilus.",
-      "image": {
-        "src": "data/images/b918259f5eff8ff6.jpg",
-        "alt": "The Temperamental Nature of Alligator Gender-Reveal Parties",
-        "credit": "Nautilus"
-      },
-      "source": {
-        "name": "Nautilus",
-        "url": "https://nautil.us/the-temperamental-nature-of-alligator-gender-reveal-parties-1286547/",
-        "trustTier": "publication",
-        "author": "Devin Reese",
-        "date": "Wed, 11 Nov 2026 15:00:0"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "nature",
-        "zoology"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-11T15:57:54.389Z",
-      "hash": "3052dfaf6a1edb42"
-    },
-    {
-      "id": "article:78b550ae10de7431",
-      "type": "article",
-      "title": "Telling Things Apart: From the Stoic Sage to the Quantum Detector",
-      "summary": "VINCENT RUSSO What did the Greeks ever do for quantum physics? Continue reading Telling Things Apart: From the Stoic Sage to the Quantum Detector",
-      "body": "VINCENT RUSSO What did the Greeks ever do for quantum physics? Continue reading Telling Things Apart: From the Stoic Sage to the Quantum Detector",
-      "image": {
-        "src": "data/images/7d89dde250920a91.png",
-        "alt": "Telling Things Apart: From the Stoic Sage to the Quantum Detector",
-        "credit": "Antigone Journal"
-      },
-      "source": {
-        "name": "Antigone Journal",
-        "url": "https://antigonejournal.com/2026/11/stoicism-scepticism-quantum/",
-        "trustTier": "publication",
-        "author": "Antigone",
-        "date": "Sun, 08 Nov 2026 17:32:5"
-      },
-      "tags": [
-        "classics",
-        "greek",
-        "antiquity",
-        "history",
-        "philosophy",
-        "the classical tradition"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-11T15:57:54.240Z",
-      "hash": "78b550ae10de7431"
-    },
-    {
-      "id": "article:fdd0926f64f8c9e8",
-      "type": "article",
-      "title": "Pablo Neruda on How to Hold Time",
-      "summary": "“Time is a river that sweeps me along, but I am a river,” Borges wrote. “Time is a fire that consumes me, but I am the fire.” Most of us are not Borges. Most of us are drowning in bewilderment at where the time goes, burning with the urgency of being alive while waiting to start living, wandering…",
-      "body": "“Time is a river that sweeps me along, but I am a river,” Borges wrote. “Time is a fire that consumes me, but I am the fire.” Most of us are not Borges. Most of us are drowning in bewilderment at where the time goes, burning with the urgency of being alive while waiting to start living, wandering the labyrinth of life with wayward presence, wishing that time ran differently as the cult of productivity turns each minute into a blade pressed against the vein of our transience. And all the while, our time is nested within our times —… read article",
-      "image": {
-        "src": "data/images/3aaaa4f528db161c.jpg",
-        "alt": "Pablo Neruda on How to Hold Time",
-        "credit": "The Marginalian"
-      },
-      "source": {
-        "name": "The Marginalian",
-        "url": "https://www.themarginalian.org/2026/11/10/neruda-time/",
-        "trustTier": "publication",
-        "author": "Maria Popova",
-        "date": "Tue, 10 Nov 2026 16:56:2"
-      },
-      "tags": [
-        "ideas",
-        "literature",
-        "art",
-        "philosophy",
-        "culture",
-        "psychology",
-        "books",
-        "pablo neruda",
-        "poetry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-11T15:57:54.175Z",
-      "hash": "fdd0926f64f8c9e8"
     },
     {
       "id": "curated:handwriting-beats-typing",

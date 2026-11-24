@@ -1,7 +1,1164 @@
 {
-  "generatedAt": "2026-11-23T19:58:58.273Z",
+  "generatedAt": "2026-11-24T19:26:42.095Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:bNUjA",
+      "type": "chess",
+      "title": "Black to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 2074. Find the best line for black.",
+      "body": "Solution, from → to: f3→g2, h1→g1, d6→h2. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "r1b2rk1/p5p1/2pq3p/n7/4P3/5p2/PPP1BPPP/R1BQK2R b KQ - 0 1",
+        "lastMove": "d3e4"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/bNUjA",
+        "trustTier": "community",
+        "date": "Tue, 24 Nov 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "advancedpawn",
+        "short",
+        "crushing",
+        "master"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-11-24T19:26:34.732Z",
+      "hash": "e3ebf36132313108"
+    },
+    {
+      "id": "game:6c3160d3d56b2319",
+      "type": "game",
+      "title": "Opinion: Grand Theft Auto VI and World of Warcraft: Forever show that mundanity is having a moment",
+      "summary": "Two of the year's biggest hits tell us that downtime and doldrums can be as compelling as dungeons and dragons.",
+      "body": "Two of the year's biggest hits tell us that downtime and doldrums can be as compelling as dungeons and dragons.",
+      "image": {
+        "src": "data/images/0b6082f15c7cb4af.jpg",
+        "alt": "Opinion: Grand Theft Auto VI and World of Warcraft: Forever show that mundanity is having a moment",
+        "credit": "Game Developer"
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/design/grand-theft-auto-vi-and-world-of-warcraft-forever-show-that-mundanity-is-having-a-moment",
+        "trustTier": "publication",
+        "author": "Bryant Francis",
+        "date": "Tue, 24 Nov 2026 15:42:0"
+      },
+      "tags": [
+        "game design",
+        "games",
+        "industry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:34.499Z",
+      "hash": "6c3160d3d56b2319",
+      "expires": "2027-02-22T19:26:34.499Z"
+    },
+    {
+      "id": "game:4d7725d3e51599bb",
+      "type": "game",
+      "title": "Nvidia reinstates Jensen Huang as CEO weeks after his resignation",
+      "summary": "The ousted CEO has been reinstated by the board less than two weeks after his ouster, in consultation with senior officials from the United States government.",
+      "body": "The ousted CEO has been reinstated by the board less than two weeks after his ouster, in consultation with senior officials from the United States government.",
+      "image": {
+        "src": "data/images/549ba498d25b279d.jpg",
+        "alt": "Nvidia reinstates Jensen Huang as CEO weeks after his resignation",
+        "credit": "Game Developer"
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/nvidia-reinstates-jensen-huang-as-ceo",
+        "trustTier": "publication",
+        "author": "Imran Khan",
+        "date": "Mon, 23 Nov 2026 21:07:0"
+      },
+      "tags": [
+        "game design",
+        "games",
+        "industry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:34.499Z",
+      "hash": "4d7725d3e51599bb",
+      "expires": "2027-02-22T19:26:34.499Z"
+    },
+    {
+      "id": "trivia:da50fdceb4d99deb",
+      "type": "trivia",
+      "title": "Which 90's comedy cult classic features cameos appearances from Meat Loaf, Alice Cooper and Chris Farley?",
+      "summary": "Is it: Bill & Ted's Excellent Adventure · Austin Powers: International Man of Mystery · Dumb and Dumber · Wayne's World?",
+      "body": "Answer: Wayne's World.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "film"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:31.675Z",
+      "hash": "da50fdceb4d99deb"
+    },
+    {
+      "id": "trivia:6d91ebf604c41a63",
+      "type": "trivia",
+      "title": "A slug’s blood is green.",
+      "summary": "True — or false?",
+      "body": "Answer: True.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "animals"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:26:31.674Z",
+      "hash": "6d91ebf604c41a63"
+    },
+    {
+      "id": "trivia:e0c7d38338c37cd7",
+      "type": "trivia",
+      "title": "How many premier league trophies did Sir Alex Ferguson win during his time at Manchester United?",
+      "summary": "Is it: 11 · 13 · 20 · 22?",
+      "body": "Answer: 13.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "sports"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:31.674Z",
+      "hash": "e0c7d38338c37cd7"
+    },
+    {
+      "id": "trivia:629004ec40e627d5",
+      "type": "trivia",
+      "title": "Which U.S. president is said to have had the longest beard?",
+      "summary": "Is it: Rutherford B. Hayes · James A. Garfield · Zachary Taylor · John Quincy Adams?",
+      "body": "Answer: Rutherford B. Hayes.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "politics"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:31.674Z",
+      "hash": "629004ec40e627d5"
+    },
+    {
+      "id": "comic:smbc:48481389d1fc1f5e",
+      "type": "comic",
+      "title": "Vintage",
+      "summary": "Look at that loser, getting with a girlfriend who lacks guaranteed reproductive capacity.",
+      "image": {
+        "src": "data/images/a40f6c02c1e0d2b8.jpg",
+        "alt": "Look at that loser, getting with a girlfriend who lacks guaranteed reproductive capacity.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/vintage-2",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Tue, 24 Nov 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-24T19:26:20.695Z",
+      "hash": "48481389d1fc1f5e"
+    },
+    {
+      "id": "comic:xkcd:2195",
+      "type": "comic",
+      "title": "Dockless Roombas",
+      "summary": "The company started out exploiting a loophole in the law banning scooters. The city was mad at first, but then they noticed how much they were saving on street cleaning.",
+      "image": {
+        "src": "data/images/869ab1ff1a2ffe01.png",
+        "alt": "The company started out exploiting a loophole in the law banning scooters. The city was mad at first, but then they noticed how much they were saving on street cleaning.",
+        "credit": "xkcd #2195 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/2195/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2019-08-28"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-24T19:26:20.542Z",
+      "hash": "46b82420bd1fe3f6"
+    },
+    {
+      "id": "comic:xkcd:3328",
+      "type": "comic",
+      "title": "Ivory Tower Elites",
+      "summary": "These ivory tower elites are flouting both CITES and municipal building codes.",
+      "image": {
+        "src": "data/images/e4682d5845374d7e.png",
+        "alt": "These ivory tower elites are flouting both CITES and municipal building codes.",
+        "credit": "xkcd #3328 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/3328/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2026-11-23"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-24T19:26:20.123Z",
+      "hash": "db8730db24e5ce26"
+    },
+    {
+      "id": "food:ad09d5c122338ae7",
+      "type": "food",
+      "title": "Roasted Vegetable Recipes",
+      "summary": "A collection of roasted vegetables rooted in a favorite cooking technique. Roasting is one of the easiest ways to coax great flavor and tender textures from a wide range of ingredients. Nail the basics, then play around from there. Continue reading Roasted Vegetable Recipes on 101 Cookbooks",
+      "body": "A collection of roasted vegetables rooted in a favorite cooking technique. Roasting is one of the easiest ways to coax great flavor and tender textures from a wide range of ingredients. Nail the basics, then play around from there. Continue reading Roasted Vegetable Recipes on 101 Cookbooks",
+      "image": {
+        "src": "data/images/97e31656037ed91a.jpg",
+        "alt": "Roasted Vegetable Recipes",
+        "credit": "101 Cookbooks"
+      },
+      "source": {
+        "name": "101 Cookbooks",
+        "url": "https://www.101cookbooks.com/roasted-vegetable-recipes/",
+        "trustTier": "community",
+        "author": "Heidi Swanson",
+        "date": "Tue, 13 Oct 2026 02:57:5"
+      },
+      "tags": [
+        "cooking",
+        "recipe",
+        "food",
+        "100+ vegetarian recipes",
+        "baking recipes",
+        "fall",
+        "side dish recipes",
+        "winter"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:20.063Z",
+      "hash": "ad09d5c122338ae7"
+    },
+    {
+      "id": "craft:c0a336349255e9a5",
+      "type": "craft",
+      "title": "The Inaugural Australian Street Photography Awards Highlight the Vagaries of Daily Life",
+      "summary": "The competition is presented by AUSSIE STREET, an organization founded by street photographers to showcase work from across the nation.",
+      "body": "The competition is presented by AUSSIE STREET, an organization founded by street photographers to showcase work from across the nation.",
+      "image": {
+        "src": "data/images/174155ba68f42546.jpg",
+        "alt": "The Inaugural Australian Street Photography Awards Highlight the Vagaries of Daily Life",
+        "credit": "Colossal"
+      },
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/11/australian-street-photography-awards-2026/",
+        "trustTier": "publication",
+        "author": "Kate Mothes",
+        "date": "Tue, 24 Nov 2026 14:53:3"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "photography",
+        "aussie street",
+        "australia",
+        "cities",
+        "humor",
+        "street photography"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:19.951Z",
+      "hash": "c0a336349255e9a5"
+    },
+    {
+      "id": "craft:f2117ac3747a20b2",
+      "type": "craft",
+      "title": "Six Artworks Under $1,000 We’d Love to Give (and Receive!) This Holiday",
+      "summary": "There's an unparalleled joy in watching a loved one unwrap something they both never anticipated and immediately adore.",
+      "body": "There's an unparalleled joy in watching a loved one unwrap something they both never anticipated and immediately adore.",
+      "image": {
+        "src": "data/images/7252e791f38224cd.jpg",
+        "alt": "Six Artworks Under $1,000 We’d Love to Give (and Receive!) This Holiday",
+        "credit": "Colossal"
+      },
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/11/six-artworks-under-1000-gift-guide/",
+        "trustTier": "publication",
+        "author": "Joy Machine",
+        "date": "Tue, 24 Nov 2026 18:13:4"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "partner",
+        "the gift guide 2026",
+        "animals",
+        "drawing",
+        "painting",
+        "sculpture"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:19.951Z",
+      "hash": "f2117ac3747a20b2"
+    },
+    {
+      "id": "word:8d66c2538c4cfa37",
+      "type": "word",
+      "title": "threnody",
+      "summary": "Noun: A song or poem of lamentation or mourning for a dead person; a dirge; an elegy.",
+      "body": "1. A song or poem of lamentation or mourning for a dead person; a dirge; an elegy.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/threnody",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:26:12.883Z",
+      "hash": "8d66c2538c4cfa37"
+    },
+    {
+      "id": "quote:4727326f470619d2",
+      "type": "quote",
+      "title": "“A flower falls, even though we love it; and a weed grows, even though we do not love it.”",
+      "summary": "— Dogen",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Dogen",
+        "trustTier": "community",
+        "author": "Dogen"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:26:11.530Z",
+      "hash": "4727326f470619d2"
+    },
+    {
+      "id": "quote:ac882aae044235ff",
+      "type": "quote",
+      "title": "“It's only after you've stepped outside your comfort zone that you begin to change, grow, and transform.”",
+      "summary": "— Roy T. Bennett",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Roy_T._Bennett",
+        "trustTier": "community",
+        "author": "Roy T. Bennett"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:26:11.530Z",
+      "hash": "ac882aae044235ff"
+    },
+    {
+      "id": "quote:db995ceefe3b4b60",
+      "type": "quote",
+      "title": "“For fast-acting relief try slowing down.”",
+      "summary": "— Lily Tomlin",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Lily_Tomlin",
+        "trustTier": "community",
+        "author": "Lily Tomlin"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:26:11.529Z",
+      "hash": "db995ceefe3b4b60"
+    },
+    {
+      "id": "book-review:2ac31d60cc199955",
+      "type": "book-review",
+      "title": "What Is the Future for English Studies at Hispanic-Serving Institutions?",
+      "summary": "“With US college student demographic changes on the horizon, now is the time to reconceptualize the recruitment pool for the future of literary and writing study.” The post What Is the Future for English Studies at Hispanic-Serving Institutions? appeared first on Public Books.",
+      "body": "“With US college student demographic changes on the horizon, now is the time to reconceptualize the recruitment pool for the future of literary and writing study.” The post What Is the Future for English Studies at Hispanic-Serving Institutions? appeared first on Public Books.",
+      "source": {
+        "name": "Public Books",
+        "url": "https://www.publicbooks.org/what-is-the-future-for-english-studies-at-hispanic-serving-institutions/",
+        "trustTier": "publication",
+        "author": "Morgan Barry",
+        "date": "Tue, 24 Nov 2026 16:00:0"
+      },
+      "tags": [
+        "books",
+        "review",
+        "ideas",
+        "essays",
+        "college",
+        "english",
+        "higher education",
+        "humanities",
+        "latinos",
+        "latinx literature"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:11.274Z",
+      "hash": "2ac31d60cc199955"
+    },
+    {
+      "id": "article:47718e2c2b79f767",
+      "type": "article",
+      "title": "Ivory towers, drifting in the waters of meaning",
+      "summary": "Today's xkcd: Mouseover title: \"These ivory tower elites are flouting both CITES and municipal building codes.\" This made me wonder about the etymological history of the term ivory tower. Wikipedia explains: In the Christian tradition, the term ivory tower is used as a symbol for noble purity. It…",
+      "body": "Today's xkcd: Mouseover title: \"These ivory tower elites are flouting both CITES and municipal building codes.\" This made me wonder about the etymological history of the term ivory tower. Wikipedia explains: In the Christian tradition, the term ivory tower is used as a symbol for noble purity. It originates with the Song of Songs 7:4 […]",
+      "image": {
+        "src": "data/images/bd3e8fb4022284d7.png",
+        "alt": "Ivory towers, drifting in the waters of meaning",
+        "credit": "Language Log"
+      },
+      "source": {
+        "name": "Language Log",
+        "url": "https://languagelog.ldc.upenn.edu/nll/?p=74662&utm_source=rss&utm_medium=rss&utm_campaign=ivory-towers-drifting-in-the-waters-of-meaning",
+        "trustTier": "community",
+        "author": "Mark Liberman",
+        "date": "Tue, 24 Nov 2026 14:19:5"
+      },
+      "tags": [
+        "linguistics",
+        "language",
+        "linguistics in the comics"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:06.487Z",
+      "hash": "47718e2c2b79f767"
+    },
+    {
+      "id": "article:37b54c55cb383cfc",
+      "type": "article",
+      "title": "Crash blossom cannibals",
+      "summary": "A poster from New Zealand a few months ago: The fifth bullet point at the bottom explicitly reformulates the intended message as “Healthy eating for babies, toddlers, school-age and teenagers”, thus confirming that \"to teens\" is the top end of the age range \"newborns to teens\", not an indirect…",
+      "body": "A poster from New Zealand a few months ago: The fifth bullet point at the bottom explicitly reformulates the intended message as “Healthy eating for babies, toddlers, school-age and teenagers”, thus confirming that \"to teens\" is the top end of the age range \"newborns to teens\", not an indirect object indicating whom you'll be advised […]",
+      "image": {
+        "src": "data/images/4da43aaad697b64d.webp",
+        "alt": "Crash blossom cannibals",
+        "credit": "Language Log"
+      },
+      "source": {
+        "name": "Language Log",
+        "url": "https://languagelog.ldc.upenn.edu/nll/?p=74656&utm_source=rss&utm_medium=rss&utm_campaign=crash-blossom-cannibals",
+        "trustTier": "community",
+        "author": "Mark Liberman",
+        "date": "Mon, 23 Nov 2026 16:09:2"
+      },
+      "tags": [
+        "linguistics",
+        "language",
+        "crash blossoms"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:06.487Z",
+      "hash": "37b54c55cb383cfc"
+    },
+    {
+      "id": "article:acb81011faaf6bd2",
+      "type": "article",
+      "title": "Does Junk Food Alter Brain Function More in Younger People?",
+      "summary": "Scientists gave them milkshakes to find out The post Does Junk Food Alter Brain Function More in Younger People? appeared first on Nautilus.",
+      "body": "Scientists gave them milkshakes to find out The post Does Junk Food Alter Brain Function More in Younger People? appeared first on Nautilus.",
+      "image": {
+        "src": "data/images/3676da51ba277570.jpg",
+        "alt": "Does Junk Food Alter Brain Function More in Younger People?",
+        "credit": "Nautilus"
+      },
+      "source": {
+        "name": "Nautilus",
+        "url": "https://nautil.us/does-junk-food-alter-brain-function-more-in-younger-people-1287005/",
+        "trustTier": "publication",
+        "author": "Jake Currie",
+        "date": "Tue, 24 Nov 2026 17:00:0"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "nature",
+        "neuroscience"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:01.378Z",
+      "hash": "acb81011faaf6bd2"
+    },
+    {
+      "id": "article:0780d280d582ca84",
+      "type": "article",
+      "title": "Are the Classics to Go?",
+      "summary": "J.P. POSTGATE Asks, in 1902, how Classics can survive Continue reading Are the Classics to Go?",
+      "body": "J.P. POSTGATE Asks, in 1902, how Classics can survive Continue reading Are the Classics to Go?",
+      "image": {
+        "src": "data/images/bbcbeff2ee516733.png",
+        "alt": "Are the Classics to Go?",
+        "credit": "Antigone Journal"
+      },
+      "source": {
+        "name": "Antigone Journal",
+        "url": "https://antigonejournal.com/2026/11/are-the-classics-to-go/",
+        "trustTier": "publication",
+        "author": "Antigone",
+        "date": "Sun, 22 Nov 2026 01:39:5"
+      },
+      "tags": [
+        "classics",
+        "greek",
+        "antiquity",
+        "history",
+        "greek language",
+        "latin language",
+        "the future of classics"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:01.260Z",
+      "hash": "0780d280d582ca84"
+    },
+    {
+      "id": "article:d389a84729638573",
+      "type": "article",
+      "title": "Heart, the Heretic: The Forgotten Visionary Jane Ellen Harrison on Critical Thinking, Emotional Imagination, and How to Fix the World",
+      "summary": "\"If we are to be true and worthy heretics, we need not only new heads, but new hearts, and, most of all, that new emotional imagination... begotten of enlarged sympathies and a more sensitive habit of feeling.\"",
+      "body": "\"If we are to be true and worthy heretics, we need not only new heads, but new hearts, and, most of all, that new emotional imagination... begotten of enlarged sympathies and a more sensitive habit of feeling.\"",
+      "image": {
+        "src": "data/images/fd5ddca8ced3e9b4.jpg",
+        "alt": "Heart, the Heretic: The Forgotten Visionary Jane Ellen Harrison on Critical Thinking, Emotional Imagination, and How to Fix the World",
+        "credit": "The Marginalian"
+      },
+      "source": {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/11/23/jane-ellen-harrison-heresy-and-humanity/",
+        "trustTier": "publication",
+        "author": "Maria Popova",
+        "date": "Mon, 23 Nov 2026 22:58:0"
+      },
+      "tags": [
+        "ideas",
+        "literature",
+        "art",
+        "philosophy",
+        "culture",
+        "politics",
+        "books",
+        "jane ellen harrison",
+        "out of print"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:01.172Z",
+      "hash": "d389a84729638573"
+    },
+    {
+      "id": "article:af6dd16b75add893",
+      "type": "article",
+      "title": "How to Bear Your Desolations",
+      "summary": "\"You may have to break your heart, but it isn’t nothing to know even one moment alive.\"",
+      "body": "\"You may have to break your heart, but it isn’t nothing to know even one moment alive.\"",
+      "image": {
+        "src": "data/images/ac7af758b7ca79aa.jpg",
+        "alt": "How to Bear Your Desolations",
+        "credit": "The Marginalian"
+      },
+      "source": {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/11/22/any-common-desolation-ellen-bass/",
+        "trustTier": "publication",
+        "author": "Maria Popova",
+        "date": "Mon, 23 Nov 2026 03:34:3"
+      },
+      "tags": [
+        "ideas",
+        "literature",
+        "art",
+        "philosophy",
+        "culture",
+        "books",
+        "ellen bass",
+        "poetry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:01.172Z",
+      "hash": "af6dd16b75add893"
+    },
+    {
+      "id": "article:7c48a522156c5cf5",
+      "type": "article",
+      "title": "At a Doomed U.N. Conference, Saudi Arabia and Other Oil States Pushed Hard for an Unproven Climate Fix",
+      "summary": "The post At a Doomed U.N. Conference, Saudi Arabia and Other Oil States Pushed Hard for an Unproven Climate Fix appeared first on ProPublica.",
+      "body": "The post At a Doomed U.N. Conference, Saudi Arabia and Other Oil States Pushed Hard for an Unproven Climate Fix appeared first on ProPublica.",
+      "image": {
+        "src": "data/images/10ad6dd492d6fe2e.jpg",
+        "alt": "At a Doomed U.N. Conference, Saudi Arabia and Other Oil States Pushed Hard for an Unproven Climate Fix",
+        "credit": "ProPublica"
+      },
+      "source": {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/cop31-climate-conference-fossil-fuels-carbon-capture",
+        "trustTier": "publication",
+        "author": "Katie Worth",
+        "date": "Tue, 24 Nov 2026 11:00:0"
+      },
+      "tags": [
+        "investigative",
+        "news",
+        "accountability",
+        "climate and environment"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:26:00.786Z",
+      "hash": "7c48a522156c5cf5",
+      "expires": "2027-02-22T19:26:00.786Z"
+    },
+    {
+      "id": "article:9c57f62339b9de63",
+      "type": "article",
+      "title": "Tuesday assorted links",
+      "summary": "1. On language models writing their own weights. 2. “The Banksy of NBA media”? 3. Astra solves a historical mystery. 4. Some new Indian architecture. And more from Bloomberg. 5. The Icelandic tradition of liberty. 6. “Surprisingly though, data on real-world impacts of cyber attacks tells a less…",
+      "body": "1. On language models writing their own weights. 2. “The Banksy of NBA media”? 3. Astra solves a historical mystery. 4. Some new Indian architecture. And more from Bloomberg. 5. The Icelandic tradition of liberty. 6. “Surprisingly though, data on real-world impacts of cyber attacks tells a less dire story.“ The post Tuesday assorted links appeared first on Marginal REVOLUTION.",
+      "source": {
+        "name": "Marginal Revolution",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/11/tuesday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-596",
+        "trustTier": "community",
+        "author": "Tyler Cowen",
+        "date": "Tue, 24 Nov 2026 16:26:5"
+      },
+      "tags": [
+        "economics",
+        "ideas",
+        "blog"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:25:59.016Z",
+      "hash": "9c57f62339b9de63"
+    },
+    {
+      "id": "article:3b00b26ed2761ab4",
+      "type": "article",
+      "title": "“What Has He Done to Deserve This?”: American Anti-Metric Cartoon from 1917",
+      "summary": "A cartoon illustrating the supposedly devastating effects of introducing the metric system to the United States.",
+      "body": "A cartoon illustrating the supposedly devastating effects of introducing the metric system to the United States.",
+      "image": {
+        "src": "data/images/25ad64b2f169aa6f.jpg",
+        "alt": "“What Has He Done to Deserve This?”: American Anti-Metric Cartoon from 1917",
+        "credit": "The Public Domain Review"
+      },
+      "source": {
+        "name": "The Public Domain Review",
+        "url": "https://publicdomainreview.org/collection/anti-metric-cartoon",
+        "trustTier": "publication",
+        "date": "Tue, 24 Nov 2026 15:34:0"
+      },
+      "tags": [
+        "essay",
+        "history",
+        "culture"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:25:58.897Z",
+      "hash": "3b00b26ed2761ab4"
+    },
+    {
+      "id": "poetry:985edddbf4d20cae",
+      "type": "poem",
+      "title": "Song of the Broad-Axe",
+      "summary": "1\nWEAPON, shapely, naked, wan!\nHead from the mother’s bowels drawn!\nWooded flesh and metal bone! limb only one, and lip only one!",
+      "body": "1\nWEAPON, shapely, naked, wan!\nHead from the mother’s bowels drawn!\nWooded flesh and metal bone! limb only one, and lip only one!\nGray-blue leaf by red-heat grown! helve produced from a little seed sown!\nResting the grass amid and upon,\nTo be lean’d, and to lean on.\n\nStrong shapes, and attributes of strong shapes—masculine trades, sights and sounds;\nLong varied train of an emblem, dabs of music;\nFingers of the organist skipping staccato over the keys of the great organ.\n\n2\nWelcome are all earth’s lands, each for its kind;\nWelcome are lands of pine and oak;\nWelcome are lands of the lemon and fig;\nWelcome are lands of gold;\nWelcome are lands of wheat and maize—welcome those of the grape;\nWelcome are lands of sugar and rice;\nWelcome the cotton-lands—welcome those of the white potato and sweet potato;\nWelcome are mountains, flats, sands, forests, prairies;\nWelcome the rich borders of rivers, table-lands, openings;\nWelcome the measureless grazing-lands—welcome the teeming soil of orchards, flax, honey,\n    hemp;\n\nWelcome just as much the other more hard-faced lands;\nLands rich as lands of gold, or wheat and fruit lands;\nLands of mines, lands of the manly and rugged ores;\nLands of coal, copper, lead, tin, zinc;\nLANDS OF IRON! lands of the make of the axe!\n\n3\nThe log at the wood-pile, the axe supported by it;\nThe sylvan hut, the vine over the doorway, the space clear’d for a garden,\nThe irregular tapping of rain down on the leaves, after the storm is lull’d,\nThe wailing and moaning at intervals, the thought of the sea,\nThe thought of ships struck in the storm, and put on their beam ends, and the cutting away\n    of\n  masts;\n\nThe sentiment of the huge timbers of old-fashion’d houses and barns;\nThe remember’d print or narrative, the voyage at a venture of men, families, goods,\nThe disembarkation, the founding of a new city,\nThe voyage of those who sought a New England and found it—the outset anywhere,\nThe settlements of the Arkansas, Colorado, Ottawa, Willamette,\nThe slow progress, the scant fare, the axe, rifle, saddle-bags;\nThe beauty of all adventurous and daring persons,\nThe beauty of wood-boys and wood-men, with their clear untrimm’d faces,\nThe beauty of independence, departure, actions that rely on themselves,\nThe American contempt for statutes and ceremonies, the boundless impatience of restraint,\n\nThe loose drift of character, the inkling through random types, the solidification;\nThe butcher in the slaughter-house, the hands aboard schooners and sloops, the raftsman,\n    the\n  pioneer,\nLumbermen in their winter camp, day-break in the woods, stripes of snow on the limbs of\n    trees,\n  the\n  occasional snapping,\nThe glad clear sound of one’s own voice, the merry song, the natural life of the woods,\n    the\n  strong\n  day’s work,\nThe blazing fire at night, the sweet taste of supper, the talk, the bed of hemlock boughs,\n    and\n  the\n  bear-skin;\n—The house-builder at work in cities or anywhere,\nThe preparatory jointing, squaring, sawing, mortising,\nThe hoist-up of beams, the push of them in their places, laying them regular,\nSetting the studs by their tenons in the mortises, according as they were prepared,\nThe blows of mallets and hammers, the attitudes of the men, their curv’d limbs,\nBending, standing, astride the beams, driving in pins, holding on by posts and braces,\nThe hook’d arm over the plate, the other arm wielding the axe,\nThe floor-men forcing the planks close, to be nail’d,\nTheir postures bringing their weapons downward on the bearers,\nThe echoes resounding through the vacant building;\nThe huge store-house carried up in the city, well under way,\nThe six framing-men, two in the middle, and two at each end, carefully bearing on their\n  shoulders a\n  heavy stick for a cross-beam,\nThe crowded line of masons with trowels in their right hands, rapidly laying the long\n  side-wall, two\n  hundred feet from front to rear,\nThe flexible rise and fall of backs, the continual click of the trowels striking the\n    bricks,\nThe bricks, one after another, each laid so workmanlike in its place, and set with a knock\n    of\n  the\n  trowel-handle,\nThe piles of materials, the mortar on the mortar-boards, and the steady replenishing by\n    the\n  hod-men;\n—Spar-makers in the spar-yard, the swarming row of well-grown apprentices,\nThe swing of their axes on the square-hew’d log, shaping it toward the shape of a mast,\nThe brisk short crackle of the steel driven slantingly into the pine,\nThe butter-color’d chips flying off in great flakes and slivers,\nThe limber motion of brawny young arms and hips in easy costumes;\nThe constructor of wharves, bridges, piers, bulk-heads, floats, stays against the sea;\n—The city fireman—the fire that suddenly bursts forth in the close-pack’d square,\nThe arriving engines, the hoarse shouts, the nimble stepping and daring,\nThe strong command through the fire-trumpets, the falling in line, the rise and fall of\n    the\n  arms\n  forcing the water,\nThe slender, spasmic, blue-white jets—the bringing to bear of the hooks and ladders, and\n    their\n  execution,\nThe crash and cut away of connecting wood-work, or through floors, if the fire smoulders\n    under\n  them,\n\nThe crowd with their lit faces, watching—the glare and dense shadows;\n—The forger at his forge-furnace, and the user of iron after him,\nThe maker of the axe large and small, and the welder and temperer,\nThe chooser breathing his breath on the cold steel, and trying the edge with his thumb,\nThe one who clean-shapes the handle, and sets it firmly in the socket;\nThe shadowy processions of the portraits of the past users also,\nThe primal patient mechanics, the architects and engineers,\nThe far-off Assyrian edifice and Mizra edifice,\nThe Roman lictors preceding the consuls,\nThe antique European warrior with his axe in combat,\nThe uplifted arm, the clatter of blows on the helmeted head,\nThe death-howl, the limpsey tumbling body, the rush of friend and foe thither,\nThe siege of revolted lieges determin’d for liberty,\nThe summons to surrender, the battering at castle gates, the truce and parley;\nThe sack of an old city in its time,\nThe bursting in of mercenaries and bigots tumultuously and disorderly,\nRoar, flames, blood, drunkenness, madness,\nGoods freely rifled from houses and temples, screams of women in the gripe of brigands,\nCraft and thievery of camp-followers, men running, old persons despairing,\nThe hell of war, the cruelties of creeds,\nThe list of all executive deeds and words, just or unjust,\nThe power of personality, just or unjust.\n\n4\nMuscle and pluck forever!\nWhat invigorates life, invigorates death,\nAnd the dead advance as much as the living advance,\nAnd the future is no more uncertain than the present,\nAnd the roughness of the earth and of man encloses as much as the delicatesse of the earth\n    and\n  of\n  man,\nAnd nothing endures but personal qualities.\nWhat do you think endures?\nDo you think the great city endures?\nOr a teeming manufacturing state? or a prepared constitution? or the best-built\n    steamships?\nOr hotels of granite and iron? or any chef-d’oeuvres of engineering, forts, armaments?\n\nAway! These are not to be cherish’d for themselves;\nThey fill their hour, the dancers dance, the musicians play for them;\nThe show passes, all does well enough of course,\nAll does very well till one flash of defiance.\n\nThe great city is that which has the greatest man or woman;\nIf it be a few ragged huts, it is still the greatest city in the whole world.\n\n5\nThe place where the great city stands is not the place of stretch’d wharves, docks,\n  manufactures,\n  deposits of produce,\nNor the place of ceaseless salutes of new comers, or the anchor-lifters of the departing,\n\nNor the place of the tallest and costliest buildings, or shops selling goods from the rest\n    of\n  the\n  earth,\nNor the place of the best libraries and schools—nor the place where money is plentiest,\nNor the place of the most numerous population.\n\nWhere the city stands with the brawniest breed of orators and bards;\nWhere the city stands that is beloved by these, and loves them in return, and understands\n    them;\n\nWhere no monuments exist to heroes, but in the common words and deeds;\nWhere thrift is in its place, and prudence is in its place;\nWhere the men and women think lightly of the laws;\nWhere the slave ceases, and the master of slaves ceases;\nWhere the populace rise at once against the never-ending audacity of elected persons;\nWhere fierce men and women pour forth, as the sea to the whistle of death pours its\n    sweeping\n  and\n  unript waves;\nWhere outside authority enters always after the precedence of inside authority;\nWhere the citizen is always the head and ideal—and President, Mayor, Governor, and what\n    not,\n  are\n  agents for pay;\nWhere children are taught to be laws to themselves, and to depend on themselves;\nWhere equanimity is illustrated in affairs;\nWhere speculations on the Soul are encouraged;\nWhere women walk in public processions in the streets, the same as the men,\nWhere they enter the public assembly and take places the same as the men;\nWhere the city of the faithfulest friends stands;\nWhere the city of the cleanliness of the sexes stands;\nWhere the city of the healthiest fathers stands;\nWhere the city of the best-bodied mothers stands,\nThere the great city stands.\n\n6\nHow beggarly appear arguments before a defiant deed!\nHow the floridness of the materials of cities shrivels before a man’s or woman’s look!\n\nAll waits, or goes by default, till a strong being appears;\nA strong being is the proof of the race, and of the ability of the universe;\nWhen he or she appears, materials are overaw’d,\nThe dispute on the Soul stops,\nThe old customs and phrases are confronted, turn’d back, or laid away.\n\nWhat is your money-making now? what can it do now?\nWhat is your respectability now?\nWhat are your theology, tuition, society, traditions, statute-books, now?\nWhere are your jibes of being now?\nWhere are your cavils about the Soul now?\n\n7\nA sterile landscape covers the ore—there is as good as the best, for all the forbidding\n  appearance;\nThere is the mine, there are the miners;\nThe forge-furnace is there, the melt is accomplish’d; the hammers-men are at hand with\n    their\n  tongs\n  and hammers;\nWhat always served, and always serves, is at hand.\n\nThan this, nothing has better served—it has served all:\nServed the fluent-tongued and subtle-sensed Greek, and long ere the Greek:\nServed in building the buildings that last longer than any;\nServed the Hebrew, the Persian, the most ancient Hindostanee;\nServed the mound-raiser on the Mississippi—served those whose relics remain in Central\n  America;\nServed Albic temples in woods or on plains, with unhewn pillars, and the druids;\nServed the artificial clefts, vast, high, silent, on the snow-cover’d hills of\n    Scandinavia;\nServed those who, time out of mind, made on the granite walls rough sketches of the sun,\n    moon,\n  stars, ships, ocean-waves;\nServed the paths of the irruptions of the Goths—served the pastoral tribes and nomads;\nServed the long, long distant Kelt—served the hardy pirates of the Baltic;\nServed before any of those, the venerable and harmless men of Ethiopia;\nServed the making of helms for the galleys of pleasure, and the making of those for war;\nServed all great works on land, and all great works on the sea;\nFor the mediÃ¦val ages, and before the mediÃ¦val ages;\nServed not the living only, then as now, but served the dead.\n\n8\nI see the European headsman;\nHe stands mask’d, clothed in red, with huge legs, and strong naked arms,\nAnd leans on a ponderous axe.\n\n(Whom have you slaughter’d lately, European headsman?\nWhose is that blood upon you, so wet and sticky?)\n\nI see the clear sunsets of the martyrs;\nI see from the scaffolds the descending ghosts,\nGhosts of dead lords, uncrown’d ladies, impeach’d ministers, rejected kings,\nRivals, traitors, poisoners, disgraced chieftains, and the rest.\n\nI see those who in any land have died for the good cause;\nThe seed is spare, nevertheless the crop shall never run out;\n(Mind you, O foreign kings, O priests, the crop shall never run out.)\n\nI see the blood wash’d entirely away from the axe;\nBoth blade and helve are clean;\nThey spirt no more the blood of European nobles—they clasp no more the necks of queens.\n\nI see the headsman withdraw and become useless;\nI see the scaffold untrodden and mouldy—I see no longer any axe upon it;\nI see the mighty and friendly emblem of the power of my own race—the newest, largest race.\n\n\n9\n(America! I do not vaunt my love for you;\nI have what I have.)\n\nThe axe leaps!\nThe solid forest gives fluid utterances;\nThey tumble forth, they rise and form,\nHut, tent, landing, survey,\nFlail, plough, pick, crowbar, spade,\nShingle, rail, prop, wainscot, jamb, lath, panel, gable,\nCitadel, ceiling, saloon, academy, organ, exhibition-house, library,\nCornice, trellis, pilaster, balcony, window, shutter, turret, porch,\nHoe, rake, pitch-fork, pencil, wagon, staff, saw, jack-plane, mallet, wedge, rounce,\nChair, tub, hoop, table, wicket, vane, sash, floor,\nWork-box, chest, string’d instrument, boat, frame, and what not,\nCapitols of States, and capitol of the nation of States,\nLong stately rows in avenues, hospitals for orphans, or for the poor or sick,\nManhattan steamboats and clippers, taking the measure of all seas.\n\nThe shapes arise!\nShapes of the using of axes anyhow, and the users, and all that neighbors them,\nCutters down of wood, and haulers of it to the Penobscot or Kennebec,\nDwellers in cabins among the California mountains, or by the little lakes, or on the\n    Columbia,\n\nDwellers south on the banks of the Gila or Rio Grande—friendly gatherings, the characters\n    and\n  fun,\n\nDwellers up north in Minnesota and by the Yellowstone river—dwellers on coasts and off\n    coasts,\nSeal-fishers, whalers, arctic seamen breaking passages through the ice.\n\nThe shapes arise!\nShapes of factories, arsenals, foundries, markets;\nShapes of the two-threaded tracks of railroads;\nShapes of the sleepers of bridges, vast frameworks, girders, arches;\nShapes of the fleets of barges, towns, lake and canal craft, river craft.\n\nThe shapes arise!\nShip-yards and dry-docks along the Eastern and Western Seas, and in many a bay and\n    by-place,\nThe live-oak kelsons, the pine planks, the spars, the hackmatack-roots for knees,\nThe ships themselves on their ways, the tiers of scaffolds, the workmen busy outside and\n  inside,\nThe tools lying around, the great auger and little auger, the adze, bolt, line, square,\n    gouge,\n  and\n  bead-plane.\n\n10\nThe shapes arise!\nThe shape measur’d, saw’d, jack’d, join’d, stain’d,\nThe coffin-shape for the dead to lie within in his shroud;\nThe shape got out in posts, in the bedstead posts, in the posts of the bride’s bed;\nThe shape of the little trough, the shape of the rockers beneath, the shape of the babe’s\n  cradle;\n\nThe shape of the floor-planks, the floor-planks for dancers’ feet;\nThe shape of the planks of the family home, the home of the friendly parents and children,\n\nThe shape of the roof of the home of the happy young man and woman—the roof over the\n  well-married\n  young man and woman,\nThe roof over the supper joyously cook’d by the chaste wife, and joyously eaten by the\n    chaste\n  husband, content after his day’s work.\n\nThe shapes arise!\nThe shape of the prisoner’s place in the court-room, and of him or her seated in the\n    place;\nThe shape of the liquor-bar lean’d against by the young rum-drinker and the old\n    rum-drinker;\nThe shape of the shamed and angry stairs, trod by sneaking footsteps;\nThe shape of the sly settee, and the adulterous unwholesome couple;\nThe shape of the gambling-board with its devilish winnings and losings;\nThe shape of the step-ladder for the convicted and sentenced murderer, the murderer with\n  haggard\n  face and pinion’d arms,\nThe sheriff at hand with his deputies, the silent and white-lipp’d crowd, the dangling of\n    the\n  rope.\n\nThe shapes arise!\nShapes of doors giving many exits and entrances;\nThe door passing the dissever’d friend, flush’d and in haste;\nThe door that admits good news and bad news;\nThe door whence the son left home, confident and puff’d up;\nThe door he enter’d again from a long and scandalous absence, diseas’d, broken down,\n    without\n  innocence, without means.\n\n11\nHer shape arises,\nShe, less guarded than ever, yet more guarded than ever;\nThe gross and soil’d she moves among do not make her gross and soil’d;\nShe knows the thoughts as she passes—nothing is conceal’d from her;\nShe is none the less considerate or friendly therefor;\nShe is the best belov’d—it is without exception—she has no reason to fear, and she does\n    not\n  fear;\nOaths, quarrels, hiccupp’d songs, smutty expressions, are idle to her as she passes;\nShe is silent—she is possess’d of herself—they do not offend her;\nShe receives them as the laws of nature receive them—she is strong,\nShe too is a law of nature—there is no law stronger than she is.\n\n12\nThe main shapes arise!\nShapes of Democracy, total—result of centuries;\nShapes, ever projecting other shapes;\nShapes of turbulent manly cities;\nShapes of the friends and home-givers of the whole earth,\nShapes bracing the earth, and braced with the whole earth.",
+      "source": {
+        "name": "Walt Whitman · PoetryDB",
+        "url": "https://poetrydb.org/title/Song%20of%20the%20Broad-Axe",
+        "trustTier": "community",
+        "author": "Walt Whitman"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:25:57.579Z",
+      "hash": "985edddbf4d20cae"
+    },
+    {
+      "id": "poetry:e32a8b7440440045",
+      "type": "poem",
+      "title": "Liberty",
+      "summary": "New Castle, July 4, 1878\nor a hundred years the pulse of time\nHas throbbed for Liberty;\nFor a hundred years the grand old clime",
+      "body": "New Castle, July 4, 1878\n\nor a hundred years the pulse of time\nHas throbbed for Liberty;\nFor a hundred years the grand old clime\nColumbia has been free;\nFor a hundred years our country's love,\nThe Stars and Stripes, has waved above.\n\nAway far out on the gulf of years--\nMisty and faint and white\nThrough the fogs of wrong--a sail appears,\nAnd the Mayflower heaves in sight,\nAnd drifts again, with its little flock\nOf a hundred souls, on Plymouth Rock.\n\nDo you see them there--as long, long since--\nThrough the lens of History;\nDo you see them there as their chieftain prints\nIn the snow his bended knee,\nAnd lifts his voice through the wintry blast\nIn thanks for a peaceful home at last?\n\nThough the skies are dark and the coast is bleak,\nAnd the storm is wild and fierce,\nIts frozen flake on the upturned cheek\nOf the Pilgrim melts in tears,\nAnd the dawn that springs from the darkness there\nIs the morning light of an answered prayer.\n\nThe morning light of the day of Peace\nThat gladdens the aching eyes,\nAnd gives to the soul that sweet release\nThat the present verifies,--\nNor a snow so deep, nor a wind so chill\nTo quench the flame of a freeman's will!\n\nII\n\nDays of toil when the bleeding hand\nOf the pioneer grew numb,\nWhen the untilled tracts of the barren land\nWhere the weary ones had come\nCould offer nought from a fruitful soil\nTo stay the strength of the stranger's toil.\n\nDays of pain, when the heart beat low,\nAnd the empty hours went by\nPitiless, with the wail of woe\nAnd the moan of Hunger's cry--\nWhen the trembling hands upraised in prayer\nHad only the strength to hold them there.\n\nDays when the voice of hope had fled--\nDays when the eyes grown weak\nWere folded to, and the tears they shed\nWere frost on a frozen cheek--\nWhen the storm bent down from the skies and gave\nA shroud of snow for the Pilgrim's grave.\n\nDays at last when the smiling sun\nGlanced down from a summer sky,\nAnd a music rang where the rivers run,\nAnd the waves went laughing by;\nAnd the rose peeped over the mossy bank\nWhile the wild deer stood in the stream and drank.\n\nAnd the birds sang out so loud and good,\nIn a symphony so clear\nAnd pure and sweet that the woodman stood\nWith his ax upraised to hear,\nAnd to shape the words of the tongue unknown\nInto a language all his own--\n\n\n1\n\n'Sing! every bird, to-day!\nSing for the sky so clear,\nAnd the gracious breath of the atmosphere\nShall waft our cares away.\nSing! sing! for the sunshine free;\nSing through the land from sea to sea;\nLift each voice in the highest key\nAnd sing for Liberty!'\n\n\n2\n\n'Sing for the arms that fling\nTheir fetters in the dust\nAnd lift their hands in higher trust\nUnto the one Great King;\nSing for the patriot heart and hand;\nSing for the country they have planned;\nSing that the world may understand\nThis is Freedom's land!'\n\n\n3\n\n'Sing in the tones of prayer,\nSing till the soaring soul\nShall float above the world's control\nIn freedom everywhere!\nSing for the good that is to be,\nSing for the eyes that are to see\nThe land where man at last is free,\nO sing for liberty!'\n\nIII\n\nA holy quiet reigned, save where the hand\nOf labor sent a murmur through the land,\nAnd happy voices in a harmony\nTaught every lisping breeze a melody.\nA nest of cabins, where the smoke upcurled\nA breathing incense to the other world.\nA land of languor from the sun of noon,\nThat fainted slowly to the pallid moon,\nTill stars, thick-scattered in the garden-land\nOf Heaven by the great Jehovah's hand,\nHad blossomed into light to look upon\nThe dusky warrior with his arrow drawn,\nAs skulking from the covert of the night\nWith serpent cunning and a fiend's delight,\nWith murderous spirit, and a yell of hate\nThe voice of Hell might tremble to translate:\nWhen the fond mother's tender lullaby\nWent quavering in shrieks all suddenly,\nAnd baby-lips were dabbled with the stain\nOf crimson at the bosom of the slain,\nAnd peaceful homes and fortunes ruined--lost\nIn smoldering embers of the holocaust.\nYet on and on, through years of gloom and strife,\nOur country struggled into stronger life;\nTill colonies, like footprints in the sand,\nMarked Freedom's pathway winding through the land--\nAnd not the footprints to be swept away\nBefore the storm we hatched in Boston Bay,--\nBut footprints where the path of war begun\nThat led to Bunker Hill and Lexington,--\nFor he who \"dared to lead where others dared\nTo follow\" found the promise there declared\nOf Liberty, in blood of Freedom's host\nBaptized to Father, Son, and Holy Ghost!\n\nOh, there were times when every patriot breast\nWas riotous with sentiments expressed\nIn tones that swelled in volume till the sound\nOf lusty war itself was well-nigh drowned.\nOh, those were times when happy eyes with tears\nBrimmed o'er as all the misty doubts and fears\nWere washed away, and Hope with gracious mien,\nReigned from her throne again a sovereign queen.\nUntil at last, upon a day like this\nWhen flowers were blushing at the summer's kiss,\nAnd when the sky was cloudless as the face\nOf some sweet infant in its angel grace,--\nThere came a sound of music, thrown afloat\nUpon the balmy air--a clanging note\nReiterated from the brazen throat\nOf Independence Bell: A sound so sweet,\nThe clamoring throngs of people in the streets\nWere stilled as at the solemn voice of prayer,\nAnd heads were bowed, and lips were moving there\nThat made no sound--until the spell had passed,\nAnd then, as when all sudden comes the blast\nOf some tornado, came the cheer on cheer\nOf every eager voice, while far and near\nThe echoing bells upon the atmosphere\nSet glorious rumors floating, till the ear\nOf every listening patriot tingled clear,\nAnd thrilled with joy and jubilee to hear.\n\nI\n\n'Stir all your echoes up,\nO Independence Bell,\nAnd pour from your inverted cup\nThe song we love so well.\n\n'Lift high your happy voice,\nAnd swing your iron tongue\nTill syllables of praise rejoice\nThat never yet were sung.\n\n'Ring in the gleaming dawn\nOf Freedom--Toll the knell\nOf Tyranny, and then ring on,\nO Independence Bell.--\n\n'Ring on, and drown the moan,\nAbove the patriot slain,\nTill sorrow's voice shall catch the tone\nAnd join the glad refrain.\n\n'Ring out the wounds of wrong\nAnd rankle in the breast;\nYour music like a slumber-song\nWill lull revenge to rest.\n\n'Ring out from Occident\nTo Orient, and peal\nFrom continent to continent\nThe mighty joy you feel.\n\n'Ring! Independence Bell!\nRing on till worlds to be\nShall listen to the tale you tell\nOf love and Liberty!'\n\nIV\n\nO Liberty--the dearest word\nA bleeding country ever heard,--\nWe lay our hopes upon thy shrine\nAnd offer up our lives for thine.\nYou gave us many happy years\nOf peace and plenty ere the tears\nA mourning country wept were dried\nAbove the graves of those who died\nUpon thy threshold. And again\nWhen newer wars were bred, and men\nWent marching in the cannon's breath\nAnd died for thee and loved the death,\nWhile, high above them, gleaming bright,\nThe dear old flag remained in sight,\nAnd lighted up their dying eyes\nWith smiles that brightened paradise.\nO Liberty, it is thy power\nTo gladden us in every hour\nOf gloom, and lead us by thy hand\nAs little children through a land\nOf bud and blossom; while the days\nAre filled with sunshine, and thy praise\nIs warbled in the roundelays\nOf joyous birds, and in the song\nOf waters, murmuring along\nThe paths of peace, whose flowery fringe\nHas roses finding deeper tinge\nOf crimson, looking on themselves\nReflected--leaning from the shelves\nOf cliff and crag and mossy mound\nOf emerald splendor shadow-drowned.--\nWe hail thy presence, as you come\nWith bugle blast and rolling drum,\nAnd booming guns and shouts of glee\nCommingled in a symphony\nThat thrills the worlds that throng to see\nThe glory of thy pageantry.\n0And with thy praise, we breathe a prayer\nThat God who leaves you in our care\nMay favor us from this day on\nWith thy dear presence--till the dawn\nOf Heaven, breaking on thy face,\nLights up thy first abiding place.",
+      "source": {
+        "name": "James Whitcomb Riley · PoetryDB",
+        "url": "https://poetrydb.org/title/Liberty",
+        "trustTier": "community",
+        "author": "James Whitcomb Riley"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-24T19:25:57.579Z",
+      "hash": "e32a8b7440440045"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399893778-2",
+      "type": "art",
+      "title": "Full Moon over Mountains, Hudson, New York",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1860s · Drawings",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1860s · Drawings",
+      "image": {
+        "src": "data/images/c49b32b8bd48e40e.jpg",
+        "alt": "Full Moon over Mountains, Hudson, New York",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/21945",
+        "trustTier": "encyclopedic",
+        "date": "1860s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "moon",
+        "drawings"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-24T19:25:56.997Z",
+      "hash": "81d49abf9f2ba3f7"
+    },
+    {
+      "id": "art:si:ld1-1643399756728-1643399818771-0",
+      "type": "art",
+      "title": "Moon Kwan",
+      "summary": "National Portrait Gallery · 1920s · Photographs",
+      "body": "National Portrait Gallery\n1920s · Photographs",
+      "image": {
+        "src": "data/images/be30804342ac7af3.jpg",
+        "alt": "Moon Kwan",
+        "credit": "National Portrait Gallery · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://npg.si.edu/object/npg_NPG.2011.21",
+        "trustTier": "encyclopedic",
+        "date": "1920s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "moon",
+        "photographs"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-24T19:25:56.997Z",
+      "hash": "31acc72633067a24"
+    },
+    {
+      "id": "apod:2026-01-17",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap260117.html",
+        "trustTier": "encyclopedic",
+        "date": "2026-01-17"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:25:53.757Z",
+      "hash": "e6d0c3a98c6f0098"
+    },
+    {
+      "id": "apod:2017-12-21",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "© Stefan Seip"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap171221.html",
+        "trustTier": "encyclopedic",
+        "date": "2017-12-21"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:25:53.757Z",
+      "hash": "1b857b67f0f6bf60"
+    },
+    {
+      "id": "apod:2002-06-28",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap020628.html",
+        "trustTier": "encyclopedic",
+        "date": "2002-06-28"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:25:53.757Z",
+      "hash": "d5638260fd7249ad"
+    },
+    {
+      "id": "apod:2015-12-16",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap151216.html",
+        "trustTier": "encyclopedic",
+        "date": "2015-12-16"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:25:53.757Z",
+      "hash": "d9fd8f7a3ecc0e0b"
+    },
+    {
+      "id": "apod:2007-07-21",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap070721.html",
+        "trustTier": "encyclopedic",
+        "date": "2007-07-21"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:25:53.757Z",
+      "hash": "ca821f8f7d28785e"
+    },
+    {
+      "id": "onthisday:11-24:1906:64d9fca08cd1bee8",
+      "type": "history",
+      "title": "1906: American football",
+      "summary": "The second of two games between two Ohio football teams took place, after which accusations were made that players conspired to deliberately lose games.",
+      "body": "The second of two games between two Ohio football teams took place, after which accusations were made that players conspired to deliberately lose games.",
+      "image": {
+        "src": "data/images/a746ce327ce8178e.jpg",
+        "alt": "American football",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/American_football",
+        "trustTier": "encyclopedic",
+        "date": "11-24"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:25:45.673Z",
+      "hash": "6771d83e0567d2a7",
+      "expires": "2026-11-27T19:25:45.673Z"
+    },
+    {
+      "id": "onthisday:11-24:2009:d5e9a9d5aa0fffd6",
+      "type": "history",
+      "title": "2009: Avdhela Project",
+      "summary": "The Avdhela Project, an Aromanian digital library and cultural initiative, was launched in Bucharest, Romania.",
+      "body": "The Avdhela Project, an Aromanian digital library and cultural initiative, was launched in Bucharest, Romania.",
+      "image": {
+        "src": "data/images/7145945227da6871.png",
+        "alt": "Avdhela Project",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Avdhela_Project",
+        "trustTier": "encyclopedic",
+        "date": "11-24"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:25:45.672Z",
+      "hash": "11aca3b2fbcadb74",
+      "expires": "2026-11-27T19:25:45.672Z"
+    },
+    {
+      "id": "onthisday:11-24:1643:94ae7ff65370b29e",
+      "type": "history",
+      "title": "1643: Thirty Years' War",
+      "summary": "Thirty Years' War: Holy Roman Empire, Bavarian and Spanish forces led by Franz von Mercy defeated the French army in Germany led by Marshal Josias von Rantzau at the Battle of Tuttlingen.",
+      "body": "Thirty Years' War: Holy Roman Empire, Bavarian and Spanish forces led by Franz von Mercy defeated the French army in Germany led by Marshal Josias von Rantzau at the Battle of Tuttlingen.",
+      "image": {
+        "src": "data/images/132451627592a120.jpg",
+        "alt": "Thirty Years' War",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Thirty_Years'_War",
+        "trustTier": "encyclopedic",
+        "date": "11-24"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:25:45.672Z",
+      "hash": "75f8341a4fbc2571",
+      "expires": "2026-11-27T19:25:45.672Z"
+    },
+    {
+      "id": "wikipedia:63692480",
+      "type": "wiki",
+      "title": "Hiromasa Arai",
+      "summary": "Hiromasa Arai is a Japanese former Nippon Professional Baseball outfielder.",
+      "body": "Hiromasa Arai is a Japanese former Nippon Professional Baseball outfielder.",
+      "image": {
+        "src": "data/images/a121ea4dc60d1002.jpg",
+        "alt": "Hiromasa Arai",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hiromasa_Arai",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:25:45.634Z",
+      "hash": "fffe92c9379fbda3"
+    },
+    {
+      "id": "wikipedia:68581722",
+      "type": "wiki",
+      "title": "Pilar Socorro",
+      "summary": "Pilar Socorro is a Venezuelan-born Spanish journalist known for her work on radio and television. She has spent most of her career on Radiotelevisión Española (RTVE), both on Radio Nacional de España (RNE) and on Televisión Española (TVE).",
+      "body": "Pilar Socorro is a Venezuelan-born Spanish journalist known for her work on radio and television. She has spent most of her career on Radiotelevisión Española (RTVE), both on Radio Nacional de España (RNE) and on Televisión Española (TVE).",
+      "image": {
+        "src": "data/images/9aa65e3891de3d39.jpg",
+        "alt": "Pilar Socorro",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pilar_Socorro",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:25:45.435Z",
+      "hash": "85ed8d07c3584ab1"
+    },
+    {
+      "id": "wikipedia:70684280",
+      "type": "wiki",
+      "title": "Tired of the Runnin'",
+      "summary": "Tired of the Runnin' is the second studio album by American country music duo The O'Kanes. It was released in 1988 via Columbia Records. The album includes the singles \"One True Love\", \"Blue Love\" and \"Rocky Road\".",
+      "body": "Tired of the Runnin' is the second studio album by American country music duo The O'Kanes. It was released in 1988 via Columbia Records. The album includes the singles \"One True Love\", \"Blue Love\" and \"Rocky Road\".",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tired_of_the_Runnin'",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:25:45.244Z",
+      "hash": "d7901d0f75343e14"
+    },
+    {
+      "id": "wikipedia:73392020",
+      "type": "wiki",
+      "title": "Espiye District",
+      "summary": "Espiye District is a district of the Giresun Province of Turkey. Its seat is the town of Espiye. Its area is 248 km2, and its population is 37,775 (2022).",
+      "body": "Espiye District is a district of the Giresun Province of Turkey. Its seat is the town of Espiye. Its area is 248 km2, and its population is 37,775 (2022).",
+      "image": {
+        "src": "data/images/85809ba6ad3e62f2.jpg",
+        "alt": "Espiye District",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Espiye_District",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-24T19:25:45.025Z",
+      "hash": "07057fd5f5f0c2ca"
+    },
     {
       "id": "chess:LvbY6",
       "type": "chess",
@@ -11326,1133 +12483,6 @@
       "difficulty": 2,
       "fetchedAt": "2026-11-13T15:59:50.017Z",
       "hash": "074bd106f5f7a96a"
-    },
-    {
-      "id": "poetry:3ecbe9e8f209738e",
-      "type": "poem",
-      "title": "The Fatal Sisters",
-      "summary": "Now the storm begins to lower,\n(Haste, the loom of Hell prepares!)\nIron-sleet of arrowy shower\nHurtles in the darkened air.",
-      "body": "Now the storm begins to lower,\n(Haste, the loom of Hell prepares!)\nIron-sleet of arrowy shower\nHurtles in the darkened air.\n\nGlittering lances are the loom,\nWhere the dusky warp we strain,\nWeaving many a soldier's doom,\nOrkney's woe and Randver's bane.\n\nSee the grisly texture grow,\n('Tis of human entrails made!)\nAnd the weights that play below,\nEach a gasping warrior's head.\n\nShafts for shuttles, dipped in gore,\nShoot the trembling cords along.\nSword, that once a monarch bore,\nKeep the tissue close and strong.\n\nMista, black, terrific maid,\nSangrida, and Hilda, see,\nJoin the wayward work to aid;\n'Tis the woof of victory.\n\nEre the ruddy sun be set,\nPikes must shiver, javelins sing,\nBlade with clattering buckler meet,\nHauberk crash, and helmet ring.\n\n(Weave the crimson web of war!)\nLet us go, and let us fly\nWhere our friends the conflict share,\nWhere they triumph, where they die.\n\nAs the paths of fate we tread,\nWading through the ensanguined field,\nGondula and Geira, spread\nO'er the youthful king your shield.\n\nWe the reins to slaughter give;\nOurs to kill, and ours to spare;\nSpite the dangers he shall live.\n(Weave the crimson web of war!)\n\nThey whom once the desert beach\nPent within its bleak domain,\nSoon their ample sway shall stretch\nO'er the plenty of the plain.\n\nLow the dauntless earl is laid,\nGored with many a gaping wound;\nFate demands a nobler head;\nSoon a king shall bite the ground.\n\nLong his loss shall Eirin weep\nNe'er again his likeness see;\nLong her strains in sorrow steep,\nStrains of immortality!\n\nHorror covers all the heath;\nClouds of carnage blot the sun.\nSisters, weave the web of death;\nSisters, cease, the work is done.\n\nHail the task, and hail the hands!\nSongs of joy and triumph sing!\nJoy to the victorious bands\nTriumph to the younger king.\n\nMortal, thou that hear'st the tale,\nLearn the tenor of our song.\nScotland, through each winding vale\nFar and wide the notes prolong.\n\nSisters, hence with spurs of speed;\nEach her thundering falchion wield;\nEach bestride her sable steed.\nHurry, hurry to the field!",
-      "source": {
-        "name": "Thomas Gray · PoetryDB",
-        "url": "https://poetrydb.org/title/The%20Fatal%20Sisters",
-        "trustTier": "community",
-        "author": "Thomas Gray"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T15:59:50.016Z",
-      "hash": "3ecbe9e8f209738e"
-    },
-    {
-      "id": "poetry:3f3795e0884f29e5",
-      "type": "poem",
-      "title": "Adonais",
-      "summary": "AN ELEGY ON THE DEATH OF JOHN KEATS,\nAUTHOR OF ENDYMION, HYPERION, ETC.\nAster prin men elampes eni zooisin Eoos\nnun de thanon lampeis Esperos en phthimenois.--PLATO.",
-      "body": "AN ELEGY ON THE DEATH OF JOHN KEATS,\nAUTHOR OF ENDYMION, HYPERION, ETC.\n\nAster prin men elampes eni zooisin Eoos\nnun de thanon lampeis Esperos en phthimenois.--PLATO.\n\nI weep for Adonais--he is dead!\nO, weep for Adonais! though our tears\nThaw not the frost which binds so dear a head!\nAnd thou, sad Hour, selected from all years\nTo mourn our loss, rouse thy obscure compeers,\nAnd teach them thine own sorrow, say: \"With me\nDied Adonais; till the Future dares\nForget the Past, his fate and fame shall be\nAn echo and a light unto eternity!\"\n\nWhere wert thou, mighty Mother, when he lay,\nWhen thy Son lay, pierced by the shaft which flies\nIn darkness? where was lorn Urania\nWhen Adonais died? With veiled eyes,\n'Mid listening Echoes, in her Paradise\nShe sate, while one, with soft enamoured breath,\nRekindled all the fading melodies,\nWith which, like flowers that mock the corse beneath,\nHe had adorned and hid the coming bulk of Death.\n\nOh, weep for Adonais--he is dead!\nWake, melancholy Mother, wake and weep!\nYet wherefore? Quench within their burning bed\nThy fiery tears, and let thy loud heart keep\nLike his, a mute and uncomplaining sleep;\nFor he is gone, where all things wise and fair\nDescend;--oh, dream not that the amorous Deep\nWill yet restore him to the vital air;\nDeath feeds on his mute voice, and laughs at our despair.\n\nMost musical of mourners, weep again!\nLament anew, Urania!--He died,\nWho was the Sire of an immortal strain,\nBlind, old and lonely, when his country's pride,\nThe priest, the slave, and the liberticide,\nTrampled and mocked with many a loathed rite\nOf lust and blood; he went, unterrified,\nInto the gulf of death; but his clear Sprite\nYet reigns o'er earth; the third among the sons of light.\n\nMost musical of mourners, weep anew!\nNot all to that bright station dared to climb;\nAnd happier they their happiness who knew,\nWhose tapers yet burn through that night of time\nIn which suns perished; others more sublime,\nStruck by the envious wrath of man or god,\nHave sunk, extinct in their refulgent prime;\nAnd some yet live, treading the thorny road,\nWhich leads, through toil and hate, to Fame's serene abode.\n\nBut now, thy youngest, dearest one, has perished--\nThe nursling of thy widowhood, who grew,\nLike a pale flower by some sad maiden cherished,\nAnd fed with true-love tears, instead of dew;\nMost musical of mourners, weep anew!\nThy extreme hope, the loveliest and the last,\nThe bloom, whose petals nipped before they blew\nDied on the promise of the fruit, is waste;\nThe broken lily lies--the storm is overpast.\n\nTo that high Capital, where kingly Death\nKeeps his pale court in beauty and decay,\nHe came; and bought, with price of purest breath,\nA grave among the eternal.--Come away!\nHaste, while the vault of blue Italian day\nIs yet his fitting charnel-roof! while still\nHe lies, as if in dewy sleep he lay;\nAwake him not! surely he takes his fill\nOf deep and liquid rest, forgetful of all ill.\n\nHe will awake no more, oh, never more!--\nWithin the twilight chamber spreads apace\nThe shadow of white Death, and at the door\nInvisible Corruption waits to trace\nHis extreme way to her dim dwelling-place;\nThe eternal Hunger sits, but pity and awe\nSoothe her pale rage, nor dares she to deface\nSo fair a prey, till darkness and the law\nOf change, shall o'er his sleep the mortal curtain draw.\n\nOh, weep for Adonais!--The quick Dreams,\nThe passion-winged Ministers of thought,\nWho were his flocks, whom near the living streams\nOf his young spirit he fed, and whom he taught\nThe love which was its music, wander not,--\nWander no more, from kindling brain to brain,\nBut droop there, whence they sprung; and mourn their lot\nRound the cold heart, where, after their sweet pain,\nThey ne'er will gather strength, or find a home again.\n\nAnd one with trembling hands clasps his cold head,\nAnd fans him with her moonlight wings, and cries;\n'Our love, our hope, our sorrow, is not dead;\nSee, on the silken fringe of his faint eyes,\nLike dew upon a sleeping flower, there lies\nA tear some Dream has loosened from his brain.'\nLost Angel of a ruined Paradise!\nShe knew not 'twas her own; as with no stain\nShe faded, like a cloud which had outwept its rain.\n\nOne from a lucid urn of starry dew\nWashed his light limbs as if embalming them;\nAnother clipped her profuse locks, and threw\nThe wreath upon him, like an anadem,\nWhich frozen tears instead of pearls begem;\nAnother in her wilful grief would break\nHer bow and winged reeds, as if to stem\nA greater loss with one which was more weak;\nAnd dull the barbed fire against his frozen cheek.\n\nAnother Splendour on his mouth alit,\nThat mouth, whence it was wont to draw the breath\nWhich gave it strength to pierce the guarded wit,\nAnd pass into the panting heart beneath\nWith lightning and with music: the damp death\nQuenched its caress upon his icy lips;\nAnd, as a dying meteor stains a wreath\nOf moonlight vapour, which the cold night clips,\nIt flushed through his pale limbs, and passed to its eclipse.\n\nAnd others came...Desires and Adorations,\nWinged Persuasions and veiled Destinies,\nSplendours, and Glooms, and glimmering Incarnations\nOf hopes and fears, and twilight Phantasies;\nAnd Sorrow, with her family of Sighs,\nAnd Pleasure, blind with tears, led by the gleam\nOf her own dying smile instead of eyes,\nCame in slow pomp;--the moving pomp might seem\nLike pageantry of mist on an autumnal stream.\n\nAll he had loved, and moulded into thought,\nFrom shape, and hue, and odour, and sweet sound,\nLamented Adonais. Morning sought\nHer eastern watch-tower, and her hair unbound,\nWet with the tears which should adorn the ground,\nDimmed the aereal eyes that kindle day;\nAfar the melancholy thunder moaned,\nPale Ocean in unquiet slumber lay,\nAnd the wild Winds flew round, sobbing in their dismay.\n\nLost Echo sits amid the voiceless mountains,\nAnd feeds her grief with his remembered lay,\nAnd will no more reply to winds or fountains,\nOr amorous birds perched on the young green spray,\nOr herdsman's horn, or bell at closing day;\nSince she can mimic not his lips, more dear\nThan those for whose disdain she pined away\nInto a shadow of all sounds:--a drear\nMurmur, between their songs, is all the woodmen hear.\n\nGrief made the young Spring wild, and she threw down\nHer kindling buds, as if she Autumn were,\nOr they dead leaves; since her delight is flown,\nFor whom should she have waked the sullen year?\nTo Phoebus was not Hyacinth so dear\nNor to himself Narcissus, as to both\nThou, Adonais: wan they stand and sere\nAmid the faint companions of their youth,\nWith dew all turned to tears; odour, to sighing ruth.\n\nThy spirit's sister, the lorn nightingale\nMourns not her mate with such melodious pain;\nNot so the eagle, who like thee could scale\nHeaven, and could nourish in the sun's domain\nHer mighty youth with morning, doth complain,\nSoaring and screaming round her empty nest,\nAs Albion wails for thee: the curse of Cain\nLight on his head who pierced thy innocent breast,\nAnd scared the angel soul that was its earthly guest!\n\nAh, woe is me! Winter is come and gone,\nBut grief returns with the revolving year;\nThe airs and streams renew their joyous tone;\nThe ants, the bees, the swallows reappear;\nFresh leaves and flowers deck the dead Seasons' bier;\nThe amorous birds now pair in every brake,\nAnd build their mossy homes in field and brere;\nAnd the green lizard, and the golden snake,\nLike unimprisoned flames, out of their trance awake.\n\nThrough wood and stream and field and hill and Ocean\nA quickening life from the Earth's heart has burst\nAs it has ever done, with change and motion,\nFrom the great morning of the world when first\nGod dawned on Chaos; in its stream immersed,\nThe lamps of Heaven flash with a softer light;\nAll baser things pant with life's sacred thirst;\nDiffuse themselves; and spend in love's delight,\nThe beauty and the joy of their renewed might.\n\nThe leprous corpse, touched by this spirit tender,\nExhales itself in flowers of gentle breath;\nLike incarnations of the stars, when splendour\nIs changed to fragrance, they illumine death\nAnd mock the merry worm that wakes beneath;\nNought we know, dies. Shall that alone which knows\nBe as a sword consumed before the sheath\nBy sightless lightning?--the intense atom glows\nA moment, then is quenched in a most cold repose.\n\nAlas! that all we loved of him should be,\nBut for our grief, as if it had not been,\nAnd grief itself be mortal! Woe is me!\nWhence are we, and why are we? of what scene\nThe actors or spectators? Great and mean\nMeet massed in death, who lends what life must borrow.\nAs long as skies are blue, and fields are green,\nEvening must usher night, night urge the morrow,\nMonth follow month with woe, and year wake year to sorrow.\n\nHE will awake no more, oh, never more!\n'Wake thou,' cried Misery, 'childless Mother, rise\nOut of thy sleep, and slake, in thy heart's core,\nA wound more fierce than his, with tears and sighs.'\nAnd all the Dreams that watched Urania's eyes,\nAnd all the Echoes whom their sister's song\nHad held in holy silence, cried: 'Arise!'\nSwift as a Thought by the snake Memory stung,\nFrom her ambrosial rest the fading Splendour sprung.\n\nShe rose like an autumnal Night, that springs\nOut of the East, and follows wild and drear\nThe golden Day, which, on eternal wings,\nEven as a ghost abandoning a bier,\nHad left the Earth a corpse. Sorrow and fear\nSo struck, so roused, so rapped Urania;\nSo saddened round her like an atmosphere\nOf stormy mist; so swept her on her way\nEven to the mournful place where Adonais lay.\n\nOut of her secret Paradise she sped,\nThrough camps and cities rough with stone, and steel,\nAnd human hearts, which to her aery tread\nYielding not, wounded the invisible\nPalms of her tender feet where'er they fell:\nAnd barbed tongues, and thoughts more sharp than they,\nRent the soft Form they never could repel,\nWhose sacred blood, like the young tears of May,\nPaved with eternal flowers that undeserving way.\n\nIn the death-chamber for a moment Death,\nShamed by the presence of that living Might,\nBlushed to annihilation, and the breath\nRevisited those lips, and Life's pale light\nFlashed through those limbs, so late her dear delight.\n'Leave me not wild and drear and comfortless,\nAs silent lightning leaves the starless night!\nLeave me not!' cried Urania: her distress\nRoused Death: Death rose and smiled, and met her vain caress.\n\n'Stay yet awhile! speak to me once again;\nKiss me, so long but as a kiss may live;\nAnd in my heartless breast and burning brain\nThat word, that kiss, shall all thoughts else survive,\nWith food of saddest memory kept alive,\nNow thou art dead, as if it were a part\nOf thee, my Adonais! I would give\nAll that I am to be as thou now art!\nBut I am chained to Time, and cannot thence depart!\n\n'O gentle child, beautiful as thou wert,\nWhy didst thou leave the trodden paths of men\nToo soon, and with weak hands though mighty heart\nDare the unpastured dragon in his den?\nDefenceless as thou wert, oh, where was then\nWisdom the mirrored shield, or scorn the spear?\nOr hadst thou waited the full cycle, when\nThy spirit should have filled its crescent sphere,\nThe monsters of life's waste had fled from thee like deer.\n\n'The herded wolves, bold only to pursue;\nThe obscene ravens, clamorous o'er the dead;\nThe vultures to the conqueror's banner true\nWho feed where Desolation first has fed,\nAnd whose wings rain contagion;--how they fled,\nWhen, like Apollo, from his golden bow\nThe Pythian of the age one arrow sped\nAnd smiled!--The spoilers tempt no second blow,\nThey fawn on the proud feet that spurn them lying low.\n\n'The sun comes forth, and many reptiles spawn;\nHe sets, and each ephemeral insect then\nIs gathered into death without a dawn,\nAnd the immortal stars awake again;\nSo is it in the world of living men:\nA godlike mind soars forth, in its delight\nMaking earth bare and veiling heaven, and when\nIt sinks, the swarms that dimmed or shared its light\nLeave to its kindred lamps the spirit's awful night.'\n\nThus ceased she: and the mountain shepherds came,\nTheir garlands sere, their magic mantles rent;\nThe Pilgrim of Eternity, whose fame\nOver his living head like Heaven is bent,\nAn early but enduring monument,\nCame, veiling all the lightnings of his song\nIn sorrow; from her wilds Ierne sent\nThe sweetest lyrist of her saddest wrong,\nAnd Love taught Grief to fall like music from his tongue.\n\nMidst others of less note, came one frail Form,\nA phantom among men; companionless\nAs the last cloud of an expiring storm\nWhose thunder is its knell; he, as I guess,\nHad gazed on Nature's naked loveliness,\nActaeon-like, and now he fled astray\nWith feeble steps o'er the world's wilderness,\nAnd his own thoughts, along that rugged way,\nPursued, like raging hounds, their father and their prey.\n\nA pardlike Spirit beautiful and swift--\nA Love in desolation masked;--a Power\nGirt round with weakness;--it can scarce uplift\nThe weight of the superincumbent hour;\nIt is a dying lamp, a falling shower,\nA breaking billow;--even whilst we speak\nIs it not broken? On the withering flower\nThe killing sun smiles brightly: on a cheek\nThe life can burn in blood, even while the heart may break.\n\nHis head was bound with pansies overblown,\nAnd faded violets, white, and pied, and blue;\nAnd a light spear topped with a cypress cone,\nRound whose rude shaft dark ivy-tresses grew\nYet dripping with the forest's noonday dew,\nVibrated, as the ever-beating heart\nShook the weak hand that grasped it; of that crew\nHe came the last, neglected and apart;\nA herd-abandoned deer struck by the hunter's dart.\n\nAll stood aloof, and at his partial moan\nSmiled through their tears; well knew that gentle band\nWho in another's fate now wept his own,\nAs in the accents of an unknown land\nHe sung new sorrow; sad Urania scanned\nThe Stranger's mien, and murmured: 'Who art thou?'\nHe answered not, but with a sudden hand\nMade bare his branded and ensanguined brow,\nWhich was like Cain's or Christ's--oh! that it should be so!\n\nWhat softer voice is hushed over the dead?\nAthwart what brow is that dark mantle thrown?\nWhat form leans sadly o'er the white death-bed,\nIn mockery of monumental stone,\nThe heavy heart heaving without a moan?\nIf it be He, who, gentlest of the wise,\nTaught, soothed, loved, honoured the departed one,\nLet me not vex, with inharmonious sighs,\nThe silence of that heart's accepted sacrifice.\n\nOur Adonais has drunk poison--oh!\nWhat deaf and viperous murderer could crown\nLife's early cup with such a draught of woe?\nThe nameless worm would now itself disown:\nIt felt, yet could escape, the magic tone\nWhose prelude held all envy, hate and wrong,\nBut what was howling in one breast alone,\nSilent with expectation of the song,\nWhose master's hand is cold, whose silver lyre unstrung.\n\nLive thou, whose infamy is not thy fame!\nLive! fear no heavier chastisement from me,\nThou noteless blot on a remembered name!\nBut be thyself, and know thyself to be!\nAnd ever at thy season be thou free\nTo spill the venom when thy fangs o'erflow;\nRemorse and Self-contempt shall cling to thee;\nHot Shame shall burn upon thy secret brow,\nAnd like a beaten hound tremble thou shalt--as now.\n\nNor let us weep that our delight is fled\nFar from these carrion kites that scream below;\nHe wakes or sleeps with the enduring dead;\nThou canst not soar where he is sitting now--\nDust to the dust! but the pure spirit shall flow\nBack to the burning fountain whence it came,\nA portion of the Eternal, which must glow\nThrough time and change, unquenchably the same,\nWhilst thy cold embers choke the sordid hearth of shame.\n\nPeace, peace! he is not dead, he doth not sleep--\nHe hath awakened from the dream of life--\n'Tis we, who lost in stormy visions, keep\nWith phantoms an unprofitable strife,\nAnd in mad trance, strike with our spirit's knife\nInvulnerable nothings.--WE decay\nLike corpses in a charnel; fear and grief\nConvulse us and consume us day by day,\nAnd cold hopes swarm like worms within our living clay.\n\nHe has outsoared the shadow of our night;\nEnvy and calumny and hate and pain,\nAnd that unrest which men miscall delight,\nCan touch him not and torture not again;\nFrom the contagion of the world's slow stain\nHe is secure, and now can never mourn\nA heart grown cold, a head grown gray in vain;\nNor, when the spirit's self has ceased to burn,\nWith sparkless ashes load an unlamented urn.\n\nHe lives, he wakes--'tis Death is dead, not he;\nMourn not for Adonais.--Thou young Dawn,\nTurn all thy dew to splendour, for from thee\nThe spirit thou lamentest is not gone;\nYe caverns and ye forests, cease to moan!\nCease, ye faint flowers and fountains, and thou Air,\nWhich like a mourning veil thy scarf hadst thrown\nO'er the abandoned Earth, now leave it bare\nEven to the joyous stars which smile on its despair!\n\nHe is made one with Nature: there is heard\nHis voice in all her music, from the moan\nOf thunder, to the song of night's sweet bird;\nHe is a presence to be felt and known\nIn darkness and in light, from herb and stone,\nSpreading itself where'er that Power may move\nWhich has withdrawn his being to its own;\nWhich wields the world with never-wearied love,\nSustains it from beneath, and kindles it above.\n\nHe is a portion of the loveliness\nWhich once he made more lovely: he doth bear\nHis part, while the one Spirit's plastic stress\nSweeps through the dull dense world, compelling there\nAll new successions to the forms they wear;\nTorturing th' unwilling dross that checks its flight\nTo its own likeness, as each mass may bear;\nAnd bursting in its beauty and its might\nFrom trees and beasts and men into the Heaven's light.\n\nThe splendours of the firmament of time\nMay be eclipsed, but are extinguished not;\nLike stars to their appointed height they climb,\nAnd death is a low mist which cannot blot\nThe brightness it may veil. When lofty thought\nLifts a young heart above its mortal lair,\nAnd love and life contend in it, for what\nShall be its earthly doom, the dead live there\nAnd move like winds of light on dark and stormy air.\n\nThe inheritors of unfulfilled renown\nRose from their thrones, built beyond mortal thought,\nFar in the Unapparent. Chatterton\nRose pale,--his solemn agony had not\nYet faded from him; Sidney, as he fought\nAnd as he fell and as he lived and loved\nSublimely mild, a Spirit without spot,\nArose; and Lucan, by his death approved:\nOblivion as they rose shrank like a thing reproved.\n\nAnd many more, whose names on Earth are dark,\nBut whose transmitted effluence cannot die\nSo long as fire outlives the parent spark,\nRose, robed in dazzling immortality.\n'Thou art become as one of us,' they cry,\n'It was for thee yon kingless sphere has long\nSwung blind in unascended majesty,\nSilent alone amid a Heaven of Song.\nAssume thy winged throne, thou Vesper of our throng!'\n\nWho mourns for Adonais? Oh, come forth,\nFond wretch! and know thyself and him aright.\nClasp with thy panting soul the pendulous Earth;\nAs from a centre, dart thy spirit's light\nBeyond all worlds, until its spacious might\nSatiate the void circumference: then shrink\nEven to a point within our day and night;\nAnd keep thy heart light lest it make thee sink\nWhen hope has kindled hope, and lured thee to the brink.\n\nOr go to Rome, which is the sepulchre,\nOh, not of him, but of our joy: 'tis nought\nThat ages, empires and religions there\nLie buried in the ravage they have wrought;\nFor such as he can lend,--they borrow not\nGlory from those who made the world their prey;\nAnd he is gathered to the kings of thought\nWho waged contention with their time's decay,\nAnd of the past are all that cannot pass away.\n\nGo thou to Rome,--at once the Paradise,\nThe grave, the city, and the wilderness;\nAnd where its wrecks like shattered mountains rise,\nAnd flowering weeds, and fragrant copses dress\nThe bones of Desolation's nakedness\nPass, till the spirit of the spot shall lead\nThy footsteps to a slope of green access\nWhere, like an infant's smile, over the dead\nA light of laughing flowers along the grass is spread;\n\nAnd gray walls moulder round, on which dull Time\nFeeds, like slow fire upon a hoary brand;\nAnd one keen pyramid with wedge sublime,\nPavilioning the dust of him who planned\nThis refuge for his memory, doth stand\nLike flame transformed to marble; and beneath,\nA field is spread, on which a newer band\nHave pitched in Heaven's smile their camp of death,\nWelcoming him we lose with scarce extinguished breath.\n\nHere pause: these graves are all too young as yet\nTo have outgrown the sorrow which consigned\nIts charge to each; and if the seal is set,\nHere, on one fountain of a mourning mind,\nBreak it not thou! too surely shalt thou find\nThine own well full, if thou returnest home,\nOf tears and gall. From the world's bitter wind\nSeek shelter in the shadow of the tomb.\nWhat Adonais is, why fear we to become?\n\nThe One remains, the many change and pass;\nHeaven's light forever shines, Earth's shadows fly;\nLife, like a dome of many-coloured glass,\nStains the white radiance of Eternity,\nUntil Death tramples it to fragments.--Die,\nIf thou wouldst be with that which thou dost seek!\nFollow where all is fled!--Rome's azure sky,\nFlowers, ruins, statues, music, words, are weak\nThe glory they transfuse with fitting truth to speak.\n\nWhy linger, why turn back, why shrink, my Heart?\nThy hopes are gone before: from all things here\nThey have departed; thou shouldst now depart!\nA light is passed from the revolving year,\nAnd man, and woman; and what still is dear\nAttracts to crush, repels to make thee wither.\nThe soft sky smiles,--the low wind whispers near:\n'Tis Adonais calls! oh, hasten thither,\nNo more let Life divide what Death can join together.\n\nThat Light whose smile kindles the Universe,\nThat Beauty in which all things work and move,\nThat Benediction which the eclipsing Curse\nOf birth can quench not, that sustaining Love\nWhich through the web of being blindly wove\nBy man and beast and earth and air and sea,\nBurns bright or dim, as each are mirrors of\nThe fire for which all thirst; now beams on me,\nConsuming the last clouds of cold mortality.\n\nThe breath whose might I have invoked in song\nDescends on me; my spirit's bark is driven,\nFar from the shore, far from the trembling throng\nWhose sails were never to the tempest given;\nThe massy earth and sphered skies are riven!\nI am borne darkly, fearfully, afar;\nWhilst, burning through the inmost veil of Heaven,\nThe soul of Adonais, like a star,\nBeacons from the abode where the Eternal are.",
-      "source": {
-        "name": "Percy Bysshe Shelley · PoetryDB",
-        "url": "https://poetrydb.org/title/Adonais",
-        "trustTier": "community",
-        "author": "Percy Bysshe Shelley"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T15:59:50.016Z",
-      "hash": "3f3795e0884f29e5"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399986984-1",
-      "type": "art",
-      "title": "Textile",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1890s · Textiles",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1890s · Textiles",
-      "image": {
-        "src": "data/images/fd877c3797a86f91.jpg",
-        "alt": "Textile",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/288376",
-        "trustTier": "encyclopedic",
-        "date": "1890s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "textile",
-        "textiles"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-13T15:59:49.198Z",
-      "hash": "aab5c7026dea8b73"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399893546-1",
-      "type": "art",
-      "title": "Textile",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1920s · Textiles",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1920s · Textiles",
-      "image": {
-        "src": "data/images/6bfbea086a73161e.jpg",
-        "alt": "Textile",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/20819",
-        "trustTier": "encyclopedic",
-        "date": "1920s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "textile",
-        "textiles"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-13T15:59:49.198Z",
-      "hash": "160408fe473c637c"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399986996-1",
-      "type": "art",
-      "title": "Textile",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1920s · Textiles",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1920s · Textiles",
-      "image": {
-        "src": "data/images/c3221064bde8bd0e.jpg",
-        "alt": "Textile",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/288399",
-        "trustTier": "encyclopedic",
-        "date": "1920s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "textile",
-        "textiles"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-13T15:59:49.198Z",
-      "hash": "6d409fcc2920ff85"
-    },
-    {
-      "id": "apod:1997-11-08",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap971108.html",
-        "trustTier": "encyclopedic",
-        "date": "1997-11-08"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:45.741Z",
-      "hash": "e4cb6864b22dee99"
-    },
-    {
-      "id": "apod:2024-03-07",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© Michael Seeley"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap240307.html",
-        "trustTier": "encyclopedic",
-        "date": "2024-03-07"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:45.741Z",
-      "hash": "de0e6a2390540b90"
-    },
-    {
-      "id": "apod:2003-06-25",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap030625.html",
-        "trustTier": "encyclopedic",
-        "date": "2003-06-25"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:45.741Z",
-      "hash": "3f3ac77776d71d90"
-    },
-    {
-      "id": "apod:2007-04-20",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap070420.html",
-        "trustTier": "encyclopedic",
-        "date": "2007-04-20"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:45.741Z",
-      "hash": "c807ea73d4637341"
-    },
-    {
-      "id": "apod:2012-01-10",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap120110.html",
-        "trustTier": "encyclopedic",
-        "date": "2012-01-10"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:45.741Z",
-      "hash": "790eee1871c34dd2"
-    },
-    {
-      "id": "onthisday:11-13:1940:0027d2c5f06763e5",
-      "type": "history",
-      "title": "1940: Walt Disney",
-      "summary": "Walt Disney's Fantasia, the first commercial film shown with stereophonic sound, premiered at the Broadway Theatre in New York City.",
-      "body": "Walt Disney's Fantasia, the first commercial film shown with stereophonic sound, premiered at the Broadway Theatre in New York City.",
-      "image": {
-        "src": "data/images/e7d83498488a71f1.jpg",
-        "alt": "Walt Disney",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Walt_Disney",
-        "trustTier": "encyclopedic",
-        "date": "11-13"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:36.495Z",
-      "hash": "5f6b802db5be6d74",
-      "expires": "2026-11-16T15:59:36.495Z"
-    },
-    {
-      "id": "onthisday:11-13:1927:9f177291ec954cbf",
-      "type": "history",
-      "title": "1927: Holland Tunnel",
-      "summary": "The Holland Tunnel opened, connecting Manhattan with Jersey City under the Hudson River.",
-      "body": "The Holland Tunnel opened, connecting Manhattan with Jersey City under the Hudson River.",
-      "image": {
-        "src": "data/images/71ac66d8330eb8c1.jpg",
-        "alt": "Holland Tunnel",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Holland_Tunnel",
-        "trustTier": "encyclopedic",
-        "date": "11-13"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:36.495Z",
-      "hash": "7d7aac7763e1cb71",
-      "expires": "2026-11-16T15:59:36.495Z"
-    },
-    {
-      "id": "onthisday:11-13:1966:e3730df8afddb4a7",
-      "type": "history",
-      "title": "1966: Arab–Israeli conflict",
-      "summary": "Arab–Israeli conflict: In response to a Fatah landmine incident, the Israeli military conducted a large cross-border assault on the Jordanian-controlled West Bank village of Samu.",
-      "body": "Arab–Israeli conflict: In response to a Fatah landmine incident, the Israeli military conducted a large cross-border assault on the Jordanian-controlled West Bank village of Samu.",
-      "image": {
-        "src": "data/images/4ba415d401545fc8.png",
-        "alt": "Arab–Israeli conflict",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Arab%E2%80%93Israeli_conflict",
-        "trustTier": "encyclopedic",
-        "date": "11-13"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:36.495Z",
-      "hash": "9fa1877190cf124d",
-      "expires": "2026-11-16T15:59:36.495Z"
-    },
-    {
-      "id": "wikipedia:66538923",
-      "type": "wiki",
-      "title": "Basar Assembly constituency",
-      "summary": "Basar is one of the 60 Legislative Assembly constituencies of Arunachal Pradesh state in India.",
-      "body": "Basar is one of the 60 Legislative Assembly constituencies of Arunachal Pradesh state in India.",
-      "image": {
-        "src": "data/images/d498089acce3f1c9.png",
-        "alt": "Basar Assembly constituency",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Basar_Assembly_constituency",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:36.444Z",
-      "hash": "4c13157424594185"
-    },
-    {
-      "id": "wikipedia:15410223",
-      "type": "wiki",
-      "title": "Faster than a Kiss",
-      "summary": "Faster than a Kiss is a shōjo manga series written and illustrated by Meca Tanaka. The series has been serialized in Hakusensha's monthly shōjo manga magazine, LaLa since March 2007. The series concluded in October 2012 with twelve volumes published.",
-      "body": "Faster than a Kiss is a shōjo manga series written and illustrated by Meca Tanaka. The series has been serialized in Hakusensha's monthly shōjo manga magazine, LaLa since March 2007. The series concluded in October 2012 with twelve volumes published.",
-      "image": {
-        "src": "data/images/37b2c69709002891.jpg",
-        "alt": "Faster than a Kiss",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Faster_than_a_Kiss",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:36.235Z",
-      "hash": "2733518dbf0a6557"
-    },
-    {
-      "id": "wikipedia:43081923",
-      "type": "wiki",
-      "title": "Ottawa Champions",
-      "summary": "The Ottawa Champions, officially Ottawa Champions Baseball Club and colloquially known as the Champs, were a professional baseball team based in Ottawa. The Champions competed in the Canadian American Association of Professional Baseball. From 2015 to 2019, the team played its home games at RCGT Park, originally…",
-      "body": "The Ottawa Champions, officially Ottawa Champions Baseball Club and colloquially known as the Champs, were a professional baseball team based in Ottawa. The Champions competed in the Canadian American Association of Professional Baseball. From 2015 to 2019, the team played its home games at RCGT Park, originally known as JetForm Park. The Champions mascot was Champ.",
-      "image": {
-        "src": "data/images/f304d76e6e5b8184.png",
-        "alt": "Ottawa Champions",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Ottawa_Champions",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:36.048Z",
-      "hash": "2e1ae07430719c26"
-    },
-    {
-      "id": "wikipedia:26111919",
-      "type": "wiki",
-      "title": "Adolphe Le Flô",
-      "summary": "Adolphe Charles Emmanuel Le Flô was a French Army general, politician, and diplomat. An Orléanist, he served as the Third Republic's first Minister of War under Gambetta and Thiers.",
-      "body": "Adolphe Charles Emmanuel Le Flô was a French Army general, politician, and diplomat. An Orléanist, he served as the Third Republic's first Minister of War under Gambetta and Thiers.",
-      "image": {
-        "src": "data/images/6abf1726c3b65656.jpg",
-        "alt": "Adolphe Le Flô",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Adolphe_Le_Fl%C3%B4",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:35.851Z",
-      "hash": "c8f194ba6b354d72"
-    },
-    {
-      "id": "chess:ioglh",
-      "type": "chess",
-      "title": "White to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 1968. Find the best line for white.",
-      "body": "Solution, from → to: g1→f2, c3→d4, f2→g3. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "1k1r4/p5pp/1p6/4P3/8/P1q4P/Q1b2rP1/2R1R1K1 w - - 0 1",
-        "lastMove": "f8f2"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/ioglh",
-        "trustTier": "community",
-        "date": "Thu, 12 Nov 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "middlegame",
-        "short",
-        "advantage",
-        "hangingpiece"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-12T16:41:19.852Z",
-      "hash": "36026b35a63b7b7c"
-    },
-    {
-      "id": "game:b9aca196ad5cce29",
-      "type": "game",
-      "title": "Tekken creator says he wishes hardware like the Xbox Series S 'wouldn’t be released'",
-      "summary": "The former general manager of Bandai Namco has some frustrations with Xbox's entry-level console and is not afraid to share them on a stage with other project leaders.",
-      "body": "The former general manager of Bandai Namco has some frustrations with Xbox's entry-level console and is not afraid to share them on a stage with other project leaders.",
-      "image": {
-        "src": "data/images/7d7407b1660798e9.jpg",
-        "alt": "Tekken creator says he wishes hardware like the Xbox Series S 'wouldn’t be released'",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/katsuhiro-harada-i-wish-hardware-like-the-xbox-series-s-wouldnt-be-released",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Wed, 11 Nov 2026 18:30:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:19.534Z",
-      "hash": "b9aca196ad5cce29",
-      "expires": "2027-02-10T16:41:19.534Z"
-    },
-    {
-      "id": "game:49545275b10e9a94",
-      "type": "game",
-      "title": "PlayStation 5 crosses 100 million consoles sold",
-      "summary": "The 2020 console has exceeded 100 million consoles shipped, matching much of the PlayStation console line.",
-      "body": "The 2020 console has exceeded 100 million consoles shipped, matching much of the PlayStation console line.",
-      "image": {
-        "src": "data/images/7bb0497f0868296c.png",
-        "alt": "PlayStation 5 crosses 100 million consoles sold",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/playstation-5-ships-100-million-consoles",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Wed, 11 Nov 2026 19:15:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:19.533Z",
-      "hash": "49545275b10e9a94",
-      "expires": "2027-02-10T16:41:19.533Z"
-    },
-    {
-      "id": "game:870ecb2426c2eec8",
-      "type": "game",
-      "title": "Nvidia CEO Jensen Huang resigns after potentially damaging marital affairs",
-      "summary": "After multiple legally-compromising affairs came to light in the public, Nvidia CEO Jensen Huang has tendered his resignation as the head of one of the largest companies in the world.",
-      "body": "After multiple legally-compromising affairs came to light in the public, Nvidia CEO Jensen Huang has tendered his resignation as the head of one of the largest companies in the world.",
-      "image": {
-        "src": "data/images/5d7bfd8ad3a01d53.jpg",
-        "alt": "Nvidia CEO Jensen Huang resigns after potentially damaging marital affairs",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/nvidia-ceo-jensen-huang-resigns-after-scandal",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Thu, 12 Nov 2026 16:15:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:19.533Z",
-      "hash": "870ecb2426c2eec8",
-      "expires": "2027-02-10T16:41:19.533Z"
-    },
-    {
-      "id": "trivia:0892d139a547f91c",
-      "type": "trivia",
-      "title": "If he was still alive, in what year would Elvis Presley celebrate his 100th birthday?",
-      "summary": "Is it: 2035 · 2030 · 2040 · 2045?",
-      "body": "Answer: 2035.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "celebrities"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:17.198Z",
-      "hash": "0892d139a547f91c"
-    },
-    {
-      "id": "trivia:3d62061f8bbbdc52",
-      "type": "trivia",
-      "title": "In what year was the M1911 pistol designed?",
-      "summary": "Is it: 1907 · 1917 · 1911 · 1899?",
-      "body": "Answer: 1911.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "history"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:41:17.198Z",
-      "hash": "3d62061f8bbbdc52"
-    },
-    {
-      "id": "trivia:7c77692f70e3564d",
-      "type": "trivia",
-      "title": "Which of these is not a real character in the cartoon series My Little Pony: Friendship is Magic?",
-      "summary": "Is it: Maud Pie · Rainbow Dash · Rose Marene · Pinkie Pie?",
-      "body": "Answer: Rose Marene.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "cartoon & animations"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:17.198Z",
-      "hash": "7c77692f70e3564d"
-    },
-    {
-      "id": "trivia:5e6b31f890ce2081",
-      "type": "trivia",
-      "title": "Which of these numbers is closest to the total number of possible states for an army standard Enigma Machine?",
-      "summary": "Is it: 1.58 x 10^20 · 1.58 x 10^24 · 1.58 x 10^22 · 1.58 x  10^18?",
-      "body": "Answer: 1.58 x 10^20.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "mathematics"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-12T16:41:17.198Z",
-      "hash": "5e6b31f890ce2081"
-    },
-    {
-      "id": "passage:gutenberg:84",
-      "type": "passage",
-      "title": "Frankenstein",
-      "summary": "You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings. I arrived here yesterday, and my first task is to assure my dear sister of my welfare and increasing confidence in the success of my undertaking. I am already far north of London, and as I walk in the streets of…",
-      "body": "You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings. I arrived here yesterday, and my first task is to assure my dear sister of my welfare and increasing confidence in the success of my undertaking. I am already far north of London, and as I walk in the streets of Petersburgh, I feel a cold northern breeze play upon my cheeks, which braces my nerves and fills me with delight. Do you understand this feeling? This breeze, which has travelled from the regions towards which I am advancing, gives me a foretaste of those icy climes. Inspirited by this wind of promise, my daydreams become more fervent and…",
-      "source": {
-        "name": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/84",
-        "trustTier": "publication",
-        "author": "Mary Shelley",
-        "date": "1818"
-      },
-      "tags": [
-        "classic",
-        "literature",
-        "novel",
-        "gothic",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:41:16.978Z",
-      "hash": "6cad170a13629ac3"
-    },
-    {
-      "id": "comic:smbc:33687814e2c6e6e5",
-      "type": "comic",
-      "title": "History",
-      "summary": "This is what they mean, right? All those substacks where someone says History tells us?",
-      "image": {
-        "src": "data/images/a1791c1199fccfc9.png",
-        "alt": "This is what they mean, right? All those substacks where someone says History tells us?",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/history-6",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Thu, 12 Nov 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-12T16:41:16.284Z",
-      "hash": "33687814e2c6e6e5"
-    },
-    {
-      "id": "comic:smbc:be5377899b3f1acc",
-      "type": "comic",
-      "title": "Please",
-      "summary": "She just sits at the computer pressing compile, and it keeps saying sorry.",
-      "image": {
-        "src": "data/images/5d0a8e47168886f0.png",
-        "alt": "She just sits at the computer pressing compile, and it keeps saying sorry.",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/please",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Wed, 11 Nov 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-12T16:41:16.284Z",
-      "hash": "be5377899b3f1acc"
-    },
-    {
-      "id": "comic:xkcd:1084",
-      "type": "comic",
-      "title": "Server Problem",
-      "summary": "Protip: Annoy Ray Kurzweil by always referring to it as the 'Cybersingularity'.",
-      "body": "Person 1, sitting at laptop: I, um, messed up my server again. Person 2: I'll take a look. You have the *weirdest* tech problems [[Person 2 uses the root prompt]] ~# ls [[computer returns the following]] usr share Adobe doc example android_vm root sbin ls.jar: Error: Device is not responding. [[Person 2 has an amazingly incredulous look on their face]] Person 2: What did you *do*!? Person 1: Maybe the device is busy. Should I try it later? Person 2: You should shut down this system and wait for the Singularity. {{Title text: Protip: Annoy Ray Kurzweil by always referring to it as the 'Cybersingularity'.}}",
-      "image": {
-        "src": "data/images/90ac195eb0a479ce.png",
-        "alt": "Protip: Annoy Ray Kurzweil by always referring to it as the 'Cybersingularity'.",
-        "credit": "xkcd #1084 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/1084/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2012-07-20"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-12T16:41:16.196Z",
-      "hash": "36eb1ae3e585d991"
-    },
-    {
-      "id": "comic:xkcd:3323",
-      "type": "comic",
-      "title": "Meteor Fear",
-      "summary": "Don't worry--even though small and potentially deadly meteors hit the ground all the time, statistically you're actually much more likely to die from a rare large one that destroys your whole area!",
-      "image": {
-        "src": "data/images/334c3b0cc3afbd68.png",
-        "alt": "Don't worry--even though small and potentially deadly meteors hit the ground all the time, statistically you're actually much more likely to die from a rare large one that destroys your whole area!",
-        "credit": "xkcd #3323 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/3323/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2026-11-11"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-12T16:41:15.913Z",
-      "hash": "59357086c9afd5a4"
-    },
-    {
-      "id": "craft:316f2d90866339c3",
-      "type": "craft",
-      "title": "Bats, Spiders, and Slime Molds Make the Close-Up Photographer of the Year Shortlist",
-      "summary": "The competition saw its highest-ever number of entries this year.",
-      "body": "The competition saw its highest-ever number of entries this year.",
-      "image": {
-        "src": "data/images/ce7a4896a20da925.jpg",
-        "alt": "Bats, Spiders, and Slime Molds Make the Close-Up Photographer of the Year Shortlist",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/11/close-up-photographer-of-the-year-2026-shortlist/",
-        "trustTier": "publication",
-        "author": "Kate Mothes",
-        "date": "Tue, 10 Nov 2026 18:00:0"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "nature",
-        "photography",
-        "animals",
-        "cupoty",
-        "insects",
-        "wildlife"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:15.639Z",
-      "hash": "316f2d90866339c3"
-    },
-    {
-      "id": "word:c2ff7fb2c6b82c2a",
-      "type": "word",
-      "title": "serendipity",
-      "summary": "Noun: The phenomenon of making an unplanned, fortunate discovery through a combination of unexpected circumstances and insightful recognition.",
-      "body": "1. The phenomenon of making an unplanned, fortunate discovery through a combination of unexpected circumstances and insightful recognition.\n2. An unsought, unintended or unexpected, but fortunate, discovery or learning experience that occurs by accident.\n3. The occurrence and development of events by chance in a happy or beneficial way.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/serendipity",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:41:12.189Z",
-      "hash": "c2ff7fb2c6b82c2a"
-    },
-    {
-      "id": "quote:02d644afbcbe47d7",
-      "type": "quote",
-      "title": "“Be who you are and say what you feel because those who mind don't matter and those who matter don't mind.”",
-      "summary": "— Dr. Seuss",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Dr._Seuss",
-        "trustTier": "community",
-        "author": "Dr. Seuss"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:41:12.047Z",
-      "hash": "02d644afbcbe47d7"
-    },
-    {
-      "id": "quote:c78db0413e1dbc37",
-      "type": "quote",
-      "title": "“There are no differences but differences of degree between different degrees of difference and no difference.”",
-      "summary": "— William James",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/William_James",
-        "trustTier": "community",
-        "author": "William James"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:41:12.047Z",
-      "hash": "c78db0413e1dbc37"
-    },
-    {
-      "id": "quote:7c21743b2d826c91",
-      "type": "quote",
-      "title": "“We cannot change anything unless we accept it.”",
-      "summary": "— Carl Jung",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Carl_Jung",
-        "trustTier": "community",
-        "author": "Carl Jung"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-12T16:41:12.047Z",
-      "hash": "7c21743b2d826c91"
-    },
-    {
-      "id": "book-review:85b5435f75334a7f",
-      "type": "book-review",
-      "title": "B-sides: Fyodor Dostoevsky’s “The Adolescent”",
-      "summary": "“It is among Dostoevsky’s wildest, sloppiest, least-loved works—and there has never been a better time to read it.” The post B-sides: Fyodor Dostoevsky’s “The Adolescent” appeared first on Public Books.",
-      "body": "“It is among Dostoevsky’s wildest, sloppiest, least-loved works—and there has never been a better time to read it.” The post B-sides: Fyodor Dostoevsky’s “The Adolescent” appeared first on Public Books.",
-      "source": {
-        "name": "Public Books",
-        "url": "https://www.publicbooks.org/b-sides-fyodor-dostoevsky-the-adolescent/",
-        "trustTier": "publication",
-        "author": "Morgan Barry",
-        "date": "Wed, 11 Nov 2026 16:00:0"
-      },
-      "tags": [
-        "books",
-        "review",
-        "ideas",
-        "reviews",
-        "adolescence",
-        "b-sides",
-        "fiction",
-        "literature",
-        "novel",
-        "russia"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:11.857Z",
-      "hash": "85b5435f75334a7f"
-    },
-    {
-      "id": "book-review:150e64fc3041a0a0",
-      "type": "book-review",
-      "title": "Democratic Hedonism Comes to Dinner",
-      "summary": "“Imagine that a few years in the future, on a family road trip, you’ve stopped at a Waffle House. It hasn’t changed, too much, though now ‘there’s mycelium-based steak and Impossible burgers for the patty melts.’” The post Democratic Hedonism Comes to Dinner appeared first on Public Books.",
-      "body": "“Imagine that a few years in the future, on a family road trip, you’ve stopped at a Waffle House. It hasn’t changed, too much, though now ‘there’s mycelium-based steak and Impossible burgers for the patty melts.’” The post Democratic Hedonism Comes to Dinner appeared first on Public Books.",
-      "source": {
-        "name": "Public Books",
-        "url": "https://www.publicbooks.org/democratic-hedonism-comes-to-dinner/",
-        "trustTier": "publication",
-        "author": "Imani Radney",
-        "date": "Thu, 12 Nov 2026 16:00:0"
-      },
-      "tags": [
-        "books",
-        "review",
-        "ideas",
-        "reviews",
-        "abundance",
-        "agriculture",
-        "basic",
-        "food",
-        "food systems",
-        "politics"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:11.857Z",
-      "hash": "150e64fc3041a0a0"
-    },
-    {
-      "id": "article:dcf4ff9daa547947",
-      "type": "article",
-      "title": "Marie Antoinette: Girlhood in the Hall of Mirrors",
-      "summary": "I remember the fever inside which my fourteen-year-old friends and I first saw Sofia Coppola’s Marie Antoinette, her third feature film, in 2006. I even remember walking into the small-town cinema—in Essex, England—with some eight girls. (I believe a single boy was in attendance, no doubt wearing…",
-      "body": "I remember the fever inside which my fourteen-year-old friends and I first saw Sofia Coppola’s Marie Antoinette, her third feature film, in 2006. I even remember walking into the small-town cinema—in Essex, England—with some eight girls. (I believe a single boy was in attendance, no doubt wearing the same hangdog expression Jason Schwartzman does as Louis XVI here.) The first thing we heard: Gang of Four, spiky. The first thing we saw: pink type, hot. Sudden flash on the figure of Kirsten Dunst, resplendent on a chaise longue, licking icing off her fingers while a maid adjusts her slippers.…",
-      "image": {
-        "src": "data/images/4e1198467cef02f4.jpg",
-        "alt": "Marie Antoinette: Girlhood in the Hall of Mirrors",
-        "credit": "The Current (Criterion)"
-      },
-      "source": {
-        "name": "The Current (Criterion)",
-        "url": "https://www.criterion.com/current/posts/9337-marie-antoinette-girlhood-in-the-hall-of-mirrors",
-        "trustTier": "publication",
-        "author": "Claire Marie Healy",
-        "date": "Tue, 10 Nov 2026 09:34:0"
-      },
-      "tags": [
-        "film",
-        "essay",
-        "criticism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:09.512Z",
-      "hash": "dcf4ff9daa547947"
-    },
-    {
-      "id": "article:62139fc43a0b42e1",
-      "type": "article",
-      "title": "The Seven Deadly Sins Companies?",
-      "summary": "As the current Jensen Huang scandals remind me, I've always been curious about why Mr. Huang named his company after the Latin word invidia, which Wiktionary glosses as envy, grudge, grudging, jealousy, prejudice, spite (sense 1) or odium, unpopularity, dislike, hatred, infamy, malice, resentment,…",
-      "body": "As the current Jensen Huang scandals remind me, I've always been curious about why Mr. Huang named his company after the Latin word invidia, which Wiktionary glosses as envy, grudge, grudging, jealousy, prejudice, spite (sense 1) or odium, unpopularity, dislike, hatred, infamy, malice, resentment, ill-will (sense 2). (Invidia is also featured in Pope Gregory's AD […]",
-      "source": {
-        "name": "Language Log",
-        "url": "https://languagelog.ldc.upenn.edu/nll/?p=74572&utm_source=rss&utm_medium=rss&utm_campaign=the-seven-deadly-sins-companies",
-        "trustTier": "community",
-        "author": "Mark Liberman",
-        "date": "Thu, 12 Nov 2026 13:59:4"
-      },
-      "tags": [
-        "linguistics",
-        "language",
-        "words words words"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:07.868Z",
-      "hash": "62139fc43a0b42e1"
-    },
-    {
-      "id": "article:a7a2dea9cf59813d",
-      "type": "article",
-      "title": "Starting today at 7pm in NYC, 400 volunteers will read...",
-      "summary": "Starting today at 7pm in NYC, 400 volunteers will read Robert Caro’s The Power Broker in 10-minute increments for 4 days. They’re gonna livestream it on YouTube.",
-      "body": "Starting today at 7pm in NYC, 400 volunteers will read Robert Caro’s The Power Broker in 10-minute increments for 4 days. They’re gonna livestream it on YouTube.",
-      "source": {
-        "name": "Kottke",
-        "url": "https://kottke.org/26/11/0049985-400-volunteers-will-read-",
-        "trustTier": "community",
-        "author": "Jason Kottke",
-        "date": "2026-11-12T15:27:00Z"
-      },
-      "tags": [
-        "curiosities",
-        "culture",
-        "design"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:04.621Z",
-      "hash": "a7a2dea9cf59813d"
-    },
-    {
-      "id": "article:88f6158806b729fa",
-      "type": "article",
-      "title": "[Outliers] K.C. Irving: Competing with Giants",
-      "summary": "K.C. Irving refused to be stopped. When a railway raised his shipping costs, he bought a ship. When oil suppliers tried to squeeze him, he built a refinery. When a plant went on strike, he pulled up to the picket line, took off his coat, and challenged the much larger union boss to a fight. … The…",
-      "body": "K.C. Irving refused to be stopped. When a railway raised his shipping costs, he bought a ship. When oil suppliers tried to squeeze him, he built a refinery. When a plant went on strike, he pulled up to the picket line, took off his coat, and challenged the much larger union boss to a fight. … The post [Outliers] K.C. Irving: Competing with Giants appeared first on Farnam Street.",
-      "source": {
-        "name": "Farnam Street",
-        "url": "https://fs.blog/knowledge-project-podcast/outliers-kc-irving/",
-        "trustTier": "community",
-        "author": "Craig",
-        "date": "Thu, 29 Oct 2026 09:50:0"
-      },
-      "tags": [
-        "ideas",
-        "psychology",
-        "decision-making"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:04.022Z",
-      "hash": "88f6158806b729fa"
-    },
-    {
-      "id": "article:dba50c8c00f00e5d",
-      "type": "article",
-      "title": "Scientists Catch a Rare Glimpse of a Fish With a See-Through Head",
-      "summary": "A barreleye’s peepers watch from inside its head The post Scientists Catch a Rare Glimpse of a Fish With a See-Through Head appeared first on Nautilus.",
-      "body": "A barreleye’s peepers watch from inside its head The post Scientists Catch a Rare Glimpse of a Fish With a See-Through Head appeared first on Nautilus.",
-      "image": {
-        "src": "data/images/21acacae83994946.jpg",
-        "alt": "Scientists Catch a Rare Glimpse of a Fish With a See-Through Head",
-        "credit": "Nautilus"
-      },
-      "source": {
-        "name": "Nautilus",
-        "url": "https://nautil.us/scientists-catch-a-rare-glimpse-of-a-fish-with-a-see-through-head-1286577/",
-        "trustTier": "publication",
-        "author": "David Nield",
-        "date": "Thu, 12 Nov 2026 15:00:0"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "nature",
-        "zoology"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:03.891Z",
-      "hash": "dba50c8c00f00e5d"
-    },
-    {
-      "id": "article:be039c7637d0bf99",
-      "type": "article",
-      "title": "How the Brain’s Failing Trash Compactor Can Contribute to Alzheimer’s Disease",
-      "summary": "Boring jobs are important jobs The post How the Brain’s Failing Trash Compactor Can Contribute to Alzheimer’s Disease appeared first on Nautilus.",
-      "body": "Boring jobs are important jobs The post How the Brain’s Failing Trash Compactor Can Contribute to Alzheimer’s Disease appeared first on Nautilus.",
-      "image": {
-        "src": "data/images/bfac0975ff6f6bf3.jpg",
-        "alt": "How the Brain’s Failing Trash Compactor Can Contribute to Alzheimer’s Disease",
-        "credit": "Nautilus"
-      },
-      "source": {
-        "name": "Nautilus",
-        "url": "https://nautil.us/how-the-brains-failing-trash-compactor-can-contribute-to-alzheimers-disease-1286581/",
-        "trustTier": "publication",
-        "author": "Jake Currie",
-        "date": "Thu, 12 Nov 2026 13:00:0"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "nature",
-        "health"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-12T16:41:03.891Z",
-      "hash": "be039c7637d0bf99"
     },
     {
       "id": "curated:handwriting-beats-typing",

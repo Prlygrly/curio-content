@@ -1,7 +1,982 @@
 {
-  "generatedAt": "2026-11-24T19:26:42.095Z",
+  "generatedAt": "2026-11-25T18:33:04.711Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:p8UOi",
+      "type": "chess",
+      "title": "White to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 1943. Find the best line for white.",
+      "body": "Solution, from → to: d2→c4, a3→c5, c2→c3. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "3r1rk1/ppp1p2p/4b1p1/1PP2p2/4p3/q1b1P3/2QNBPPP/1R3RK1 w - - 1 1",
+        "lastMove": "e5c3"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/p8UOi",
+        "trustTier": "community",
+        "date": "Wed, 25 Nov 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "middlegame",
+        "short",
+        "advantage"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-11-25T18:32:54.223Z",
+      "hash": "bac3d6a92b668513"
+    },
+    {
+      "id": "trivia:278c9f8d87f49592",
+      "type": "trivia",
+      "title": "The first game in the Touhou Project, \"Highly Responsive to Prayers\", is part of which genre?",
+      "summary": "Is it: Shoot 'em Up · Puzzle · Breakout/Arkanoid · Fighter?",
+      "body": "Answer: Breakout/Arkanoid.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "video games"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:32:51.633Z",
+      "hash": "278c9f8d87f49592"
+    },
+    {
+      "id": "trivia:719fa840c766d18a",
+      "type": "trivia",
+      "title": "Deadpool's identity is Slade Wilson.",
+      "summary": "True — or false?",
+      "body": "Answer: False.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "comics"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:32:51.633Z",
+      "hash": "719fa840c766d18a"
+    },
+    {
+      "id": "trivia:7f3a21a5caac5fad",
+      "type": "trivia",
+      "title": "In the ARPG \"Path of Exile,\" what is the highest amount of sockets that an item can have?",
+      "summary": "Is it: 5 · 4 · 6 · 8?",
+      "body": "Answer: 6.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "video games"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:32:51.633Z",
+      "hash": "7f3a21a5caac5fad"
+    },
+    {
+      "id": "trivia:8473a3da17f19c25",
+      "type": "trivia",
+      "title": "\"Rollercoaster Tycoon\" was programmed mostly entirely in...",
+      "summary": "Is it: C · x86 Assembly · ALGOL · C++?",
+      "body": "Answer: x86 Assembly.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "video games"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:32:51.633Z",
+      "hash": "8473a3da17f19c25"
+    },
+    {
+      "id": "comic:smbc:9da6b2b96d438a20",
+      "type": "comic",
+      "title": "Wowww",
+      "summary": "Is that a dairy human or a meat human?",
+      "image": {
+        "src": "data/images/b1cc5e5985459bbe.png",
+        "alt": "Is that a dairy human or a meat human?",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/wowww",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Wed, 25 Nov 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-25T18:32:40.208Z",
+      "hash": "9da6b2b96d438a20"
+    },
+    {
+      "id": "comic:xkcd:1967",
+      "type": "comic",
+      "title": "Violin Plots",
+      "summary": "Strictly speaking, 'violin' refers to the internal structure of the data. The external portion visible in the plot is called the 'viola.'",
+      "image": {
+        "src": "data/images/a64d3d3774b0a352.png",
+        "alt": "Strictly speaking, 'violin' refers to the internal structure of the data. The external portion visible in the plot is called the 'viola.'",
+        "credit": "xkcd #1967 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/1967/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2018-03-14"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-25T18:32:40.060Z",
+      "hash": "b979d65730153c4d"
+    },
+    {
+      "id": "craft:4748f4467adc1527",
+      "type": "craft",
+      "title": "A Sculptural Playground in Shanghai Is Designed for Human-Powered Play",
+      "summary": "Jump onto Wade and Leta's sculptural design in Shanghai.",
+      "body": "Jump onto Wade and Leta's sculptural design in Shanghai.",
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/11/wade-leta-catching-feelings-shanghai/",
+        "trustTier": "publication",
+        "author": "Grace Ebert",
+        "date": "Wed, 25 Nov 2026 14:11:1"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "installation",
+        "interactive",
+        "playgrounds",
+        "wade and leta"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:32:39.639Z",
+      "hash": "4748f4467adc1527"
+    },
+    {
+      "id": "craft:64e33eec1454d2f1",
+      "type": "craft",
+      "title": "Run with the Semi-Wild Yilki Horses of Anatolia in Nur Tucker’s Captivating Photos",
+      "summary": "In 'The Untold Story of the Yilki Horse,' the British-Turkish photographer captures a portrait of the region's living heritage.",
+      "body": "In 'The Untold Story of the Yilki Horse,' the British-Turkish photographer captures a portrait of the region's living heritage.",
+      "image": {
+        "src": "data/images/f7a92c26a9b98801.jpg",
+        "alt": "Run with the Semi-Wild Yilki Horses of Anatolia in Nur Tucker’s Captivating Photos",
+        "credit": "Colossal"
+      },
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/11/the-untold-story-of-the-yilki-horse-nur-tucker-book/",
+        "trustTier": "publication",
+        "author": "Kate Mothes",
+        "date": "Wed, 25 Nov 2026 15:56:1"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "books",
+        "history",
+        "photography",
+        "animals",
+        "horses",
+        "nur tucker",
+        "turkey"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:32:39.639Z",
+      "hash": "64e33eec1454d2f1"
+    },
+    {
+      "id": "word:e7feed4c67ffa8fb",
+      "type": "word",
+      "title": "sophrosyne",
+      "summary": "Noun: The Ancient Greek concept of an ideal of excellence of character and soundness of mind, which when combined in one well-balanced individual leads to other qualities, such as temperance, moderation, prudence, and self-control.",
+      "body": "1. The Ancient Greek concept of an ideal of excellence of character and soundness of mind, which when combined in one well-balanced individual leads to other qualities, such as temperance, moderation, prudence, and self-control.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/sophrosyne",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:32:38.684Z",
+      "hash": "e7feed4c67ffa8fb"
+    },
+    {
+      "id": "quote:6f2805d97caec19d",
+      "type": "quote",
+      "title": "“A mistake is only an error, it becomes a mistake when you fail to correct it.”",
+      "summary": "— John Lennon",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/John_Lennon",
+        "trustTier": "community",
+        "author": "John Lennon"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:32:32.126Z",
+      "hash": "6f2805d97caec19d"
+    },
+    {
+      "id": "quote:61290d930a426c61",
+      "type": "quote",
+      "title": "“Be the reason someone smiles. Be the reason someone feels loved and believes in the goodness in people.”",
+      "summary": "— Roy T. Bennett",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Roy_T._Bennett",
+        "trustTier": "community",
+        "author": "Roy T. Bennett"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:32:32.126Z",
+      "hash": "61290d930a426c61"
+    },
+    {
+      "id": "quote:1adfe26a8b400357",
+      "type": "quote",
+      "title": "“Successful people tend to become more successful because they are always thinking about their successes.”",
+      "summary": "— Brian Tracy",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Brian_Tracy",
+        "trustTier": "community",
+        "author": "Brian Tracy"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:32:32.126Z",
+      "hash": "1adfe26a8b400357"
+    },
+    {
+      "id": "book-review:cf0d908e3e7e1bde",
+      "type": "book-review",
+      "title": "The Radical Project of Sleep Stories",
+      "summary": "“Sleep stories save us from ourselves.” The post The Radical Project of Sleep Stories appeared first on Public Books.",
+      "body": "“Sleep stories save us from ourselves.” The post The Radical Project of Sleep Stories appeared first on Public Books.",
+      "source": {
+        "name": "Public Books",
+        "url": "https://www.publicbooks.org/the-radical-project-of-sleep-stories/",
+        "trustTier": "publication",
+        "author": "Morgan Barry",
+        "date": "Wed, 25 Nov 2026 16:00:0"
+      },
+      "tags": [
+        "books",
+        "review",
+        "ideas",
+        "essays",
+        "bedtime stories",
+        "fiction",
+        "podcast",
+        "psychology",
+        "self-care",
+        "storytelling"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:32:31.752Z",
+      "hash": "cf0d908e3e7e1bde"
+    },
+    {
+      "id": "article:134bd7e1718d6e4a",
+      "type": "article",
+      "title": "The Small But Mighty Brains of Bumblebees",
+      "summary": "Sometimes the best thinkers come in tiny packages The post The Small But Mighty Brains of Bumblebees appeared first on Nautilus.",
+      "body": "Sometimes the best thinkers come in tiny packages The post The Small But Mighty Brains of Bumblebees appeared first on Nautilus.",
+      "image": {
+        "src": "data/images/d7ea2dbba34a211e.jpg",
+        "alt": "The Small But Mighty Brains of Bumblebees",
+        "credit": "Nautilus"
+      },
+      "source": {
+        "name": "Nautilus",
+        "url": "https://nautil.us/the-small-but-mighty-brains-of-bumblebees-1287067/",
+        "trustTier": "publication",
+        "author": "Devin Reese",
+        "date": "Wed, 25 Nov 2026 17:00:0"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "nature",
+        "zoology"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:31:50.397Z",
+      "hash": "134bd7e1718d6e4a"
+    },
+    {
+      "id": "article:f5ec1cd3598a1f0d",
+      "type": "article",
+      "title": "How to Touch the Nothingness Behind Everything: Kahlil Gibran on the Seven Selves",
+      "summary": "A self is a forest. A self is a ship. A self is an illusion, and yet it is the place where we live, the costume the naked soul wears to survive in the world. Above all, a self is a sum of selves, contextual as a chameleon, conflicted as a parliament. Which self takes the reins of our character and…",
+      "body": "A self is a forest. A self is a ship. A self is an illusion, and yet it is the place where we live, the costume the naked soul wears to survive in the world. Above all, a self is a sum of selves, contextual as a chameleon, conflicted as a parliament. Which self takes the reins of our character and conduct at any given time is a function of which animating passion takes possession of us. But though we may be governed by different selves at different times, our task is to discover — and to heed — the… read article",
+      "image": {
+        "src": "data/images/31685f356d4fff3d.jpg",
+        "alt": "How to Touch the Nothingness Behind Everything: Kahlil Gibran on the Seven Selves",
+        "credit": "The Marginalian"
+      },
+      "source": {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/11/24/the-seven-selves-kahlil-gibran/",
+        "trustTier": "publication",
+        "author": "Maria Popova",
+        "date": "Tue, 24 Nov 2026 22:01:3"
+      },
+      "tags": [
+        "ideas",
+        "literature",
+        "art",
+        "philosophy",
+        "culture",
+        "books",
+        "kahlil gibran",
+        "poetry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:31:50.012Z",
+      "hash": "f5ec1cd3598a1f0d"
+    },
+    {
+      "id": "article:e0ef3b35e571f42a",
+      "type": "article",
+      "title": "Cimetière Marin de l'Herbaudière in Noirmoutier-en-l'Île, France",
+      "summary": "On the northwestern tip of France's Noirmoutier Island, behind the 19th-century Church of the Sacred Heart, a small cemetery overlooks the Atlantic Ocean. Beyond its stone walls stretch the waters of the Bay of Biscay, with the tiny island of Le Pilier visible on the horizon. Many of those buried…",
+      "body": "On the northwestern tip of France's Noirmoutier Island, behind the 19th-century Church of the Sacred Heart, a small cemetery overlooks the Atlantic Ocean. Beyond its stone walls stretch the waters of the Bay of Biscay, with the tiny island of Le Pilier visible on the horizon. Many of those buried here were sailors and fishermen whose lives were intimately connected to the sea. Among the traditional graves stands a striking row of white Commonwealth headstones, commemorating the victims of a largely forgotten maritime tragedy. On June 17, 1940, as British troops and civilians were being…",
+      "image": {
+        "src": "data/images/a0662da4b98ac790.jpg",
+        "alt": "Cimetière Marin de l'Herbaudière in Noirmoutier-en-l'Île, France",
+        "credit": "Atlas Obscura"
+      },
+      "source": {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/cimetiere-marin-de-lherbaudiere",
+        "trustTier": "publication",
+        "date": "Wed, 25 Nov 2026 12:00:0"
+      },
+      "tags": [
+        "curiosities",
+        "places",
+        "history",
+        "disasters",
+        "world war ii",
+        "cemeteries"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:31:48.837Z",
+      "hash": "e0ef3b35e571f42a"
+    },
+    {
+      "id": "article:6d0f754c5093db12",
+      "type": "article",
+      "title": "Beguinage of Anderlecht in Anderlecht, Belgium",
+      "summary": "Tucked away in the historic centre of Anderlecht, just a stone's throw from the Collegiate Church of Saints Peter and Guido, lies one of Brussels' lesser-known historical treasures: the Beguinage of Anderlecht. Founded in 1252, it is considered the smallest beguinage in Belgium and once provided a…",
+      "body": "Tucked away in the historic centre of Anderlecht, just a stone's throw from the Collegiate Church of Saints Peter and Guido, lies one of Brussels' lesser-known historical treasures: the Beguinage of Anderlecht. Founded in 1252, it is considered the smallest beguinage in Belgium and once provided a home to a community of just eight women. Unlike traditional convents, beguinages offered women an opportunity to live in a religious community without taking permanent monastic vows. The beguines were typically unmarried women or widows who chose a life of prayer, work and mutual support. They…",
+      "image": {
+        "src": "data/images/08568bb9fe361731.jpg",
+        "alt": "Beguinage of Anderlecht in Anderlecht, Belgium",
+        "credit": "Atlas Obscura"
+      },
+      "source": {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/beguinage-of-anderlecht",
+        "trustTier": "publication",
+        "date": "Wed, 25 Nov 2026 10:00:0"
+      },
+      "tags": [
+        "curiosities",
+        "places",
+        "history",
+        "women",
+        "catholic",
+        "convents"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:31:48.837Z",
+      "hash": "6d0f754c5093db12"
+    },
+    {
+      "id": "article:17e2b8df818e2446",
+      "type": "article",
+      "title": "Bickering Buildings: A Dialogue Between the Churches of Athens in 1854",
+      "summary": "The churches of Athens had much to say in 1854, when an anonymous author staged a squabble between them in newsprint. Nikos Magouliotis eavesdrops on this chatter, finding personified anxieties about Greek architectural identity, foreign influence, and the newly formed nation’s relation to its past.",
+      "body": "The churches of Athens had much to say in 1854, when an anonymous author staged a squabble between them in newsprint. Nikos Magouliotis eavesdrops on this chatter, finding personified anxieties about Greek architectural identity, foreign influence, and the newly formed nation’s relation to its past.",
+      "image": {
+        "src": "data/images/8b685dadd43dd1ab.jpg",
+        "alt": "Bickering Buildings: A Dialogue Between the Churches of Athens in 1854",
+        "credit": "The Public Domain Review"
+      },
+      "source": {
+        "name": "The Public Domain Review",
+        "url": "https://publicdomainreview.org/essay/bickering-buildings",
+        "trustTier": "publication",
+        "date": "Tue, 24 Nov 2026 15:36:0"
+      },
+      "tags": [
+        "essay",
+        "history",
+        "culture"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:31:47.354Z",
+      "hash": "17e2b8df818e2446"
+    },
+    {
+      "id": "article:0d990107490e56b9",
+      "type": "article",
+      "title": "The passing",
+      "summary": "With compassion and care, a veterinarian helps Cindy say a tender final goodbye to her beloved elderly dog, Fiona- by Aeon VideoWatch on Aeon",
+      "body": "With compassion and care, a veterinarian helps Cindy say a tender final goodbye to her beloved elderly dog, Fiona- by Aeon VideoWatch on Aeon",
+      "image": {
+        "src": "data/images/5fe8322765ba1bca.jpg",
+        "alt": "The passing",
+        "credit": "Aeon"
+      },
+      "source": {
+        "name": "Aeon",
+        "url": "https://aeon.co/videos/a-veterinarian-helps-cindy-say-goodbye-to-fiona-her-17-year-old-dog",
+        "trustTier": "publication",
+        "author": "Aeon Video",
+        "date": "Wed, 25 Nov 2026 11:01:0"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "philosophy"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:31:46.407Z",
+      "hash": "0d990107490e56b9"
+    },
+    {
+      "id": "greek:514725f5fd86f09f",
+      "type": "greek",
+      "title": "ἐγώ",
+      "summary": "ἐγώ — “I” · pronoun",
+      "body": "Note: 1st person singular nominative\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%E1%BC%90%CE%B3%CF%8E#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "pronoun",
+        "function_word"
+      ],
+      "lang": "grc",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-25T18:31:46.251Z",
+      "hash": "514725f5fd86f09f"
+    },
+    {
+      "id": "poetry:5c7c53e90d70e433",
+      "type": "poem",
+      "title": "Fragments",
+      "summary": "In that fair capital where Pleasure, crowned\nAmidst her myriad courtiers, riots and rules,\nI too have been a suitor. Radiant eyes\nWere my life's warmth and sunshine, outspread arms",
+      "body": "In that fair capital where Pleasure, crowned\nAmidst her myriad courtiers, riots and rules,\nI too have been a suitor. Radiant eyes\nWere my life's warmth and sunshine, outspread arms\nMy gilded deep horizons. I rejoiced\nIn yielding to all amorous influence\nAnd multiple impulsion of the flesh,\nTo feel within my being surge and sway\nThe force that all the stars acknowledge too.\nAmid the nebulous humanity\nWhere I an atom crawled and cleaved and sundered,\nI saw a million motions, but one law;\nAnd from the city's splendor to my eyes\nThe vapors passed and there was nought but Love,\nA ferment turbulent, intensely fair,\nWhere Beauty beckoned and where Strength pursued.\n\nII\n\n\nThere was a time when I thought much of Fame,\nAnd laid the golden edifice to be\nThat in the clear light of eternity\nShould fitly house the glory of my name.\n\n\nBut swifter than my fingers pushed their plan,\nOver the fair foundation scarce begun,\nWhile I with lovers dallied in the sun,\nThe ivy clambered and the rose-vine ran.\n\n\nAnd now, too late to see my vision, rise,\nIn place of golden pinnacles and towers,\nOnly some sunny mounds of leaves and flowers,\nOnly beloved of birds and butterflies.\n\n\nMy friends were duped, my favorers deceived;\nBut sometimes, musing sorrowfully there,\nThat flowered wreck has seemed to me so fair\nI scarce regret the temple unachieved.\n\nIII\n\n\nFor there were nights . . . my love to him whose brow\nHas glistened with the spoils of nights like those,\nHome turning as a conqueror turns home,\nWhat time green dawn down every street uprears\nArches of triumph! He has drained as well\nJoy's perfumed bowl and cried as I have cried:\nBe Fame their mistress whom Love passes by.\nThis only matters: from some flowery bed,\nLaden with sweetness like a homing bee,\nIf one have known what bliss it is to come,\nBearing on hands and breast and laughing lips\nThe fragrance of his youth's dear rose. To him\nThe hills have bared their treasure, the far clouds\nUnveiled the vision that o'er summer seas\nDrew on his thirsting arms. This last thing known,\nHe can court danger, laugh at perilous odds,\nAnd, pillowed on a memory so sweet,\nUnto oblivious eternity\nWithout regret yield his victorious soul,\nThe blessed pilgrim of a vow fulfilled.\n\nIV\n\n\nWhat is Success? Out of the endless ore\nOf deep desire to coin the utmost gold\nOf passionate memory; to have lived so well\nThat the fifth moon, when it swims up once more\nThrough orchard boughs where mating orioles build\nAnd apple flowers unfold,\nFind not of that dear need that all things tell\nThe heart unburdened nor the arms unfilled.\n\n\nO Love, whereof my boyhood was the dream,\nMy youth the beautiful novitiate,\nLife was so slight a thing and thou so great,\nHow could I make thee less than all-supreme!\nIn thy sweet transports not alone I thought\nMingled the twain that panted breast to breast.\nThe sun and stars throbbed with them; they were caught\nInto the pulse of Nature and possessed\nBy the same light that consecrates it so.\nLove! -- 'tis the payment of the debt we owe\nThe beauty of the world, and whensoe'er\nIn silks and perfume and unloosened hair\nThe loveliness of lovers, face to face,\nLies folded in the adorable embrace,\nDoubt not as of a perfect sacrifice\nThat soul partakes whose inspiration fills\nThe springtime and the depth of summer skies,\nThe rainbow and the clouds behind the hills,\nThat excellence in earth and air and sea\nThat makes things as they are the real divinity.",
+      "source": {
+        "name": "Alan Seeger · PoetryDB",
+        "url": "https://poetrydb.org/title/Fragments",
+        "trustTier": "community",
+        "author": "Alan Seeger"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:31:46.250Z",
+      "hash": "5c7c53e90d70e433"
+    },
+    {
+      "id": "poetry:721b1e9a78e7d616",
+      "type": "poem",
+      "title": "Fragment: To Byron",
+      "summary": "O mighty mind, in whose deep stream this age\nShakes like a reed in the unheeding storm,\nWhy dost thou curb not thine own sacred rage?",
+      "body": "O mighty mind, in whose deep stream this age\nShakes like a reed in the unheeding storm,\nWhy dost thou curb not thine own sacred rage?",
+      "source": {
+        "name": "Percy Bysshe Shelley · PoetryDB",
+        "url": "https://poetrydb.org/title/Fragment%3A%20To%20Byron",
+        "trustTier": "community",
+        "author": "Percy Bysshe Shelley"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-25T18:31:46.250Z",
+      "hash": "721b1e9a78e7d616"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399982023-1",
+      "type": "art",
+      "title": "Album Pintoresco Herbario",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1860s · Ephemera",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1860s · Ephemera",
+      "image": {
+        "src": "data/images/9c21e5507b47a293.jpg",
+        "alt": "Album Pintoresco Herbario",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/256618",
+        "trustTier": "encyclopedic",
+        "date": "1860s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "flower",
+        "ephemera"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-25T18:31:45.887Z",
+      "hash": "e958ec4166f8cad1"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399938366-0",
+      "type": "art",
+      "title": "Textile",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1850s · Textiles",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1850s · Textiles",
+      "image": {
+        "src": "data/images/b26316c6efa9397c.jpg",
+        "alt": "Textile",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/137967",
+        "trustTier": "encyclopedic",
+        "date": "1850s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "flower",
+        "textiles"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-25T18:31:45.887Z",
+      "hash": "91dbc5c2865127be"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399942129-0",
+      "type": "art",
+      "title": "Sampler",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1730s · Embroidery (visual works)",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1730s · Embroidery (visual works)",
+      "image": {
+        "src": "data/images/e0dd7d858fc6966a.jpg",
+        "alt": "Sampler",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/146578",
+        "trustTier": "encyclopedic",
+        "date": "1730s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "flower",
+        "embroidery (visual works)"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-25T18:31:45.887Z",
+      "hash": "f025ecaf17275466"
+    },
+    {
+      "id": "apod:2004-07-16",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap040716.html",
+        "trustTier": "encyclopedic",
+        "date": "2004-07-16"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:31:42.107Z",
+      "hash": "b33286ac5b0d5a4c"
+    },
+    {
+      "id": "apod:1995-07-10",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap950710.html",
+        "trustTier": "encyclopedic",
+        "date": "1995-07-10"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:31:42.107Z",
+      "hash": "9a2af0265a92d39c"
+    },
+    {
+      "id": "apod:2000-11-21",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap001121.html",
+        "trustTier": "encyclopedic",
+        "date": "2000-11-21"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:31:42.107Z",
+      "hash": "d783cd8adeb41c17"
+    },
+    {
+      "id": "apod:2016-06-21",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap160621.html",
+        "trustTier": "encyclopedic",
+        "date": "2016-06-21"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:31:42.107Z",
+      "hash": "f869dbbac68ffe88"
+    },
+    {
+      "id": "onthisday:11-25:1678:e44b6d23aadd1262",
+      "type": "history",
+      "title": "1678: Trunajaya rebellion",
+      "summary": "Trunajaya rebellion: Mataram and Dutch troops successfully assaulted the rebel stronghold of Kediri in eastern Java.",
+      "body": "Trunajaya rebellion: Mataram and Dutch troops successfully assaulted the rebel stronghold of Kediri in eastern Java.",
+      "image": {
+        "src": "data/images/1c02a8c0e64b8df0.png",
+        "alt": "Trunajaya rebellion",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Trunajaya_rebellion",
+        "trustTier": "encyclopedic",
+        "date": "11-25"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:31:34.502Z",
+      "hash": "41cceac9e93078f8",
+      "expires": "2026-11-28T18:31:34.502Z"
+    },
+    {
+      "id": "onthisday:11-25:1917:9ee354b4420dc741",
+      "type": "history",
+      "title": "1917: World War I",
+      "summary": "World War I: German troops invaded Portuguese East Africa in an attempt to escape superior British forces to the north and resupply from captured Portuguese materiel.",
+      "body": "World War I: German troops invaded Portuguese East Africa in an attempt to escape superior British forces to the north and resupply from captured Portuguese materiel.",
+      "image": {
+        "src": "data/images/37fd173e52361e38.jpg",
+        "alt": "World War I",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/World_War_I",
+        "trustTier": "encyclopedic",
+        "date": "11-25"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:31:34.502Z",
+      "hash": "1446212cf7cbf6bc",
+      "expires": "2026-11-28T18:31:34.502Z"
+    },
+    {
+      "id": "onthisday:11-25:1952:cafa20e0be401d7f",
+      "type": "history",
+      "title": "1952: Korean War",
+      "summary": "Korean War: After 42 days of fighting, the Battle of Triangle Hill ended as American and South Korean units abandoned their attempt to capture the \"Iron Triangle\".",
+      "body": "Korean War: After 42 days of fighting, the Battle of Triangle Hill ended as American and South Korean units abandoned their attempt to capture the \"Iron Triangle\".",
+      "image": {
+        "src": "data/images/842249de2dc175dd.jpg",
+        "alt": "Korean War",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Korean_War",
+        "trustTier": "encyclopedic",
+        "date": "11-25"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:31:34.502Z",
+      "hash": "894525d4562bb788",
+      "expires": "2026-11-28T18:31:34.502Z"
+    },
+    {
+      "id": "wikipedia:63235463",
+      "type": "wiki",
+      "title": "Cycling at the 2020 Summer Olympics – Men's keirin",
+      "summary": "The men's Keirin event at the 2020 Summer Olympics took place on 7 and 8 August 2021 at the Izu Velodrome. 30 cyclists from 18 nations competed.",
+      "body": "The men's Keirin event at the 2020 Summer Olympics took place on 7 and 8 August 2021 at the Izu Velodrome. 30 cyclists from 18 nations competed.",
+      "image": {
+        "src": "data/images/ce05ee435700cedf.png",
+        "alt": "Cycling at the 2020 Summer Olympics – Men's keirin",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cycling_at_the_2020_Summer_Olympics_%E2%80%93_Men's_keirin",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:31:34.450Z",
+      "hash": "c39ab5b1917be821"
+    },
+    {
+      "id": "wikipedia:5221717",
+      "type": "wiki",
+      "title": "Salem's Lot (2004 miniseries)",
+      "summary": "Salem's Lot is a 2004 two-part horror television miniseries which first aired on TNT on June 20 and ended its run on June 21, 2004. It is the second television adaptation of Stephen King's 1975 vampire novel 'Salem's Lot following the 1979 miniseries adaptation. Although the novel and original miniseries were both…",
+      "body": "Salem's Lot is a 2004 two-part horror television miniseries which first aired on TNT on June 20 and ended its run on June 21, 2004. It is the second television adaptation of Stephen King's 1975 vampire novel 'Salem's Lot following the 1979 miniseries adaptation. Although the novel and original miniseries were both set in the 1970s, this version updates the story to take place in the 2000s.",
+      "image": {
+        "src": "data/images/57fcbc0d7b295eda.jpg",
+        "alt": "Salem's Lot (2004 miniseries)",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salem's_Lot_(2004_miniseries)",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:31:34.248Z",
+      "hash": "f07e70134d589f7a"
+    },
+    {
+      "id": "wikipedia:58977176",
+      "type": "wiki",
+      "title": "Draco biaro",
+      "summary": "Draco biaro, also known as the Lazell's flying dragon, is a species of lizard. It is endemic to the Sangihe Islands in North Sulawesi, Indonesia. The type locality is the eponymous Biaro Island. It can be found in lowland rainforests.",
+      "body": "Draco biaro, also known as the Lazell's flying dragon, is a species of lizard. It is endemic to the Sangihe Islands in North Sulawesi, Indonesia. The type locality is the eponymous Biaro Island. It can be found in lowland rainforests.",
+      "image": {
+        "src": "data/images/3ba0a30ebb57d034.jpg",
+        "alt": "Draco biaro",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Draco_biaro",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:31:34.106Z",
+      "hash": "1aaa37659b911a4d"
+    },
+    {
+      "id": "wikipedia:1287904",
+      "type": "wiki",
+      "title": "Cornelius Newton Bliss",
+      "summary": "Cornelius Newton Bliss was an American merchant, politician and art collector, who served as Secretary of the Interior in the administration of President William McKinley and as Treasurer of the Republican National Convention in four successive campaigns.",
+      "body": "Cornelius Newton Bliss was an American merchant, politician and art collector, who served as Secretary of the Interior in the administration of President William McKinley and as Treasurer of the Republican National Convention in four successive campaigns.",
+      "image": {
+        "src": "data/images/f946c5772a1352c6.jpg",
+        "alt": "Cornelius Newton Bliss",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cornelius_Newton_Bliss",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-25T18:31:33.905Z",
+      "hash": "ca87ea3034cc1234"
+    },
     {
       "id": "chess:bNUjA",
       "type": "chess",
@@ -11526,963 +12501,6 @@
       "difficulty": 2,
       "fetchedAt": "2026-11-14T14:53:23.212Z",
       "hash": "69ec86320445e935"
-    },
-    {
-      "id": "poetry:252b0e5b99f81fcd",
-      "type": "poem",
-      "title": "A Vision of the Sea",
-      "summary": "'Tis the terror of tempest. The rags of the sail\nAre flickering in ribbons within the fierce gale:\nFrom the stark night of vapours the dim rain is driven,\nAnd when lightning is loosed, like a deluge from Heaven,",
-      "body": "'Tis the terror of tempest. The rags of the sail\nAre flickering in ribbons within the fierce gale:\nFrom the stark night of vapours the dim rain is driven,\nAnd when lightning is loosed, like a deluge from Heaven,\nShe sees the black trunks of the waterspouts spin\nAnd bend, as if Heaven was ruining in,\nWhich they seemed to sustain with their terrible mass\nAs if ocean had sunk from beneath them: they pass\nTo their graves in the deep with an earthquake of sound,\nAnd the waves and the thunders, made silent around,\nLeave the wind to its echo. The vessel, now tossed\nThrough the low-trailing rack of the tempest, is lost\nIn the skirts of the thunder-cloud: now down the sweep\nOf the wind-cloven wave to the chasm of the deep\nIt sinks, and the walls of the watery vale\nWhose depths of dread calm are unmoved by the gale,\nDim mirrors of ruin, hang gleaming about;\nWhile the surf, like a chaos of stars, like a rout\nOf death-flames, like whirlpools of fire-flowing iron,\nWith splendour and terror the black ship environ,\nOr like sulphur-flakes hurled from a mine of pale fire\nIn fountains spout o'er it. In many a spire\nThe pyramid-billows with white points of brine\nIn the cope of the lightning inconstantly shine,\nAs piercing the sky from the floor of the sea.\nThe great ship seems splitting! it cracks as a tree,\nWhile an earthquake is splintering its root, ere the blast\nOf the whirlwind that stripped it of branches has passed.\nThe intense thunder-balls which are raining from Heaven\nHave shattered its mast, and it stands black and riven.\nThe chinks suck destruction. The heavy dead hulk\nOn the living sea rolls an inanimate bulk,\nLike a corpse on the clay which is hungering to fold\nIts corruption around it. Meanwhile, from the hold,\nOne deck is burst up by the waters below,\nAnd it splits like the ice when the thaw-breezes blow\nO'er the lakes of the desert! Who sit on the other?\nIs that all the crew that lie burying each other,\nLike the dead in a breach, round the foremast? Are those\nTwin tigers, who burst, when the waters arose,\nIn the agony of terror, their chains in the hold;\n(What now makes them tame, is what then made them bold;)\nWho crouch, side by side, and have driven, like a crank,\nThe deep grip of their claws through the vibrating plank\nAre these all? Nine weeks the tall vessel had lain\nOn the windless expanse of the watery plain,\nWhere the death-darting sun cast no shadow at noon,\nAnd there seemed to be fire in the beams of the moon,\nTill a lead-coloured fog gathered up from the deep,\nWhose breath was quick pestilence; then, the cold sleep\nCrept, like blight through the ears of a thick field of corn,\nO'er the populous vessel. And even and morn,\nWith their hammocks for coffins the seamen aghast\nLike dead men the dead limbs of their comrades cast\nDown the deep, which closed on them above and around,\nAnd the sharks and the dogfish their grave-clothes unbound,\nAnd were glutted like Jews with this manna rained down\nFrom God on their wilderness. One after one\nThe mariners died; on the eve of this day,\nWhen the tempest was gathering in cloudy array,\nBut seven remained. Six the thunder has smitten,\nAnd they lie black as mummies on which Time has written\nHis scorn of the embalmer; the seventh, from the deck\nAn oak-splinter pierced through his breast and his back,\nAnd hung out to the tempest, a wreck on the wreck.\nNo more? At the helm sits a woman more fair\nThan Heaven, when, unbinding its star-braided hair,\nIt sinks with the sun on the earth and the sea.\nShe clasps a bright child on her upgathered knee;\nIt laughs at the lightning, it mocks the mixed thunder\nOf the air and the sea, with desire and with wonder\nIt is beckoning the tigers to rise and come near,\nIt would play with those eyes where the radiance of fear\nIs outshining the meteors; its bosom beats high,\nThe heart-fire of pleasure has kindled its eye,\nWhile its mother's is lustreless. 'Smile not, my child,\nBut sleep deeply and sweetly, and so be beguiled\nOf the pang that awaits us, whatever that be,\nSo dreadful since thou must divide it with me!\nDream, sleep! This pale bosom, thy cradle and bed,\nWill it rock thee not, infant? 'Tis beating with dread!\nAlas! what is life, what is death, what are we,\nThat when the ship sinks we no longer may be?\nWhat! to see thee no more, and to feel thee no more?\nTo be after life what we have been before?\nNot to touch those sweet hands? Not to look on those eyes,\nThose lips, and that hair,--all the smiling disguise\nThou yet wearest, sweet Spirit, which I, day by day,\nHave so long called my child, but which now fades away\nLike a rainbow, and I the fallen shower?'--Lo! the ship\nIs settling, it topples, the leeward ports dip;\nThe tigers leap up when they feel the slow brine\nCrawling inch by inch on them; hair, ears, limbs, and eyne,\nStand rigid with horror; a loud, long, hoarse cry\nBursts at once from their vitals tremendously,\nAnd 'tis borne down the mountainous vale of the wave,\nRebounding, like thunder, from crag to cave,\nMixed with the clash of the lashing rain,\nHurried on by the might of the hurricane:\nThe hurricane came from the west, and passed on\nBy the path of the gate of the eastern sun,\nTransversely dividing the stream of the storm;\nAs an arrowy serpent, pursuing the form\nOf an elephant, bursts through the brakes of the waste.\nBlack as a cormorant the screaming blast,\nBetween Ocean and Heaven, like an ocean, passed,\nTill it came to the clouds on the verge of the world\nWhich, based on the sea and to Heaven upcurled,\nLike columns and walls did surround and sustain\nThe dome of the tempest; it rent them in twain,\nAs a flood rends its barriers of mountainous crag:\nAnd the dense clouds in many a ruin and rag,\nLike the stones of a temple ere earthquake has passed,\nLike the dust of its fall. on the whirlwind are cast;\nThey are scattered like foam on the torrent; and where\nThe wind has burst out through the chasm, from the air\nOf clear morning the beams of the sunrise flow in,\nUnimpeded, keen, golden, and crystalline,\nBanded armies of light and of air; at one gate\nThey encounter, but interpenetrate.\nAnd that breach in the tempest is widening away,\nAnd the caverns of cloud are torn up by the day,\nAnd the fierce winds are sinking with weary wings,\nLulled by the motion and murmurings\nAnd the long glassy heave of the rocking sea,\nAnd overhead glorious, but dreadful to see,\nThe wrecks of the tempest, like vapours of gold,\nAre consuming in sunrise. The heaped waves behold\nThe deep calm of blue Heaven dilating above,\nAnd, like passions made still by the presence of Love,\nBeneath the clear surface reflecting it slide\nTremulous with soft influence; extending its tide\nFrom the Andes to Atlas, round mountain and isle,\nRound sea-birds and wrecks, paved with Heaven's azure smile,\nThe wide world of waters is vibrating. Where\nIs the ship? On the verge of the wave where it lay\nOne tiger is mingled in ghastly affray\nWith a sea-snake. The foam and the smoke of the battle\nStain the clear air with sunbows; the jar, and the rattle\nOf solid bones crushed by the infinite stress\nOf the snake's adamantine voluminousness;\nAnd the hum of the hot blood that spouts and rains\nWhere the gripe of the tiger has wounded the veins\nSwollen with rage, strength, and effort; the whirl and the splash\nAs of some hideous engine whose brazen teeth smash\nThe thin winds and soft waves into thunder; the screams\nAnd hissings crawl fast o'er the smooth ocean-streams,\nEach sound like a centipede. Near this commotion,\nA blue shark is hanging within the blue ocean,\nThe fin-winged tomb of the victor. The other\nIs winning his way from the fate of his brother\nTo his own with the speed of despair. Lo! a boat\nAdvances; twelve rowers with the impulse of thought\nUrge on the keen keel,--the brine foams. At the stern\nThree marksmen stand levelling. Hot bullets burn\nIn the breast of the tiger, which yet bears him on\nTo his refuge and ruin. One fragment alone,--\n'Tis dwindling and sinking, 'tis now almost gone,--\nOf the wreck of the vessel peers out of the sea.\nWith her left hand she grasps it impetuously.\nWith her right she sustains her fair infant. Death, Fear,\nLove, Beauty, are mixed in the atmosphere,\nWhich trembles and burns with the fervour of dread\nAround her wild eyes, her bright hand, and her head,\nLike a meteor of light o'er the waters! her child\nIs yet smiling, and playing, and murmuring; so smiled\nThe false deep ere the storm. Like a sister and brother\nThe child and the ocean still smile on each other,\nWhilst--",
-      "source": {
-        "name": "Percy Bysshe Shelley · PoetryDB",
-        "url": "https://poetrydb.org/title/A%20Vision%20of%20the%20Sea",
-        "trustTier": "community",
-        "author": "Percy Bysshe Shelley"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-14T14:53:23.211Z",
-      "hash": "252b0e5b99f81fcd"
-    },
-    {
-      "id": "poetry:74788e47eb04e9a8",
-      "type": "poem",
-      "title": "Election Ballad for Westerha’",
-      "summary": "THE LADDIES by the banks o’ Nith\n  Wad trust his Grace 1 wi a’, Jamie;\nBut he’ll sair them, as he sair’d the King—\n  Turn tail and rin awa’, Jamie.",
-      "body": "THE LADDIES by the banks o’ Nith\n  Wad trust his Grace 1 wi a’, Jamie;\nBut he’ll sair them, as he sair’d the King—\n  Turn tail and rin awa’, Jamie.\n\n\nChorus.—Up and waur them a’, Jamie,\n  Up and waur them a’;\nThe Johnstones hae the guidin o’t,\n  Ye turncoat Whigs, awa’!\n\n\nThe day he stude his country’s friend,\n  Or gied her faes a claw, Jamie,\nOr frae puir man a blessin wan,\n  That day the Duke ne’er saw, Jamie.\n    Up and waur them, &c.\n\n\nBut wha is he, his country’s boast?\n  Like him there is na twa, Jamie;\nThere’s no a callent tents the kye,\n  But kens o’ Westerha’, Jamie.\n    Up and waur them, &c.\n\n\nTo end the wark, here’s Whistlebirk,\n  Lang may his whistle blaw, Jamie;\nAnd Maxwell true, o’ sterling blue;\n  And we’ll be Johnstones a’, Jamie.\n    Up and waur them, &c.",
-      "source": {
-        "name": "Robert Burns · PoetryDB",
-        "url": "https://poetrydb.org/title/Election%20Ballad%20for%20Westerha%E2%80%99",
-        "trustTier": "community",
-        "author": "Robert Burns"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-14T14:53:23.211Z",
-      "hash": "74788e47eb04e9a8"
-    },
-    {
-      "id": "apod:2024-03-13",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap240313.html",
-        "trustTier": "encyclopedic",
-        "date": "2024-03-13"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-14T14:53:19.191Z",
-      "hash": "7a02d617b29c2516"
-    },
-    {
-      "id": "apod:2011-06-15",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© Gordon Mandell"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap110615.html",
-        "trustTier": "encyclopedic",
-        "date": "2011-06-15"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-14T14:53:19.191Z",
-      "hash": "93b95b771fbf498f"
-    },
-    {
-      "id": "apod:2018-01-14",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap180114.html",
-        "trustTier": "encyclopedic",
-        "date": "2018-01-14"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-14T14:53:19.191Z",
-      "hash": "09611f5a33aaa331"
-    },
-    {
-      "id": "apod:1996-09-06",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap960906.html",
-        "trustTier": "encyclopedic",
-        "date": "1996-09-06"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-14T14:53:19.191Z",
-      "hash": "d548a386a83a8599"
-    },
-    {
-      "id": "apod:2017-02-03",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© Yuri Beletsky"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap170203.html",
-        "trustTier": "encyclopedic",
-        "date": "2017-02-03"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-14T14:53:19.191Z",
-      "hash": "db124559c8035f39"
-    },
-    {
-      "id": "onthisday:11-14:1991:d843698f3cf16d8b",
-      "type": "history",
-      "title": "1991: Croatian War of Independence",
-      "summary": "Croatian War of Independence: Croatian naval commandos attacked the Yugoslav patrol boat Mukos, starting the Battle of the Dalmatian Channels.",
-      "body": "Croatian War of Independence: Croatian naval commandos attacked the Yugoslav patrol boat Mukos, starting the Battle of the Dalmatian Channels.",
-      "image": {
-        "src": "data/images/0ca60d01eac3bf1a.jpg",
-        "alt": "Croatian War of Independence",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Croatian_War_of_Independence",
-        "trustTier": "encyclopedic",
-        "date": "11-14"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-14T14:53:11.797Z",
-      "hash": "64d4053521f46938",
-      "expires": "2026-11-17T14:53:11.797Z"
-    },
-    {
-      "id": "onthisday:11-14:1990:05b30b994c470145",
-      "type": "history",
-      "title": "1990: Frank Farian",
-      "summary": "Music producer Frank Farian admitted that the German R&B duo Milli Vanilli did not sing the vocals on their album Girl You Know It's True.",
-      "body": "Music producer Frank Farian admitted that the German R&B duo Milli Vanilli did not sing the vocals on their album Girl You Know It's True.",
-      "image": {
-        "src": "data/images/d5fcce4ad3b29ba3.jpg",
-        "alt": "Frank Farian",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Frank_Farian",
-        "trustTier": "encyclopedic",
-        "date": "11-14"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-14T14:53:11.796Z",
-      "hash": "37998cac8d6cc85d",
-      "expires": "2026-11-17T14:53:11.796Z"
-    },
-    {
-      "id": "onthisday:11-14:1967:7bf979f7938aa13a",
-      "type": "history",
-      "title": "1967: Theodore Maiman",
-      "summary": "American physicist Theodore Maiman was given a patent for his ruby laser systems, the world's first laser.",
-      "body": "American physicist Theodore Maiman was given a patent for his ruby laser systems, the world's first laser.",
-      "image": {
-        "src": "data/images/4bc5bcbb0aff9c5b.jpg",
-        "alt": "Theodore Maiman",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Theodore_Maiman",
-        "trustTier": "encyclopedic",
-        "date": "11-14"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-14T14:53:11.796Z",
-      "hash": "1077e50f18ea8a33",
-      "expires": "2026-11-17T14:53:11.796Z"
-    },
-    {
-      "id": "wikipedia:32347401",
-      "type": "wiki",
-      "title": "HC Levski Sofia",
-      "summary": "HC Levski Sofia is a professional ice hockey team in Sofia, Bulgaria. They are part of the Levski Sofia sports club, and have played in the Bulgarian Hockey League since 1953.",
-      "body": "HC Levski Sofia is a professional ice hockey team in Sofia, Bulgaria. They are part of the Levski Sofia sports club, and have played in the Bulgarian Hockey League since 1953.",
-      "image": {
-        "src": "data/images/66398825ac0ade23.png",
-        "alt": "HC Levski Sofia",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/HC_Levski_Sofia",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-14T14:53:11.769Z",
-      "hash": "6c5b89d55693fb14"
-    },
-    {
-      "id": "wikipedia:58899687",
-      "type": "wiki",
-      "title": "The Paradoxical Prime Minister",
-      "summary": "The Paradoxical Prime Minister: Narendra Modi And His India is a 2018 nonfiction book written by the senior leader of the Indian National Congress, Shashi Tharoor, about the Prime Minister of India, Narendra Modi. The book was released on 26 October 2018 by Manmohan Singh, P. Chidambaram, Arun Shourie, and Pavan Varma.",
-      "body": "The Paradoxical Prime Minister: Narendra Modi And His India is a 2018 nonfiction book written by the senior leader of the Indian National Congress, Shashi Tharoor, about the Prime Minister of India, Narendra Modi. The book was released on 26 October 2018 by Manmohan Singh, P. Chidambaram, Arun Shourie, and Pavan Varma.",
-      "image": {
-        "src": "data/images/0eb06c8759dd63e0.jpg",
-        "alt": "The Paradoxical Prime Minister",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/The_Paradoxical_Prime_Minister",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-14T14:53:10.994Z",
-      "hash": "69308e739a9f7dca"
-    },
-    {
-      "id": "wikipedia:27526505",
-      "type": "wiki",
-      "title": "Military career of Benedict Arnold, 1781",
-      "summary": "The military career of Benedict Arnold in 1781 consisted of service in the British Army. Arnold had changed sides in September 1780, after his plot was exposed to surrender the key Continental Army outpost at West Point. He spent the rest of 1780 recruiting Loyalists for a new regiment called the American Legion.…",
-      "body": "The military career of Benedict Arnold in 1781 consisted of service in the British Army. Arnold had changed sides in September 1780, after his plot was exposed to surrender the key Continental Army outpost at West Point. He spent the rest of 1780 recruiting Loyalists for a new regiment called the American Legion. Arnold was then sent to Virginia with 1,600 men in late December by General Sir Henry Clinton, with instructions to raid Richmond and then establish a strong fortification at Portsmouth.",
-      "image": {
-        "src": "data/images/00ae058310cb5a08.jpg",
-        "alt": "Military career of Benedict Arnold, 1781",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Military_career_of_Benedict_Arnold%2C_1781",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-14T14:53:10.889Z",
-      "hash": "ecd22379a01a6e08"
-    },
-    {
-      "id": "wikipedia:5895610",
-      "type": "wiki",
-      "title": "USS Admiral W. L. Capps",
-      "summary": "USS Admiral W. L. Capps (AP-121), an Admiral W. S. Benson-class transport, was the second ship of the United States Navy to be named for Rear Admiral Washington L. Capps (1864–1935). Unusually, the first — USS Capps (DD-550) — served concurrently with the Admiral W. L. Capps. Via a transfer to the United States Army…",
-      "body": "USS Admiral W. L. Capps (AP-121), an Admiral W. S. Benson-class transport, was the second ship of the United States Navy to be named for Rear Admiral Washington L. Capps (1864–1935). Unusually, the first — USS Capps (DD-550) — served concurrently with the Admiral W. L. Capps. Via a transfer to the United States Army and then back to the Navy, the ship was renamed USNS General Hugh J. Gaffey (T-AP-121), making her the only ship to be named for Hugh Joseph Gaffey.",
-      "image": {
-        "src": "data/images/fbb4b2899d41c9bd.jpg",
-        "alt": "USS Admiral W. L. Capps",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/USS_Admiral_W._L._Capps",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-14T14:53:10.761Z",
-      "hash": "e5a21f9482dd4c1f"
-    },
-    {
-      "id": "chess:u3zfD",
-      "type": "chess",
-      "title": "White to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 1972. Find the best line for white.",
-      "body": "Solution, from → to: e5→f6, d8→c8, f6→h8, d7→e8, h8→e8. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "3k4/3b1p2/1p1Pp2p/4Q3/4B3/4qP1P/P1p3PK/8 w - - 1 1",
-        "lastMove": "e7d8"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/u3zfD",
-        "trustTier": "community",
-        "date": "Fri, 13 Nov 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "exposedking",
-        "endgame",
-        "long",
-        "matein3"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-13T16:00:13.901Z",
-      "hash": "cb441ca280a9f42e"
-    },
-    {
-      "id": "game:82ccd73011ef0748",
-      "type": "game",
-      "title": "GenAI-using developers say they mostly employ it for 'research and brainstorming'",
-      "summary": "A recent survey clocked AI-generated coding as the third-most common use case for industry professionals employing generative AI.",
-      "body": "A recent survey clocked AI-generated coding as the third-most common use case for industry professionals employing generative AI.",
-      "image": {
-        "src": "data/images/a018f2c0ebdfc297.jpg",
-        "alt": "GenAI-using developers say they mostly employ it for 'research and brainstorming'",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-",
-        "trustTier": "publication",
-        "author": "Bryant Francis",
-        "date": "Thu, 12 Nov 2026 18:15:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T16:00:13.644Z",
-      "hash": "82ccd73011ef0748",
-      "expires": "2027-02-11T16:00:13.644Z"
-    },
-    {
-      "id": "game:59ce709f9e4e1cd0",
-      "type": "game",
-      "title": "Tripwire Interactive lays off workers after announcing new publishing initiative",
-      "summary": "The Killing Floor studio lays off 36 in a move the former co-founder blames on 'woke leftists' ousting him from his position years ago.",
-      "body": "The Killing Floor studio lays off 36 in a move the former co-founder blames on 'woke leftists' ousting him from his position years ago.",
-      "image": {
-        "src": "data/images/ea18658b356d3a0a.jpg",
-        "alt": "Tripwire Interactive lays off workers after announcing new publishing initiative",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/tripwire-interactive-layoffs-come-after-announcing-new-publishing-initiative",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Thu, 12 Nov 2026 19:15:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T16:00:13.644Z",
-      "hash": "59ce709f9e4e1cd0",
-      "expires": "2027-02-11T16:00:13.644Z"
-    },
-    {
-      "id": "game:b45e65032edcb391",
-      "type": "game",
-      "title": "Witcher 3 devs use AI to help Polish voice actor reprise role of Geralt after stroke",
-      "summary": "After a stroke left him unable to do the voice of the Witcher series' main character anymore, Jacek Rozenek consented to using AI for Witcher 3's next expansion.",
-      "body": "After a stroke left him unable to do the voice of the Witcher series' main character anymore, Jacek Rozenek consented to using AI for Witcher 3's next expansion.",
-      "image": {
-        "src": "data/images/84a2fe96d7d438b3.jpg",
-        "alt": "Witcher 3 devs use AI to help Polish voice actor reprise role of Geralt after stroke",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/production/polish-voice-actor-for-geralt-returns-for-the-witcher-3-with-ai",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Fri, 13 Nov 2026 15:28:3"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T16:00:13.644Z",
-      "hash": "b45e65032edcb391",
-      "expires": "2027-02-11T16:00:13.644Z"
-    },
-    {
-      "id": "trivia:18c2806ac28629ed",
-      "type": "trivia",
-      "title": "Who played the Cenobite called \"Pinhead\" in the original Hellraiser films?",
-      "summary": "Is it: Doug Benson · Doug Jones · Doug Bradley · Doug Savant?",
-      "body": "Answer: Doug Bradley.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "film"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T16:00:11.159Z",
-      "hash": "18c2806ac28629ed"
-    },
-    {
-      "id": "trivia:a7a642f518174e8d",
-      "type": "trivia",
-      "title": "What is the hottest planet in the solar system",
-      "summary": "Is it: Mercury  · Mars · Venus · Jupiter?",
-      "body": "Answer: Venus.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "science & nature"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T16:00:11.159Z",
-      "hash": "a7a642f518174e8d"
-    },
-    {
-      "id": "trivia:8995467ec5ff4063",
-      "type": "trivia",
-      "title": "Who voices the main character Blu in the 2011 animated film \"Rio\"?",
-      "summary": "Is it: Jesse Eisenberg · Jonah Hill · Michael Cera · Zach Galifianakis?",
-      "body": "Answer: Jesse Eisenberg.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "film"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T16:00:11.159Z",
-      "hash": "8995467ec5ff4063"
-    },
-    {
-      "id": "trivia:0c56f5dae649dae1",
-      "type": "trivia",
-      "title": "What nationality was the famous artist Pablo Picasso?",
-      "summary": "Is it: German · Italian · French · Spanish?",
-      "body": "Answer: Spanish.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "art"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-13T16:00:11.159Z",
-      "hash": "0c56f5dae649dae1"
-    },
-    {
-      "id": "comic:xkcd:500",
-      "type": "comic",
-      "title": "Election",
-      "summary": "Someday I'll be rich enough to hire Nate Silver to help make all my life decisions. 'Should I sleep with her?' 'Well, I'm showing a 35% chance it will end badly.'",
-      "body": "[[Character sits at his computer desk, staring at his computer.]] It's over. After twenty months it's finally over. I don't have to be an election junkie anymore. [[Closeup of character's face and screen.]] I don't have to care about opinion polls, exit polls, margins of error, attack ads, game-changers, tracking polls, swing states, swing votes, the Bradley effect, or the . I'm free. [[Character staring at his computer screen, full shot.]] [[Character types on his computer.]] > [[On screen]]Google \"2012 polling statistics\" {{Title text: \"Someday I'll be rich enough to hire Nate Silver to help make all my life decisions. 'Should I sleep with her?' 'Well, I'm showing a 35% chance it will…",
-      "image": {
-        "src": "data/images/fe02e56ece003933.png",
-        "alt": "Someday I'll be rich enough to hire Nate Silver to help make all my life decisions.  'Should I sleep with her?'  'Well, I'm showing a 35% chance it will end badly.'",
-        "credit": "xkcd #500 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/500/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2008-11-05"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-13T16:00:08.263Z",
-      "hash": "724593244f757051"
-    },
-    {
-      "id": "craft:32ce90337d5eb81c",
-      "type": "craft",
-      "title": "How Sky Glabush Conjures Atmospheric Landscapes in Sand and Oil Paint",
-      "summary": "Sky Glabush identifies the feelings he associates with a particular place and translates that through color and intuitive interpretations of the terrain.",
-      "body": "Sky Glabush identifies the feelings he associates with a particular place and translates that through color and intuitive interpretations of the terrain.",
-      "image": {
-        "src": "data/images/a2cef81bf9636181.jpg",
-        "alt": "How Sky Glabush Conjures Atmospheric Landscapes in Sand and Oil Paint",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/11/sky-glabush-landscape-paintings/",
-        "trustTier": "publication",
-        "author": "Grace Ebert",
-        "date": "Thu, 12 Nov 2026 22:00:5"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "landscapes",
-        "painting",
-        "sand",
-        "sky glabush"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T16:00:07.795Z",
-      "hash": "32ce90337d5eb81c"
-    },
-    {
-      "id": "craft:7c281366ac3608bd",
-      "type": "craft",
-      "title": "Seán Doran’s ‘Crimson Star’ Tours the Raging Surface of the Sun",
-      "summary": "The sun, in crimson.",
-      "body": "The sun, in crimson.",
-      "image": {
-        "src": "data/images/a24c465c2431df1f.jpg",
-        "alt": "Seán Doran’s ‘Crimson Star’ Tours the Raging Surface of the Sun",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/11/sean-doran-crimson-star-film/",
-        "trustTier": "publication",
-        "author": "Grace Ebert",
-        "date": "Fri, 13 Nov 2026 14:53:3"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "film",
-        "science",
-        "seán doran",
-        "sun",
-        "video"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T16:00:07.795Z",
-      "hash": "7c281366ac3608bd"
-    },
-    {
-      "id": "word:b79cb8e4dceeedda",
-      "type": "word",
-      "title": "apotheosis",
-      "summary": "Noun: The fact or action of becoming or making into a god; deification.",
-      "body": "1. The fact or action of becoming or making into a god; deification.\n2. Glorification, exaltation; crediting someone or something with extraordinary power or status.\n3. A glorified example or ideal; the apex or pinnacle (of a concept or belief).",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/apotheosis",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T16:00:07.181Z",
-      "hash": "b79cb8e4dceeedda"
-    },
-    {
-      "id": "word:2a6fe5aa979245a4",
-      "type": "word",
-      "title": "epiphany",
-      "summary": "Noun: An illuminating realization or discovery, often resulting in a personal feeling of elation, awe, or wonder.",
-      "body": "1. An illuminating realization or discovery, often resulting in a personal feeling of elation, awe, or wonder.\n2. A manifestation or appearance of a divine or superhuman being.\n3. Alternative letter-case form of Epiphany.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/epiphany",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T16:00:06.062Z",
-      "hash": "2a6fe5aa979245a4"
-    },
-    {
-      "id": "quote:681daaa4dce475fb",
-      "type": "quote",
-      "title": "“True wealth is of the heart, not of the purse.”",
-      "summary": "— Og Mandino",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Og_Mandino",
-        "trustTier": "community",
-        "author": "Og Mandino"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T16:00:05.824Z",
-      "hash": "681daaa4dce475fb"
-    },
-    {
-      "id": "quote:a33b1e72b3c97121",
-      "type": "quote",
-      "title": "“If you want work well done, select a busy man; the other kind has no time.”",
-      "summary": "— Elbert Hubbard",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Elbert_Hubbard",
-        "trustTier": "community",
-        "author": "Elbert Hubbard"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T16:00:05.824Z",
-      "hash": "a33b1e72b3c97121"
-    },
-    {
-      "id": "quote:45d0f7807065b559",
-      "type": "quote",
-      "title": "“No man is free who is not master of himself.”",
-      "summary": "— Epictetus",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Epictetus",
-        "trustTier": "community",
-        "author": "Epictetus"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T16:00:05.824Z",
-      "hash": "45d0f7807065b559"
-    },
-    {
-      "id": "article:20888c9caff8f9de",
-      "type": "article",
-      "title": "Sicily and the Family Tree of Citrus",
-      "summary": "On his site Notes From the Road, Erik Gauger has a wonderful eight-part series on The Citrus Kingdom, a collection of illustrated stories about citrus fruit and Sicily. The key to the citron’s future—a future that links nearly every aspect of Sicily’s cultural, political and culinary history—lies…",
-      "body": "On his site Notes From the Road, Erik Gauger has a wonderful eight-part series on The Citrus Kingdom, a collection of illustrated stories about citrus fruit and Sicily. The key to the citron’s future—a future that links nearly every aspect of Sicily’s cultural, political and culinary history—lies just outside of urban Palermo. It’s a flat plain that was well watered by three rivers. The Arabs turned it into a fantasyland of fertile agriculture. They dug reservoirs and sank new wells and ran canals out across the valley. They began to see it as paradise—the literal version they knew from…",
-      "source": {
-        "name": "Kottke",
-        "url": "https://kottke.org/26/11/sicily-and-the-family-tree-of-citrus",
-        "trustTier": "community",
-        "author": "Jason Kottke",
-        "date": "2026-11-13T15:58:00Z"
-      },
-      "tags": [
-        "curiosities",
-        "culture",
-        "design"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T15:59:55.569Z",
-      "hash": "20888c9caff8f9de"
-    },
-    {
-      "id": "article:8559d8cca610a063",
-      "type": "article",
-      "title": "The 100 Best Indie Rock Albums of All Time. Includes...",
-      "summary": "The 100 Best Indie Rock Albums of All Time. Includes albums by Death Cab for Cutie, Neko Case, Yeah Yeah Yeahs, Bon Iver, TV on the Radio, Arcade Fire, Broken Social Scene, Liz Phair, and Sonic Youth.",
-      "body": "The 100 Best Indie Rock Albums of All Time. Includes albums by Death Cab for Cutie, Neko Case, Yeah Yeah Yeahs, Bon Iver, TV on the Radio, Arcade Fire, Broken Social Scene, Liz Phair, and Sonic Youth.",
-      "source": {
-        "name": "Kottke",
-        "url": "https://kottke.org/26/11/0049987-the-100-best-indie-rock-a",
-        "trustTier": "community",
-        "author": "Jason Kottke",
-        "date": "2026-11-13T15:14:00Z"
-      },
-      "tags": [
-        "curiosities",
-        "culture",
-        "design"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T15:59:55.569Z",
-      "hash": "8559d8cca610a063"
-    },
-    {
-      "id": "article:6ac0cf6d5c4e1eb3",
-      "type": "article",
-      "title": "Jon McNeill: How Elon Musk Makes Decisions",
-      "summary": "Jon McNeill is the former President of Tesla and the co-founder and CEO of DVx Ventures. Elon Musk believes speed creates a competitive advantage, whether it’s speed of decision, speed of cash, or speed of response. But what does that look like day to day, and how do you build a company around it?…",
-      "body": "Jon McNeill is the former President of Tesla and the co-founder and CEO of DVx Ventures. Elon Musk believes speed creates a competitive advantage, whether it’s speed of decision, speed of cash, or speed of response. But what does that look like day to day, and how do you build a company around it? Jon … The post Jon McNeill: How Elon Musk Makes Decisions appeared first on Farnam Street.",
-      "image": {
-        "src": "data/images/241ce49d7e963fd1.png",
-        "alt": "Jon McNeill: How Elon Musk Makes Decisions",
-        "credit": "Farnam Street"
-      },
-      "source": {
-        "name": "Farnam Street",
-        "url": "https://fs.blog/knowledge-project-podcast/jon-mcneill/",
-        "trustTier": "community",
-        "author": "Craig",
-        "date": "Thu, 05 Nov 2026 10:55:0"
-      },
-      "tags": [
-        "ideas",
-        "psychology",
-        "decision-making"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T15:59:54.890Z",
-      "hash": "6ac0cf6d5c4e1eb3"
-    },
-    {
-      "id": "article:00cf3b1142a54877",
-      "type": "article",
-      "title": "Extraordinary, but Ordinary: Reading Homeric Ideology Through Disney’s “Zombies”",
-      "summary": "How do we know what a work of art like the Iliad wants us to believe? Pour a cup of coffee (or maybe something stronger), because the answer’s not a simple one. Iliad 2.203-6 “There’s no way all of us Achaeans here can rule!The rule of many isn’t a good thing. Let there be one … Continue reading…",
-      "body": "How do we know what a work of art like the Iliad wants us to believe? Pour a cup of coffee (or maybe something stronger), because the answer’s not a simple one. Iliad 2.203-6 “There’s no way all of us Achaeans here can rule!The rule of many isn’t a good thing. Let there be one … Continue reading Extraordinary, but Ordinary: Reading Homeric Ideology Through Disney’s “Zombies”",
-      "image": {
-        "src": "data/images/bca0e2b9fbe840bf.jpg",
-        "alt": "Extraordinary, but Ordinary: Reading Homeric Ideology Through Disney’s “Zombies”",
-        "credit": "Sententiae Antiquae"
-      },
-      "source": {
-        "name": "Sententiae Antiquae",
-        "url": "https://sententiaeantiquae.com/2026/10/09/extraordinary-but-ordinary-reading-homeric-ideology-through-disneys-zombies/",
-        "trustTier": "community",
-        "author": "Joel",
-        "date": "Fri, 09 Oct 2026 18:37:4"
-      },
-      "tags": [
-        "classics",
-        "greek",
-        "antiquity",
-        "homer",
-        "ideology",
-        "painful signs"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T15:59:53.675Z",
-      "hash": "00cf3b1142a54877"
-    },
-    {
-      "id": "article:f520975ed33811ce",
-      "type": "article",
-      "title": "Xuan Phong Church in Tuy Phuoc Dong, Vietnam",
-      "summary": "Rising out of the rural landscapes of Tuy Phuoc, Xuan Phong Church presents an intriguing architectural cross-pollination that defies conventional ecclesiastical design. Originally established as a modest thatched sanctuary in the late nineteenth century, the current structure was erected around…",
-      "body": "Rising out of the rural landscapes of Tuy Phuoc, Xuan Phong Church presents an intriguing architectural cross-pollination that defies conventional ecclesiastical design. Originally established as a modest thatched sanctuary in the late nineteenth century, the current structure was erected around 1890 using repurposed ancient Cham bricks salvaged from the nearby Binh Lam area, creating a tangible physical bridge between Catholic history and the region's medieval Champa heritage. Most striking is its facade, dominated by three towering spires whose tapered geometric profiles distinctly mirror…",
-      "image": {
-        "src": "data/images/31b1449d8339f8ba.png",
-        "alt": "Xuan Phong Church in Tuy Phuoc Dong, Vietnam",
-        "credit": "Atlas Obscura"
-      },
-      "source": {
-        "name": "Atlas Obscura",
-        "url": "https://www.atlasobscura.com/places/xuan-phong-church",
-        "trustTier": "publication",
-        "date": "Fri, 13 Nov 2026 10:00:0"
-      },
-      "tags": [
-        "curiosities",
-        "places",
-        "history",
-        "architecture",
-        "catholic",
-        "churches"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T15:59:53.445Z",
-      "hash": "f520975ed33811ce"
-    },
-    {
-      "id": "article:082436a7b9cdd31d",
-      "type": "article",
-      "title": "Fugitive imagination",
-      "summary": "Wherever people are confined, displaced, silenced or made disposable, fugitive forms of knowledge and imagination emerge- by Shahram KhosraviRead on Aeon",
-      "body": "Wherever people are confined, displaced, silenced or made disposable, fugitive forms of knowledge and imagination emerge- by Shahram KhosraviRead on Aeon",
-      "image": {
-        "src": "data/images/03a3f6b742795454.jpg",
-        "alt": "Fugitive imagination",
-        "credit": "Aeon"
-      },
-      "source": {
-        "name": "Aeon",
-        "url": "https://aeon.co/essays/those-forced-to-cross-borders-are-imagining-a-radical-new-world",
-        "trustTier": "publication",
-        "author": "Shahram Khosravi",
-        "date": "Fri, 13 Nov 2026 11:00:0"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "philosophy"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-13T15:59:50.162Z",
-      "hash": "082436a7b9cdd31d"
-    },
-    {
-      "id": "greek:074bd106f5f7a96a",
-      "type": "greek",
-      "title": "ἔχω",
-      "summary": "ἔχω — “I have” · verb",
-      "body": "Note: regular -ω verb; 3sg ἔχει\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%E1%BC%94%CF%87%CF%89#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "verb"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-13T15:59:50.017Z",
-      "hash": "074bd106f5f7a96a"
     },
     {
       "id": "curated:handwriting-beats-typing",

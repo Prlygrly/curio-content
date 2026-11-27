@@ -1,7 +1,945 @@
 {
-  "generatedAt": "2026-11-26T18:15:21.294Z",
+  "generatedAt": "2026-11-27T17:58:01.066Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:9jL9E",
+      "type": "chess",
+      "title": "White to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 1872. Find the best line for white.",
+      "body": "Solution, from → to: h6→h8, g8→h8, g6→f7. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "r1b1r1k1/pp3qb1/5nQR/3p2p1/3P4/3BP1P1/PPP2PP1/R3K3 w Q - 1 1",
+        "lastMove": "c7f7"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/9jL9E",
+        "trustTier": "community",
+        "date": "Fri, 27 Nov 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "deflection",
+        "middlegame",
+        "short",
+        "advantage"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-11-27T17:57:55.951Z",
+      "hash": "4a139a4752e4cfa8"
+    },
+    {
+      "id": "trivia:221ee5d3351f3b04",
+      "type": "trivia",
+      "title": "In the show Stranger Things, what is Eleven's favorite breakfast food?",
+      "summary": "Is it: Captain Crunch · Toast · Bacon and Eggs · Eggo Waffles?",
+      "body": "Answer: Eggo Waffles.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "television"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:53.270Z",
+      "hash": "221ee5d3351f3b04"
+    },
+    {
+      "id": "trivia:2abe1ae318685003",
+      "type": "trivia",
+      "title": "The \"Tibia\" is found in which part of the body?",
+      "summary": "Is it: Leg · Head · Hand · Arm?",
+      "body": "Answer: Leg.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "science & nature"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:53.270Z",
+      "hash": "2abe1ae318685003"
+    },
+    {
+      "id": "trivia:6263b6af58732b06",
+      "type": "trivia",
+      "title": "In the \"Harry Potter\" series, what is Headmaster Dumbledore's full name?",
+      "summary": "Is it: Albus Percival Wulfric Brian Dumbledore · Albus James Lunae Otto Dumbledore · Albus Valum Jetta Mobius Dumbledore · Albus Valencium Horatio Kul Dumbledore?",
+      "body": "Answer: Albus Percival Wulfric Brian Dumbledore.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "books"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-11-27T17:57:53.270Z",
+      "hash": "6263b6af58732b06"
+    },
+    {
+      "id": "trivia:fdc90fc07650f599",
+      "type": "trivia",
+      "title": "What is the smallest number that can be expressed as the sum of two positive cubes in two different ways?",
+      "summary": "Is it: 561 · 1729 · 91 · 4104?",
+      "body": "Answer: 1729.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "mathematics"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-11-27T17:57:53.270Z",
+      "hash": "fdc90fc07650f599"
+    },
+    {
+      "id": "comic:smbc:a372c0e70b1f3173",
+      "type": "comic",
+      "title": "Breed",
+      "summary": "The worst part is how they kept asking to be probed and looking at you with puppydog eyes.",
+      "image": {
+        "src": "data/images/a04824f0d4cff786.jpg",
+        "alt": "The worst part is how they kept asking to be probed and looking at you with puppydog eyes.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/breed",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Fri, 27 Nov 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-27T17:57:42.574Z",
+      "hash": "a372c0e70b1f3173"
+    },
+    {
+      "id": "comic:xkcd:1468",
+      "type": "comic",
+      "title": "Worrying",
+      "summary": "If the breaking news is about an event at a hospital or a lab, move it all the way over to the right.",
+      "body": "((There's a 2D chart.)) ((The vertical axis reads:)) not very worried very worried ((The chart itself includes the following items:)) * ... on your right side * ... on your left side * Getting knocked out by a punch * \"We need to talk.\" * Persistent cough * Parking ticket * Breaking news * Spilling a drink on your shirt * Nosebleed ((The horizontal axis reads:)) not very worried very worried {{Title text: If the breaking news is about an event at a hospital or a lab, move it all the way over to the right.}}",
+      "image": {
+        "src": "data/images/e42686f773ebc87c.png",
+        "alt": "If the breaking news is about an event at a hospital or a lab, move it all the way over to the right.",
+        "credit": "xkcd #1468 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/1468/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2015-01-02"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-27T17:57:42.324Z",
+      "hash": "008dab0f1afdf59a"
+    },
+    {
+      "id": "food:ef8faf64f36d94c3",
+      "type": "food",
+      "title": "Vegetable Pot Pie",
+      "summary": "This hearty vegetable pot pie is made with a flaky, all-butter pie crust encasing a creamy, herbed potato, carrot, pea and onion filling. A homemade savory pie like this is such a treat! There are a couple tips you should know to help you take it from good to exceptional. Continue reading…",
+      "body": "This hearty vegetable pot pie is made with a flaky, all-butter pie crust encasing a creamy, herbed potato, carrot, pea and onion filling. A homemade savory pie like this is such a treat! There are a couple tips you should know to help you take it from good to exceptional. Continue reading Vegetable Pot Pie on 101 Cookbooks",
+      "image": {
+        "src": "data/images/342edbe77fc2b780.jpg",
+        "alt": "Vegetable Pot Pie",
+        "credit": "101 Cookbooks"
+      },
+      "source": {
+        "name": "101 Cookbooks",
+        "url": "https://www.101cookbooks.com/vegetable-pot-pie/",
+        "trustTier": "community",
+        "author": "Heidi Swanson",
+        "date": "Mon, 12 Oct 2026 23:07:4"
+      },
+      "tags": [
+        "cooking",
+        "recipe",
+        "food",
+        "100+ vegetarian recipes",
+        "baking recipes",
+        "dinner ideas",
+        "fall",
+        "main course recipes",
+        "pies and tart recipes",
+        "winter"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:41.831Z",
+      "hash": "ef8faf64f36d94c3"
+    },
+    {
+      "id": "craft:a2c6e5dbfbdab259",
+      "type": "craft",
+      "title": "December 2026 Opportunities: Open Calls, Residencies, and Grants for Artists",
+      "summary": "Get planning for 2027 fellowships, prizes, and more.",
+      "body": "Get planning for 2027 fellowships, prizes, and more.",
+      "image": {
+        "src": "data/images/631da8fd5a70e26a.jpg",
+        "alt": "December 2026 Opportunities: Open Calls, Residencies, and Grants for Artists",
+        "credit": "Colossal"
+      },
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/11/december-2026-opportunities-open-calls-residencies-grants-for-artists/",
+        "trustTier": "publication",
+        "author": "Colossal",
+        "date": "Wed, 25 Nov 2026 18:00:0"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "opportunities"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:41.693Z",
+      "hash": "a2c6e5dbfbdab259"
+    },
+    {
+      "id": "craft:8011ecec87eadbe6",
+      "type": "craft",
+      "title": "Build a Portable Photobooth Purse",
+      "summary": "A Raspberry Pi 5 photobooth in a 3D-printed purse that prints customizable receipts. Tap the screen, strike three poses, and walk away with a keepsake. The post Build a Portable Photobooth Purse appeared first on Make: DIY Projects and Ideas for Makers.",
+      "body": "A Raspberry Pi 5 photobooth in a 3D-printed purse that prints customizable receipts. Tap the screen, strike three poses, and walk away with a keepsake. The post Build a Portable Photobooth Purse appeared first on Make: DIY Projects and Ideas for Makers.",
+      "image": {
+        "src": "data/images/a85e7c6828ca9a77.jpg",
+        "alt": "Build a Portable Photobooth Purse",
+        "credit": "Make:"
+      },
+      "source": {
+        "name": "Make:",
+        "url": "https://makezine.com/projects/build-a-portable-photobooth-purse/",
+        "trustTier": "publication",
+        "author": "DD",
+        "date": "Tue, 24 Nov 2026 16:00:0"
+      },
+      "tags": [
+        "making",
+        "diy",
+        "craft",
+        "raspberry pi",
+        "technology",
+        "wearables",
+        "diy projects",
+        "photobooth",
+        "purse",
+        "wearable"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:41.415Z",
+      "hash": "8011ecec87eadbe6"
+    },
+    {
+      "id": "craft:b0af81af4feab87a",
+      "type": "craft",
+      "title": "How Rolife Brings Miniature Making to Life",
+      "summary": "Sometimes the world can be a lot, and it's nice to build your own. Thankfully Rolife specializes in craft kits that are their own miniature worlds. The post How Rolife Brings Miniature Making to Life appeared first on Make: DIY Projects and Ideas for Makers.",
+      "body": "Sometimes the world can be a lot, and it's nice to build your own. Thankfully Rolife specializes in craft kits that are their own miniature worlds. The post How Rolife Brings Miniature Making to Life appeared first on Make: DIY Projects and Ideas for Makers.",
+      "image": {
+        "src": "data/images/dbb9cb10e701f406.jpg",
+        "alt": "How Rolife Brings Miniature Making to Life",
+        "credit": "Make:"
+      },
+      "source": {
+        "name": "Make:",
+        "url": "https://makezine.com/article/craft/paper-crafts/how-rolife-brings-miniature-making-to-life/",
+        "trustTier": "publication",
+        "author": "Sam Freeman",
+        "date": "Thu, 26 Nov 2026 12:00:0"
+      },
+      "tags": [
+        "making",
+        "diy",
+        "craft",
+        "craft & design",
+        "paper crafts",
+        "gifts",
+        "holiday projects",
+        "kids & family",
+        "kits",
+        "sponsored"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:41.415Z",
+      "hash": "b0af81af4feab87a"
+    },
+    {
+      "id": "word:b79cb8e4dceeedda",
+      "type": "word",
+      "title": "apotheosis",
+      "summary": "Noun: The fact or action of becoming or making into a god; deification.",
+      "body": "1. The fact or action of becoming or making into a god; deification.\n2. Glorification, exaltation; crediting someone or something with extraordinary power or status.\n3. A glorified example or ideal; the apex or pinnacle (of a concept or belief).",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/apotheosis",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:40.481Z",
+      "hash": "b79cb8e4dceeedda"
+    },
+    {
+      "id": "quote:bc452a0452e8b243",
+      "type": "quote",
+      "title": "“I no doubt deserved my enemies, but I don't believe I deserved my friends.”",
+      "summary": "— Walt Whitman",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Walt_Whitman",
+        "trustTier": "community",
+        "author": "Walt Whitman"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:40.355Z",
+      "hash": "bc452a0452e8b243"
+    },
+    {
+      "id": "quote:8e8a73bde2f3ba4f",
+      "type": "quote",
+      "title": "“An intelligence test sometimes shows a man how smart he would have been not to have taken it.”",
+      "summary": "— Laurence J. Peter",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Laurence_J._Peter",
+        "trustTier": "community",
+        "author": "Laurence J. Peter"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:40.355Z",
+      "hash": "8e8a73bde2f3ba4f"
+    },
+    {
+      "id": "quote:c7dfc9a7c7dab263",
+      "type": "quote",
+      "title": "“If you want peace, you won't get it with violence.”",
+      "summary": "— John Lennon",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/John_Lennon",
+        "trustTier": "community",
+        "author": "John Lennon"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:40.355Z",
+      "hash": "c7dfc9a7c7dab263"
+    },
+    {
+      "id": "article:a1d9fdf7e52958ac",
+      "type": "article",
+      "title": "Out Now: Low-tech Magazine Volume IV",
+      "summary": "Image: Low-tech Magazine Volume IV (2022-2026). Photo: Juliette Demaret. Low-tech Magazine presents the fourth volume in the chronological book series. It contains twenty articles that were published online between 2022 and 2026. Three earlier volumes collect articles written and published online…",
+      "body": "Image: Low-tech Magazine Volume IV (2022-2026). Photo: Juliette Demaret. Low-tech Magazine presents the fourth volume in the chronological book series. It contains twenty articles that were published online between 2022 and 2026. Three earlier volumes collect articles written and published online between 2007 and 2021, which are also bundled in the &ldquo;Compressed Edition&rdquo;. This new volume is a bit different from the earlier books: eight of the articles are DIY guides or manuals, and we have grouped them together in the second part of the book. This volume covers the period that…",
+      "image": {
+        "src": "data/images/136a0ca50b519ad9.png",
+        "alt": "Out Now: Low-tech Magazine Volume IV",
+        "credit": "Low-Tech Magazine"
+      },
+      "source": {
+        "name": "Low-Tech Magazine",
+        "url": "https://solar.lowtechmagazine.com/2026/09/out-now-low-tech-magazine-volume-iv/",
+        "trustTier": "publication",
+        "date": "Thu, 24 Sep 2026 00:00:0"
+      },
+      "tags": [
+        "technology",
+        "sustainability",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:36.560Z",
+      "hash": "a1d9fdf7e52958ac"
+    },
+    {
+      "id": "article:ff4e51ae22ac5331",
+      "type": "article",
+      "title": "Dreams of a Better Life",
+      "summary": "The dissident science of ignoring reality.",
+      "body": "The dissident science of ignoring reality.",
+      "source": {
+        "name": "Lapham's Quarterly",
+        "url": "https://www.laphamsquarterly.org/roundtable/dreams-better-life",
+        "trustTier": "publication"
+      },
+      "tags": [
+        "history",
+        "culture",
+        "literature"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:32.335Z",
+      "hash": "ff4e51ae22ac5331"
+    },
+    {
+      "id": "article:c00e4555bb4b539f",
+      "type": "article",
+      "title": "The Hidden Spiegeltent in Chicago, Illinois",
+      "summary": "Spiegeltents were made to travel. These round wooden dance halls, lined with mirrors and stained glass, went from fair to fair. They went up fast and came down fast. The one on Randolph Street is not going anywhere. It was built indoors, on the 14th floor of a Loop building. The building opened in…",
+      "body": "Spiegeltents were made to travel. These round wooden dance halls, lined with mirrors and stained glass, went from fair to fair. They went up fast and came down fast. The one on Randolph Street is not going anywhere. It was built indoors, on the 14th floor of a Loop building. The building opened in 1926. Rapp & Rapp designed it, with the Oriental Theatre movie palace on the lower floors. The theater is now the James M. Nederlander Theatre. The whole building stands on the site of the Iroquois Theatre, where a fire in 1903 became one of the deadliest in American history. High above the…",
+      "image": {
+        "src": "data/images/3a95668ce4dc33b0.jpg",
+        "alt": "The Hidden Spiegeltent in Chicago, Illinois",
+        "credit": "Atlas Obscura"
+      },
+      "source": {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/the-hidden-spiegeltent",
+        "trustTier": "publication",
+        "date": "Wed, 25 Nov 2026 14:00:0"
+      },
+      "tags": [
+        "curiosities",
+        "places",
+        "history",
+        "dancing",
+        "theaters",
+        "circus"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:29.789Z",
+      "hash": "c00e4555bb4b539f"
+    },
+    {
+      "id": "article:7aa94f1ae1b4d43b",
+      "type": "article",
+      "title": "The digital humanities promised to save the English department by buying a few computers and calling it a lab. The plan didn't work",
+      "summary": "The digital humanities promised to save the English department by buying a few computers and calling it a lab. The plan didn't work",
+      "body": "The digital humanities promised to save the English department by buying a few computers and calling it a lab. The plan didn't work",
+      "source": {
+        "name": "Arts & Letters Daily",
+        "url": "https://www.chronicle.com/article/the-digital-humanities-was-a-dead-end",
+        "trustTier": "publication"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "criticism"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:29.480Z",
+      "hash": "7aa94f1ae1b4d43b"
+    },
+    {
+      "id": "article:b80c607cfb59374e",
+      "type": "article",
+      "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
+      "summary": "Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries are fundamental to gene-editing technologies. The post The Incredible, Elegant DNA Repair System Makes Gene Editing Work first appeared on Quanta Magazine",
+      "body": "Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries are fundamental to gene-editing technologies. The post The Incredible, Elegant DNA Repair System Makes Gene Editing Work first appeared on Quanta Magazine",
+      "image": {
+        "src": "data/images/87188d66c69fca0c.webp",
+        "alt": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
+        "credit": "Quanta Magazine"
+      },
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
+        "trustTier": "publication",
+        "author": "Annie Melchor",
+        "date": "Mon, 23 Nov 2026 15:27:1"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "mathematics",
+        "biology"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:27.499Z",
+      "hash": "b80c607cfb59374e"
+    },
+    {
+      "id": "article:50965b19145756e0",
+      "type": "article",
+      "title": "The energy of thought",
+      "summary": "We have an astonishing number of models of how the mind works. All of them neglect something essential- by David Colaço & Philipp HaueisRead on Aeon",
+      "body": "We have an astonishing number of models of how the mind works. All of them neglect something essential- by David Colaço & Philipp HaueisRead on Aeon",
+      "image": {
+        "src": "data/images/879a6b2e36a41cc0.jpg",
+        "alt": "The energy of thought",
+        "credit": "Aeon"
+      },
+      "source": {
+        "name": "Aeon",
+        "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
+        "trustTier": "publication",
+        "author": "David Colaço & Philipp Haueis",
+        "date": "Fri, 27 Nov 2026 11:00:0"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "philosophy"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:27.204Z",
+      "hash": "50965b19145756e0"
+    },
+    {
+      "id": "greek:6f6f3d5338ff7a99",
+      "type": "greek",
+      "title": "πρός",
+      "summary": "πρός — “to, toward, with” · preposition",
+      "body": "Note: takes accusative (usually); \"with\" in sense of \"in the presence of\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%CF%80%CF%81%CF%8C%CF%82#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "preposition",
+        "function_word"
+      ],
+      "lang": "grc",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-27T17:57:26.909Z",
+      "hash": "6f6f3d5338ff7a99"
+    },
+    {
+      "id": "poetry:53783cd3cb6d57c9",
+      "type": "poem",
+      "title": "The Isle",
+      "summary": "There was a little lawny islet\nBy anemone and violet,\nLike mosaic, paven:\nAnd its roof was flowers and leaves",
+      "body": "There was a little lawny islet\nBy anemone and violet,\nLike mosaic, paven:\nAnd its roof was flowers and leaves\nWhich the summer's breath enweaves,\nWhere nor sun nor showers nor breeze\nPierce the pines and tallest trees,\nEach a gem engraven;--\nGirt by many an azure wave\nWith which the clouds and mountains pave\nA lake's blue chasm.",
+      "source": {
+        "name": "Percy Bysshe Shelley · PoetryDB",
+        "url": "https://poetrydb.org/title/The%20Isle",
+        "trustTier": "community",
+        "author": "Percy Bysshe Shelley"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:26.908Z",
+      "hash": "53783cd3cb6d57c9"
+    },
+    {
+      "id": "poetry:3ce027d81ae4b11d",
+      "type": "poem",
+      "title": "Confessions",
+      "summary": "What is he buzzing in my ears?\n  \"Now that I come to die,\nDo I view the world as a vale of tears?\"\n  Ah, reverend sir, not I!",
+      "body": "What is he buzzing in my ears?\n  \"Now that I come to die,\nDo I view the world as a vale of tears?\"\n  Ah, reverend sir, not I!\n\nWhat I viewed there once, what I view again\n  Where the physic bottles stand\nOn the table's edge,--is a suburb lane,\n  With a wall to my bedside hand.\n\nThat lane sloped, much as the bottles do,\n  From a house you could descry\nO'er the garden-wall: is the curtain blue\n  Or green to a healthy eye?\n\nTo mine, it serves for the old June weather\n  Blue above lane and wall;\nAnd that farthest bottle labelled \"Ether\"\n  Is the house o'er-topping all.\n\nAt a terrace, somewhere near the stopper,\n  There watched for me, one June,\nA girl: I know, sir, it's improper,\n  My poor mind's out of tune.\n\nOnly, there was a way ... you crept\n  Close by the side, to dodge\nEyes in the house, two eyes except:\n  They styled their house \"The Lodge.\"\n\nWhat right had a lounger up their lane?\n  But, by creeping very close,\nWith the good wall's help,--their eyes might strain\n  And stretch themselves to Oes,\n\nYet never catch her and me together,\n  As she left the attic, there,\nBy the rim of the bottle labelled \"Ether,\"\n  And stole from stair to stair\n\nAnd stood by the rose-wreathed gate. Alas,\n  We loved, sir--used to meet;\nHow sad and bad and mad it was--\n  But then, how it was sweet!",
+      "source": {
+        "name": "Robert Browning · PoetryDB",
+        "url": "https://poetrydb.org/title/Confessions",
+        "trustTier": "community",
+        "author": "Robert Browning"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-27T17:57:26.908Z",
+      "hash": "3ce027d81ae4b11d"
+    },
+    {
+      "id": "apod:2013-01-13",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap130113.html",
+        "trustTier": "encyclopedic",
+        "date": "2013-01-13"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:23.183Z",
+      "hash": "75fbbcec2f8d17b2"
+    },
+    {
+      "id": "apod:2008-11-16",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap081116.html",
+        "trustTier": "encyclopedic",
+        "date": "2008-11-16"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:23.183Z",
+      "hash": "1f0daa299f065b18"
+    },
+    {
+      "id": "apod:2007-06-14",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap070614.html",
+        "trustTier": "encyclopedic",
+        "date": "2007-06-14"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:23.183Z",
+      "hash": "a504c211c0b3ca71"
+    },
+    {
+      "id": "apod:2008-08-29",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap080829.html",
+        "trustTier": "encyclopedic",
+        "date": "2008-08-29"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:23.183Z",
+      "hash": "b63723d06de8bd8e"
+    },
+    {
+      "id": "apod:1999-02-16",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap990216.html",
+        "trustTier": "encyclopedic",
+        "date": "1999-02-16"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:23.183Z",
+      "hash": "6178696f9b22c6ad"
+    },
+    {
+      "id": "onthisday:11-27:1950:2b674e3c114a03b3",
+      "type": "history",
+      "title": "1950: Korean War",
+      "summary": "Korean War: The Chinese People's Volunteer Army launched multiple attacks against United Nations forces, beginning the Battle of Chosin Reservoir.",
+      "body": "Korean War: The Chinese People's Volunteer Army launched multiple attacks against United Nations forces, beginning the Battle of Chosin Reservoir.",
+      "image": {
+        "src": "data/images/842249de2dc175dd.jpg",
+        "alt": "Korean War",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Korean_War",
+        "trustTier": "encyclopedic",
+        "date": "11-27"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:15.920Z",
+      "hash": "8cc690910c80fdd1",
+      "expires": "2026-11-30T17:57:15.920Z"
+    },
+    {
+      "id": "onthisday:11-27:2009:e5ce1516b95d86a0",
+      "type": "history",
+      "title": "2009: 2009 Nevsky Express bombing",
+      "summary": "A bomb exploded under, and derailed, a Russian high-speed train travelling between Moscow and Saint Petersburg, killing 28 passengers.",
+      "body": "A bomb exploded under, and derailed, a Russian high-speed train travelling between Moscow and Saint Petersburg, killing 28 passengers.",
+      "image": {
+        "src": "data/images/d1e93163ab767b24.png",
+        "alt": "2009 Nevsky Express bombing",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/2009_Nevsky_Express_bombing",
+        "trustTier": "encyclopedic",
+        "date": "11-27"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:15.920Z",
+      "hash": "8e98865044faf28b",
+      "expires": "2026-11-30T17:57:15.920Z"
+    },
+    {
+      "id": "onthisday:11-27:2009:64fefc8a42037242",
+      "type": "history",
+      "title": "2009: Lady Gaga",
+      "summary": "Lady Gaga performed the first concert of The Monster Ball Tour, which became the highest-grossing tour in history for a debut headlining artist.",
+      "body": "Lady Gaga performed the first concert of The Monster Ball Tour, which became the highest-grossing tour in history for a debut headlining artist.",
+      "image": {
+        "src": "data/images/f0c15532cc449518.jpg",
+        "alt": "Lady Gaga",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Lady_Gaga",
+        "trustTier": "encyclopedic",
+        "date": "11-27"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:15.920Z",
+      "hash": "691d648d7723af5a",
+      "expires": "2026-11-30T17:57:15.920Z"
+    },
+    {
+      "id": "wikipedia:54480400",
+      "type": "wiki",
+      "title": "Deep Creek Falls (Oregon)",
+      "summary": "Deep Creek Falls is a waterfall formed along Gibson Canyon on the south end of Warner Valley, east side of the city of Lakeview in Lake County, Oregon. Access to Deep Creek Falls is located along Oregon Route 140 through unmarked paths that lead down to the stream and the base of the waterfall.",
+      "body": "Deep Creek Falls is a waterfall formed along Gibson Canyon on the south end of Warner Valley, east side of the city of Lakeview in Lake County, Oregon. Access to Deep Creek Falls is located along Oregon Route 140 through unmarked paths that lead down to the stream and the base of the waterfall.",
+      "image": {
+        "src": "data/images/e9bf904272579f46.jpg",
+        "alt": "Deep Creek Falls (Oregon)",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deep_Creek_Falls_(Oregon)",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:15.883Z",
+      "hash": "2ed987be56f1beed"
+    },
+    {
+      "id": "wikipedia:40750029",
+      "type": "wiki",
+      "title": "Wetzikon–Meilen tramway",
+      "summary": "The Wetzikon–Meilen tramway was a metre gauge rural electric tramway in the Swiss canton of Zürich. It linked the town of Meilen, on the shore of Lake Zürich, with Wetzikon and Kempten in the Zürcher Oberland.",
+      "body": "The Wetzikon–Meilen tramway was a metre gauge rural electric tramway in the Swiss canton of Zürich. It linked the town of Meilen, on the shore of Lake Zürich, with Wetzikon and Kempten in the Zürcher Oberland.",
+      "image": {
+        "src": "data/images/1309c067aae5131d.jpg",
+        "alt": "Wetzikon–Meilen tramway",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wetzikon%E2%80%93Meilen_tramway",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:15.549Z",
+      "hash": "fde0a2d5916b2d34"
+    },
+    {
+      "id": "wikipedia:25100637",
+      "type": "wiki",
+      "title": "Manitoba (horse)",
+      "summary": "Manitoba (1930–1951) was a British bred Thoroughbred racehorse that was a race winner in England before he was exported to Australia where he was a leading sire.",
+      "body": "Manitoba (1930–1951) was a British bred Thoroughbred racehorse that was a race winner in England before he was exported to Australia where he was a leading sire.",
+      "image": {
+        "src": "data/images/e007f71848a91a7b.jpg",
+        "alt": "Manitoba (horse)",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Manitoba_(horse)",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:14.357Z",
+      "hash": "34bc8d2391f84b09"
+    },
+    {
+      "id": "wikipedia:47392074",
+      "type": "wiki",
+      "title": "Paula Montal Fornés",
+      "summary": "Paula Montal Fornés was a Spanish Roman Catholic professed religious and the foundress of the Sisters of the Pious Schools. Montal Fornés dedicated her religious career to serving as an educator in Barcelona where she founded schools for people in the area. The death of her father when she was ten forced her to help…",
+      "body": "Paula Montal Fornés was a Spanish Roman Catholic professed religious and the foundress of the Sisters of the Pious Schools. Montal Fornés dedicated her religious career to serving as an educator in Barcelona where she founded schools for people in the area. The death of her father when she was ten forced her to help her mother raise her siblings though was free to pursue her religious inclinations once this was achieved; she and a close friend began setting up a series of schools before formalizing her idea for the establishment of a religious congregation that would be based on education and the establishment of additional schools nationwide.",
+      "image": {
+        "src": "data/images/2c79481c51b33eb2.jpg",
+        "alt": "Paula Montal Fornés",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paula_Montal_Forn%C3%A9s",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-27T17:57:14.250Z",
+      "hash": "50054610b9cf7bf6"
+    },
     {
       "id": "chess:3Ksou",
       "type": "chess",
@@ -11611,903 +12549,6 @@
       "fetchedAt": "2026-11-16T18:08:19.235Z",
       "hash": "a5cd04974efddf2d",
       "expires": "2026-11-19T18:08:19.235Z"
-    },
-    {
-      "id": "onthisday:11-16:2002:df3b19af3c701040",
-      "type": "history",
-      "title": "2002: 2002–2004 SARS outbreak",
-      "summary": "The first case of SARS, a zoonotic respiratory coronavirus disease, was recorded in Guangdong, China.",
-      "body": "The first case of SARS, a zoonotic respiratory coronavirus disease, was recorded in Guangdong, China.",
-      "image": {
-        "src": "data/images/aa07498a113501a8.png",
-        "alt": "2002–2004 SARS outbreak",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/2002%E2%80%932004_SARS_outbreak",
-        "trustTier": "encyclopedic",
-        "date": "11-16"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-16T18:08:19.234Z",
-      "hash": "8cb2f3dd06c169fb",
-      "expires": "2026-11-19T18:08:19.234Z"
-    },
-    {
-      "id": "onthisday:11-16:1959:5afa4ae0cde77877",
-      "type": "history",
-      "title": "1959: The Sound of Music",
-      "summary": "The Sound of Music, a musical by Rodgers and Hammerstein based on The Story of the Trapp Family Singers, opened on Broadway at the Lunt-Fontanne Theatre.",
-      "body": "The Sound of Music, a musical by Rodgers and Hammerstein based on The Story of the Trapp Family Singers, opened on Broadway at the Lunt-Fontanne Theatre.",
-      "image": {
-        "src": "data/images/cf6db2cc112fa59e.png",
-        "alt": "The Sound of Music",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/The_Sound_of_Music",
-        "trustTier": "encyclopedic",
-        "date": "11-16"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-16T18:08:19.234Z",
-      "hash": "bb81e03c66898c25",
-      "expires": "2026-11-19T18:08:19.234Z"
-    },
-    {
-      "id": "wikipedia:12396245",
-      "type": "wiki",
-      "title": "Leptobrachella bourreti",
-      "summary": "Leptobrachella bourreti is a frog species in the family Megophryidae. It is known with certainty only from the vicinity of its type locality in Sa Pa in northern Vietnam. Earlier records from Laos refer to Leptobrachella eos and those from Thailand probably to an unnamed species. Its natural habitats are subtropical…",
-      "body": "Leptobrachella bourreti is a frog species in the family Megophryidae. It is known with certainty only from the vicinity of its type locality in Sa Pa in northern Vietnam. Earlier records from Laos refer to Leptobrachella eos and those from Thailand probably to an unnamed species. Its natural habitats are subtropical moist lowland forests, moist montane forests, and rivers. It is currently classified as vulnerable by the IUCN.",
-      "image": {
-        "src": "data/images/6167f3e23982527c.png",
-        "alt": "Leptobrachella bourreti",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Leptobrachella_bourreti",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-16T18:08:19.225Z",
-      "hash": "52b1ee318feeb9b5"
-    },
-    {
-      "id": "wikipedia:6922204",
-      "type": "wiki",
-      "title": "Christian Johansson",
-      "summary": "Pehr Christian Johansson was a Swedish-born ballet dancer, teacher, choreographer and balletmaster for the Russian Imperial Ballet. He was engaged at the Royal Swedish Ballet from 1829 to 1841, and at the Imperial Russian Ballet from 1841 to 1866.",
-      "body": "Pehr Christian Johansson was a Swedish-born ballet dancer, teacher, choreographer and balletmaster for the Russian Imperial Ballet. He was engaged at the Royal Swedish Ballet from 1829 to 1841, and at the Imperial Russian Ballet from 1841 to 1866.",
-      "image": {
-        "src": "data/images/a341574316e4d48f.jpg",
-        "alt": "Christian Johansson",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Christian_Johansson",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-16T18:08:19.120Z",
-      "hash": "78cd9d34b1b9108b"
-    },
-    {
-      "id": "wikipedia:27320373",
-      "type": "wiki",
-      "title": "Becket controversy",
-      "summary": "The Becket controversy or Becket dispute was the quarrel between Archbishop of Canterbury Thomas Becket and King Henry II of England from 1163 to 1170. The controversy culminated with Becket's murder in 1170, and was followed by Becket's canonization in 1173 and Henry's public penance at Canterbury in July 1174.",
-      "body": "The Becket controversy or Becket dispute was the quarrel between Archbishop of Canterbury Thomas Becket and King Henry II of England from 1163 to 1170. The controversy culminated with Becket's murder in 1170, and was followed by Becket's canonization in 1173 and Henry's public penance at Canterbury in July 1174.",
-      "image": {
-        "src": "data/images/33c58de0a28a893f.jpg",
-        "alt": "Becket controversy",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Becket_controversy",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-16T18:08:18.445Z",
-      "hash": "d7583970c8515016"
-    },
-    {
-      "id": "wikipedia:43452065",
-      "type": "wiki",
-      "title": "W. T. Hutchens Building",
-      "summary": "The W. T. Hutchens Building is a historic commercial building in Huntsville, Alabama, United States. A three-bay building on the corner of Jefferson Street and Clinton Avenue, the two corner bays were built in 1916 and the third built in a nearly identical style in 1921. It was built in the Early Commercial brick…",
-      "body": "The W. T. Hutchens Building is a historic commercial building in Huntsville, Alabama, United States. A three-bay building on the corner of Jefferson Street and Clinton Avenue, the two corner bays were built in 1916 and the third built in a nearly identical style in 1921. It was built in the Early Commercial brick style, which departed from highly ornamented, vertically-oriented Victorian styles, instead emphasizing horizontal orientation by using strong horizontal courses and shorter, wider windows. It contrasts with the later Terry Hutchens Building, across Clinton Avenue, which is representative of later, again vertically-oriented Gothic Revival styles.",
-      "image": {
-        "src": "data/images/6f72642fd01e86c8.jpg",
-        "alt": "W. T. Hutchens Building",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/W._T._Hutchens_Building",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-16T18:08:18.313Z",
-      "hash": "5684cb046a3f3c8e"
-    },
-    {
-      "id": "chess:Lw4qG",
-      "type": "chess",
-      "title": "Black to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 1895. Find the best line for black.",
-      "body": "Solution, from → to: e6→e5, b3→c4, e5→d6, c4→b5, d6→c7. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "8/8/1p2k1pp/p3R3/P5P1/1K5P/8/8 b - - 0 1",
-        "lastMove": "e3e5"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/Lw4qG",
-        "trustTier": "community",
-        "date": "Sun, 15 Nov 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "endgame",
-        "defensivemove",
-        "crushing",
-        "long"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-15T15:30:07.596Z",
-      "hash": "5954b33407672cf5"
-    },
-    {
-      "id": "trivia:9e0fb6c213ef76cb",
-      "type": "trivia",
-      "title": "What was the character Kirby originally going to be named?",
-      "summary": "Is it: Dedede · Popopo · Prince Puff · Waddle Dee?",
-      "body": "Answer: Popopo.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "video games"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-15T15:30:05.161Z",
-      "hash": "9e0fb6c213ef76cb"
-    },
-    {
-      "id": "trivia:98559ebcd21a1c28",
-      "type": "trivia",
-      "title": "What was Britney Spears' debut single?",
-      "summary": "Is it: (You Drive Me) Crazy · Oops!... I Did It Again · ...Baby One More Time · Toxic?",
-      "body": "Answer: ...Baby One More Time.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "music"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-15T15:30:05.161Z",
-      "hash": "98559ebcd21a1c28"
-    },
-    {
-      "id": "trivia:13bdc094c45f59fc",
-      "type": "trivia",
-      "title": "What is the official language of Bhutan?",
-      "summary": "Is it: Groma · Dzongkha · Ladakhi · Karen?",
-      "body": "Answer: Dzongkha.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "geography"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-15T15:30:05.161Z",
-      "hash": "13bdc094c45f59fc"
-    },
-    {
-      "id": "trivia:4f2a526027b5ae03",
-      "type": "trivia",
-      "title": "By what name is Carlos Estevez better known?",
-      "summary": "Is it: Ricky Martin · Joaquin Phoenix · Charlie Sheen · Bruno Mars?",
-      "body": "Answer: Charlie Sheen.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "celebrities"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:30:05.161Z",
-      "hash": "4f2a526027b5ae03"
-    },
-    {
-      "id": "comic:smbc:fcd3f97c7263695d",
-      "type": "comic",
-      "title": "Field",
-      "summary": "Literally, every time your parents encouraged you to play outside, this is what was happening.",
-      "image": {
-        "src": "data/images/feaa138136f5f039.png",
-        "alt": "Literally, every time your parents encouraged you to play outside, this is what was happening.",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/field",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Sat, 14 Nov 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-15T15:30:04.276Z",
-      "hash": "fcd3f97c7263695d"
-    },
-    {
-      "id": "comic:xkcd:1750",
-      "type": "comic",
-      "title": "Life Goals",
-      "summary": "I got to check off 'Make something called xkcd' early.",
-      "image": {
-        "src": "data/images/48308c5eaac37fb3.png",
-        "alt": "I got to check off 'Make something called xkcd' early.",
-        "credit": "xkcd #1750 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/1750/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2016-10-24"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-15T15:30:02.015Z",
-      "hash": "9f74a6185181f68f"
-    },
-    {
-      "id": "word:2db99f05a13a67ad",
-      "type": "word",
-      "title": "eloquence",
-      "summary": "Noun: The quality of artistry and persuasiveness in speech or writing.",
-      "body": "1. The quality of artistry and persuasiveness in speech or writing.\n2. An eloquent utterance.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/eloquence",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:30:01.236Z",
-      "hash": "2db99f05a13a67ad"
-    },
-    {
-      "id": "word:93a66f4a0b17ece4",
-      "type": "word",
-      "title": "paradox",
-      "summary": "Noun: An apparently self-contradictory statement, which can only be true if it is false, and vice versa.",
-      "body": "1. An apparently self-contradictory statement, which can only be true if it is false, and vice versa.\n2. A counterintuitive conclusion or outcome.\n3. A claim that two apparently contradictory ideas are true.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/paradox",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:29:42.752Z",
-      "hash": "93a66f4a0b17ece4"
-    },
-    {
-      "id": "quote:261f6ec504b076cb",
-      "type": "quote",
-      "title": "“The single most powerful asset we all have is our mind.”",
-      "summary": "— Robert Kiyosaki",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Robert_Kiyosaki",
-        "trustTier": "community",
-        "author": "Robert Kiyosaki"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:29:42.238Z",
-      "hash": "261f6ec504b076cb"
-    },
-    {
-      "id": "quote:74d67984301a1174",
-      "type": "quote",
-      "title": "“Natural talent only determines the limits of your athletic potential. It's dedication and a willingness to discipline your life that makes you great.”",
-      "summary": "— Billie Jean King",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Billie_Jean_King",
-        "trustTier": "community",
-        "author": "Billie Jean King"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:29:42.238Z",
-      "hash": "74d67984301a1174"
-    },
-    {
-      "id": "quote:b95ca84c35c9c523",
-      "type": "quote",
-      "title": "“I alone cannot change the world, but I can cast a stone across the waters to create many ripples.”",
-      "summary": "— Mother Teresa",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Mother_Teresa",
-        "trustTier": "community",
-        "author": "Mother Teresa"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:29:42.238Z",
-      "hash": "b95ca84c35c9c523"
-    },
-    {
-      "id": "article:6def8fe8f34bd66a",
-      "type": "article",
-      "title": "Some more things about Django I've been enjoying",
-      "summary": "Hello! I&rsquo;m on a funny journey right now where I&rsquo;m trying to learn how to make websites in a sort of 2010 style, where I have an SQL database and render some HTML on the backend. It&rsquo;s kind of an interesting journey because it doesn&rsquo;t necessarily feel &ldquo;easy&rdquo; to me…",
-      "body": "Hello! I&rsquo;m on a funny journey right now where I&rsquo;m trying to learn how to make websites in a sort of 2010 style, where I have an SQL database and render some HTML on the backend. It&rsquo;s kind of an interesting journey because it doesn&rsquo;t necessarily feel &ldquo;easy&rdquo; to me to make websites in this way: I never learned how to do it in the 2000s or 2010s, and there&rsquo;s a lot I need to learn. So here are some Django features that make building this kind of site feel more achievable than when I was trying and failing to use Go&rsquo;s standard library or Flask. And…",
-      "source": {
-        "name": "Julia Evans",
-        "url": "https://jvns.ca/blog/2026/07/21/more-nice-django-things/",
-        "trustTier": "community",
-        "date": "2026-07-21T00:00:00+00:0"
-      },
-      "tags": [
-        "programming",
-        "computers",
-        "technology"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-15T15:29:35.108Z",
-      "hash": "6def8fe8f34bd66a"
-    },
-    {
-      "id": "article:729f879efd349d7a",
-      "type": "article",
-      "title": "A Literary Map of the United States",
-      "summary": "From Big Think and Pop Charts, A Literary Map of America that “highlights the real and imagined settings of hundreds of books”. Frank Jacobs takes a closer look at some of the imaginary places on the map, including Sleepy Hollow, Lake Wobegon, Brokeback Mountain, and F. Scott Fitzgerald’s East Egg…",
-      "body": "From Big Think and Pop Charts, A Literary Map of America that “highlights the real and imagined settings of hundreds of books”. Frank Jacobs takes a closer look at some of the imaginary places on the map, including Sleepy Hollow, Lake Wobegon, Brokeback Mountain, and F. Scott Fitzgerald’s East Egg and West Egg. There are many ways to read this map: as a peculiar road map of the United States, a potted history of the same, a metatext of American literature, a guide to American literary genres and their centers of gravity, and more. I will get to at least some of them later, but for now, I…",
-      "source": {
-        "name": "Kottke",
-        "url": "https://kottke.org/26/11/a-literary-map-of-the-united-states",
-        "trustTier": "community",
-        "author": "Jason Kottke",
-        "date": "2026-11-13T21:48:00Z"
-      },
-      "tags": [
-        "curiosities",
-        "culture",
-        "design"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-15T15:29:35.026Z",
-      "hash": "729f879efd349d7a"
-    },
-    {
-      "id": "article:19214f03a6209f26",
-      "type": "article",
-      "title": "How Wealth Inequality Emerged in This Prehistoric Culture",
-      "summary": "The graves tell a story of growing inequality The post How Wealth Inequality Emerged in This Prehistoric Culture appeared first on Nautilus.",
-      "body": "The graves tell a story of growing inequality The post How Wealth Inequality Emerged in This Prehistoric Culture appeared first on Nautilus.",
-      "image": {
-        "src": "data/images/2b56dba083e9e9fa.jpg",
-        "alt": "How Wealth Inequality Emerged in This Prehistoric Culture",
-        "credit": "Nautilus"
-      },
-      "source": {
-        "name": "Nautilus",
-        "url": "https://nautil.us/how-wealth-inequality-emerged-in-this-prehistoric-culture-1286642/",
-        "trustTier": "publication",
-        "author": "Jake Currie",
-        "date": "Sun, 15 Nov 2026 13:00:0"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "nature",
-        "economics"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-15T15:29:34.345Z",
-      "hash": "19214f03a6209f26"
-    },
-    {
-      "id": "article:6fd23a11fd0ff24f",
-      "type": "article",
-      "title": "A Dead Star Is Flashing Radio Waves Every 8 Minutes",
-      "summary": "And its partner looks a lot like the Sun The post A Dead Star Is Flashing Radio Waves Every 8 Minutes appeared first on Nautilus.",
-      "body": "And its partner looks a lot like the Sun The post A Dead Star Is Flashing Radio Waves Every 8 Minutes appeared first on Nautilus.",
-      "image": {
-        "src": "data/images/73f8008f17a0443a.jpg",
-        "alt": "A Dead Star Is Flashing Radio Waves Every 8 Minutes",
-        "credit": "Nautilus"
-      },
-      "source": {
-        "name": "Nautilus",
-        "url": "https://nautil.us/a-dead-star-is-flashing-radio-waves-every-8-minutes-1286645/",
-        "trustTier": "publication",
-        "author": "Natasha Hurley-Walker",
-        "date": "Sun, 15 Nov 2026 15:00:0"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "nature",
-        "astronomy"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-15T15:29:34.345Z",
-      "hash": "6fd23a11fd0ff24f"
-    },
-    {
-      "id": "article:f630cbdf39208f55",
-      "type": "article",
-      "title": "I Froze My Eggs. Was It Worth It? Plus. . .",
-      "summary": "In today’s Weekend Press: Is egg freezing worth it? Why does Oprah’s agent eat worms? Is ‘You’ve Got Mail’ a rom-com or an ode to capitalism? Suzy Weiss on Silicon Valley’s sex spies. And more!",
-      "body": "In today’s Weekend Press: Is egg freezing worth it? Why does Oprah’s agent eat worms? Is ‘You’ve Got Mail’ a rom-com or an ode to capitalism? Suzy Weiss on Silicon Valley’s sex spies. And more!",
-      "image": {
-        "src": "data/images/0bb241ea8db5c730.jpg",
-        "alt": "I Froze My Eggs. Was It Worth It? Plus. . .",
-        "credit": "The Free Press"
-      },
-      "source": {
-        "name": "The Free Press",
-        "url": "https://www.thefp.com/p/i-froze-my-eggs-was-it-worth-it-plus-ari-emanuel-molly-o-shea",
-        "trustTier": "publication",
-        "author": "The Free Press",
-        "date": "Sat, 14 Nov 2026 11:01:1"
-      },
-      "tags": [
-        "news",
-        "culture",
-        "opinion"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-15T15:29:33.665Z",
-      "hash": "f630cbdf39208f55",
-      "expires": "2026-12-15T15:29:33.665Z"
-    },
-    {
-      "id": "article:f4f093182544baf8",
-      "type": "article",
-      "title": "The history of the telephone: It was a curiosity, then a luxury item, and then an ordinary necessity",
-      "summary": "The history of the telephone: It was a curiosity, then a luxury item, and then an ordinary necessity",
-      "body": "The history of the telephone: It was a curiosity, then a luxury item, and then an ordinary necessity",
-      "source": {
-        "name": "Arts & Letters Daily",
-        "url": "https://lithub.com/how-the-telephone-changed-the-world/",
-        "trustTier": "publication"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "criticism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-15T15:29:33.130Z",
-      "hash": "f4f093182544baf8"
-    },
-    {
-      "id": "article:1dc91e5857021628",
-      "type": "article",
-      "title": "AI and complements",
-      "summary": "In a “weak links” model of production, where tasks are complements, the gains from automation tend to arrive slowly because output is constrained by the least productive tasks. But the same complementarity makes attacks more harmful and easier to execute. For example, with an elasticity of…",
-      "body": "In a “weak links” model of production, where tasks are complements, the gains from automation tend to arrive slowly because output is constrained by the least productive tasks. But the same complementarity makes attacks more harmful and easier to execute. For example, with an elasticity of substitution across tasks of 0.2, automating tasks worth 1 […] The post AI and complements appeared first on Marginal REVOLUTION.",
-      "source": {
-        "name": "Marginal Revolution",
-        "url": "https://marginalrevolution.com/marginalrevolution/2026/11/ai-and-complements.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-complements",
-        "trustTier": "community",
-        "author": "Tyler Cowen",
-        "date": "Sun, 15 Nov 2026 10:03:5"
-      },
-      "tags": [
-        "economics",
-        "ideas",
-        "blog"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-15T15:29:32.589Z",
-      "hash": "1dc91e5857021628"
-    },
-    {
-      "id": "greek:0ae85978994e704d",
-      "type": "greek",
-      "title": "οὐρανός",
-      "summary": "οὐρανός — “heaven” · noun",
-      "body": "Note: ὁ οὐρανός; often plural οἱ οὐρανοί\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%BF%E1%BD%90%CF%81%CE%B1%CE%BD%CF%8C%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_masc_2nd"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:29:31.330Z",
-      "hash": "0ae85978994e704d"
-    },
-    {
-      "id": "greek:d400c7e173bfe638",
-      "type": "greek",
-      "title": "υἱός",
-      "summary": "υἱός — “son” · noun",
-      "body": "Note: ὁ υἱός\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CF%85%E1%BC%B1%CF%8C%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_masc_2nd"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:29:31.330Z",
-      "hash": "d400c7e173bfe638"
-    },
-    {
-      "id": "poetry:7dd903413c216bd3",
-      "type": "poem",
-      "title": "Thanksgiving",
-      "summary": "(For John Bunker)\nThe roar of the world is in my ears.\nThank God for the roar of the world!\nThank God for the mighty tide of fears",
-      "body": "(For John Bunker)\n\nThe roar of the world is in my ears.\nThank God for the roar of the world!\nThank God for the mighty tide of fears\nAgainst me always hurled!\nThank God for the bitter and ceaseless strife,\nAnd the sting of His chastening rod!\nThank God for the stress and the pain of life,\nAnd Oh, thank God for God!",
-      "source": {
-        "name": "Joyce Kilmer · PoetryDB",
-        "url": "https://poetrydb.org/title/Thanksgiving",
-        "trustTier": "community",
-        "author": "Joyce Kilmer"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-15T15:29:31.329Z",
-      "hash": "7dd903413c216bd3"
-    },
-    {
-      "id": "poetry:5de3574a66bbc71b",
-      "type": "poem",
-      "title": "Hope is a subtle glutton",
-      "summary": "Hope is a subtle glutton;\nHe feeds upon the fair;\nAnd yet, inspected closely,\nWhat abstinence is there!",
-      "body": "Hope is a subtle glutton;\nHe feeds upon the fair;\nAnd yet, inspected closely,\nWhat abstinence is there!\n\nHis is the halcyon table\nThat never seats but one,\nAnd whatsoever is consumed\nThe same amounts remain.",
-      "source": {
-        "name": "Emily Dickinson · PoetryDB",
-        "url": "https://poetrydb.org/title/Hope%20is%20a%20subtle%20glutton",
-        "trustTier": "community",
-        "author": "Emily Dickinson"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-15T15:29:31.329Z",
-      "hash": "5de3574a66bbc71b"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399893757-0",
-      "type": "art",
-      "title": "Clayton's Ascent",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1830s · Bandboxes (containers)",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1830s · Bandboxes (containers)",
-      "image": {
-        "src": "data/images/2fb2783262c22c05.jpg",
-        "alt": "Clayton's Ascent",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/21896",
-        "trustTier": "encyclopedic",
-        "date": "1830s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "moon",
-        "bandboxes (containers)"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-15T15:29:31.128Z",
-      "hash": "539512d8997b30fb"
-    },
-    {
-      "id": "art:si:ld1-1643407787750-1643407817506-1",
-      "type": "art",
-      "title": "Primulina 'Moon Walker'",
-      "summary": "NMNH - Botany Dept. · 1990s",
-      "body": "NMNH - Botany Dept.\n1990s",
-      "image": {
-        "src": "data/images/d82724df805e2725.jpg",
-        "alt": "Primulina 'Moon Walker'",
-        "credit": "NMNH - Botany Dept. · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "http://n2t.net/ark:/65665/3d0ec32a4-6b06-4cc5-a1ee-ca65efa220c1",
-        "trustTier": "encyclopedic",
-        "date": "1990s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "moon"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-15T15:29:31.128Z",
-      "hash": "a6c823ff5791ec4a"
-    },
-    {
-      "id": "apod:2004-09-22",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap040922.html",
-        "trustTier": "encyclopedic",
-        "date": "2004-09-22"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:29:27.614Z",
-      "hash": "edc9d385d6e678b2"
-    },
-    {
-      "id": "apod:2007-05-11",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap070511.html",
-        "trustTier": "encyclopedic",
-        "date": "2007-05-11"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:29:27.614Z",
-      "hash": "8d70150686d0390f"
-    },
-    {
-      "id": "apod:1997-07-22",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap970722.html",
-        "trustTier": "encyclopedic",
-        "date": "1997-07-22"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:29:27.614Z",
-      "hash": "80e19ff987981f86"
-    },
-    {
-      "id": "apod:2002-10-14",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© Jean-Charles Cuillandre"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap021014.html",
-        "trustTier": "encyclopedic",
-        "date": "2002-10-14"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:29:27.614Z",
-      "hash": "1a7bc60c16c45399"
-    },
-    {
-      "id": "apod:2017-05-17",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap170517.html",
-        "trustTier": "encyclopedic",
-        "date": "2017-05-17"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-15T15:29:27.614Z",
-      "hash": "368a8aebfa2e1a5e"
     },
     {
       "id": "curated:handwriting-beats-typing",

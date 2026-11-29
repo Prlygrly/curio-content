@@ -1,7 +1,845 @@
 {
-  "generatedAt": "2026-11-28T16:43:28.574Z",
+  "generatedAt": "2026-11-29T16:50:28.616Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:qbMtk",
+      "type": "chess",
+      "title": "White to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 2020. Find the best line for white.",
+      "body": "Solution, from → to: e7→e8, g6→g5, f6→f7. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "8/4R3/4pPpk/4r2p/3p3P/6K1/6P1/8 w - - 0 1",
+        "lastMove": "d5d4"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/qbMtk",
+        "trustTier": "community",
+        "date": "Sun, 29 Nov 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "endgame",
+        "advancedpawn",
+        "master",
+        "short"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-11-29T16:50:20.968Z",
+      "hash": "f6a7a0837ffa05c0"
+    },
+    {
+      "id": "trivia:bfb0587c70ad0e93",
+      "type": "trivia",
+      "title": "What is the name of the planet that the Doctor from television series \"Doctor Who\" comes from?",
+      "summary": "Is it: Mondas · Skaro · Gallifrey · Sontar?",
+      "body": "Answer: Gallifrey.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "television"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:50:18.249Z",
+      "hash": "bfb0587c70ad0e93"
+    },
+    {
+      "id": "trivia:b67e40e5ca276a80",
+      "type": "trivia",
+      "title": "Donald Trump won the popular vote in the 2016 United States presidential election.",
+      "summary": "True — or false?",
+      "body": "Answer: False.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "politics"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:50:18.249Z",
+      "hash": "b67e40e5ca276a80"
+    },
+    {
+      "id": "trivia:06b70c21964d0ae5",
+      "type": "trivia",
+      "title": "What North American tourist attraction is served by the \"Maid of the Mist\" tour company?",
+      "summary": "Is it: Yosemite National Park · Niagara Falls · Whistler, British Columbia · Disney World?",
+      "body": "Answer: Niagara Falls.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "geography"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-11-29T16:50:18.249Z",
+      "hash": "06b70c21964d0ae5"
+    },
+    {
+      "id": "trivia:67e0281896d8ec4e",
+      "type": "trivia",
+      "title": "Scotland voted to become an independent country during the referendum from September 2014.",
+      "summary": "True — or false?",
+      "body": "Answer: False.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "general knowledge"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:50:18.249Z",
+      "hash": "67e0281896d8ec4e"
+    },
+    {
+      "id": "comic:smbc:7ea3492d9980e20b",
+      "type": "comic",
+      "title": "Pray",
+      "summary": "Watch over him lord, for he is as trainwrecks are.",
+      "image": {
+        "src": "data/images/9a95d2c2acf506e1.jpg",
+        "alt": "Watch over him lord, for he is as trainwrecks are.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/pray-3",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Sun, 29 Nov 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-29T16:50:06.950Z",
+      "hash": "7ea3492d9980e20b"
+    },
+    {
+      "id": "comic:xkcd:770",
+      "type": "comic",
+      "title": "All the Girls",
+      "summary": "You know that I'll never leave you. Not as long as she's with someone.",
+      "body": "[[Guy and girl are standing together.]] Guy: I'm so lucky to have you. Guy: I love you most out of all the girls in all the world [[They embrace.]] Guy: who love me back. {{Title text: You know that I'll never leave you. Not as long as she's with someone.}}",
+      "image": {
+        "src": "data/images/393de8a67b235796.png",
+        "alt": "You know that I'll never leave you. Not as long as she's with someone.",
+        "credit": "xkcd #770 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/770/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2010-07-23"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-29T16:50:06.760Z",
+      "hash": "739e7d4f1cd3a8ba"
+    },
+    {
+      "id": "word:93a66f4a0b17ece4",
+      "type": "word",
+      "title": "paradox",
+      "summary": "Noun: An apparently self-contradictory statement, which can only be true if it is false, and vice versa.",
+      "body": "1. An apparently self-contradictory statement, which can only be true if it is false, and vice versa.\n2. A counterintuitive conclusion or outcome.\n3. A claim that two apparently contradictory ideas are true.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/paradox",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:50:05.949Z",
+      "hash": "93a66f4a0b17ece4"
+    },
+    {
+      "id": "word:781d7f603e7bf391",
+      "type": "word",
+      "title": "philology",
+      "summary": "Noun: The humanistic study of texts and their languages, especially ancient or classical languages.",
+      "body": "1. The humanistic study of texts and their languages, especially ancient or classical languages.\n2. Historical or comparative linguistics.\n3. Love and study of learning and literature, broadly speaking.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/philology",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:50:05.379Z",
+      "hash": "781d7f603e7bf391"
+    },
+    {
+      "id": "word:2498fe925ce2ca11",
+      "type": "word",
+      "title": "solitude",
+      "summary": "Noun: Aloneness; the state of being alone, solitary, or by oneself.",
+      "body": "1. Aloneness; the state of being alone, solitary, or by oneself.\n2. A lonely or deserted place.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/solitude",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:50:04.849Z",
+      "hash": "2498fe925ce2ca11"
+    },
+    {
+      "id": "quote:84f63856d0ad4551",
+      "type": "quote",
+      "title": "“Money poisons you when you've got it, and starves you when you haven't.”",
+      "summary": "— D. H. Lawrence",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/D._H._Lawrence",
+        "trustTier": "community",
+        "author": "D. H. Lawrence"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:50:04.605Z",
+      "hash": "84f63856d0ad4551"
+    },
+    {
+      "id": "quote:3b4e44aaa92e5be9",
+      "type": "quote",
+      "title": "“Do not ignore the passion that burns in you. Spend time to discover your gift.”",
+      "summary": "— Steve Harvey",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Steve_Harvey",
+        "trustTier": "community",
+        "author": "Steve Harvey"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:50:04.605Z",
+      "hash": "3b4e44aaa92e5be9"
+    },
+    {
+      "id": "quote:b34948bedbe38a3b",
+      "type": "quote",
+      "title": "“You can avoid reality, but you cannot avoid the consequences of avoiding reality.”",
+      "summary": "— Ayn Rand",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Ayn_Rand",
+        "trustTier": "community",
+        "author": "Ayn Rand"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:50:04.605Z",
+      "hash": "b34948bedbe38a3b"
+    },
+    {
+      "id": "article:4f338998f32d7bf6",
+      "type": "article",
+      "title": "These are the Hottest Things",
+      "summary": "From the most extreme heat in the universe (8 trillion degrees F) to the best-selling book of all time (Don Quixote ~ 500 million copies) The post These are the Hottest Things appeared first on Nautilus.",
+      "body": "From the most extreme heat in the universe (8 trillion degrees F) to the best-selling book of all time (Don Quixote ~ 500 million copies) The post These are the Hottest Things appeared first on Nautilus.",
+      "image": {
+        "src": "data/images/b8ce66ed001d7d45.jpg",
+        "alt": "These are the Hottest Things",
+        "credit": "Nautilus"
+      },
+      "source": {
+        "name": "Nautilus",
+        "url": "https://nautil.us/these-are-the-hottest-things-1287054/",
+        "trustTier": "publication",
+        "author": "Jason Socrates Bardi",
+        "date": "Sun, 29 Nov 2026 15:00:0"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "nature",
+        "arts",
+        "special feature",
+        "the hot issue"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-29T16:49:53.100Z",
+      "hash": "4f338998f32d7bf6"
+    },
+    {
+      "id": "article:05b1b424b0209128",
+      "type": "article",
+      "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
+      "summary": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
+      "body": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
+      "image": {
+        "src": "data/images/b5ef143f186fc0a0.webp",
+        "alt": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
+        "credit": "Quanta Magazine"
+      },
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
+        "trustTier": "publication",
+        "author": "Jay Bennett",
+        "date": "Wed, 25 Nov 2026 14:00:4"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "mathematics",
+        "physics"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-29T16:49:49.781Z",
+      "hash": "05b1b424b0209128"
+    },
+    {
+      "id": "greek:074bd106f5f7a96a",
+      "type": "greek",
+      "title": "ἔχω",
+      "summary": "ἔχω — “I have” · verb",
+      "body": "Note: regular -ω verb; 3sg ἔχει\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%E1%BC%94%CF%87%CF%89#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "verb"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:49.249Z",
+      "hash": "074bd106f5f7a96a"
+    },
+    {
+      "id": "poetry:98762afea557e89f",
+      "type": "poem",
+      "title": "Evening Primrose",
+      "summary": "When once the sun sinks in the west,\nAnd dew-drops pearl the evening's breast;\nAlmost as pale as moonbeams are,\nOr its companionable star,",
+      "body": "When once the sun sinks in the west,\nAnd dew-drops pearl the evening's breast;\nAlmost as pale as moonbeams are,\nOr its companionable star,\nThe evening primrose opes anew\nIts delicate blossoms to the dew;\nAnd, shunning-hermit of the light,\nWastes its fair bloom upon the night;\nWho, blindfold to its fond caresses,\nKnows not the beauty he possesses.\nThus it blooms on till night is bye\nAnd day looks out with open eye,\nAbashed at the gaze it cannot shun,\nIt faints and withers, and is done.",
+      "source": {
+        "name": "John Clare · PoetryDB",
+        "url": "https://poetrydb.org/title/Evening%20Primrose",
+        "trustTier": "community",
+        "author": "John Clare"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-29T16:49:49.247Z",
+      "hash": "98762afea557e89f"
+    },
+    {
+      "id": "poetry:3a8b6570eead9ebf",
+      "type": "poem",
+      "title": "To the Sighing Strephon",
+      "summary": "Your pardon, my friend,\nIf my rhymes did offend,\nYour pardon, a thousand times o'er;\nFrom friendship I strove,",
+      "body": "Your pardon, my friend,\nIf my rhymes did offend,\nYour pardon, a thousand times o'er;\nFrom friendship I strove,\nYour pangs to remove,\nBut, I swear, I will do so no more.\n\nSince your _beautiful_ maid,\nYour flame has repaid,\nNo more I your folly regret;\nShe's now most divine,\nAnd I bow at the shrine,\nOf this quickly reformèd coquette.\n\nYet still, I must own,\nI should never have known,\nFrom _your verses_, what else she deserv'd;\nYour pain seem'd so great,\nI pitied your fate,\nAs your fair was so dev'lish reserv'd.\n\nSince the balm-breathing kiss\nOf this magical Miss,\nCan such wonderful transports produce;\nSince the _\"world you forget,\nWhen your lips once have met,\"_\nMy counsel will get but abuse.\n\nYou say, \"When I rove,\"\n\"I know nothing of love;\"\nTis true, I am given to range;\nIf I rightly remember,\n_I've lov'd_ a good number;\nYet there's pleasure, at least, in a change.\n\nI will not advance,\nBy the rules of romance,\nTo humour a whimsical fair;\nThough a smile may delight,\nYet a _frown_ will _affright,_\nOr drive me to dreadful despair.\n\nWhile my blood is thus warm,\nI ne'er shall reform,\nTo mix in the Platonists' school;\nOf this I am sure,\nWas my Passion so pure,\nThy _Mistress_ would think me a fool.\n\nAnd if I should shun,\nEvery _woman_ for _one,_\nWhose _image_ must fill my whole breast;\nWhom I must _prefer,_\nAnd _sigh_ but for _her,_\nWhat an _insult_ 'twould be to the _rest!_\n\nNow Strephon, good-bye;\nI cannot deny,\nYour _passion_ appears most _absurd;_\nSuch _love_ as you plead,\nIs _pure_ love, indeed,\nFor it _only_ consists in the _word_.",
+      "source": {
+        "name": "George Gordon, Lord Byron · PoetryDB",
+        "url": "https://poetrydb.org/title/To%20the%20Sighing%20Strephon",
+        "trustTier": "community",
+        "author": "George Gordon, Lord Byron"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-11-29T16:49:49.247Z",
+      "hash": "3a8b6570eead9ebf"
+    },
+    {
+      "id": "art:si:ld1-1674813123617-1674813132895-0",
+      "type": "art",
+      "title": "Caribbean to New York Sailing Ship cover",
+      "summary": "National Postal Museum · 1840s · Correspondence",
+      "body": "National Postal Museum\n1840s · Correspondence",
+      "image": {
+        "src": "data/images/9017919be80b2110.jpg",
+        "alt": "Caribbean to New York Sailing Ship cover",
+        "credit": "National Postal Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://postalmuseum.si.edu/object/npm_1995.2049.3",
+        "trustTier": "encyclopedic",
+        "date": "1840s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "ship",
+        "correspondence"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-29T16:49:48.852Z",
+      "hash": "78da676f34c7623b"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399894193-1",
+      "type": "art",
+      "title": "Two Sailing Ships",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1840s · Drawings",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1840s · Drawings",
+      "image": {
+        "src": "data/images/c3c5e1d102f6f5a4.jpg",
+        "alt": "Two Sailing Ships",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22788",
+        "trustTier": "encyclopedic",
+        "date": "1840s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "ship",
+        "drawings"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-29T16:49:48.852Z",
+      "hash": "d8073e83b42ef0da"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399929169-1",
+      "type": "art",
+      "title": "Ship cloth (palepai)",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1800s · Ship cloth (palepai)",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1800s · Ship cloth (palepai)",
+      "image": {
+        "src": "data/images/c3f4ff6abdf46cd2.jpg",
+        "alt": "Ship cloth (palepai)",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/120288",
+        "trustTier": "encyclopedic",
+        "date": "1800s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "ship",
+        "ship cloth (palepai)"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-11-29T16:49:48.852Z",
+      "hash": "c059da33468f8f21"
+    },
+    {
+      "id": "apod:2012-05-10",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "© TWAN"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap120510.html",
+        "trustTier": "encyclopedic",
+        "date": "2012-05-10"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:45.857Z",
+      "hash": "c7ffec7c6a8a8cb4"
+    },
+    {
+      "id": "apod:2017-09-09",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "© Chris Cook"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap170909.html",
+        "trustTier": "encyclopedic",
+        "date": "2017-09-09"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:45.857Z",
+      "hash": "687bf7bb45f4e8b5"
+    },
+    {
+      "id": "apod:1998-02-18",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap980218.html",
+        "trustTier": "encyclopedic",
+        "date": "1998-02-18"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:45.857Z",
+      "hash": "2d47cca1ba2c01c7"
+    },
+    {
+      "id": "apod:2020-07-26",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap200726.html",
+        "trustTier": "encyclopedic",
+        "date": "2020-07-26"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:45.857Z",
+      "hash": "9dd1624d7e2d2597"
+    },
+    {
+      "id": "apod:2001-11-24",
+      "type": "space",
+      "title": "NASA Science",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "image": {
+        "src": "data/images/08cedcd96d82efe9.png",
+        "alt": "NASA Science",
+        "credit": "NASA APOD (public domain)"
+      },
+      "source": {
+        "name": "NASA Astronomy Picture of the Day",
+        "url": "https://apod.nasa.gov/apod/ap011124.html",
+        "trustTier": "encyclopedic",
+        "date": "2001-11-24"
+      },
+      "tags": [
+        "space",
+        "astronomy",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:45.857Z",
+      "hash": "7a5741fdafc22ce2"
+    },
+    {
+      "id": "onthisday:11-29:1899:0e51e4d4654f9c44",
+      "type": "history",
+      "title": "1899: FC Barcelona",
+      "summary": "FC Barcelona, one of the most successful clubs in Spanish football, was founded by Swiss football pioneer Joan Gamper.",
+      "body": "FC Barcelona, one of the most successful clubs in Spanish football, was founded by Swiss football pioneer Joan Gamper.",
+      "image": {
+        "src": "data/images/9d411d1bf8ab04d9.png",
+        "alt": "FC Barcelona",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+        "trustTier": "encyclopedic",
+        "date": "11-29"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:38.438Z",
+      "hash": "14c55a0e563e2209",
+      "expires": "2026-12-02T16:49:38.438Z"
+    },
+    {
+      "id": "onthisday:11-29:1961:a7f5997620773ab0",
+      "type": "history",
+      "title": "1961: Mercury-Atlas 5",
+      "summary": "Aboard Mercury-Atlas 5, Enos (pictured) became the first chimpanzee to orbit Earth.",
+      "body": "Aboard Mercury-Atlas 5, Enos (pictured) became the first chimpanzee to orbit Earth.",
+      "image": {
+        "src": "data/images/f2798f65bfd5d87a.jpg",
+        "alt": "Mercury-Atlas 5",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Mercury-Atlas_5",
+        "trustTier": "encyclopedic",
+        "date": "11-29"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:38.438Z",
+      "hash": "53e51f2658215c91",
+      "expires": "2026-12-02T16:49:38.438Z"
+    },
+    {
+      "id": "onthisday:11-29:1854:f239b2763db91a16",
+      "type": "history",
+      "title": "1854: Eureka Flag",
+      "summary": "An estimated crowd of more than 10,000 demonstrators swore allegiance to the Eureka Flag (pictured) as a symbol of defiance in advance of the Eureka Rebellion in Ballarat, Australia.",
+      "body": "An estimated crowd of more than 10,000 demonstrators swore allegiance to the Eureka Flag (pictured) as a symbol of defiance in advance of the Eureka Rebellion in Ballarat, Australia.",
+      "image": {
+        "src": "data/images/091ecd5dbb89f00a.png",
+        "alt": "Eureka Flag",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Eureka_Flag",
+        "trustTier": "encyclopedic",
+        "date": "11-29"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:38.438Z",
+      "hash": "a0974e85e3bb9399",
+      "expires": "2026-12-02T16:49:38.438Z"
+    },
+    {
+      "id": "wikipedia:5684599",
+      "type": "wiki",
+      "title": "Gertrude I. Johnson",
+      "summary": "Gertrude I. Johnson (1876–1961) was a college-educated American teacher and co-founder of Johnson & Wales Business School.",
+      "body": "Gertrude I. Johnson (1876–1961) was a college-educated American teacher and co-founder of Johnson & Wales Business School.",
+      "image": {
+        "src": "data/images/8b490577f05d7d1c.jpg",
+        "alt": "Gertrude I. Johnson",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gertrude_I._Johnson",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:38.382Z",
+      "hash": "728a93c510dace97"
+    },
+    {
+      "id": "wikipedia:367632",
+      "type": "wiki",
+      "title": "Ujiji",
+      "summary": "Ujiji is the oldest town in western Tanzania and is located in Kigoma-Ujiji District of Kigoma Region. Originally a Swahili settlement and then an Arab slave trading post by the mid-nineteenth century nominally under the Sultanate of Zanzibar. In 1900, the population was estimated at 10,000 and in 1967 about 41,000.…",
+      "body": "Ujiji is the oldest town in western Tanzania and is located in Kigoma-Ujiji District of Kigoma Region. Originally a Swahili settlement and then an Arab slave trading post by the mid-nineteenth century nominally under the Sultanate of Zanzibar. In 1900, the population was estimated at 10,000 and in 1967 about 41,000. The site is a registered National Historic Site.",
+      "image": {
+        "src": "data/images/5a077bbdfccca28a.jpg",
+        "alt": "Ujiji",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ujiji",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:38.187Z",
+      "hash": "b36be53264bb623f"
+    },
+    {
+      "id": "wikipedia:6241887",
+      "type": "wiki",
+      "title": "Louis-Jean Guyot",
+      "summary": "Louis-Jean Guyot was a cardinal of the Catholic Church, and archbishop of Toulouse in 1966–1978.",
+      "body": "Louis-Jean Guyot was a cardinal of the Catholic Church, and archbishop of Toulouse in 1966–1978.",
+      "image": {
+        "src": "data/images/0452e458d0419b6e.jpg",
+        "alt": "Louis-Jean Guyot",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Louis-Jean_Guyot",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:37.808Z",
+      "hash": "affe85c68a4c2e71"
+    },
+    {
+      "id": "wikipedia:1858487",
+      "type": "wiki",
+      "title": "Beminitiya Seya",
+      "summary": "Beminitiya Seya, also known as the Great Famine was a major famine which occurred in the Anuradhapura Kingdom during the rule of the Five Dravidians, shortly after overthrow of King Valagambahu. For over a decade, the irrigation systems of the Anuradhapura Kingdom had failed as a result of invasion, corruption and…",
+      "body": "Beminitiya Seya, also known as the Great Famine was a major famine which occurred in the Anuradhapura Kingdom during the rule of the Five Dravidians, shortly after overthrow of King Valagambahu. For over a decade, the irrigation systems of the Anuradhapura Kingdom had failed as a result of invasion, corruption and neglect.",
+      "image": {
+        "src": "data/images/89aa4436f48b212d.jpg",
+        "alt": "Beminitiya Seya",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beminitiya_Seya",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-11-29T16:49:37.602Z",
+      "hash": "5dbb3fb8cf218d8f"
+    },
     {
       "id": "chess:l0Lem",
       "type": "chess",
@@ -11653,882 +12491,6 @@
       "difficulty": 1,
       "fetchedAt": "2026-11-17T17:30:15.877Z",
       "hash": "e16546f5e7ff5dbd"
-    },
-    {
-      "id": "comic:xkcd:3325",
-      "type": "comic",
-      "title": "Light-Day",
-      "summary": "After 49 years, NASA is considering shutting down Voyager 1's multiplayer gaming server; the 172800000ms ping has just become too annoying for players.",
-      "image": {
-        "src": "data/images/87840ba8b73bfa16.png",
-        "alt": "After 49 years, NASA is considering shutting down Voyager 1's multiplayer gaming server; the 172800000ms ping has just become too annoying for players.",
-        "credit": "xkcd #3325 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/3325/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2026-11-16"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-17T17:30:15.781Z",
-      "hash": "5b0b737367250bf3"
-    },
-    {
-      "id": "craft:e1ab9fad7428106f",
-      "type": "craft",
-      "title": "Practice Mindfulness with Roeselien Raimond’s Portraits of Relaxed Winter Foxes",
-      "summary": "When the sun shines, cold winter months can also reveal abundant life and beauty.",
-      "body": "When the sun shines, cold winter months can also reveal abundant life and beauty.",
-      "image": {
-        "src": "data/images/67c4606293921f95.jpg",
-        "alt": "Practice Mindfulness with Roeselien Raimond’s Portraits of Relaxed Winter Foxes",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/11/roeselien-raimond-zen-and-the-art-of-winter-foxes-photography/",
-        "trustTier": "publication",
-        "author": "Kate Mothes",
-        "date": "Mon, 16 Nov 2026 17:30:0"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "nature",
-        "photography",
-        "animals",
-        "foxes",
-        "roeselien raimond",
-        "wildlife",
-        "winter"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:15.641Z",
-      "hash": "e1ab9fad7428106f"
-    },
-    {
-      "id": "quote:be8c74f9c86be528",
-      "type": "quote",
-      "title": "“Stay away from people who makes you feel like you are wasting their time.”",
-      "summary": "— Paulo Coelho",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Paulo_Coelho",
-        "trustTier": "community",
-        "author": "Paulo Coelho"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:30:13.280Z",
-      "hash": "be8c74f9c86be528"
-    },
-    {
-      "id": "quote:8b1ff6b07ac8ec98",
-      "type": "quote",
-      "title": "“Keep your eyes on the stars, but remember to keep your feet on the ground.”",
-      "summary": "— Theodore Roosevelt",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Theodore_Roosevelt",
-        "trustTier": "community",
-        "author": "Theodore Roosevelt"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:30:13.280Z",
-      "hash": "8b1ff6b07ac8ec98"
-    },
-    {
-      "id": "quote:851892e6d3877596",
-      "type": "quote",
-      "title": "“Discontent is the first necessity of progress.”",
-      "summary": "— Thomas Edison",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Thomas_Edison",
-        "trustTier": "community",
-        "author": "Thomas Edison"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:30:13.280Z",
-      "hash": "851892e6d3877596"
-    },
-    {
-      "id": "book-review:4c4e2a90c66b98d2",
-      "type": "book-review",
-      "title": "Slaves and Other “Artificial Intelligences”: What the Classics Warn Us About AI",
-      "summary": "One Roman senator’s son couldn’t master the alphabet, so he used 24 slave boys “each named for one of the letters” as a learning tool. The moment the senator’s son grasped their grammatic essence, these boys would be decommissioned as obsolete hardware. The post Slaves and Other “Artificial…",
-      "body": "One Roman senator’s son couldn’t master the alphabet, so he used 24 slave boys “each named for one of the letters” as a learning tool. The moment the senator’s son grasped their grammatic essence, these boys would be decommissioned as obsolete hardware. The post Slaves and Other “Artificial Intelligences”: What the Classics Warn Us About AI appeared first on Public Books.",
-      "source": {
-        "name": "Public Books",
-        "url": "https://www.publicbooks.org/slaves-and-other-artificial-intelligences-what-the-classics-warn-us-about-ai/",
-        "trustTier": "publication",
-        "author": "Morgan Barry",
-        "date": "Tue, 17 Nov 2026 16:00:0"
-      },
-      "tags": [
-        "books",
-        "review",
-        "ideas",
-        "essays",
-        "artificial intelligence",
-        "classics",
-        "epistemology",
-        "knowledge",
-        "labor",
-        "libraries"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:11.567Z",
-      "hash": "4c4e2a90c66b98d2"
-    },
-    {
-      "id": "article:cc9e8ead20173fec",
-      "type": "article",
-      "title": "\"A really intense experience to be having right now\"",
-      "summary": "In a comment on yesterday's Julian Jaynes post, Richard Hershberger wrote that \"Jaynes's theory gave us a pretty decent novel 'Between the Rivers' by Harry Turtledove, written well into what was otherwise Turtledove's hack phase.\" Not having read that novel, I checked its Wikipedia page, which…",
-      "body": "In a comment on yesterday's Julian Jaynes post, Richard Hershberger wrote that \"Jaynes's theory gave us a pretty decent novel 'Between the Rivers' by Harry Turtledove, written well into what was otherwise Turtledove's hack phase.\" Not having read that novel, I checked its Wikipedia page, which cites a review by Cosma Shalizi under the title […]",
-      "image": {
-        "src": "data/images/0438014c585138f2.jpg",
-        "alt": "\"A really intense experience to be having right now\"",
-        "credit": "Language Log"
-      },
-      "source": {
-        "name": "Language Log",
-        "url": "https://languagelog.ldc.upenn.edu/nll/?p=74603&utm_source=rss&utm_medium=rss&utm_campaign=a-really-intense-experience-to-be-having-right-now",
-        "trustTier": "community",
-        "author": "Mark Liberman",
-        "date": "Tue, 17 Nov 2026 11:32:0"
-      },
-      "tags": [
-        "linguistics",
-        "language",
-        "artificial intelligence"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:07.430Z",
-      "hash": "cc9e8ead20173fec"
-    },
-    {
-      "id": "article:56ff76893f962dfc",
-      "type": "article",
-      "title": "Book Recommendation: Life in Perspective",
-      "summary": "We rarely notice what's closest to us. Perspective is hard to gain, but it is worth cultivating. Here's how. The post Book Recommendation: Life in Perspective appeared first on Scott H Young.",
-      "body": "We rarely notice what's closest to us. Perspective is hard to gain, but it is worth cultivating. Here's how. The post Book Recommendation: Life in Perspective appeared first on Scott H Young.",
-      "image": {
-        "src": "data/images/e0e4bed2b235c747.png",
-        "alt": "Book Recommendation: Life in Perspective",
-        "credit": "Scott H. Young"
-      },
-      "source": {
-        "name": "Scott H. Young",
-        "url": "https://www.scotthyoung.com/blog/2026/11/03/book-recommendation-life-in-perspective/",
-        "trustTier": "community",
-        "author": "Scott Young",
-        "date": "Tue, 03 Nov 2026 16:02:0"
-      },
-      "tags": [
-        "learning",
-        "productivity",
-        "ideas",
-        "general"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:04.067Z",
-      "hash": "56ff76893f962dfc"
-    },
-    {
-      "id": "article:f3aadeefd9c0a812",
-      "type": "article",
-      "title": "Sniffing Out the Link Between Odor and Disease",
-      "summary": "Molecules that waft from breath, skin and urine can hold clues to Parkinson’s, cancer and other ills. Scientists hope to harness these signatures for non-invasive medical tests The post Sniffing Out the Link Between Odor and Disease appeared first on Nautilus.",
-      "body": "Molecules that waft from breath, skin and urine can hold clues to Parkinson’s, cancer and other ills. Scientists hope to harness these signatures for non-invasive medical tests The post Sniffing Out the Link Between Odor and Disease appeared first on Nautilus.",
-      "image": {
-        "src": "data/images/cddb2a021d2a7471.jpg",
-        "alt": "Sniffing Out the Link Between Odor and Disease",
-        "credit": "Nautilus"
-      },
-      "source": {
-        "name": "Nautilus",
-        "url": "https://nautil.us/sniffing-out-the-link-between-odor-and-disease-1286689/",
-        "trustTier": "publication",
-        "author": "Marta Zaraska",
-        "date": "Tue, 17 Nov 2026 15:00:0"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "nature",
-        "health"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:03.308Z",
-      "hash": "f3aadeefd9c0a812"
-    },
-    {
-      "id": "article:edb216eeb3548e04",
-      "type": "article",
-      "title": "Astronaut Roundabout in Valdemoro, Spain",
-      "summary": "Valdemoro, a town south of Madrid better known for its proximity to Pinto than for space exploration, has an unlikely visitor from another world standing in the middle of one of its roundabouts. Francisco Leiro’s El Astronauta, installed in 2001, has become one of the town’s most distinctive…",
-      "body": "Valdemoro, a town south of Madrid better known for its proximity to Pinto than for space exploration, has an unlikely visitor from another world standing in the middle of one of its roundabouts. Francisco Leiro’s El Astronauta, installed in 2001, has become one of the town’s most distinctive modern landmarks. The four-meter-tall stainless-steel figure appears to be taking a monumental step across the surface of the Moon—or perhaps simply trying to cross the road. The astronaut stands on a large hemisphere designed to resemble the lunar surface. Originally conceived for the Rotonda de los…",
-      "image": {
-        "src": "data/images/83b573f9b2db4665.jpg",
-        "alt": "Astronaut Roundabout in Valdemoro, Spain",
-        "credit": "Atlas Obscura"
-      },
-      "source": {
-        "name": "Atlas Obscura",
-        "url": "https://www.atlasobscura.com/places/astronaut-roundabout",
-        "trustTier": "publication",
-        "date": "Tue, 17 Nov 2026 12:00:0"
-      },
-      "tags": [
-        "curiosities",
-        "places",
-        "history",
-        "sculptures",
-        "astronauts",
-        "roundabout"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:02.255Z",
-      "hash": "edb216eeb3548e04"
-    },
-    {
-      "id": "article:d18bb71014860c8c",
-      "type": "article",
-      "title": "Patricia Highsmith was rude, bigoted, and indifferent to her readers. Yet few novelists read human character so precisely",
-      "summary": "Patricia Highsmith was rude, bigoted, and indifferent to her readers. Yet few novelists read human character so precisely",
-      "body": "Patricia Highsmith was rude, bigoted, and indifferent to her readers. Yet few novelists read human character so precisely",
-      "source": {
-        "name": "Arts & Letters Daily",
-        "url": "https://www.theguardian.com/books/2026/nov/15/she-was-a-monster-the-real-patricia-highsmith-by-the-people-who-knew-her",
-        "trustTier": "publication"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "criticism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:01.951Z",
-      "hash": "d18bb71014860c8c"
-    },
-    {
-      "id": "article:ab3af11796f7f0e8",
-      "type": "article",
-      "title": "Alex Imas and I podcast on the economics of AI",
-      "summary": "Alex is an economist from the University of Chicago, currently visiting at DeepMind. Erik Torenberg hosts, I thought it was an excellent episode. YouTube: HERE X: HERE Spotify: HERE Apple: HERE The post Alex Imas and I podcast on the economics of AI appeared first on Marginal REVOLUTION.",
-      "body": "Alex is an economist from the University of Chicago, currently visiting at DeepMind. Erik Torenberg hosts, I thought it was an excellent episode. YouTube: HERE X: HERE Spotify: HERE Apple: HERE The post Alex Imas and I podcast on the economics of AI appeared first on Marginal REVOLUTION.",
-      "source": {
-        "name": "Marginal Revolution",
-        "url": "https://marginalrevolution.com/marginalrevolution/2026/11/alex-imas-and-i-podcast-on-the-economics-of-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=alex-imas-and-i-podcast-on-the-economics-of-ai",
-        "trustTier": "community",
-        "author": "Tyler Cowen",
-        "date": "Tue, 17 Nov 2026 16:53:3"
-      },
-      "tags": [
-        "economics",
-        "ideas",
-        "blog",
-        "web/tech"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:01.339Z",
-      "hash": "ab3af11796f7f0e8"
-    },
-    {
-      "id": "article:cceeeeddb64d7c2f",
-      "type": "article",
-      "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder",
-      "summary": "A mercenary and miscreant, the Swiss Renaissance artist Urs Graf lived the violence and vice he summoned on his drafting table. Miya Tokumitsu introduces us to his astonishing drawings of soldiers and sex workers, and finds an impotent melancholy within these often nightmarish scenes.",
-      "body": "A mercenary and miscreant, the Swiss Renaissance artist Urs Graf lived the violence and vice he summoned on his drafting table. Miya Tokumitsu introduces us to his astonishing drawings of soldiers and sex workers, and finds an impotent melancholy within these often nightmarish scenes.",
-      "image": {
-        "src": "data/images/5327940c808af3e1.jpg",
-        "alt": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder",
-        "credit": "The Public Domain Review"
-      },
-      "source": {
-        "name": "The Public Domain Review",
-        "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune",
-        "trustTier": "publication",
-        "date": "Wed, 11 Nov 2026 18:29:0"
-      },
-      "tags": [
-        "essay",
-        "history",
-        "culture"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:01.264Z",
-      "hash": "cceeeeddb64d7c2f"
-    },
-    {
-      "id": "article:ec3b22e131a5f34e",
-      "type": "article",
-      "title": "Last Order Dates for the Holiday Season",
-      "summary": "The recommended cut-off dates to order from our shop by to ensure delivery in time for Dec 25th.",
-      "body": "The recommended cut-off dates to order from our shop by to ensure delivery in time for Dec 25th.",
-      "image": {
-        "src": "data/images/72c5a53000ec8b5c.jpg",
-        "alt": "Last Order Dates for the Holiday Season",
-        "credit": "The Public Domain Review"
-      },
-      "source": {
-        "name": "The Public Domain Review",
-        "url": "https://publicdomainreview.org/blog/2026/11/last-order-dates-for-holidays-2026",
-        "trustTier": "publication",
-        "date": "Wed, 11 Nov 2026 18:21:0"
-      },
-      "tags": [
-        "essay",
-        "history",
-        "culture"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:01.264Z",
-      "hash": "ec3b22e131a5f34e"
-    },
-    {
-      "id": "article:7cdbe86bc804d356",
-      "type": "article",
-      "title": "What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.",
-      "summary": "An era-defining galaxy survey has released its final results. They don’t quite fit the leading theory of cosmology. The post What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing. first appeared on Quanta Magazine",
-      "body": "An era-defining galaxy survey has released its final results. They don’t quite fit the leading theory of cosmology. The post What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing. first appeared on Quanta Magazine",
-      "image": {
-        "src": "data/images/21bf8191bb122ec7.webp",
-        "alt": "What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.",
-        "credit": "Quanta Magazine"
-      },
-      "source": {
-        "name": "Quanta Magazine",
-        "url": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/",
-        "trustTier": "publication",
-        "author": "Charlie Wood",
-        "date": "Mon, 16 Nov 2026 15:15:3"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "mathematics",
-        "physics"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:00.627Z",
-      "hash": "7cdbe86bc804d356"
-    },
-    {
-      "id": "greek:46649385866cc949",
-      "type": "greek",
-      "title": "ἀδελφός",
-      "summary": "ἀδελφός — “brother” · noun",
-      "body": "Note: ὁ ἀδελφός; plural can mean \"brothers and sisters\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CE%B4%CE%B5%CE%BB%CF%86%CF%8C%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_masc_2nd"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:30:00.071Z",
-      "hash": "46649385866cc949"
-    },
-    {
-      "id": "greek:468925ba1a4bcffd",
-      "type": "greek",
-      "title": "εἰς",
-      "summary": "εἰς — “into, to” · preposition",
-      "body": "Note: takes accusative\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%B5%E1%BC%B0%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "preposition",
-        "function_word"
-      ],
-      "lang": "grc",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-17T17:30:00.071Z",
-      "hash": "468925ba1a4bcffd"
-    },
-    {
-      "id": "greek:76e1efe45624191c",
-      "type": "greek",
-      "title": "ἀρχή",
-      "summary": "ἀρχή — “beginning” · noun",
-      "body": "Note: ἡ ἀρχή; also \"ruler, authority\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CF%81%CF%87%CE%AE#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_fem_1st"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:30:00.071Z",
-      "hash": "76e1efe45624191c"
-    },
-    {
-      "id": "greek:5bf3b645e83602c0",
-      "type": "greek",
-      "title": "δέ",
-      "summary": "δέ — “but, and” · conjunction",
-      "body": "Note: postpositive — never appears first in clause\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%B4%CE%AD#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "conjunction",
-        "function_word"
-      ],
-      "lang": "grc",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-17T17:30:00.071Z",
-      "hash": "5bf3b645e83602c0"
-    },
-    {
-      "id": "poetry:33bdf72ca4eddcfc",
-      "type": "poem",
-      "title": "Time",
-      "summary": "Unfathomable Sea! whose waves are years,\nOcean of Time, whose waters of deep woe\nAre brackish with the salt of human tears!\nThou shoreless flood, which in thy ebb and flow",
-      "body": "Unfathomable Sea! whose waves are years,\nOcean of Time, whose waters of deep woe\nAre brackish with the salt of human tears!\nThou shoreless flood, which in thy ebb and flow\nClaspest the limits of mortality,\nAnd sick of prey, yet howling on for more,\nVomitest thy wrecks on its inhospitable shore;\nTreacherous in calm, and terrible in storm,\nWho shall put forth on thee,\nUnfathomable Sea?",
-      "source": {
-        "name": "Percy Bysshe Shelley · PoetryDB",
-        "url": "https://poetrydb.org/title/Time",
-        "trustTier": "community",
-        "author": "Percy Bysshe Shelley"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:00.069Z",
-      "hash": "33bdf72ca4eddcfc"
-    },
-    {
-      "id": "poetry:e570577035a0123e",
-      "type": "poem",
-      "title": "The Statue and the Bust",
-      "summary": "There's a palace in Florence, the world knows well,\nAnd a statue watches it from the square,\nAnd this story of both do our townsmen tell.\nAges ago, a lady there,",
-      "body": "There's a palace in Florence, the world knows well,\nAnd a statue watches it from the square,\nAnd this story of both do our townsmen tell.\n\nAges ago, a lady there,\nAt the farthest window facing the East\nAsked, \"Who rides by with the royal air?\"\n\nThe bridesmaids' prattle around her ceased;\nShe leaned forth, one on either hand;\nThey saw how the blush of the bride increased--\n\nThey felt by its beats her heart expand--\nAs one at each ear and both in a breath\nWhispered, \"The Great-Duke Ferdinand.\"\n\nThat self-same instant, underneath,\nThe Duke rode past in his idle way,\nEmpty and fine like a swordless sheath.\n\nGay he rode, with a friend as gay,\nTill he threw his head back--\"Who is she?\"\n\"A bride the Riccardi brings home to-day.\"\n\nHair in heaps lay heavily\nOver a pale brow spirit-pure--\nCarved like the heart of a coal-black tree,\n\nCrisped like a war-steed's encolure--\nAnd vainly sought to dissemble her eyes\nOf the blackest black our eyes endure.\n\nAnd lo, a blade for a knight's emprise\nFilled the fine empty sheath of a man--\nThe Duke grew straightway brave and wise.\n\nHe looked at her, as a lover can;\nShe looked at him, as one who awakes:\nThe past was a sleep, and her life began.\n\nNow, love so ordered for both their sakes,\nA feast was held that selfsame night\nIn the pile which the mighty shadow makes.\n\n(For Via Larga is three-parts light,\nBut the palace overshadows one,\nBecause of a crime which may God requite!\n\nTo Florence and God the wrong was done,\nThrough the first republic's murder there\nBy Cosimo and his cursed son.)\n\nThe Duke (with the statue's face in the square)\nTurned in the midst of his multitude\nAt the bright approach of the bridal pair.\n\nFace to face the lovers stood\nA single minute and no more,\nWhile the bridegroom bent as a man subdued--\n\nBowed till his bonnet brushed the floor--\nFor the Duke on the lady a kiss conferred,\nAs the courtly custom was of yore.\n\nIn a minute can lovers exchange a word?\nIf a word did pass, which I do not think,\nOnly one out of the thousand heard.\n\nThat was the bridegroom.  At day's brink\nHe and his bride were alone at last\nIn a bedchamber by a taper's blink.\n\nCalmly he said that her lot was cast,\nThat the door she had passed was shut on her\nTill the final catafalk repassed.\n\nThe world meanwhile, its noise and stir,\nThrough a certain window facing the East,\nShe could watch like a convent's chronicler.\n\nSince passing the door might lead to a feast\nAnd a feast might lead to so much beside,\nHe, of many evils, chose the least.\n\n\"Freely I choose too,\" said the bride--\n\"Your window and its world suffice,\"\nReplied the tongue, while the heart replied--\n\n\"If I spend the night with that devil twice,\nMay his window serve as my loop of hell\nWhence a damned soul looks on paradise!\n\n\"I fly to the Duke who loves me well,\nSit by his side and laugh at sorrow!\nEre I count another ave-bell,\n\n\"'Tis only the coat of a page to borrow,\nAnd tie my hair in a horse-boy's trim,\nAnd I save my soul--but not to-morrow\"--\n\n(She checked herself and her eye grew dim)\n\"My father tarries to bless my state:\nI must keep it one day more for him.\n\n\"Is one day more so long to wait?\nMoreover the Duke rides past, I know;\nWe shall see each other, sure as fate.\"\n\nShe turned on her side and slept. Just so!\nSo we resolve on a thing and sleep:\nSo did the lady, ages ago.\n\nThat night the Duke said, \"Dear or cheap\nAs the cost of this cup of bliss may prove\nTo body or soul, I will drain it deep.\"\n\nAnd on the morrow, bold with love,\nHe beckoned the bridegroom (close on call,\nAs his duty bade, by the Duke's alcove)\n\nAnd smiled, \"'Twas a very funeral,\nYour lady will think, this feast of ours,\nA shame to efface, whate'er befall!\n\n\"What if we break from the Arno bowers,\nAnd try if Petraja, cool and green,\nCure last night's fault with this morning's flowers?\"\n\nThe bridegroom, not a thought to be seen\nOn his steady brow and quiet mouth,\nSaid, \"Too much favour for me so mean!\n\n\"But, alas! my lady leaves the South;\nEach wind that comes from the Apennine\nIs a menace to her tender youth:\n\n\"Nor a way exists, the wise opine,\nIf she quits her palace twice this year,\nTo avert the flower of life's decline.\"\n\nQuoth the Duke, \"A sage and a kindly fear.\nMoreover Petraja is cold this spring:\nBe our feast to-night as usual here!\"\n\nAnd then to himself--\"Which night shall bring\nThy bride to her lover's embraces, fool--\nOr I am the fool, and thou art the king!\n\n\"Yet my passion must wait a night, nor cool--\nFor to-night the Envoy arrives from France\nWhose heart I unlock with thyself my tool.\n\n\"I need thee still and might miss perchance.\nTo-day is not wholly lost, beside,\nWith its hope of my lady's countenance:\n\n\"For I ride--what should I do but ride?\nAnd passing her palace, if I list,\nMay glance at its window-well betide!\"\n\nSo said, so done: nor the lady missed\nOne ray that broke from the ardent brow,\nNor a curl of the lips where the spirit kissed.\n\nBe sure that each renewed the vow,\nNo morrow's sun should arise and set\nAnd leave them then as it left them now.\n\nBut next day passed, and next day yet,\nWith still fresh cause to wait one day more\nEre each leaped over the parapet.\n\nAnd still, as love's brief morning wore,\nWith a gentle start, half smile, half sigh,\nThey found love not as it seemed before.\n\nThey thought it would work infallibly,\nBut not in despite of heaven and earth:\nThe rose would blow when the storm passed by.\n\nMeantime they could profit in winter's dearth\nBy store of fruits that supplant the rose:\nThe world and its ways have a certain worth:\n\nAnd to press a point while these oppose\nWere simple policy; better wait:\nWe lose no friends and we gain no foes.\n\nMeantime, worse fates than a lover's fate\nWho daily may ride and pass and look\nWhere his lady watches behind the grate!\n\nAnd she--she watched the square like a book\nHolding one picture and only one,\nWhich daily to find she undertook:\n\nWhen the picture was reached the book was done,\nAnd she turned from the picture at night to scheme\nOf tearing it out for herself next sun.\n\nSo weeks grew months, years; gleam by gleam\nThe glory dropped from their youth and love,\nAnd both perceived they had dreamed a dream;\n\nWhich hovered as dreams do, still above:\nBut who can take a dream for a truth?\nOh, hide our eyes from the next remove!\n\nOne day as the lady saw her youth\nDepart, and the silver thread that streaked\nHer hair, and, worn by the serpent's tooth,\n\nThe brow so puckered, the chin so peaked,\nAnd wondered who the woman was,\nHollow-eyed and haggard-cheeked,\n\nFronting her silent in the glass--\n\"Summon here,\" she suddenly said,\n\"Before the rest of my old self pass,\n\n\"Him, the Carver, a hand to aid,\nWho fashions the clay no love will change\nAnd fixes a beauty never to fade.\n\n\"Let Robbia's craft so apt and strange\nArrest the remains of young and fair,\nAnd rivet them while the seasons range.\n\n\"Make me a face on the window there,\nWaiting as ever, mute the while,\nMy love to pass below in the square!\n\n\"And let me think that it may beguile\nDreary days which the dead must spend\nDown in their darkness under the aisle,\n\n\"To say, 'What matters it at the end?\n'I did no more while my heart was warm\nThan does that image, my pale-faced friend.'\n\n\"Where is the use of the lip's red charm,\nThe heaven of hair, the pride of the brow,\nAnd the blood that blues the inside arm--\n\n\"Unless we turn, as the soul knows how,\nThe earthly gift to an end divine?\nA lady of clay is as good, I trow.\"\n\nBut long ere Robbia's cornice, fine,\nWith flowers and fruits which leaves enlace,\nWas set where now is the empty shrine--\n\n(And, leaning out of a bright blue space,\nAs a ghost might lean from a chink of sky,\nThe passionate pale lady's face--\n\nEyeing ever, with earnest eye\nAnd quick-turned neck at its breathless stretch,\nSome one who ever is passing by)\n\nThe Duke had sighed like the simplest wretch\nIn Florence, \"Youth--my dream escapes!\nWill its record stay?\"  And he bade them fetch\n\nSome subtle moulder of brazen shapes--\n\"Can the soul, the will, die out of a man\nEre his body find the grave that gapes?\n\n\"John of Douay shall effect my plan,\nSet me on horseback here aloft,\nAlive, as the crafty sculptor can,\n\n\"In the very square I have crossed so oft:\nThat men may admire, when future suns\nShall touch the eyes to a purpose soft,\n\n\"While the mouth and the brow stay brave in bronze--\nAdmire and say, 'When he was alive\nHow he would take his pleasure once!'\n\n\"And it shall go hard but I contrive\nTo listen the while, and laugh in my tomb\nAt idleness which aspires to strive.\"\n\nSo!  While these wait the trump of doom,\nHow do their spirits pass, I wonder,\nNights and days in the narrow room?\n\nStill, I suppose, they sit and ponder\nWhat a gift life was, ages ago,\nSix steps out of the chapel yonder.\n\nOnly they see not God, I know,\nNor all that chivalry of his,\nThe soldier-saints who, row on row,\n\nBurn upward each to his point of bliss--\nSince, the end of life being manifest,\nHe had burned his way thro' the world to this.\n\nI hear you reproach, \"But delay was best,\nFor their end was a crime.\"  Oh, a crime will do\nAs well, I reply, to serve for a test,\n\nAs a virtue golden through and through,\nSufficient to vindicate itself\nAnd prove its worth at a moment's view!\n\nMust a game be played for the sake of pelf\nWhere a button goes, 'twere an epigram\nTo offer the stamp of the very Guelph.\n\nThe true has no value beyond the sham:\nAs well the counter as coin, I submit,\nWhen your table's a hat, and your prize a dram.\n\nStake your counter as boldly every whit,\nVenture as warily, use the same skill,\nDo your best, whether winning or losing it,\n\nIf you choose to play!--is my principle.\nLet a man contend to the uttermost\nFor his life's set prize, be it what it will!\n\nThe counter our lovers staked was lost\nAs surely as if it were lawful coin:\nAnd the sin I impute to each frustrate ghost\n\nIs--the unlit lamp and the ungirt loin,\nThough the end in sight was a vice, I say.\nYou of the virtue (we issue join)\nHow strive you?  De te, fabula!",
-      "source": {
-        "name": "Robert Browning · PoetryDB",
-        "url": "https://poetrydb.org/title/The%20Statue%20and%20the%20Bust",
-        "trustTier": "community",
-        "author": "Robert Browning"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-17T17:30:00.069Z",
-      "hash": "e570577035a0123e"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399982023-0",
-      "type": "art",
-      "title": "Album Pintoresco Herbario",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1860s · Ephemera",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1860s · Ephemera",
-      "image": {
-        "src": "data/images/9c21e5507b47a293.jpg",
-        "alt": "Album Pintoresco Herbario",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/256617",
-        "trustTier": "encyclopedic",
-        "date": "1860s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "flower",
-        "ephemera"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-17T17:29:59.823Z",
-      "hash": "4db0b73f1a07b233"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399938365-1",
-      "type": "art",
-      "title": "Textile",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1850s · Textiles",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1850s · Textiles",
-      "image": {
-        "src": "data/images/ccc16ec15781a356.jpg",
-        "alt": "Textile",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/137966",
-        "trustTier": "encyclopedic",
-        "date": "1850s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "flower",
-        "textiles"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-17T17:29:59.823Z",
-      "hash": "278e238555cb9e1b"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399938367-0",
-      "type": "art",
-      "title": "Textile",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1850s · Textiles",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1850s · Textiles",
-      "image": {
-        "src": "data/images/6f74cb0c7fccdeea.jpg",
-        "alt": "Textile",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/137968",
-        "trustTier": "encyclopedic",
-        "date": "1850s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "flower",
-        "textiles"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-17T17:29:59.823Z",
-      "hash": "9dda4f491f9be02a"
-    },
-    {
-      "id": "apod:2026-03-13",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© Jason Perry"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap260313.html",
-        "trustTier": "encyclopedic",
-        "date": "2026-03-13"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:29:55.954Z",
-      "hash": "4d603666afca6834"
-    },
-    {
-      "id": "apod:2016-10-21",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© Greg Chavdarian"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap161021.html",
-        "trustTier": "encyclopedic",
-        "date": "2016-10-21"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:29:55.954Z",
-      "hash": "341cbd7649164390"
-    },
-    {
-      "id": "apod:2008-06-27",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap080627.html",
-        "trustTier": "encyclopedic",
-        "date": "2008-06-27"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:29:55.954Z",
-      "hash": "5dba04846cdb9a6e"
-    },
-    {
-      "id": "apod:2019-11-08",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© Josep Drudis"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap191108.html",
-        "trustTier": "encyclopedic",
-        "date": "2019-11-08"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:29:55.954Z",
-      "hash": "0b291a82f76a8ac7"
-    },
-    {
-      "id": "apod:2021-10-07",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© Roberto Sartori"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap211007.html",
-        "trustTier": "encyclopedic",
-        "date": "2021-10-07"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:29:55.953Z",
-      "hash": "0c18eef7764ad20e"
-    },
-    {
-      "id": "onthisday:11-17:1558:c2d37f243e2a6f9e",
-      "type": "history",
-      "title": "1558: Elizabeth I",
-      "summary": "Elizabeth I (pictured) became Queen of England and of Ireland, marking the beginning of the Elizabethan era.",
-      "body": "Elizabeth I (pictured) became Queen of England and of Ireland, marking the beginning of the Elizabethan era.",
-      "image": {
-        "src": "data/images/31a341c0c72b8c1f.jpg",
-        "alt": "Elizabeth I",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Elizabeth_I",
-        "trustTier": "encyclopedic",
-        "date": "11-17"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:28:45.979Z",
-      "hash": "0b7656f9f3af9085",
-      "expires": "2026-11-20T17:28:45.979Z"
-    },
-    {
-      "id": "onthisday:11-17:1968:22b02c79277ef9f7",
-      "type": "history",
-      "title": "1968: NBC",
-      "summary": "NBC controversially cut away from an American football game between the Oakland Raiders and New York Jets to broadcast Heidi, causing viewers in the Eastern United States to miss the game's dramatic ending.",
-      "body": "NBC controversially cut away from an American football game between the Oakland Raiders and New York Jets to broadcast Heidi, causing viewers in the Eastern United States to miss the game's dramatic ending.",
-      "image": {
-        "src": "data/images/7af50ea782156a29.png",
-        "alt": "NBC",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/NBC",
-        "trustTier": "encyclopedic",
-        "date": "11-17"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:28:45.979Z",
-      "hash": "9559f878b26b8028",
-      "expires": "2026-11-20T17:28:45.979Z"
-    },
-    {
-      "id": "onthisday:11-17:1941:4f8ba2dc83c4d8f5",
-      "type": "history",
-      "title": "1941: World War II",
-      "summary": "World War II: Hjalmar Siilasvuo ordered Finnish forces to halt their assault against Soviet forces near Salla, concluding Operation Arctic Fox.",
-      "body": "World War II: Hjalmar Siilasvuo ordered Finnish forces to halt their assault against Soviet forces near Salla, concluding Operation Arctic Fox.",
-      "image": {
-        "src": "data/images/70964c7afc601aa9.jpg",
-        "alt": "World War II",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/World_War_II",
-        "trustTier": "encyclopedic",
-        "date": "11-17"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:28:45.979Z",
-      "hash": "dfcd2c95a7895926",
-      "expires": "2026-11-20T17:28:45.979Z"
-    },
-    {
-      "id": "wikipedia:121976",
-      "type": "wiki",
-      "title": "Elgin, Minnesota",
-      "summary": "Elgin is a city in Wabasha County, Minnesota, United States on Minnesota State Highway 42. As of the 2020 census, Elgin had a population of 1,115. Its annual festival is Elgin Cheese Days.",
-      "body": "Elgin is a city in Wabasha County, Minnesota, United States on Minnesota State Highway 42. As of the 2020 census, Elgin had a population of 1,115. Its annual festival is Elgin Cheese Days.",
-      "image": {
-        "src": "data/images/b3e286e9a2f10958.jpg",
-        "alt": "Elgin, Minnesota",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Elgin%2C_Minnesota",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-17T17:28:45.970Z",
-      "hash": "9f9f545254b1cc39"
     },
     {
       "id": "curated:handwriting-beats-typing",

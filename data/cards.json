@@ -1,7 +1,908 @@
 {
-  "generatedAt": "2026-12-05T16:55:44.168Z",
+  "generatedAt": "2026-12-06T16:55:19.699Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:DWjND",
+      "type": "chess",
+      "title": "Black to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 2159. Find the best line for black.",
+      "body": "Solution, from → to: a5→e5, g2→g3, e5→d4. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "rn2k2r/ppp2ppp/3bpn2/q7/3N2b1/2NP4/PPPBBPPP/R2Q1RK1 b kq - 1 1",
+        "lastMove": "f3d4"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/DWjND",
+        "trustTier": "community",
+        "date": "Sun, 06 Dec 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "opening",
+        "short",
+        "advantage"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-06T16:55:16.982Z",
+      "hash": "c52787ee61f12999"
+    },
+    {
+      "id": "trivia:699fc64a54711689",
+      "type": "trivia",
+      "title": "Which famed architect, who died in 2019 aged 102, designed the glass pyramid at the Louvre museum in Paris?",
+      "summary": "Is it: Frank Gehry · Wang Shu · I. M. Pei · Pascale Guédot?",
+      "body": "Answer: I. M. Pei.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "general knowledge"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:55:12.895Z",
+      "hash": "699fc64a54711689"
+    },
+    {
+      "id": "trivia:a2ea3b336c45d3ca",
+      "type": "trivia",
+      "title": "Which greek god/goddess tossed a golden apple with the words \"for the fairest\" into the middle of the feast of the gods?",
+      "summary": "Is it: Hades · Artemis · Ares · Eris?",
+      "body": "Answer: Eris.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "mythology"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:55:12.895Z",
+      "hash": "a2ea3b336c45d3ca"
+    },
+    {
+      "id": "trivia:8fa4930243421cf6",
+      "type": "trivia",
+      "title": "What was Rage Against the Machine's debut album?",
+      "summary": "Is it: Bombtrack · The Battle Of Los Angeles · Evil Empire · Rage Against the Machine?",
+      "body": "Answer: Rage Against the Machine.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "music"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:55:12.895Z",
+      "hash": "8fa4930243421cf6"
+    },
+    {
+      "id": "trivia:edfedd0026994727",
+      "type": "trivia",
+      "title": "What is the official language of Costa Rica?",
+      "summary": "Is it: English · Creole · Portuguese · Spanish?",
+      "body": "Answer: Spanish.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "geography"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:55:12.895Z",
+      "hash": "edfedd0026994727"
+    },
+    {
+      "id": "passage:gutenberg:11",
+      "type": "passage",
+      "title": "Alice's Adventures in Wonderland",
+      "summary": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?” So she was considering in her own mind (as well as she…",
+      "body": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?” So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her. There was nothing so _very_ remarkable in that; nor did Alice think it so _very_ much out of the way to…",
+      "source": {
+        "name": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/11",
+        "trustTier": "publication",
+        "author": "Lewis Carroll",
+        "date": "1865"
+      },
+      "tags": [
+        "classic",
+        "literature",
+        "fantasy",
+        "childrens"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:55:12.835Z",
+      "hash": "5161ccae1cb7bb47"
+    },
+    {
+      "id": "passage:gutenberg:1342",
+      "type": "passage",
+      "title": "Pride and Prejudice",
+      "summary": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other…",
+      "body": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters. “My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?” Mr. Bennet replied that he had not. “But it is,” returned she; “for Mrs. Long has just been here, and she told me all about it.” Mr. Bennet made no answer. “Do not you want to know who has taken it?” cried his…",
+      "source": {
+        "name": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/1342",
+        "trustTier": "publication",
+        "author": "Jane Austen",
+        "date": "1813"
+      },
+      "tags": [
+        "classic",
+        "literature",
+        "novel",
+        "romance",
+        "regency"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:55:12.749Z",
+      "hash": "2c77190f0de913e9"
+    },
+    {
+      "id": "comic:smbc:3d3931af43b3d48c",
+      "type": "comic",
+      "title": "Ego",
+      "summary": "Of course I'm not like this but you probably are.",
+      "image": {
+        "src": "data/images/e5071f7191f36734.jpg",
+        "alt": "Of course I'm not like this but you probably are.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/ego",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Sun, 06 Dec 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-06T16:55:11.820Z",
+      "hash": "3d3931af43b3d48c"
+    },
+    {
+      "id": "comic:xkcd:2752",
+      "type": "comic",
+      "title": "Salt Dome",
+      "summary": "The US uses hollowed-out salt domes to store the Strategic Petroleum Reserve, and non-hollowed-out ones to store the Strategic Salt Reserve.",
+      "image": {
+        "src": "data/images/976026b2e43f0693.png",
+        "alt": "The US uses hollowed-out salt domes to store the Strategic Petroleum Reserve, and non-hollowed-out ones to store the Strategic Salt Reserve.",
+        "credit": "xkcd #2752 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/2752/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2023-03-20"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-06T16:55:11.701Z",
+      "hash": "a4dc15220fec7757"
+    },
+    {
+      "id": "craft:b84f478de92b76d2",
+      "type": "craft",
+      "title": "Take a ‘Heat Check’ in Jorge Mañes Rubio’s Game of Basketball Made of Glass",
+      "summary": "A series of 24 blown-glass basketballs complement beaded jerseys and trading cards paired with talismans.",
+      "body": "A series of 24 blown-glass basketballs complement beaded jerseys and trading cards paired with talismans.",
+      "image": {
+        "src": "data/images/a6d6bdd2809c973c.jpg",
+        "alt": "Take a ‘Heat Check’ in Jorge Mañes Rubio’s Game of Basketball Made of Glass",
+        "credit": "Colossal"
+      },
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/12/jorge-manes-rubio-heat-check-basketball-glass-exhibition/",
+        "trustTier": "publication",
+        "author": "Kate Mothes",
+        "date": "Thu, 03 Dec 2026 20:00:0"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "basketball",
+        "beads",
+        "glass",
+        "jorge mañes rubio",
+        "mixed media",
+        "sculpture",
+        "sports"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:55:11.276Z",
+      "hash": "b84f478de92b76d2"
+    },
+    {
+      "id": "word:784de39a42676941",
+      "type": "word",
+      "title": "quintessence",
+      "summary": "Noun: A thing that is the most perfect example of its type; the most perfect embodiment of something; epitome, prototype.",
+      "body": "1. A thing that is the most perfect example of its type; the most perfect embodiment of something; epitome, prototype.\n2. A pure substance.\n3. The essence of a thing in its purest and most concentrated form.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/quintessence",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:55:10.266Z",
+      "hash": "784de39a42676941"
+    },
+    {
+      "id": "quote:ba5cd50fd9e57a74",
+      "type": "quote",
+      "title": "“Optimism is the one quality more associated with success and happiness than any other.”",
+      "summary": "— Brian Tracy",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Brian_Tracy",
+        "trustTier": "community",
+        "author": "Brian Tracy"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:55:07.135Z",
+      "hash": "ba5cd50fd9e57a74"
+    },
+    {
+      "id": "quote:92966994ed86f349",
+      "type": "quote",
+      "title": "“Being ignorant is not so much a shame, as being unwilling to learn.”",
+      "summary": "— Benjamin Franklin",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Benjamin_Franklin",
+        "trustTier": "community",
+        "author": "Benjamin Franklin"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:55:07.135Z",
+      "hash": "92966994ed86f349"
+    },
+    {
+      "id": "quote:144937fae3e4d95c",
+      "type": "quote",
+      "title": "“I skate to where the puck is going to be, not where it has been.”",
+      "summary": "— Wayne Gretzky",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Wayne_Gretzky",
+        "trustTier": "community",
+        "author": "Wayne Gretzky"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:55:07.135Z",
+      "hash": "144937fae3e4d95c"
+    },
+    {
+      "id": "article:e894bf9a3625dddd",
+      "type": "article",
+      "title": "Rediscovering the Handcart",
+      "summary": "Image: The handcart, equipped with a sail. Photo by Kris De Decker. The human-powered handcart is the oldest of vehicles, and it will likely be the last one around in the future. Of all vehicles, it&rsquo;s the cheapest and least complex to build and use. It offers a large advantage over carrying…",
+      "body": "Image: The handcart, equipped with a sail. Photo by Kris De Decker. The human-powered handcart is the oldest of vehicles, and it will likely be the last one around in the future. Of all vehicles, it&rsquo;s the cheapest and least complex to build and use. It offers a large advantage over carrying a load on your back or dragging it over the ground - the even older concept of the sled. On the other hand, the handcart is cheaper and easier to use than the animal-powered cart. Oxen and donkeys eat more than humans, and they have their own will, which can work against the driver. Like any other…",
+      "image": {
+        "src": "data/images/6d17c143b8bb92d4.png",
+        "alt": "Rediscovering the Handcart",
+        "credit": "Low-Tech Magazine"
+      },
+      "source": {
+        "name": "Low-Tech Magazine",
+        "url": "https://solar.lowtechmagazine.com/2026/04/rediscovering-the-handcart/",
+        "trustTier": "publication",
+        "date": "Wed, 22 Apr 2026 00:00:0"
+      },
+      "tags": [
+        "technology",
+        "sustainability",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:55:01.716Z",
+      "hash": "e894bf9a3625dddd"
+    },
+    {
+      "id": "article:bc8217b37bbad6d7",
+      "type": "article",
+      "title": "The NAME of it all",
+      "summary": "In a 7/17/2025 podcast \"The Razor-Thin Line Between Conspiracy Theory and Actual Conspiracy\", here's how Adrienne LaFrance re-opens the conversation after a commercial break: Your browser does not support the audio element. Let’s talk for a moment about the Donald Trump of it all. \"How Our…",
+      "body": "In a 7/17/2025 podcast \"The Razor-Thin Line Between Conspiracy Theory and Actual Conspiracy\", here's how Adrienne LaFrance re-opens the conversation after a commercial break: Your browser does not support the audio element. Let’s talk for a moment about the Donald Trump of it all. \"How Our Reporters Distinguish Hype From Facts in the SpaceX I.P.O.\", […]",
+      "source": {
+        "name": "Language Log",
+        "url": "https://languagelog.ldc.upenn.edu/nll/?p=74722&utm_source=rss&utm_medium=rss&utm_campaign=the-name-of-it-all",
+        "trustTier": "community",
+        "author": "Mark Liberman",
+        "date": "Sat, 05 Dec 2026 10:35:5"
+      },
+      "tags": [
+        "linguistics",
+        "language",
+        "language and culture"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:55:01.102Z",
+      "hash": "bc8217b37bbad6d7"
+    },
+    {
+      "id": "article:6def8fe8f34bd66a",
+      "type": "article",
+      "title": "Some more things about Django I've been enjoying",
+      "summary": "Hello! I&rsquo;m on a funny journey right now where I&rsquo;m trying to learn how to make websites in a sort of 2010 style, where I have an SQL database and render some HTML on the backend. It&rsquo;s kind of an interesting journey because it doesn&rsquo;t necessarily feel &ldquo;easy&rdquo; to me…",
+      "body": "Hello! I&rsquo;m on a funny journey right now where I&rsquo;m trying to learn how to make websites in a sort of 2010 style, where I have an SQL database and render some HTML on the backend. It&rsquo;s kind of an interesting journey because it doesn&rsquo;t necessarily feel &ldquo;easy&rdquo; to me to make websites in this way: I never learned how to do it in the 2000s or 2010s, and there&rsquo;s a lot I need to learn. So here are some Django features that make building this kind of site feel more achievable than when I was trying and failing to use Go&rsquo;s standard library or Flask. And…",
+      "source": {
+        "name": "Julia Evans",
+        "url": "https://jvns.ca/blog/2026/07/21/more-nice-django-things/",
+        "trustTier": "community",
+        "date": "2026-07-21T00:00:00+00:0"
+      },
+      "tags": [
+        "programming",
+        "computers",
+        "technology"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:54:57.710Z",
+      "hash": "6def8fe8f34bd66a"
+    },
+    {
+      "id": "article:9ebfd72d3c08c2ed",
+      "type": "article",
+      "title": "Replacing the old battery on rechargeable bike lights",
+      "summary": "Hello! Recently I needed bike lights for my bike. And I remembered that I already had rechargeable bike lights that I bought ten years ago, that I hadn&rsquo;t tried in a long time. I tried to recharge them, but after fully charging them, they only worked for maybe 5 minutes before they turned off…",
+      "body": "Hello! Recently I needed bike lights for my bike. And I remembered that I already had rechargeable bike lights that I bought ten years ago, that I hadn&rsquo;t tried in a long time. I tried to recharge them, but after fully charging them, they only worked for maybe 5 minutes before they turned off again. I don&rsquo;t know much about electronics, but I&rsquo;ve been curious about whether it&rsquo;s possible to fix old electronics for a long time, and this seemed like the perfect repair project because I might just need to replace the battery. So I went to the local queer makerspace where…",
+      "image": {
+        "src": "data/images/ea6d089cb287f835.png",
+        "alt": "Replacing the old battery on rechargeable bike lights",
+        "credit": "Julia Evans"
+      },
+      "source": {
+        "name": "Julia Evans",
+        "url": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
+        "trustTier": "community",
+        "date": "2026-09-27T00:00:00+00:0"
+      },
+      "tags": [
+        "programming",
+        "computers",
+        "technology"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:54:57.710Z",
+      "hash": "9ebfd72d3c08c2ed"
+    },
+    {
+      "id": "article:dfdc0e1cf7bba4f9",
+      "type": "article",
+      "title": "What It’s Like to Be an Owl",
+      "summary": "“We need another and a wiser and perhaps a more mystical concept of animals,” the great nature writer Henry Beston wrote in his lovely century-old meditation on otherness and the web of life. “In a world older and more complete than ours they move finished and complete, gifted with extensions of…",
+      "body": "“We need another and a wiser and perhaps a more mystical concept of animals,” the great nature writer Henry Beston wrote in his lovely century-old meditation on otherness and the web of life. “In a world older and more complete than ours they move finished and complete, gifted with extensions of the senses we have lost or never attained, living by voices we shall never hear.” In the century since, we have come to unravel some of the wonders of the non-human sensorium — from the tetrachromatic vision of bees to the choral communication of migrating birds to the magnificent… read article",
+      "image": {
+        "src": "data/images/896a0d417a18cf20.jpg",
+        "alt": "What It’s Like to Be an Owl",
+        "credit": "The Marginalian"
+      },
+      "source": {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/12/03/owls-auditory-map/",
+        "trustTier": "publication",
+        "author": "Maria Popova",
+        "date": "Thu, 03 Dec 2026 14:51:4"
+      },
+      "tags": [
+        "ideas",
+        "literature",
+        "art",
+        "philosophy",
+        "culture",
+        "science",
+        "books"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:54:56.583Z",
+      "hash": "dfdc0e1cf7bba4f9"
+    },
+    {
+      "id": "article:000913519eb1f8cd",
+      "type": "article",
+      "title": "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
+      "summary": "The post A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return. appeared first on ProPublica.",
+      "body": "The post A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return. appeared first on ProPublica.",
+      "image": {
+        "src": "data/images/8d49129dec98113c.jpg",
+        "alt": "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
+        "credit": "ProPublica"
+      },
+      "source": {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/private-school-enrollment-contracts-expulsions",
+        "trustTier": "publication",
+        "author": "Jennifer Berry Hawes",
+        "date": "Sat, 05 Dec 2026 10:00:0"
+      },
+      "tags": [
+        "investigative",
+        "news",
+        "accountability",
+        "education"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:54:56.090Z",
+      "hash": "000913519eb1f8cd",
+      "expires": "2027-03-06T16:54:56.090Z"
+    },
+    {
+      "id": "article:605c75f52a39da77",
+      "type": "article",
+      "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "summary": "The post Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care appeared first on ProPublica.",
+      "body": "The post Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care appeared first on ProPublica.",
+      "image": {
+        "src": "data/images/50cba825ef09e18e.jpg",
+        "alt": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+        "credit": "ProPublica"
+      },
+      "source": {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+        "trustTier": "publication",
+        "author": "Eric Umansky",
+        "date": "Fri, 04 Dec 2026 22:25:0"
+      },
+      "tags": [
+        "investigative",
+        "news",
+        "accountability",
+        "health care",
+        "military",
+        "politics"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:54:56.090Z",
+      "hash": "605c75f52a39da77",
+      "expires": "2027-03-06T16:54:56.090Z"
+    },
+    {
+      "id": "article:da3572306520ed34",
+      "type": "article",
+      "title": "“Here we stand. We can do no other.”",
+      "summary": "There are two chief goods the College seeks: civil and religious liberty and intelligent piety. It seeks them through sound learning.",
+      "body": "There are two chief goods the College seeks: civil and religious liberty and intelligent piety. It seeks them through sound learning.",
+      "image": {
+        "src": "data/images/954d1236b22d210c.jpg",
+        "alt": "“Here we stand. We can do no other.”",
+        "credit": "Imprimis"
+      },
+      "source": {
+        "name": "Imprimis",
+        "url": "https://imprimis.hillsdale.edu/here-we-stand-we-can-do-no-other/",
+        "trustTier": "publication",
+        "author": "Larry P. Arnn",
+        "date": "Thu, 03 Dec 2026 16:45:4"
+      },
+      "tags": [
+        "ideas",
+        "liberty",
+        "lecture",
+        "conservatism",
+        "education",
+        "government",
+        "history",
+        "religion"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:54:55.564Z",
+      "hash": "da3572306520ed34"
+    },
+    {
+      "id": "greek:e41ea3017c23bcd8",
+      "type": "greek",
+      "title": "εἰμί",
+      "summary": "εἰμί — “I am” · verb",
+      "body": "Note: irregular; 3sg ἐστίν; learn paradigm early\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%CE%B5%E1%BC%B0%CE%BC%CE%AF#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "verb"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:54:54.076Z",
+      "hash": "e41ea3017c23bcd8"
+    },
+    {
+      "id": "greek:d9c132ab1aa46f39",
+      "type": "greek",
+      "title": "ὁ",
+      "summary": "ὁ, ἡ, τό — “the” · article",
+      "body": "Note: masc/fem/neut forms; declines fully\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%E1%BD%81#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "article",
+        "function_word"
+      ],
+      "lang": "grc",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-06T16:54:54.076Z",
+      "hash": "d9c132ab1aa46f39"
+    },
+    {
+      "id": "poetry:f41bfeb6b4ca8f4e",
+      "type": "poem",
+      "title": "Sonnet XXXIX: Prepare Your Wreaths",
+      "summary": "Prepare your wreaths, Aonian maids divine,\nTo strew the tranquil bed where I shall sleep;\nIn tears, the myrtle and the laurel steep,\nAnd let Erato's hand the trophies twine.",
+      "body": "Prepare your wreaths, Aonian maids divine,\nTo strew the tranquil bed where I shall sleep;\nIn tears, the myrtle and the laurel steep,\nAnd let Erato's hand the trophies twine.\nNo parian marble, there, with labour'd line,\nShall bid the wand'ring lover stay to weep;\nThere holy silence shall her vigils keep.\nSave, when the nightingale such woes as mine\nShall sadly sing; as twilight's curtains spread,\nThere shall the branching lotos widely wave,\nSprinkling soft show'rs upon the lily's head,\nSweet drooping emblem for a lover's grave!\nAnd there shall Phaon pearls of pity shed,\nTo gem the vanquish'd heart he scorn'd to save!",
+      "source": {
+        "name": "Robinson · PoetryDB",
+        "url": "https://poetrydb.org/title/Sonnet%20XXXIX%3A%20Prepare%20Your%20Wreaths",
+        "trustTier": "community",
+        "author": "Robinson"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:54:54.075Z",
+      "hash": "f41bfeb6b4ca8f4e"
+    },
+    {
+      "id": "poetry:94150fe4215475fc",
+      "type": "poem",
+      "title": "Easter Song",
+      "summary": "I Got me flowers to straw Thy way,\nI got me boughs off many a tree;\nBut Thou wast up by break of day,\nAnd brought’st Thy sweets along with Thee.",
+      "body": "I Got me flowers to straw Thy way,\nI got me boughs off many a tree;\nBut Thou wast up by break of day,\nAnd brought’st Thy sweets along with Thee.\n\nThe sunne arising in the East,\nThough he give light, and th’ East perfume,\nIf they should offer to contest\nWith Thy arising, they presume.\n\nCan there be any day but this,\nThough many sunnes to shine endeavour?\nWe count three hundred, but we misse:\nThere is but one, and that one ever.",
+      "source": {
+        "name": "George Herbert · PoetryDB",
+        "url": "https://poetrydb.org/title/Easter%20Song",
+        "trustTier": "community",
+        "author": "George Herbert"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-06T16:54:54.075Z",
+      "hash": "94150fe4215475fc"
+    },
+    {
+      "id": "art:si:ld1-1756975001566-1756975004510-0",
+      "type": "art",
+      "title": "Pink flower hat with velvet bow and pin",
+      "summary": "National Museum of African American History and Culture · 1960s · Hats",
+      "body": "National Museum of African American History and Culture\n1960s · Hats",
+      "image": {
+        "src": "data/images/949af9397d7e6e81.jpg",
+        "alt": "Pink flower hat with velvet bow and pin",
+        "credit": "National Museum of African American History and Culture · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://nmaahc.si.edu/object/nmaahc_2007.3.774ab",
+        "trustTier": "encyclopedic",
+        "date": "1960s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "flower",
+        "hats"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-06T16:54:53.753Z",
+      "hash": "d444085478ad0058"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399899056-2",
+      "type": "art",
+      "title": "Interior Wall Elevation with a Bed",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1770s · Prints",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1770s · Prints",
+      "image": {
+        "src": "data/images/845c6f18875a668b.jpg",
+        "alt": "Interior Wall Elevation with a Bed",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/33850",
+        "trustTier": "encyclopedic",
+        "date": "1770s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "flower",
+        "prints"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-06T16:54:53.753Z",
+      "hash": "9c8eb4ef1b521790"
+    },
+    {
+      "id": "onthisday:12-06:2017:811e8de8bccfc46a",
+      "type": "history",
+      "title": "2017: Donald Trump",
+      "summary": "Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.",
+      "body": "Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.",
+      "image": {
+        "src": "data/images/93914b1dea624278.jpg",
+        "alt": "Donald Trump",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "trustTier": "encyclopedic",
+        "date": "12-06"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:54:02.099Z",
+      "hash": "1238fdabae6e3335",
+      "expires": "2026-12-09T16:54:02.099Z"
+    },
+    {
+      "id": "onthisday:12-06:1240:c73cb5e7ead4339c",
+      "type": "history",
+      "title": "1240: Mongol invasion of Kievan Rus'",
+      "summary": "After days of bombardment, Mongol invaders under Batu Khan breached the walls of Kiev and sacked the city.",
+      "body": "After days of bombardment, Mongol invaders under Batu Khan breached the walls of Kiev and sacked the city.",
+      "image": {
+        "src": "data/images/180407580c81d7e5.jpg",
+        "alt": "Mongol invasion of Kievan Rus'",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Mongol_invasion_of_Kievan_Rus'",
+        "trustTier": "encyclopedic",
+        "date": "12-06"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:54:02.099Z",
+      "hash": "cfb1e47f724bd760",
+      "expires": "2026-12-09T16:54:02.099Z"
+    },
+    {
+      "id": "onthisday:12-06:1917:18beac43b572e767",
+      "type": "history",
+      "title": "1917: TNT",
+      "summary": "A ship carrying TNT and picric acid in Halifax Harbour, Canada, caught fire after a collision and caused one of the largest accidental explosions in history (pictured).",
+      "body": "A ship carrying TNT and picric acid in Halifax Harbour, Canada, caught fire after a collision and caused one of the largest accidental explosions in history (pictured).",
+      "image": {
+        "src": "data/images/42d026b49e39d0a8.jpg",
+        "alt": "TNT",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/TNT",
+        "trustTier": "encyclopedic",
+        "date": "12-06"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:54:02.099Z",
+      "hash": "b37f61f3212d35e4",
+      "expires": "2026-12-09T16:54:02.099Z"
+    },
+    {
+      "id": "wikipedia:52184274",
+      "type": "wiki",
+      "title": "Stak Valley",
+      "summary": "Stak Valley is a valley in the Roundu Subdivision of District Skardu, in the Gilgit-Balitistan territory of Pakistan. The valley is on the right bank of the Indus River, between the cities of Skardu and Giligit. The valley is the biggest valley in term of area and population in Roundu subdivision. The valley has been…",
+      "body": "Stak Valley is a valley in the Roundu Subdivision of District Skardu, in the Gilgit-Balitistan territory of Pakistan. The valley is on the right bank of the Indus River, between the cities of Skardu and Giligit. The valley is the biggest valley in term of area and population in Roundu subdivision. The valley has been one of the very important regions of the area in term of history and geological formation.",
+      "image": {
+        "src": "data/images/f817f159afef37fb.jpg",
+        "alt": "Stak Valley",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stak_Valley",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:54:02.088Z",
+      "hash": "83628c34e487be8a"
+    },
+    {
+      "id": "wikipedia:850866",
+      "type": "wiki",
+      "title": "Full-Court Miracle",
+      "summary": "Full-Court Miracle is a 2003 American Hanukkah sports drama film released as a Disney Channel Original Movie. It premiered on November 21, 2003. Inspired by the true story of University of Virginia Cavaliers basketball star Lamont Carr, the film centers on a group of young Jewish basketball players who search for a…",
+      "body": "Full-Court Miracle is a 2003 American Hanukkah sports drama film released as a Disney Channel Original Movie. It premiered on November 21, 2003. Inspired by the true story of University of Virginia Cavaliers basketball star Lamont Carr, the film centers on a group of young Jewish basketball players who search for a coach to help them out of a slump during the Hanukkah season. It was filmed in Toronto.",
+      "image": {
+        "src": "data/images/b469b1120a8babfd.jpg",
+        "alt": "Full-Court Miracle",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Full-Court_Miracle",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:54:01.968Z",
+      "hash": "f5840f4cc83eabd3"
+    },
+    {
+      "id": "wikipedia:23313279",
+      "type": "wiki",
+      "title": "Houlletia odoratissima",
+      "summary": "Houlletia odoratissima is a species of flowering plant in the family Orchidaceae. This orchid is native to Bolivia, Brazil, Colombia, Ecuador, Guyana, Panama, Peru, and Venezuela.",
+      "body": "Houlletia odoratissima is a species of flowering plant in the family Orchidaceae. This orchid is native to Bolivia, Brazil, Colombia, Ecuador, Guyana, Panama, Peru, and Venezuela.",
+      "image": {
+        "src": "data/images/c426e759961f8b9f.jpg",
+        "alt": "Houlletia odoratissima",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Houlletia_odoratissima",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:54:01.865Z",
+      "hash": "637236eeef254fa5"
+    },
+    {
+      "id": "wikipedia:66829445",
+      "type": "wiki",
+      "title": "Cicadula",
+      "summary": "Cicadula is a genus of true bugs belonging to the family Cicadellidae.",
+      "body": "Cicadula is a genus of true bugs belonging to the family Cicadellidae.",
+      "image": {
+        "src": "data/images/d71b4077b7b9f982.jpg",
+        "alt": "Cicadula",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cicadula",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-06T16:54:01.480Z",
+      "hash": "b78d248395ef8a8f"
+    },
     {
       "id": "chess:6MJFJ",
       "type": "chess",
@@ -11565,931 +12466,6 @@
       "difficulty": 3,
       "fetchedAt": "2026-11-23T19:58:41.780Z",
       "hash": "f656cde2be1341a6"
-    },
-    {
-      "id": "word:3d01476289dfe66b",
-      "type": "word",
-      "title": "ephemeral",
-      "summary": "Adjective: Lasting for a short period of time.",
-      "body": "1. Lasting for a short period of time.\n2. Existing for only one day, as with some flowers, insects, and diseases.\n3. Usually dry, but filling with water for brief periods during and after precipitation.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/ephemeral",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Adjective"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:41.441Z",
-      "hash": "3d01476289dfe66b"
-    },
-    {
-      "id": "word:1d1eb04abcf86a7e",
-      "type": "word",
-      "title": "ethos",
-      "summary": "Noun: The character or fundamental values of a person, people, culture, or movement.",
-      "body": "1. The character or fundamental values of a person, people, culture, or movement.\n2. A form of rhetoric in which the writer or speaker invokes their authority, competence or expertise in an attempt to persuade others that their view is correct.\n3. The traits in a work of art which express the ideal or typic character, as influenced by the ethos (character or fundamental values) of a people, rather than emotional situations or individual character traits in a narrow sense; opposed to pathos.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/ethos",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:41.037Z",
-      "hash": "1d1eb04abcf86a7e"
-    },
-    {
-      "id": "quote:c71088899a4f4423",
-      "type": "quote",
-      "title": "“Nothing ever happened in the past that can prevent you from being present now; and if the past cannot prevent you from being present now, what power does it have?”",
-      "summary": "— Eckhart Tolle",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Eckhart_Tolle",
-        "trustTier": "community",
-        "author": "Eckhart Tolle"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:38.354Z",
-      "hash": "c71088899a4f4423"
-    },
-    {
-      "id": "quote:000f318e7cb926a1",
-      "type": "quote",
-      "title": "“The chief cause of failure and unhappiness is trading what you want most for what you want right now.”",
-      "summary": "— Zig Ziglar",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Zig_Ziglar",
-        "trustTier": "community",
-        "author": "Zig Ziglar"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:38.354Z",
-      "hash": "000f318e7cb926a1"
-    },
-    {
-      "id": "quote:08a828d5120f4f8d",
-      "type": "quote",
-      "title": "“Not why the addiction but why the pain.”",
-      "summary": "— Gabor Mate",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Gabor_Mate",
-        "trustTier": "community",
-        "author": "Gabor Mate"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:38.354Z",
-      "hash": "08a828d5120f4f8d"
-    },
-    {
-      "id": "book-review:a0df5a9ba6f50b81",
-      "type": "book-review",
-      "title": "The Museum Is Burning from the Outside In: On Jeremy Frey’s “Ash”",
-      "summary": "“There is a deeper concern that surfaces in ‘Ash,’ one which points toward the connections between the settler colonial project of Native dispossession—of land, of objects, of life—and the art museum—its modes of display, its categories of presentation, and its complicity in the destruction of the…",
-      "body": "“There is a deeper concern that surfaces in ‘Ash,’ one which points toward the connections between the settler colonial project of Native dispossession—of land, of objects, of life—and the art museum—its modes of display, its categories of presentation, and its complicity in the destruction of the earth.” The post The Museum Is Burning from the Outside In: On Jeremy Frey’s “Ash” appeared first on Public Books.",
-      "source": {
-        "name": "Public Books",
-        "url": "https://www.publicbooks.org/the-museum-is-burning-from-the-outside-in-on-jeremy-freys-ash/",
-        "trustTier": "publication",
-        "author": "Morgan Barry",
-        "date": "Mon, 23 Nov 2026 16:00:0"
-      },
-      "tags": [
-        "books",
-        "review",
-        "ideas",
-        "reviews",
-        "art",
-        "chicago",
-        "dispossession",
-        "museums",
-        "native",
-        "performance art"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-23T19:58:38.243Z",
-      "hash": "a0df5a9ba6f50b81"
-    },
-    {
-      "id": "article:d14fd1953a9e749f",
-      "type": "article",
-      "title": "This Is How To Give A Great Presentation: 5 Secrets From Neuroscience",
-      "summary": "Okay, so you have to give a presentation at work… First of all, I’m sorry. I truly am. Public speaking is a punishment Dante forgot to include in “Inferno” because he lacked imagination. The thing I find weird is that people think presentations are terrifying because everyone’s staring at you.…",
-      "body": "Okay, so you have to give a presentation at work… First of all, I’m sorry. I truly am. Public speaking is a punishment Dante forgot to include in “Inferno” because he lacked imagination. The thing I find weird is that people think presentations are terrifying because everyone’s staring at you. Wrong. They’re terrifying because nobody […] Reading this in a feed reader? My free newsletter gets you every post plus email-only extras, and a free PDF of the opening of my bestseller Plays Well With Others. Sign up here. (Prefer to keep it in your reader? Feedly and Inoreader can receive newsletters…",
-      "image": {
-        "src": "data/images/3621a1faad9a1c69.jpg",
-        "alt": "This Is How To Give A Great Presentation: 5 Secrets From Neuroscience",
-        "credit": "Barking Up the Wrong Tree"
-      },
-      "source": {
-        "name": "Barking Up the Wrong Tree",
-        "url": "https://bakadesuyo.com/2026/11/give-a-great-presentation/",
-        "trustTier": "community",
-        "author": "Eric Barker",
-        "date": "Mon, 23 Nov 2026 06:33:0"
-      },
-      "tags": [
-        "psychology",
-        "self-improvement",
-        "science",
-        "persuasion and conversation",
-        "success and work"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-23T19:58:31.416Z",
-      "hash": "d14fd1953a9e749f"
-    },
-    {
-      "id": "article:2b7e1a309324e223",
-      "type": "article",
-      "title": "Make Learning Permanent",
-      "summary": "How much can you remember from your high school classes? If I gave you one of your final exams today, could you still pass it? In their now-famous study, Harry Bahrick and Lynda Hall asked this question of nearly two thousand people. Unsurprisingly, they found what most of us expect: a few years…",
-      "body": "How much can you remember from your high school classes? If I gave you one of your final exams today, could you still pass it? In their now-famous study, Harry Bahrick and Lynda Hall asked this question of nearly two thousand people. Unsurprisingly, they found what most of us expect: a few years out from […] The post Make Learning Permanent appeared first on Scott H Young.",
-      "image": {
-        "src": "data/images/98add243f7d4b622.jpg",
-        "alt": "Make Learning Permanent",
-        "credit": "Scott H. Young"
-      },
-      "source": {
-        "name": "Scott H. Young",
-        "url": "https://www.scotthyoung.com/blog/2026/11/18/make-learning-permanent/",
-        "trustTier": "community",
-        "author": "Scott Young",
-        "date": "Wed, 18 Nov 2026 17:31:5"
-      },
-      "tags": [
-        "learning",
-        "productivity",
-        "ideas",
-        "general"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-23T19:58:30.718Z",
-      "hash": "2b7e1a309324e223"
-    },
-    {
-      "id": "article:2b0ab462bc3f6d31",
-      "type": "article",
-      "title": "Bing Gordon: Learning From Bezos, Jobs, and Spielberg",
-      "summary": "Bing Gordon is the former Chief Creative Officer of Electronic Arts and a partner at Kleiner Perkins. He served on Amazon’s board for more than a decade, a seat he earned after giving Jeff Bezos five ideas. The first was Amazon Prime. Bing describes the week two directors told him they wanted to…",
-      "body": "Bing Gordon is the former Chief Creative Officer of Electronic Arts and a partner at Kleiner Perkins. He served on Amazon’s board for more than a decade, a seat he earned after giving Jeff Bezos five ideas. The first was Amazon Prime. Bing describes the week two directors told him they wanted to resign, and … The post Bing Gordon: Learning From Bezos, Jobs, and Spielberg appeared first on Farnam Street.",
-      "source": {
-        "name": "Farnam Street",
-        "url": "https://fs.blog/knowledge-project-podcast/bing-gordon/",
-        "trustTier": "community",
-        "author": "Craig",
-        "date": "Thu, 19 Nov 2026 10:55:0"
-      },
-      "tags": [
-        "ideas",
-        "psychology",
-        "decision-making"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-23T19:58:30.180Z",
-      "hash": "2b0ab462bc3f6d31"
-    },
-    {
-      "id": "article:006577af37fb5c3a",
-      "type": "article",
-      "title": "Dreams Ancient and Modern",
-      "summary": "D.P. CURTIN What to make of our nocturnal fancies? Continue reading Dreams Ancient and Modern",
-      "body": "D.P. CURTIN What to make of our nocturnal fancies? Continue reading Dreams Ancient and Modern",
-      "image": {
-        "src": "data/images/f454ba59fb934c70.png",
-        "alt": "Dreams Ancient and Modern",
-        "credit": "Antigone Journal"
-      },
-      "source": {
-        "name": "Antigone Journal",
-        "url": "https://antigonejournal.com/2026/11/dreams-ancient-and-modern/",
-        "trustTier": "publication",
-        "author": "Antigone",
-        "date": "Sun, 22 Nov 2026 19:20:1"
-      },
-      "tags": [
-        "classics",
-        "greek",
-        "antiquity",
-        "history",
-        "ancient religion",
-        "greek literature",
-        "latin literature",
-        "philosophy",
-        "the classical tradition"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-23T19:58:30.004Z",
-      "hash": "006577af37fb5c3a"
-    },
-    {
-      "id": "article:00fdd4d79c0c2e49",
-      "type": "article",
-      "title": "The Most Powerful Attitude You Can Take Toward Your Life and the Life of the World",
-      "summary": "\"This fluke, single, huge, cross-indexed, thermodynamic experiment of a story that the world has been inventing to tell itself at bedtime is still in embryo. It's not even the outline of a synopsis of notes toward a rough draft yet.\"",
-      "body": "\"This fluke, single, huge, cross-indexed, thermodynamic experiment of a story that the world has been inventing to tell itself at bedtime is still in embryo. It's not even the outline of a synopsis of notes toward a rough draft yet.\"",
-      "image": {
-        "src": "data/images/0d617502499f3dc7.jpg",
-        "alt": "The Most Powerful Attitude You Can Take Toward Your Life and the Life of the World",
-        "credit": "The Marginalian"
-      },
-      "source": {
-        "name": "The Marginalian",
-        "url": "https://www.themarginalian.org/2026/11/22/richard-powers-advice/",
-        "trustTier": "publication",
-        "author": "Maria Popova",
-        "date": "Sun, 22 Nov 2026 05:45:4"
-      },
-      "tags": [
-        "ideas",
-        "literature",
-        "art",
-        "philosophy",
-        "culture",
-        "psychology",
-        "books",
-        "richard powers"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-23T19:58:29.972Z",
-      "hash": "00fdd4d79c0c2e49"
-    },
-    {
-      "id": "article:74b0d990648512bd",
-      "type": "article",
-      "title": "Is Everything We Think About Antidepressants Wrong?",
-      "summary": "This week on Conversations with Coleman, Dr. Mark Horowitz breaks down why he thinks depression is better explained by the circumstances of our lives than the chemistry of our brains.",
-      "body": "This week on Conversations with Coleman, Dr. Mark Horowitz breaks down why he thinks depression is better explained by the circumstances of our lives than the chemistry of our brains.",
-      "image": {
-        "src": "data/images/13138d473cf15407.jpg",
-        "alt": "Is Everything We Think About Antidepressants Wrong?",
-        "credit": "The Free Press"
-      },
-      "source": {
-        "name": "The Free Press",
-        "url": "https://www.thefp.com/p/is-everything-we-think-about-antidepressants-wrong",
-        "trustTier": "publication",
-        "author": "Coleman Hughes",
-        "date": "Mon, 23 Nov 2026 10:02:4"
-      },
-      "tags": [
-        "news",
-        "culture",
-        "opinion"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-23T19:58:29.541Z",
-      "hash": "74b0d990648512bd",
-      "expires": "2026-12-23T19:58:29.541Z"
-    },
-    {
-      "id": "article:823a2ea1e4c3204c",
-      "type": "article",
-      "title": "Summit House/Prospect House in Hadley, Massachusetts",
-      "summary": "The 400-plus-acre Skinner State Park adjoins the 3,000-acre Mount Holyoke Range State Park, where visitors can enjoy scenic vistas, picnic areas, and more than 40 miles of trails open year-round. At the heart of Skinner State Park stands the Prospect House, better known as the Summit House, a…",
-      "body": "The 400-plus-acre Skinner State Park adjoins the 3,000-acre Mount Holyoke Range State Park, where visitors can enjoy scenic vistas, picnic areas, and more than 40 miles of trails open year-round. At the heart of Skinner State Park stands the Prospect House, better known as the Summit House, a hotel that opened in 1851 and quickly became a fashionable destination for wealthy travelers from eastern Massachusetts and New York City. During its heyday, the hotel welcomed an impressive array of notable guests. Jenny Lind, the celebrated opera singer known as the “Swedish Nightingale,” visited in…",
-      "image": {
-        "src": "data/images/7690d51fa1b421d0.jpg",
-        "alt": "Summit House/Prospect House in Hadley, Massachusetts",
-        "credit": "Atlas Obscura"
-      },
-      "source": {
-        "name": "Atlas Obscura",
-        "url": "https://www.atlasobscura.com/places/summit-house-prospect-house",
-        "trustTier": "publication",
-        "date": "Mon, 23 Nov 2026 12:00:0"
-      },
-      "tags": [
-        "curiosities",
-        "places",
-        "history",
-        "mountains",
-        "railroads",
-        "funicular",
-        "state parks",
-        "parks"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-23T19:58:29.330Z",
-      "hash": "823a2ea1e4c3204c"
-    },
-    {
-      "id": "article:fee9317168849474",
-      "type": "article",
-      "title": "Indianola in Port Lavaca, Texas",
-      "summary": "Indianola, Texas a coastal town that was once the second largest port in Texas next to at the time Galveston.In 1956 the port received a shipment of camels as part of the United States Camel Corps experiment to replace horses and mules as the primary work animal for southwestern America. During…",
-      "body": "Indianola, Texas a coastal town that was once the second largest port in Texas next to at the time Galveston.In 1956 the port received a shipment of camels as part of the United States Camel Corps experiment to replace horses and mules as the primary work animal for southwestern America. During the Civil War, it was occupied by the Union army, once in 1862, then again a year later. Part of that regiment later drowned moving from Indianola to Matagorda island. The island was later hit twice again, this time by hurricanes, in 1876 and 1886. The second hurricane was accompanied by a major fire…",
-      "image": {
-        "src": "data/images/b27ce984638cda05.jpg",
-        "alt": "Indianola in Port Lavaca, Texas",
-        "credit": "Atlas Obscura"
-      },
-      "source": {
-        "name": "Atlas Obscura",
-        "url": "https://www.atlasobscura.com/places/indianola",
-        "trustTier": "publication",
-        "date": "Mon, 23 Nov 2026 14:00:0"
-      },
-      "tags": [
-        "curiosities",
-        "places",
-        "history",
-        "abandoned",
-        "ghost towns"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-23T19:58:29.329Z",
-      "hash": "fee9317168849474"
-    },
-    {
-      "id": "poetry:2c7ae529cfc3d36b",
-      "type": "poem",
-      "title": "\"I have heard the sunset song of the birches,\"",
-      "summary": "\"I have heard the sunset song of the birches,\nA white melody in the silence,\nI have seen a quarrel of the pines.\nAt nightfall",
-      "body": "\"I have heard the sunset song of the birches,\nA white melody in the silence,\nI have seen a quarrel of the pines.\nAt nightfall\nThe little grasses have rushed by me\nWith the wind men.\nThese things have I lived,\" quoth the maniac,\n\"Possessing only eyes and ears.\nBut you --\nYou don green spectacles before you look at roses.\"",
-      "source": {
-        "name": "Stephen Crane · PoetryDB",
-        "url": "https://poetrydb.org/title/%22I%20have%20heard%20the%20sunset%20song%20of%20the%20birches%2C%22",
-        "trustTier": "community",
-        "author": "Stephen Crane"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-23T19:58:27.414Z",
-      "hash": "2c7ae529cfc3d36b"
-    },
-    {
-      "id": "poetry:91833423bbfde8af",
-      "type": "poem",
-      "title": "To----",
-      "summary": "I heed not that my earthly lot\n  Hath--little of Earth in it--\nThat years of love have been forgot\n  In the hatred of a minute:--",
-      "body": "I heed not that my earthly lot\n  Hath--little of Earth in it--\nThat years of love have been forgot\n  In the hatred of a minute:--\nI mourn not that the desolate\n  Are happier, sweet, than I,\nBut that _you_ sorrow for _my_ fate\n  Who am a passer-by.",
-      "source": {
-        "name": "Edgar Allan Poe · PoetryDB",
-        "url": "https://poetrydb.org/title/To----",
-        "trustTier": "community",
-        "author": "Edgar Allan Poe"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-23T19:58:27.414Z",
-      "hash": "91833423bbfde8af"
-    },
-    {
-      "id": "art:si:ld1-1721734507487-1721734556293-0",
-      "type": "art",
-      "title": "Trochilidae",
-      "summary": "NMNH - Vertebrate Zoology - Birds Division · 1960s",
-      "body": "NMNH - Vertebrate Zoology - Birds Division\n1960s",
-      "image": {
-        "src": "data/images/ecf05457dedd24e1.jpg",
-        "alt": "Trochilidae",
-        "credit": "NMNH - Vertebrate Zoology - Birds Division · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "http://n2t.net/ark:/65665/377e75f39-4138-4034-81fd-efd7ec9c21a6",
-        "trustTier": "encyclopedic",
-        "date": "1960s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "bird"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-23T19:58:26.899Z",
-      "hash": "e9a5eab29fe42cfd"
-    },
-    {
-      "id": "art:si:ld1-1643413142180-1643413177872-0",
-      "type": "art",
-      "title": "Lampornis castaneoventris",
-      "summary": "NMNH - Vertebrate Zoology - Birds Division · 1990s",
-      "body": "NMNH - Vertebrate Zoology - Birds Division\n1990s",
-      "image": {
-        "src": "data/images/af089b90d0848d95.jpg",
-        "alt": "Lampornis castaneoventris",
-        "credit": "NMNH - Vertebrate Zoology - Birds Division · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "http://n2t.net/ark:/65665/37ed42580-4e33-40f7-9fe3-2c4f58d091c8",
-        "trustTier": "encyclopedic",
-        "date": "1990s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "bird"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-23T19:58:26.899Z",
-      "hash": "003d3194f089afba"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399940080-0",
-      "type": "art",
-      "title": "Designs for Wallpaper and Textiles: Flowers and Birds",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1800s · Design drawings",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1800s · Design drawings",
-      "image": {
-        "src": "data/images/899b822c927ab442.jpg",
-        "alt": "Designs for Wallpaper and Textiles: Flowers and Birds",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/141160",
-        "trustTier": "encyclopedic",
-        "date": "1800s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "bird",
-        "design drawings"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-23T19:58:26.899Z",
-      "hash": "acd1053b1d07391b"
-    },
-    {
-      "id": "apod:2006-02-08",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap060208.html",
-        "trustTier": "encyclopedic",
-        "date": "2006-02-08"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:23.031Z",
-      "hash": "c2c922f86a32f6fe"
-    },
-    {
-      "id": "apod:2012-02-07",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap120207.html",
-        "trustTier": "encyclopedic",
-        "date": "2012-02-07"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:23.031Z",
-      "hash": "2550558146adc189"
-    },
-    {
-      "id": "apod:2004-01-07",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap040107.html",
-        "trustTier": "encyclopedic",
-        "date": "2004-01-07"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:23.031Z",
-      "hash": "08ea9fe96a6f2908"
-    },
-    {
-      "id": "apod:2014-10-17",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© CARA Project"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap141017.html",
-        "trustTier": "encyclopedic",
-        "date": "2014-10-17"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:23.031Z",
-      "hash": "788647d3a3c39d59"
-    },
-    {
-      "id": "apod:2020-08-22",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© IMP Team"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap200822.html",
-        "trustTier": "encyclopedic",
-        "date": "2020-08-22"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:23.031Z",
-      "hash": "271c82186f4a01d1"
-    },
-    {
-      "id": "onthisday:11-23:2003:80a5607f573bd981",
-      "type": "history",
-      "title": "2003: Rose Revolution",
-      "summary": "Rose Revolution: Eduard Shevardnadze resigned as President of Georgia following weeks of mass protests over disputed election results.",
-      "body": "Rose Revolution: Eduard Shevardnadze resigned as President of Georgia following weeks of mass protests over disputed election results.",
-      "image": {
-        "src": "data/images/6e98f178e72c4cb3.jpg",
-        "alt": "Rose Revolution",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Rose_Revolution",
-        "trustTier": "encyclopedic",
-        "date": "11-23"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:15.609Z",
-      "hash": "76b9bece909f2ba3",
-      "expires": "2026-11-26T19:58:15.609Z"
-    },
-    {
-      "id": "onthisday:11-23:1867:0a232ac7f7953446",
-      "type": "history",
-      "title": "1867: Manchester Martyrs",
-      "summary": "The Manchester Martyrs were hanged in Manchester, England, for involvement in a scheme to free two Irish nationalists from custody in which a police officer was killed.",
-      "body": "The Manchester Martyrs were hanged in Manchester, England, for involvement in a scheme to free two Irish nationalists from custody in which a police officer was killed.",
-      "image": {
-        "src": "data/images/a6756f58e6704e21.jpg",
-        "alt": "Manchester Martyrs",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Manchester_Martyrs",
-        "trustTier": "encyclopedic",
-        "date": "11-23"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:15.609Z",
-      "hash": "a494b38ea858f47d",
-      "expires": "2026-11-26T19:58:15.609Z"
-    },
-    {
-      "id": "onthisday:11-23:2007:04e942fa4aa4352a",
-      "type": "history",
-      "title": "2007: MV Explorer (1969)",
-      "summary": "MS Explorer became the first cruise ship to sink in the Southern Ocean.",
-      "body": "MS Explorer became the first cruise ship to sink in the Southern Ocean.",
-      "image": {
-        "src": "data/images/49d1b10cf1383e83.jpg",
-        "alt": "MV Explorer (1969)",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/MV_Explorer_(1969)",
-        "trustTier": "encyclopedic",
-        "date": "11-23"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:15.609Z",
-      "hash": "cb0783b24dd17484",
-      "expires": "2026-11-26T19:58:15.609Z"
-    },
-    {
-      "id": "wikipedia:59639707",
-      "type": "wiki",
-      "title": "Daguao, Naguabo, Puerto Rico",
-      "summary": "Daguao is a barrio in the municipality of Naguabo, Puerto Rico. Its population in 2010 was 2,273.",
-      "body": "Daguao is a barrio in the municipality of Naguabo, Puerto Rico. Its population in 2010 was 2,273.",
-      "image": {
-        "src": "data/images/7ad67cdc19993e3f.jpg",
-        "alt": "Daguao, Naguabo, Puerto Rico",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Daguao%2C_Naguabo%2C_Puerto_Rico",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:15.600Z",
-      "hash": "859ba7a2d741f61b"
-    },
-    {
-      "id": "wikipedia:7717291",
-      "type": "wiki",
-      "title": "Liechtenstein at the 1936 Summer Olympics",
-      "summary": "Liechtenstein competed at the 1936 Summer Olympics in Berlin, Germany, which took place from 1 to 16 August 1936. It was the first Summer Olympics in which Liechtenstein competed, as the Liechtenstein Olympic Committee had been founded the year prior. Six male competitors took part in five events in three sports.…",
-      "body": "Liechtenstein competed at the 1936 Summer Olympics in Berlin, Germany, which took place from 1 to 16 August 1936. It was the first Summer Olympics in which Liechtenstein competed, as the Liechtenstein Olympic Committee had been founded the year prior. Six male competitors took part in five events in three sports. None of them won medals.",
-      "image": {
-        "src": "data/images/27e0f8ef44b56a5e.png",
-        "alt": "Liechtenstein at the 1936 Summer Olympics",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Liechtenstein_at_the_1936_Summer_Olympics",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:15.502Z",
-      "hash": "72347b3284d5aa30"
-    },
-    {
-      "id": "wikipedia:17889702",
-      "type": "wiki",
-      "title": "Kunming University of Science and Technology",
-      "summary": "Kunming University of Science and Technology (KUST) (昆明理工大学) is in Kunming, the capital city of Yunnan Province, Southwestern China.",
-      "body": "Kunming University of Science and Technology (KUST) (昆明理工大学) is in Kunming, the capital city of Yunnan Province, Southwestern China.",
-      "image": {
-        "src": "data/images/3006aa8f96b553fb.png",
-        "alt": "Kunming University of Science and Technology",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Kunming_University_of_Science_and_Technology",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:14.432Z",
-      "hash": "545d7063ede35a6d"
-    },
-    {
-      "id": "wikipedia:43483454",
-      "type": "wiki",
-      "title": "Aart den Boer",
-      "summary": "Aart den Boer was a Dutch architect and contractor.",
-      "body": "Aart den Boer was a Dutch architect and contractor.",
-      "image": {
-        "src": "data/images/f1d8bcb049bc3396.jpg",
-        "alt": "Aart den Boer",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Aart_den_Boer",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-23T19:58:14.317Z",
-      "hash": "8adaf9bf311d5700"
-    },
-    {
-      "id": "chess:IxupU",
-      "type": "chess",
-      "title": "White to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 2030. Find the best line for white.",
-      "body": "Solution, from → to: e4→g3, e5→f3, g2→f3, h5→h4, f3→g4. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "2kr1bnr/ppp1pppp/8/4n2q/4N1b1/5N2/PPPPBPPP/R1BQ1RK1 w - - 1 1",
-        "lastMove": "c6e5"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/IxupU",
-        "trustTier": "community",
-        "date": "Sun, 22 Nov 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "opening",
-        "long",
-        "advantage"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-22T16:04:20.606Z",
-      "hash": "802102fe4d9a5f94"
-    },
-    {
-      "id": "trivia:4335cf25a890d5c4",
-      "type": "trivia",
-      "title": "Who won the 2011 Stanley Cup?",
-      "summary": "Is it: Boston Bruins · New York Rangers · Montreal Canadiens · Toronto Maple Leafs?",
-      "body": "Answer: Boston Bruins.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "sports"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-22T16:04:18.134Z",
-      "hash": "4335cf25a890d5c4"
-    },
-    {
-      "id": "trivia:1a54102b08b04a49",
-      "type": "trivia",
-      "title": "In World War I, what was the name of the alliance of Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria?",
-      "summary": "Is it: Authoritarian Alliance · The Axis Powers · The Central Powers · The Federation of Empires?",
-      "body": "Answer: The Central Powers.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "history"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-22T16:04:18.134Z",
-      "hash": "1a54102b08b04a49"
-    },
-    {
-      "id": "trivia:54bafbad07ae6099",
-      "type": "trivia",
-      "title": "Which Japanese company is the world's largest manufacturer of motorcycles?",
-      "summary": "Is it: Yamaha · Kawasaki · Honda · Suzuki?",
-      "body": "Answer: Honda.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "vehicles"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-22T16:04:18.134Z",
-      "hash": "54bafbad07ae6099"
     },
     {
       "id": "curated:handwriting-beats-typing",

@@ -1,7 +1,735 @@
 {
-  "generatedAt": "2026-12-12T01:19:30.660Z",
+  "generatedAt": "2026-12-12T23:52:56.683Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:ZV6wD",
+      "type": "chess",
+      "title": "Black to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 2042. Find the best line for black.",
+      "body": "Solution, from → to: a1→d1, e1→d1, a8→a1, d2→b1, a1→b1, d1→d2, g5→f3, d2→c3, b1→b3. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "r5k1/3Q1pPp/8/1pB3n1/3n4/3PP3/3N1P2/q2BK2R b K - 0 1",
+        "lastMove": "d6c5"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/ZV6wD",
+        "trustTier": "community",
+        "date": "Sat, 12 Dec 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "verylong",
+        "matein5",
+        "middlegame",
+        "attraction"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-12T23:52:49.797Z",
+      "hash": "b04fa66d3730b976"
+    },
+    {
+      "id": "trivia:8c666cc793d34ce8",
+      "type": "trivia",
+      "title": "In Monster Hunter Generations, which of the following monsters are a part of the \"Fated Four\"?",
+      "summary": "Is it: Astalos · Arzuros · Malfestio · Gore Magala?",
+      "body": "Answer: Astalos.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "video games"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:52:46.131Z",
+      "hash": "8c666cc793d34ce8"
+    },
+    {
+      "id": "trivia:e3bc69197a623b18",
+      "type": "trivia",
+      "title": "This trope refers to minor characters that are killed off to show how a monster works.",
+      "summary": "Is it: Minions · Red Shirt · Cannon Fodder · Expendables?",
+      "body": "Answer: Red Shirt.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "film"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:52:46.131Z",
+      "hash": "e3bc69197a623b18"
+    },
+    {
+      "id": "trivia:b03fcb79c5918acf",
+      "type": "trivia",
+      "title": "Which of the following rings from the DC Comics' \"Lantern Corps\" are classified as Parasitic?",
+      "summary": "Is it: Indigo (Compassion) · Yellow (Fear) · White (Life) · Green (Willpower)?",
+      "body": "Answer: Indigo (Compassion).",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "comics"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-12T23:52:46.131Z",
+      "hash": "b03fcb79c5918acf"
+    },
+    {
+      "id": "trivia:c8d0dc9c8ea53178",
+      "type": "trivia",
+      "title": "Under which name was Rodrigo Borgia made Pope?",
+      "summary": "Is it: John Paul II · Rodrigo I · Pius VII · Alexander VI?",
+      "body": "Answer: Alexander VI.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:52:46.131Z",
+      "hash": "c8d0dc9c8ea53178"
+    },
+    {
+      "id": "comic:smbc:0aaf34a534f3a04d",
+      "type": "comic",
+      "title": "Language",
+      "summary": "Interestingly labor force participation stays at 100%",
+      "image": {
+        "src": "data/images/7aaecca98b705fc9.webp",
+        "alt": "Interestingly labor force participation stays at 100%",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/language-7",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Sat, 12 Dec 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-12T23:52:44.368Z",
+      "hash": "0aaf34a534f3a04d"
+    },
+    {
+      "id": "comic:xkcd:3139",
+      "type": "comic",
+      "title": "Chess Variant",
+      "summary": "The draw-by-repetition rule does a good job of keeping players from sliding a tile back and forth repeatedly, but the tiles definitely introduce some weird en passant and castling edge cases.",
+      "image": {
+        "src": "data/images/eb17988f105e1fa9.png",
+        "alt": "The draw-by-repetition rule does a good job of keeping players from sliding a tile back and forth repeatedly, but the tiles definitely introduce some weird en passant and castling edge cases.",
+        "credit": "xkcd #3139 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/3139/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2025-09-08"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-12T23:52:43.921Z",
+      "hash": "16d55e16c4d12018"
+    },
+    {
+      "id": "food:ef8faf64f36d94c3",
+      "type": "food",
+      "title": "Vegetable Pot Pie",
+      "summary": "This hearty vegetable pot pie is made with a flaky, all-butter pie crust encasing a creamy, herbed potato, carrot, pea and onion filling. A homemade savory pie like this is such a treat! There are a couple tips you should know to help you take it from good to exceptional. Continue reading…",
+      "body": "This hearty vegetable pot pie is made with a flaky, all-butter pie crust encasing a creamy, herbed potato, carrot, pea and onion filling. A homemade savory pie like this is such a treat! There are a couple tips you should know to help you take it from good to exceptional. Continue reading Vegetable Pot Pie on 101 Cookbooks",
+      "image": {
+        "src": "data/images/342edbe77fc2b780.jpg",
+        "alt": "Vegetable Pot Pie",
+        "credit": "101 Cookbooks"
+      },
+      "source": {
+        "name": "101 Cookbooks",
+        "url": "https://www.101cookbooks.com/vegetable-pot-pie/",
+        "trustTier": "community",
+        "author": "Heidi Swanson",
+        "date": "Mon, 12 Oct 2026 23:07:4"
+      },
+      "tags": [
+        "cooking",
+        "recipe",
+        "food",
+        "100+ vegetarian recipes",
+        "baking recipes",
+        "dinner ideas",
+        "fall",
+        "main course recipes",
+        "pies and tart recipes",
+        "winter"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:52:43.651Z",
+      "hash": "ef8faf64f36d94c3"
+    },
+    {
+      "id": "craft:f14bc00122c0af63",
+      "type": "craft",
+      "title": "Cool Crowdfunding: Multi-Materials, Metal, Music",
+      "summary": "There're plenty of crowdfunding campaigns for printers with toolchangers. But there's also boards to get more from your old iPod or CYD. The post Cool Crowdfunding: Multi-Materials, Metal, Music appeared first on Make: DIY Projects and Ideas for Makers.",
+      "body": "There're plenty of crowdfunding campaigns for printers with toolchangers. But there's also boards to get more from your old iPod or CYD. The post Cool Crowdfunding: Multi-Materials, Metal, Music appeared first on Make: DIY Projects and Ideas for Makers.",
+      "image": {
+        "src": "data/images/76e94cc455601736.jpg",
+        "alt": "Cool Crowdfunding: Multi-Materials, Metal, Music",
+        "credit": "Make:"
+      },
+      "source": {
+        "name": "Make:",
+        "url": "https://makezine.com/article/maker-news/cool-crowdfunding-multi-materials-metal-music/",
+        "trustTier": "publication",
+        "author": "Sam Freeman",
+        "date": "Tue, 08 Dec 2026 23:15:0"
+      },
+      "tags": [
+        "making",
+        "diy",
+        "craft",
+        "maker news",
+        "3d printer",
+        "cnc",
+        "cool crowdfunding",
+        "ipod"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:52:43.153Z",
+      "hash": "f14bc00122c0af63"
+    },
+    {
+      "id": "word:438a7727880f7b9b",
+      "type": "word",
+      "title": "etymology",
+      "summary": "Noun: The scientific study of the origin and evolution of a word's semantic meaning across time, including its constituent morphemes and phonemes.",
+      "body": "1. The scientific study of the origin and evolution of a word's semantic meaning across time, including its constituent morphemes and phonemes.\n2. The entire catalogue of meanings that a word, morpheme, or sign has carried throughout its history.\n3. An account of the origin and historical development of a word as presented in a dictionary or the like.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/etymology",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T23:52:40.994Z",
+      "hash": "438a7727880f7b9b"
+    },
+    {
+      "id": "article:122022384d9e7776",
+      "type": "article",
+      "title": "The Criterion Mobile Closet Heads to the Sundance Film Festival’s Inaugural Edition in Boulder, Colorado",
+      "summary": "Since its debut in 2024 at the New York Film Festival, the Criterion Mobile Closet has made wildly successful stops in cities across the United States and Canada.Next month, Criterion is bringing the Mobile Closet to the opening weekend of the Sundance Film Festival’s inaugural edition in Boulder,…",
+      "body": "Since its debut in 2024 at the New York Film Festival, the Criterion Mobile Closet has made wildly successful stops in cities across the United States and Canada.Next month, Criterion is bringing the Mobile Closet to the opening weekend of the Sundance Film Festival’s inaugural edition in Boulder, Colarado: January 23–24, 2027.Enter the timed-entry lottery for a chance to visit, explore the Criterion Collection, and make your own Closet Picks video.See the official rules for eligibility and full details. How to Enter For the Criterion Mobile Closet’s stop at the Sundance Film Festival, there…",
+      "image": {
+        "src": "data/images/7a62e0636a0c4719.jpg",
+        "alt": "The Criterion Mobile Closet Heads to the Sundance Film Festival’s Inaugural Edition in Boulder, Colorado",
+        "credit": "The Current (Criterion)"
+      },
+      "source": {
+        "name": "The Current (Criterion)",
+        "url": "https://www.criterion.com/current/posts/9354-the-criterion-mobile-closet-heads-to-the-sundance-film-festival-s-inaugural-edition-in-boulder-colorado",
+        "trustTier": "publication",
+        "date": "Thu, 10 Dec 2026 13:04:0"
+      },
+      "tags": [
+        "film",
+        "essay",
+        "criticism"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:52:00.778Z",
+      "hash": "122022384d9e7776"
+    },
+    {
+      "id": "article:bc4399f5ba044401",
+      "type": "article",
+      "title": "The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame?",
+      "summary": "Or does evolution provide other clues? The post The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame? appeared first on Nautilus.",
+      "body": "Or does evolution provide other clues? The post The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame? appeared first on Nautilus.",
+      "image": {
+        "src": "data/images/cefc0ee5e410af78.jpg",
+        "alt": "The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame?",
+        "credit": "Nautilus"
+      },
+      "source": {
+        "name": "Nautilus",
+        "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/",
+        "trustTier": "publication",
+        "author": "Peter Vickers",
+        "date": "Sat, 12 Dec 2026 13:00:0"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "nature",
+        "astronomy"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:51:53.819Z",
+      "hash": "bc4399f5ba044401"
+    },
+    {
+      "id": "article:f697bc98a2b78496",
+      "type": "article",
+      "title": "The Science of Immortality and the Fundamental Law of Finding Meaning in Our Mortal Lives",
+      "summary": "We are proteins lit up with purpose that live suspended between the improbable and the inconsequential — here we are, the wildest bet that won against the cosmic odds of otherwise, perishable miracles of chemistry and chance only here for a little while: We live and die and the universe goes on.…",
+      "body": "We are proteins lit up with purpose that live suspended between the improbable and the inconsequential — here we are, the wildest bet that won against the cosmic odds of otherwise, perishable miracles of chemistry and chance only here for a little while: We live and die and the universe goes on. The great question, the only real question, is how not to waste your life. That is the question physicist Alan Lightman takes up in his philosophical novel Preparing for Nothingness (public library). Having written so movingly about what happens when we die, he turns to what it takes… read article",
+      "image": {
+        "src": "data/images/313dc797749fbe9c.jpg",
+        "alt": "The Science of Immortality and the Fundamental Law of Finding Meaning in Our Mortal Lives",
+        "credit": "The Marginalian"
+      },
+      "source": {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/12/11/alan-lightman-preparing-for-nothingness-immortality/",
+        "trustTier": "publication",
+        "author": "Maria Popova",
+        "date": "Sat, 12 Dec 2026 03:14:2"
+      },
+      "tags": [
+        "ideas",
+        "literature",
+        "art",
+        "philosophy",
+        "culture",
+        "science",
+        "alan lightman",
+        "books"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:51:53.465Z",
+      "hash": "f697bc98a2b78496"
+    },
+    {
+      "id": "article:7ac86432cd771ac7",
+      "type": "article",
+      "title": "5 Uncommon Gifts to Bring Unabashed Delight",
+      "summary": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose. It was not a means to an end. It achieved nothing. It was done…",
+      "body": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose. It was not a means to an end. It achieved nothing. It was done purely for delight. I in turn took inordinate delight in her delight, so that passing between us was no longer an object but a bright reason to be alive. The crowning achievement of our consciousness may not be our capacity for… read article",
+      "image": {
+        "src": "data/images/be6b76a0955e957c.jpg",
+        "alt": "5 Uncommon Gifts to Bring Unabashed Delight",
+        "credit": "The Marginalian"
+      },
+      "source": {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
+        "trustTier": "publication",
+        "author": "Maria Popova",
+        "date": "Sat, 12 Dec 2026 18:59:3"
+      },
+      "tags": [
+        "ideas",
+        "literature",
+        "art",
+        "philosophy",
+        "culture",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:51:53.465Z",
+      "hash": "7ac86432cd771ac7"
+    },
+    {
+      "id": "article:5a66a356bde3cbe1",
+      "type": "article",
+      "title": "Chu Dang Ya Volcano in Bien Ho, Vietnam",
+      "summary": "Rising silently above the basalt plains of Gia Lai, Chu Dang Ya presents a mesmerizing geological juxtaposition of violent ancient origins and serene highland life. Millions of years ago, this land was a raging inferno of molten magma, leaving behind an extraordinary volcanic complex defined by…",
+      "body": "Rising silently above the basalt plains of Gia Lai, Chu Dang Ya presents a mesmerizing geological juxtaposition of violent ancient origins and serene highland life. Millions of years ago, this land was a raging inferno of molten magma, leaving behind an extraordinary volcanic complex defined by three massive, adjacent funnel-shaped craters. Known in the indigenous Jrai language as the \"wild ginger mountain,\" the dormant giant's once-scorched slopes are now covered in vibrant basalt soil, creating a lush amphitheater where local farmers cultivate sweet potatoes and corn inside the sunken…",
+      "image": {
+        "src": "data/images/8bfcc6964f6e828f.png",
+        "alt": "Chu Dang Ya Volcano in Bien Ho, Vietnam",
+        "credit": "Atlas Obscura"
+      },
+      "source": {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/chu-dang-ya-volcano",
+        "trustTier": "publication",
+        "date": "Fri, 11 Dec 2026 16:00:0"
+      },
+      "tags": [
+        "curiosities",
+        "places",
+        "history",
+        "mountains",
+        "volcanoes"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:51:52.641Z",
+      "hash": "5a66a356bde3cbe1"
+    },
+    {
+      "id": "article:e27efddeb09e9060",
+      "type": "article",
+      "title": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
+      "summary": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
+      "body": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
+      "source": {
+        "name": "Arts & Letters Daily",
+        "url": "https://asteriskmag.substack.com/p/the-rise-and-fall-of-victorian-poetry",
+        "trustTier": "publication"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "criticism"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:51:52.309Z",
+      "hash": "e27efddeb09e9060"
+    },
+    {
+      "id": "article:e75a09f68d159831",
+      "type": "article",
+      "title": "Ani",
+      "summary": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night- by Aeon VideoWatch on Aeon",
+      "body": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night- by Aeon VideoWatch on Aeon",
+      "image": {
+        "src": "data/images/dfbaab70fa08cc6c.jpg",
+        "alt": "Ani",
+        "credit": "Aeon"
+      },
+      "source": {
+        "name": "Aeon",
+        "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+        "trustTier": "publication",
+        "author": "Aeon Video",
+        "date": "Thu, 10 Dec 2026 11:01:0"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "philosophy"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:51:49.975Z",
+      "hash": "e75a09f68d159831"
+    },
+    {
+      "id": "greek:d400c7e173bfe638",
+      "type": "greek",
+      "title": "υἱός",
+      "summary": "υἱός — “son” · noun",
+      "body": "Note: ὁ υἱός\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%CF%85%E1%BC%B1%CF%8C%CF%82#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "noun",
+        "noun_masc_2nd"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T23:51:49.798Z",
+      "hash": "d400c7e173bfe638"
+    },
+    {
+      "id": "greek:d6ec919479d8a208",
+      "type": "greek",
+      "title": "λέγω",
+      "summary": "λέγω — “I say, speak” · verb",
+      "body": "Note: regular -ω verb; 3sg λέγει\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%CE%BB%CE%AD%CE%B3%CF%89#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "verb"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T23:51:49.798Z",
+      "hash": "d6ec919479d8a208"
+    },
+    {
+      "id": "poetry:3daa7ebc965b760e",
+      "type": "poem",
+      "title": "Farewell",
+      "summary": "Farewell to the bushy clump close to the river\nAnd the flags where the butter-bump hides in for ever;\nFarewell to the weedy nook, hemmed in by waters;\nFarewell to the miller's brook and his three bonny daughters;",
+      "body": "Farewell to the bushy clump close to the river\nAnd the flags where the butter-bump hides in for ever;\nFarewell to the weedy nook, hemmed in by waters;\nFarewell to the miller's brook and his three bonny daughters;\nFarewell to them all while in prison I lie--\nIn the prison a thrall sees nought but the sky.\n\nShut out are the green fields and birds in the bushes;\nIn the prison yard nothing builds, blackbirds or thrushes,\nFarewell to the old mill and dash of the waters,\nTo the miller and, dearer still, to his three bonny daughters.\n\nIn the nook, the large burdock grows near the green willow;\nIn the flood, round the moorcock dashes under the billow;\nTo the old mill farewell, to the lock, pens, and waters,\nTo the miller himsel', and his three bonny daughters.",
+      "source": {
+        "name": "John Clare · PoetryDB",
+        "url": "https://poetrydb.org/title/Farewell",
+        "trustTier": "community",
+        "author": "John Clare"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:51:49.796Z",
+      "hash": "3daa7ebc965b760e"
+    },
+    {
+      "id": "poetry:1b5e161099d234ac",
+      "type": "poem",
+      "title": "The Canterbury Tales: The Sompnour's Tale",
+      "summary": "THE PROLOGUE.\nThe Sompnour in his stirrups high he stood,\nUpon this Friar his hearte was so wood,\nThat like an aspen leaf he quoke for ire:",
+      "body": "THE PROLOGUE.\n\nThe Sompnour in his stirrups high he stood,\nUpon this Friar his hearte was so wood,\nThat like an aspen leaf he quoke for ire:\n\"Lordings,\" quoth he, \"but one thing I desire;\nI you beseech, that of your courtesy,\nSince ye have heard this false Friar lie,\nAs suffer me I may my tale tell\nThis Friar boasteth that he knoweth hell,\nAnd, God it wot, that is but little wonder,\nFriars and fiends be but little asunder.\nFor, pardie, ye have often time heard tell,\nHow that a friar ravish'd was to hell\nIn spirit ones by a visioun,\nAnd, as an angel led him up and down,\nTo shew him all the paines that there were,\nIn all the place saw he not a frere;\nOf other folk he saw enough in woe.\nUnto the angel spake the friar tho;\n'Now, Sir,' quoth he, 'have friars such a grace,\nThat none of them shall come into this place?'\n'Yes' quoth the angel; 'many a millioun:'\nAnd unto Satanas he led him down.\n'And now hath Satanas,' said he, 'a tail\nBroader than of a carrack is the sail.\nHold up thy tail, thou Satanas,' quoth he,\n'Shew forth thine erse, and let the friar see\nWhere is the nest of friars in this place.'\nAnd less than half a furlong way of space\nRight so as bees swarmen out of a hive,\nOut of the devil's erse there gan to drive\nA twenty thousand friars on a rout.\nAnd throughout hell they swarmed all about,\nAnd came again, as fast as they may gon,\nAnd in his erse they creeped every one:\nHe clapt his tail again, and lay full still.\nThis friar, when he looked had his fill\nUpon the torments of that sorry place,\nHis spirit God restored of his grace\nInto his body again, and he awoke;\nBut natheless for feare yet he quoke,\nSo was the devil's erse aye in his mind;\nThat is his heritage, of very kind\nGod save you alle, save this cursed Frere;\nMy prologue will I end in this mannere.\n\nTHE TALE.\n\nLordings, there is in Yorkshire, as I guess,\nA marshy country called Holderness,\nIn which there went a limitour about\nTo preach, and eke to beg, it is no doubt.\nAnd so befell that on a day this frere\nHad preached at a church in his mannere,\nAnd specially, above every thing,\nExcited he the people in his preaching\nTo trentals,  and to give, for Godde's sake,\nWherewith men mighte holy houses make,\nThere as divine service is honour'd,\nNot there as it is wasted and devour'd,\nNor where it needeth not for to be given,\nAs to possessioners,  that may liven,\nThanked be God, in wealth and abundance.\n\"Trentals,\" said he, \"deliver from penance\nTheir friendes' soules, as well old as young,\nYea, when that they be hastily y-sung, --\nNot for to hold a priest jolly and gay,\nHe singeth not but one mass in a day.\n\"Deliver out,\" quoth he, \"anon the souls.\nFull hard it is, with flesh-hook or with owls\nTo be y-clawed, or to burn or bake:\nNow speed you hastily, for Christe's sake.\"\nAnd when this friar had said all his intent,\nWith qui cum patre forth his way he went,\nWhen folk in church had giv'n him what them lest;\nHe went his way, no longer would he rest,\nWith scrip and tipped staff, y-tucked high:\nIn every house he gan to pore and pry,\nAnd begged meal and cheese, or elles corn.\nHis fellow had a staff tipped with horn,\nA pair of tables all of ivory,\nAnd a pointel y-polish'd fetisly,\nAnd wrote alway the names, as he stood;\nOf all the folk that gave them any good,\nAskaunce that he woulde for them pray.\n\"Give us a bushel wheat, or malt, or rey,\nA Godde's kichel, or a trip of cheese,\nOr elles what you list, we may not chese;\nA Godde's halfpenny,  or a mass penny;\nOr give us of your brawn, if ye have any;\nA dagon of your blanket, leve dame,\nOur sister dear, -- lo, here I write your name,--\nBacon or beef, or such thing as ye find.\"\nA sturdy harlot went them aye behind,\nThat was their hoste's man, and bare a sack,\nAnd what men gave them, laid it on his back\nAnd when that he was out at door, anon\nHe planed away the names every one,\nThat he before had written in his tables:\nHe served them with nifles and with fables. --\n\n\"Nay, there thou liest, thou Sompnour,\" quoth the Frere.\n\"Peace,\" quoth our Host, \"for Christe's mother dear;\nTell forth thy tale, and spare it not at all.\"\n\"So thrive I,\" quoth this Sompnour, \"so I shall.\" --\n\nSo long he went from house to house, till he\nCame to a house, where he was wont to be\nRefreshed more than in a hundred places\nSick lay the husband man, whose that the place is,\nBed-rid upon a couche low he lay:\n\"Deus hic,\" quoth he; \"O Thomas friend, good day,\"\nSaid this friar, all courteously and soft.\n\"Thomas,\" quoth he, \"God yield it you, full oft\nHave I upon this bench fared full well,\nHere have I eaten many a merry meal.\"\nAnd from the bench he drove away the cat,\nAnd laid adown his potent and his hat,\nAnd eke his scrip, and sat himself adown:\nHis fellow was y-walked into town\nForth with his knave, into that hostelry\nWhere as he shope him that night to lie.\n\n\"O deare master,\" quoth this sicke man,\n\"How have ye fared since that March began?\nI saw you not this fortenight and more.\"\n\"God wot,\" quoth he, \"labour'd have I full sore;\nAnd specially for thy salvation\nHave I said many a precious orison,\nAnd for mine other friendes, God them bless.\nI have this day been at your church at mess,\nAnd said sermon after my simple wit,\nNot all after the text of Holy Writ;\nFor it is hard to you, as I suppose,\nAnd therefore will I teach you aye the glose.\nGlosing is a full glorious thing certain,\nFor letter slayeth, as we clerkes sayn.\nThere have I taught them to be charitable,\nAnd spend their good where it is reasonable.\nAnd there I saw our dame; where is she?\"\n\"Yonder I trow that in the yard she be,\"\nSaide this man; \"and she will come anon.\"\n\"Hey master, welcome be ye by Saint John,\"\nSaide this wife; \"how fare ye heartily?\"\n\nThis friar riseth up full courteously,\nAnd her embraceth in his armes narrow,\nAnd kiss'th her sweet, and chirketh as a sparrow\nWith his lippes: \"Dame,\" quoth he, \"right well,\nAs he that is your servant every deal.\nThanked be God, that gave you soul and life,\nYet saw I not this day so fair a wife\nIn all the churche, God so save me,\"\n\"Yea, God amend defaultes, Sir,\" quoth she;\n\"Algates welcome be ye, by my fay.\"\n\"Grand mercy, Dame; that have I found alway.\nBut of your greate goodness, by your leave,\nI woulde pray you that ye not you grieve,\nI will with Thomas speak a little throw:\nThese curates be so negligent and slow\nTo grope tenderly a conscience.\nIn shrift and preaching is my diligence\nAnd study in Peter's wordes and in Paul's;\nI walk and fishe Christian menne's souls,\nTo yield our Lord Jesus his proper rent;\nTo spread his word is alle mine intent.\"\n\"Now by your faith, O deare Sir,\" quoth she,\n\"Chide him right well, for sainte charity.\nHe is aye angry as is a pismire,\nThough that he have all that he can desire,\nThough I him wrie at night, and make him warm,\nAnd ov'r him lay my leg and eke mine arm,\nHe groaneth as our boar that lies in sty:\nOther disport of him right none have I,\nI may not please him in no manner case.\"\n\"O Thomas, je vous dis, Thomas, Thomas,\nThis maketh the fiend, this must be amended.\nIre is a thing that high God hath defended,\nAnd thereof will I speak a word or two.\"\n\"Now, master,\" quoth the wife, \"ere that I go,\nWhat will ye dine? I will go thereabout.\"\n\"Now, Dame,\" quoth he, \"je vous dis sans doute,\nHad I not of a capon but the liver,\nAnd of your white bread not but a shiver,\nAnd after that a roasted pigge's head,\n(But I would that for me no beast were dead,)\nThen had I with you homely suffisance.\nI am a man of little sustenance.\nMy spirit hath its fost'ring in the Bible.\nMy body is aye so ready and penible\nTo wake, that my stomach is destroy'd.\nI pray you, Dame, that ye be not annoy'd,\nThough I so friendly you my counsel shew;\nBy God, I would have told it but to few.\"\n\"Now, Sir,\" quoth she, \"but one word ere I go;\nMy child is dead within these weeke's two,\nSoon after that ye went out of this town.\"\n\n\"His death saw I by revelatioun,\"\nSaid this friar, \"at home in our dortour.\nI dare well say, that less than half an hour\nMter his death, I saw him borne to bliss\nIn mine vision, so God me wiss.\nSo did our sexton, and our fermerere,\nThat have been true friars fifty year, --\nThey may now, God be thanked of his love,\nMake their jubilee, and walk above.\nAnd up I rose, and all our convent eke,\nWith many a teare trilling on my cheek,\nWithoute noise or clattering of bells,\nTe Deum was our song, and nothing else,\nSave that to Christ I bade an orison,\nThanking him of my revelation.\nFor, Sir and Dame, truste me right well,\nOur orisons be more effectuel,\nAnd more we see of Christe's secret things,\nThan borel folk, although that they be kings.\nWe live in povert', and in abstinence,\nAnd borel folk in riches and dispence\nOf meat and drink, and in their foul delight.\nWe have this worlde's lust all in despight\nLazar and Dives lived diversely,\nAnd diverse guerdon hadde they thereby.\nWhoso will pray, he must fast and be clean,\nAnd fat his soul, and keep his body lean\nWe fare as saith th' apostle; cloth and food\nSuffice us, although they be not full good.\nThe cleanness and the fasting of us freres\nMaketh that Christ accepteth our prayeres.\nLo, Moses forty days and forty night\nFasted, ere that the high God full of might\nSpake with him in the mountain of Sinai:\nWith empty womb of fasting many a day\nReceived he the lawe, that was writ\nWith Godde's finger; and Eli, well ye wit,\nIn Mount Horeb, ere he had any speech\nWith highe God, that is our live's leech,\nHe fasted long, and was in contemplance.\nAaron, that had the temple in governance,\nAnd eke the other priestes every one,\nInto the temple when they shoulde gon\nTo praye for the people, and do service,\nThey woulde drinken in no manner wise\nNo drinke, which that might them drunken make,\nBut there in abstinence pray and wake,\nLest that they died: take heed what I say --\nBut they be sober that for the people pray --\nWare that, I say -- no more: for it sufficeth.\nOur Lord Jesus, as Holy Writ deviseth,\nGave us example of fasting and prayeres:\nTherefore we mendicants, we sely freres,\nBe wedded to povert' and continence,\nTo charity, humbless, and abstinence,\nTo persecution for righteousness,\nTo weeping, misericorde, and to cleanness.\nAnd therefore may ye see that our prayeres\n(I speak of us, we mendicants, we freres),\nBe to the highe God more acceptable\nThan youres, with your feastes at your table.\nFrom Paradise first, if I shall not lie,\nWas man out chased for his gluttony,\nAnd chaste was man in Paradise certain.\nBut hark now, Thomas, what I shall thee sayn;\nI have no text of it, as I suppose,\nBut I shall find it in a manner glose;\nThat specially our sweet Lord Jesus\nSpake this of friars, when he saide thus,\n'Blessed be they that poor in spirit be'\nAnd so forth all the gospel may ye see,\nWhether it be liker our profession,\nOr theirs that swimmen in possession;\nFy on their pomp, and on their gluttony,\nAnd on their lewedness!  I them defy.\nMe thinketh they be like Jovinian,\nFat as a whale, and walking as a swan;\nAll vinolent as bottle in the spence;\nTheir prayer is of full great reverence;\nWhen they for soules say the Psalm of David,\nLo, 'Buf' they say, Cor meum eructavit.\nWho follow Christe's gospel and his lore\nBut we, that humble be, and chaste, and pore,\nWorkers of Godde's word, not auditours?\nTherefore right as a hawk upon a sours\nUp springs into the air, right so prayeres\nOf charitable and chaste busy freres\nMake their sours to Godde's eares two.\nThomas, Thomas, so may I ride or go,\nAnd by that lord that called is Saint Ive,\nN'ere thou our brother, shouldest thou not thrive;\nIn our chapiter pray we day and night\nTo Christ, that he thee sende health and might,\nThy body for to wielde hastily.\n\n\"God wot,\" quoth he, \"nothing thereof feel I;\nSo help me Christ, as I in fewe years\nHave spended upon divers manner freres\nFull many a pound, yet fare I ne'er the bet;\nCertain my good have I almost beset:\nFarewell my gold, for it is all ago.\"\nThe friar answer'd, \"O Thomas, dost thou so?\nWhat needest thou diverse friars to seech?\nWhat needeth him that hath a perfect leech,\nTo seeken other leeches in the town?\nYour inconstance is your confusioun.\nHold ye then me, or elles our convent,\nTo praye for you insufficient?\nThomas, that jape it is not worth a mite;\nYour malady is for we have too lite.\nAh, give that convent half a quarter oats;\nAnd give that convent four and twenty groats;\nAnd give that friar a penny, and let him go!\nNay, nay, Thomas, it may no thing be so.\nWhat is a farthing worth parted on twelve?\nLo, each thing that is oned in himselve\nIs more strong than when it is y-scatter'd.\nThomas, of me thou shalt not be y-flatter'd,\nThou wouldest have our labour all for nought.\nThe highe God, that all this world hath wrought,\nSaith, that the workman worthy is his hire\nThomas, nought of your treasure I desire\nAs for myself, but that all our convent\nTo pray for you is aye so diligent:\nAnd for to builde Christe's owen church.\nThomas, if ye will learne for to wirch,\nOf building up of churches may ye find\nIf it be good, in Thomas' life of Ind.\nYe lie here full of anger and of ire,\nWith which the devil sets your heart on fire,\nAnd chide here this holy innocent\nYour wife, that is so meek and patient.\nAnd therefore trow me, Thomas, if thee lest,\nNe strive not with thy wife, as for the best.\nAnd bear this word away now, by thy faith,\nTouching such thing, lo, what the wise man saith:\n'Within thy house be thou no lion;\nTo thy subjects do none oppression;\nNor make thou thine acquaintance for to flee.'\nAnd yet, Thomas, eftsoones charge I thee,\nBeware from ire that in thy bosom sleeps,\nWare from the serpent, that so slily creeps\nUnder the grass, and stingeth subtilly.\nBeware, my son, and hearken patiently,\nThat twenty thousand men have lost their lives\nFor striving with their lemans and their wives.\nNow since ye have so holy and meek a wife,\nWhat needeth you, Thomas, to make strife?\nThere is, y-wis, no serpent so cruel,\nWhen men tread on his tail nor half so fell,\nAs woman is, when she hath caught an ire;\nVery vengeance is then all her desire.\nIre is a sin, one of the greate seven,\nAbominable to the God of heaven,\nAnd to himself it is destruction.\nThis every lewed vicar and parson\nCan say, how ire engenders homicide;\nIre is in sooth th' executor of pride.\nI could of ire you say so muche sorrow,\nMy tale shoulde last until to-morrow.\nAnd therefore pray I God both day and ight,\nAn irous man God send him little might.\nIt is great harm, and certes great pity\nTo set an irous man in high degree.\n\n\"Whilom there was an irous potestate,\nAs saith Senec, that during his estate\nUpon a day out rode knightes two;\nAnd, as fortune would that it were so,\nThe one of them came home, the other not.\nAnon the knight before the judge is brought,\nThat saide thus; 'Thou hast thy fellow slain,\nFor which I doom thee to the death certain.'\nAnd to another knight commanded he;\n'Go, lead him to the death, I charge thee.'\nAnd happened, as they went by the way\nToward the place where as he should dey,\nThe knight came, which men weened had been dead\nThen thoughte they it was the beste rede\nTo lead them both unto the judge again.\nThey saide, 'Lord, the knight hath not y-slain\nHis fellow; here he standeth whole alive.'\n'Ye shall be dead,' quoth he, 'so may I thrive,\nThat is to say, both one, and two, and three.'\nAnd to the firste knight right thus spake he:\n'I damned thee, thou must algate be dead:\nAnd thou also must needes lose thine head,\nFor thou the cause art why thy fellow dieth.'\nAnd to the thirde knight right thus he sayeth,\n'Thou hast not done that I commanded thee.'\nAnd thus he did do slay them alle three.\n\nIrous Cambyses was eke dronkelew,\nAnd aye delighted him to be a shrew.\nAnd so befell, a lord of his meinie,\nThat loved virtuous morality,\nSaid on a day betwixt them two right thus:\n'A lord is lost, if he be vicious.\n[An irous man is like a frantic beast,\nIn which there is of wisdom none arrest;]\nAnd drunkenness is eke a foul record\nOf any man, and namely of a lord.\nThere is full many an eye and many an ear\nAwaiting on a lord, he knows not where.\nFor Godde's love, drink more attemperly:\nWine maketh man to lose wretchedly\nHis mind, and eke his limbes every one.'\n'The reverse shalt thou see,' quoth he, 'anon,\nAnd prove it by thine own experience,\nThat wine doth to folk no such offence.\nThere is no wine bereaveth me my might\nOf hand, nor foot, nor of mine eyen sight.'\nAnd for despite he dranke muche more\nA hundred part than he had done before,\nAnd right anon this cursed irous wretch\nThis knighte's sone let before him fetch,\nCommanding him he should before him stand:\nAnd suddenly he took his bow in hand,\nAnd up the string he pulled to his ear,\nAnd with an arrow slew the child right there.\n'Now whether have I a sicker hand or non?'\nQuoth he; 'Is all my might and mind agone?\nHath wine bereaved me mine eyen sight?'\nWhy should I tell the answer of the knight?\nHis son was slain, there is no more to say.\nBeware therefore with lordes how ye play,\nSing placebo; and I shall if I can,\nBut if it be unto a poore man:\nTo a poor man men should his vices tell,\nBut not t' a lord, though he should go to hell.\nLo, irous Cyrus, thilke Persian,\nHow he destroy'd the river of Gisen,\nFor that a horse of his was drowned therein,\nWhen that he wente Babylon to win:\nHe made that the river was so small,\nThat women mighte wade it over all.\nLo, what said he, that so well teache can,\n'Be thou no fellow to an irous man,\nNor with no wood man walke by the way,\nLest thee repent;' I will no farther say.\n\n\"Now, Thomas, leve brother, leave thine ire,\nThou shalt me find as just as is as squire;\nHold not the devil's knife aye at thine heaat;\nThine anger doth thee all too sore smart;\nBut shew to me all thy confession.\"\n\"Nay,\" quoth the sicke man, \"by Saint Simon\nI have been shriven this day of my curate;\nI have him told all wholly mine estate.\nNeedeth no more to speak of it, saith he,\nBut if me list of mine humility.\"\n\"Give me then of thy good to make our cloister,\"\nQuoth he, \"for many a mussel and many an oyster,\nWhen other men have been full well at ease,\nHath been our food, our cloister for to rese:\nAnd yet, God wot, unneth the foundement\nPerformed is, nor of our pavement\nIs not a tile yet within our wones:\nBy God, we owe forty pound for stones.\nNow help, Thomas, for him that harrow'd hell,\nFor elles must we oure bookes sell,\nAnd if ye lack our predication,\nThen goes this world all to destruction.\nFor whoso from this world would us bereave,\nSo God me save, Thomas, by your leave,\nHe would bereave out of this world the sun\nFor who can teach and worken as we conne?\nAnd that is not of little time (quoth he),\nBut since Elijah was, and Elisee,\nHave friars been, that find I of record,\nIn charity, y-thanked be our Lord.\nNow, Thomas, help for sainte charity.\"\nAnd down anon he set him on his knee,\nThe sick man waxed well-nigh wood for ire,\nHe woulde that the friar had been a-fire\nWith his false dissimulation.\n\"Such thing as is in my possession,\"\nQuoth he, \"that may I give you and none other:\nYe say me thus, how that I am your brother.\"\n\"Yea, certes,\" quoth this friar, \"yea, truste well;\nI took our Dame the letter of our seal\"\n\"Now well,\" quoth he, \"and somewhat shall I give\nUnto your holy convent while I live;\nAnd in thine hand thou shalt it have anon,\nOn this condition, and other none,\nThat thou depart it so, my deare brother,\nThat every friar have as much as other:\nThis shalt thou swear on thy profession,\nWithoute fraud or cavillation.\"\n\"I swear it,\" quoth the friar, \"upon my faith.\"\nAnd therewithal his hand in his he lay'th;\n\"Lo here my faith, in me shall be no lack.\"\n\"Then put thine hand adown right by my back,\"\nSaide this man, \"and grope well behind,\nBeneath my buttock, there thou shalt find\nA thing, that I have hid in privity.\"\n\"Ah,\" thought this friar, \"that shall go with me.\"\nAnd down his hand he launched to the clift,\nIn hope for to finde there a gift.\nAnd when this sicke man felte this frere\nAbout his taile groping there and here,\nAmid his hand he let the friar a fart;\nThere is no capel drawing in a cart,\nThat might have let a fart of such a soun'.\nThe friar up start, as doth a wood lioun:\n\"Ah, false churl,\" quoth he, \"for Godde's bones,\nThis hast thou in despite done for the nones:\nThou shalt abie this fart, if that I may.\"\nHis meinie, which that heard of this affray,\nCame leaping in, and chased out the frere,\nAnd forth he went with a full angry cheer\nAnd fetch'd his fellow, there as lay his store:\nHe looked as it were a wilde boar,\nAnd grounde with his teeth, so was he wroth.\nA sturdy pace down to the court he go'th,\nWhere as there wonn'd a man of great honour,\nTo whom that he was always confessour:\nThis worthy man was lord of that village.\nThis friar came, as he were in a rage,\nWhere as this lord sat eating at his board:\nUnnethes might the friar speak one word,\nTill at the last he saide, \"God you see.\"\n\nThis lord gan look, and said, \"Ben'dicite!\nWhat? Friar John, what manner world is this?\nI see well that there something is amiss;\nYe look as though the wood were full of thieves.\nSit down anon, and tell me what your grieve is,\nAnd it shall be amended, if I may.\"\n\"I have,\" quoth he, \"had a despite to-day,\nGod yielde you, adown in your village,\nThat in this world is none so poor a page,\nThat would not have abominatioun\nOf that I have received in your town:\nAnd yet ne grieveth me nothing so sore,\nAs that the olde churl, with lockes hoar,\nBlasphemed hath our holy convent eke.\"\n\"Now, master,\" quoth this lord, \"I you beseek\" --\n\"No master, Sir,\" quoth he, \"but servitour,\nThough I have had in schoole that honour.\nGod liketh not, that men us Rabbi call\nNeither in market, nor in your large hall.\"\n\"No force,\" quoth he; \"but tell me all your grief.\"\nSir,\" quoth this friar, \"an odious mischief\nThis day betid is to mine order and me,\nAnd so par consequence to each degree\nOf holy churche, God amend it soon.\"\n\"Sir,\" quoth the lord, \"ye know what is to doon:\nDistemp'r you not, ye be my confessour.\nYe be the salt of th' earth, and the savour;\nFor Godde's love your patience now hold;\nTell me your grief.\" And he anon him told\nAs ye have heard before, ye know well what.\nThe lady of the house aye stiller sat,\nTill she had hearde what the friar said,\n\"Hey, Godde's mother;\" quoth she, \"blissful maid,\nIs there ought elles? tell me faithfully.\"\n\"Madame,\" quoth he, \"how thinketh you thereby?\"\n\"How thinketh me?\" quoth she; \"so God me speed,\nI say, a churl hath done a churlish deed,\nWhat should I say? God let him never the;\nHis sicke head is full of vanity;\nI hold him in a manner phrenesy.\"\n\"Madame,\" quoth he, \"by God, I shall not lie,\nBut I in other wise may be awreke,\nI shall defame him ov'r all there I speak;\nThis false blasphemour, that charged me\nTo parte that will not departed be,\nTo every man alike, with mischance.\"\n\nThe lord sat still, as he were in a trance,\nAnd in his heart he rolled up and down,\n\"How had this churl imaginatioun\nTo shewe such a problem to the frere.\nNever ere now heard I of such mattere;\nI trow the Devil put it in his mind.\nIn all arsmetrik shall there no man find,\nBefore this day, of such a question.\nWho shoulde make a demonstration,\nThat every man should have alike his part\nAs of the sound and savour of a fart?\nO nice proude churl, I shrew his face.\nLo, Sires,\" quoth the lord, \"with harde grace,\nWho ever heard of such a thing ere now?\nTo every man alike? tell me how.\nIt is impossible, it may not be.\nHey nice churl, God let him never the.\nThe rumbling of a fart, and every soun',\nIs but of air reverberatioun,\nAnd ever wasteth lite and lite away;\nThere is no man can deemen, by my fay,\nIf that it were departed equally.\nWhat? lo, my churl, lo yet how shrewedly\nUnto my confessour to-day he spake;\nI hold him certain a demoniac.\nNow eat your meat, and let the churl go play,\nLet him go hang himself a devil way!\"\n\nNow stood the lorde's squier at the board,\nThat carv'd his meat, and hearde word by word\nOf all this thing, which that I have you said.\n\"My lord,\" quoth he, \"be ye not evil paid,\nI coulde telle, for a gowne-cloth,\nTo you, Sir Friar, so that ye be not wrot,\nHow that this fart should even dealed be\nAmong your convent, if it liked thee.\"\n\"Tell,\" quoth the lord, \"and thou shalt have anon\nA gowne-cloth, by God and by Saint John.\"\n\"My lord,\" quoth he, \"when that the weather is fair,\nWithoute wind, or perturbing of air,\nLet bring a cart-wheel here into this hall,\nBut looke that it have its spokes all;\nTwelve spokes hath a cart-wheel commonly;\nAnd bring me then twelve friars, know ye why?\nFor thirteen is a convent as I guess;\nYour confessor here, for his worthiness,\nShall perform up the number of his convent.\nThen shall they kneel adown by one assent,\nAnd to each spoke's end, in this mannere,\nFull sadly lay his nose shall a frere;\nYour noble confessor there, God him save,\nShall hold his nose upright under the nave.\nThen shall this churl, with belly stiff and tought\nAs any tabour, hither be y-brought;\nAnd set him on the wheel right of this cart\nUpon the nave, and make him let a fart,\nAnd ye shall see, on peril of my life,\nBy very proof that is demonstrative,\nThat equally the sound of it will wend,\nAnd eke the stink, unto the spokes' end,\nSave that this worthy man, your confessour'\n(Because he is a man of great honour),\nShall have the firste fruit, as reason is;\nThe noble usage of friars yet it is,\nThe worthy men of them shall first be served,\nAnd certainly he hath it well deserved;\nHe hath to-day taught us so muche good\nWith preaching in the pulpit where he stood,\nThat I may vouchesafe, I say for me,\nHe had the firste smell of fartes three;\nAnd so would all his brethren hardily;\nHe beareth him so fair and holily.\"\n\nThe lord, the lady, and each man, save the frere,\nSaide, that Jankin spake in this mattere\nAs well as Euclid, or as Ptolemy.\nTouching the churl, they said that subtilty\nAnd high wit made him speaken as he spake;\nHe is no fool, nor no demoniac.\nAnd Jankin hath y-won a newe gown;\nMy tale is done, we are almost at town.",
+      "source": {
+        "name": "Geoffrey Chaucer · PoetryDB",
+        "url": "https://poetrydb.org/title/The%20Canterbury%20Tales%3A%20The%20Sompnour's%20Tale",
+        "trustTier": "community",
+        "author": "Geoffrey Chaucer"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T23:51:49.796Z",
+      "hash": "1b5e161099d234ac"
+    },
+    {
+      "id": "art:si:ld1-1643399857816-1643399859987-1",
+      "type": "art",
+      "title": "Untitled (Female Head)",
+      "summary": "Hirshhorn Museum and Sculpture Garden · 1920s · Sculpture",
+      "body": "Hirshhorn Museum and Sculpture Garden\n1920s · Sculpture",
+      "image": {
+        "src": "data/images/79ffba29897c2b5b.jpg",
+        "alt": "Untitled (Female Head)",
+        "credit": "Hirshhorn Museum and Sculpture Garden · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_66.1925",
+        "trustTier": "encyclopedic",
+        "date": "1920s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "sculpture"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-12T23:51:49.338Z",
+      "hash": "b5c2a7eeea4db8e4"
+    },
+    {
+      "id": "art:si:ld1-1643399857816-1643399861717-0",
+      "type": "art",
+      "title": "Classical Figure",
+      "summary": "Hirshhorn Museum and Sculpture Garden · 1910s · Sculpture",
+      "body": "Hirshhorn Museum and Sculpture Garden\n1910s · Sculpture",
+      "image": {
+        "src": "data/images/efe5fe6b1e92f5f2.jpg",
+        "alt": "Classical Figure",
+        "credit": "Hirshhorn Museum and Sculpture Garden · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_66.3784",
+        "trustTier": "encyclopedic",
+        "date": "1910s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "sculpture"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-12T23:51:49.338Z",
+      "hash": "5abbc635aef00aa4"
+    },
+    {
+      "id": "onthisday:12-12:1942:67adf36bfd57d953",
+      "type": "history",
+      "title": "1942: World War II",
+      "summary": "World War II: German troops began Operation Winter Storm, an attempt to relieve encircled Axis forces during the Battle of Stalingrad.",
+      "body": "World War II: German troops began Operation Winter Storm, an attempt to relieve encircled Axis forces during the Battle of Stalingrad.",
+      "image": {
+        "src": "data/images/70964c7afc601aa9.jpg",
+        "alt": "World War II",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/World_War_II",
+        "trustTier": "encyclopedic",
+        "date": "12-12"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T23:51:16.857Z",
+      "hash": "d74dbf2db59117e2",
+      "expires": "2026-12-15T23:51:16.857Z"
+    },
+    {
+      "id": "wikipedia:1330531",
+      "type": "wiki",
+      "title": "Yamagata Broadcasting",
+      "summary": "Yamagata Broadcasting Co., Ltd. is a Japanese broadcaster in Yamagata. Its radio station is affiliated with Japan Radio Network (JRN) and National Radio Network (NRN), and its television station is affiliated with Nippon News Network (NNN) and Nippon Television Network System (NNS).",
+      "body": "Yamagata Broadcasting Co., Ltd. is a Japanese broadcaster in Yamagata. Its radio station is affiliated with Japan Radio Network (JRN) and National Radio Network (NRN), and its television station is affiliated with Nippon News Network (NNN) and Nippon Television Network System (NNS).",
+      "image": {
+        "src": "data/images/9362376fd6ae79eb.jpg",
+        "alt": "Yamagata Broadcasting",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yamagata_Broadcasting",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T23:51:16.827Z",
+      "hash": "53fc76599e5b2af8"
+    },
+    {
+      "id": "wikipedia:34230404",
+      "type": "wiki",
+      "title": "Julien Rassam",
+      "summary": "Julien Rassam was a French actor.",
+      "body": "Julien Rassam was a French actor.",
+      "image": {
+        "src": "data/images/f6a98ac6bd0cdfa4.jpg",
+        "alt": "Julien Rassam",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Julien_Rassam",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T23:51:16.716Z",
+      "hash": "888a049282af7f3b"
+    },
+    {
+      "id": "wikipedia:77961937",
+      "type": "wiki",
+      "title": "Bar Brahma",
+      "summary": "Bar Brahma is a traditional bar located in the city center of São Paulo, Brazil. The bar was founded in 1948 by German immigrant Henrique Hillebrecht.",
+      "body": "Bar Brahma is a traditional bar located in the city center of São Paulo, Brazil. The bar was founded in 1948 by German immigrant Henrique Hillebrecht.",
+      "image": {
+        "src": "data/images/c453c9496ba1e0cd.jpg",
+        "alt": "Bar Brahma",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bar_Brahma",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T23:51:16.610Z",
+      "hash": "0e66683b0a68a85f"
+    },
+    {
+      "id": "wikipedia:9883098",
+      "type": "wiki",
+      "title": "Peck Slip Ferry",
+      "summary": "The Peck Slip Ferry was a pre-Brooklyn Bridge ferry route connecting Manhattan in New York City and Williamsburg in the then-separate city of Brooklyn, New York, United States, joining Peck Slip (Manhattan) and Broadway (Brooklyn) across the East River.",
+      "body": "The Peck Slip Ferry was a pre-Brooklyn Bridge ferry route connecting Manhattan in New York City and Williamsburg in the then-separate city of Brooklyn, New York, United States, joining Peck Slip (Manhattan) and Broadway (Brooklyn) across the East River.",
+      "image": {
+        "src": "data/images/d57f8ff36337d6ba.jpg",
+        "alt": "Peck Slip Ferry",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peck_Slip_Ferry",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T23:51:16.495Z",
+      "hash": "223c1bae45f604c8"
+    },
     {
       "id": "chess:lagr7",
       "type": "chess",
@@ -11710,715 +12438,6 @@
       "difficulty": 1,
       "fetchedAt": "2026-11-29T16:49:48.852Z",
       "hash": "c059da33468f8f21"
-    },
-    {
-      "id": "apod:2012-05-10",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© TWAN"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap120510.html",
-        "trustTier": "encyclopedic",
-        "date": "2012-05-10"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:45.857Z",
-      "hash": "c7ffec7c6a8a8cb4"
-    },
-    {
-      "id": "apod:2017-09-09",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© Chris Cook"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap170909.html",
-        "trustTier": "encyclopedic",
-        "date": "2017-09-09"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:45.857Z",
-      "hash": "687bf7bb45f4e8b5"
-    },
-    {
-      "id": "apod:1998-02-18",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap980218.html",
-        "trustTier": "encyclopedic",
-        "date": "1998-02-18"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:45.857Z",
-      "hash": "2d47cca1ba2c01c7"
-    },
-    {
-      "id": "apod:2020-07-26",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap200726.html",
-        "trustTier": "encyclopedic",
-        "date": "2020-07-26"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:45.857Z",
-      "hash": "9dd1624d7e2d2597"
-    },
-    {
-      "id": "apod:2001-11-24",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap011124.html",
-        "trustTier": "encyclopedic",
-        "date": "2001-11-24"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:45.857Z",
-      "hash": "7a5741fdafc22ce2"
-    },
-    {
-      "id": "onthisday:11-29:1899:0e51e4d4654f9c44",
-      "type": "history",
-      "title": "1899: FC Barcelona",
-      "summary": "FC Barcelona, one of the most successful clubs in Spanish football, was founded by Swiss football pioneer Joan Gamper.",
-      "body": "FC Barcelona, one of the most successful clubs in Spanish football, was founded by Swiss football pioneer Joan Gamper.",
-      "image": {
-        "src": "data/images/9d411d1bf8ab04d9.png",
-        "alt": "FC Barcelona",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/FC_Barcelona",
-        "trustTier": "encyclopedic",
-        "date": "11-29"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:38.438Z",
-      "hash": "14c55a0e563e2209",
-      "expires": "2026-12-02T16:49:38.438Z"
-    },
-    {
-      "id": "onthisday:11-29:1961:a7f5997620773ab0",
-      "type": "history",
-      "title": "1961: Mercury-Atlas 5",
-      "summary": "Aboard Mercury-Atlas 5, Enos (pictured) became the first chimpanzee to orbit Earth.",
-      "body": "Aboard Mercury-Atlas 5, Enos (pictured) became the first chimpanzee to orbit Earth.",
-      "image": {
-        "src": "data/images/f2798f65bfd5d87a.jpg",
-        "alt": "Mercury-Atlas 5",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Mercury-Atlas_5",
-        "trustTier": "encyclopedic",
-        "date": "11-29"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:38.438Z",
-      "hash": "53e51f2658215c91",
-      "expires": "2026-12-02T16:49:38.438Z"
-    },
-    {
-      "id": "onthisday:11-29:1854:f239b2763db91a16",
-      "type": "history",
-      "title": "1854: Eureka Flag",
-      "summary": "An estimated crowd of more than 10,000 demonstrators swore allegiance to the Eureka Flag (pictured) as a symbol of defiance in advance of the Eureka Rebellion in Ballarat, Australia.",
-      "body": "An estimated crowd of more than 10,000 demonstrators swore allegiance to the Eureka Flag (pictured) as a symbol of defiance in advance of the Eureka Rebellion in Ballarat, Australia.",
-      "image": {
-        "src": "data/images/091ecd5dbb89f00a.png",
-        "alt": "Eureka Flag",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Eureka_Flag",
-        "trustTier": "encyclopedic",
-        "date": "11-29"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:38.438Z",
-      "hash": "a0974e85e3bb9399",
-      "expires": "2026-12-02T16:49:38.438Z"
-    },
-    {
-      "id": "wikipedia:5684599",
-      "type": "wiki",
-      "title": "Gertrude I. Johnson",
-      "summary": "Gertrude I. Johnson (1876–1961) was a college-educated American teacher and co-founder of Johnson & Wales Business School.",
-      "body": "Gertrude I. Johnson (1876–1961) was a college-educated American teacher and co-founder of Johnson & Wales Business School.",
-      "image": {
-        "src": "data/images/8b490577f05d7d1c.jpg",
-        "alt": "Gertrude I. Johnson",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gertrude_I._Johnson",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:38.382Z",
-      "hash": "728a93c510dace97"
-    },
-    {
-      "id": "wikipedia:367632",
-      "type": "wiki",
-      "title": "Ujiji",
-      "summary": "Ujiji is the oldest town in western Tanzania and is located in Kigoma-Ujiji District of Kigoma Region. Originally a Swahili settlement and then an Arab slave trading post by the mid-nineteenth century nominally under the Sultanate of Zanzibar. In 1900, the population was estimated at 10,000 and in 1967 about 41,000.…",
-      "body": "Ujiji is the oldest town in western Tanzania and is located in Kigoma-Ujiji District of Kigoma Region. Originally a Swahili settlement and then an Arab slave trading post by the mid-nineteenth century nominally under the Sultanate of Zanzibar. In 1900, the population was estimated at 10,000 and in 1967 about 41,000. The site is a registered National Historic Site.",
-      "image": {
-        "src": "data/images/5a077bbdfccca28a.jpg",
-        "alt": "Ujiji",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Ujiji",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:38.187Z",
-      "hash": "b36be53264bb623f"
-    },
-    {
-      "id": "wikipedia:6241887",
-      "type": "wiki",
-      "title": "Louis-Jean Guyot",
-      "summary": "Louis-Jean Guyot was a cardinal of the Catholic Church, and archbishop of Toulouse in 1966–1978.",
-      "body": "Louis-Jean Guyot was a cardinal of the Catholic Church, and archbishop of Toulouse in 1966–1978.",
-      "image": {
-        "src": "data/images/0452e458d0419b6e.jpg",
-        "alt": "Louis-Jean Guyot",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Louis-Jean_Guyot",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:37.808Z",
-      "hash": "affe85c68a4c2e71"
-    },
-    {
-      "id": "wikipedia:1858487",
-      "type": "wiki",
-      "title": "Beminitiya Seya",
-      "summary": "Beminitiya Seya, also known as the Great Famine was a major famine which occurred in the Anuradhapura Kingdom during the rule of the Five Dravidians, shortly after overthrow of King Valagambahu. For over a decade, the irrigation systems of the Anuradhapura Kingdom had failed as a result of invasion, corruption and…",
-      "body": "Beminitiya Seya, also known as the Great Famine was a major famine which occurred in the Anuradhapura Kingdom during the rule of the Five Dravidians, shortly after overthrow of King Valagambahu. For over a decade, the irrigation systems of the Anuradhapura Kingdom had failed as a result of invasion, corruption and neglect.",
-      "image": {
-        "src": "data/images/89aa4436f48b212d.jpg",
-        "alt": "Beminitiya Seya",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Beminitiya_Seya",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:37.602Z",
-      "hash": "5dbb3fb8cf218d8f"
-    },
-    {
-      "id": "chess:l0Lem",
-      "type": "chess",
-      "title": "Black to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 1856. Find the best line for black.",
-      "body": "Solution, from → to: d8→h4, h1→g2, h4→h3, g2→g1, h3→h1. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "3q3k/pp5r/3p2Q1/2p1p3/2P4P/1P6/P4P2/3R1R1K b - - 0 1",
-        "lastMove": "g3h4"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/l0Lem",
-        "trustTier": "community",
-        "date": "Sat, 28 Nov 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "exposedking",
-        "endgame",
-        "long",
-        "matein3"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-28T16:43:27.115Z",
-      "hash": "dcea6bf28a6ac8f9"
-    },
-    {
-      "id": "trivia:78cf68725dbe4e20",
-      "type": "trivia",
-      "title": "The last Windows operating system to be based on the Windows 9x kernel was Windows 98.",
-      "summary": "True — or false?",
-      "body": "Answer: False.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "computers"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:24.753Z",
-      "hash": "78cf68725dbe4e20"
-    },
-    {
-      "id": "trivia:4863ad637254fdb2",
-      "type": "trivia",
-      "title": "Zero factorial is equal to zero.",
-      "summary": "True — or false?",
-      "body": "Answer: False.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "mathematics"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:24.753Z",
-      "hash": "4863ad637254fdb2"
-    },
-    {
-      "id": "trivia:947d4001a44cc41f",
-      "type": "trivia",
-      "title": "In what year was McDonald's founded?",
-      "summary": "Is it: 1947 · 1951 · 1955 · 1964?",
-      "body": "Answer: 1955.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "general knowledge"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:24.753Z",
-      "hash": "947d4001a44cc41f"
-    },
-    {
-      "id": "trivia:2d7eca4abce441ab",
-      "type": "trivia",
-      "title": "Which of these is not one of Dracula's relics found in the video game \"Castlevania II: Simon's Quest\"?",
-      "summary": "Is it: The Tooth · The Rib Bone · The Eyeball · The Nail?",
-      "body": "Answer: The Tooth.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "video games"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:24.753Z",
-      "hash": "2d7eca4abce441ab"
-    },
-    {
-      "id": "comic:smbc:b81aae370c049f16",
-      "type": "comic",
-      "title": "Mustache",
-      "summary": "Slightly regretting that I didn't do an earlier version where the guy actually declares his gayest weaknesses.",
-      "image": {
-        "src": "data/images/5d042de6f70aab04.jpg",
-        "alt": "Slightly regretting that I didn't do an earlier version where the guy actually declares his gayest weaknesses.",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/mustache",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Sat, 28 Nov 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-28T16:43:14.713Z",
-      "hash": "b81aae370c049f16"
-    },
-    {
-      "id": "comic:xkcd:1172",
-      "type": "comic",
-      "title": "Workflow",
-      "summary": "There are probably children out there holding down spacebar to stay warm in the winter! YOUR UPDATE MURDERS CHILDREN.",
-      "body": "[[Changelog for version 10.17 of a piece of software. One change listed: \"The CPU no longer overheats when you hold down the spacebar\" Comments: LongtimeUser4 writes: This update broke my workflow! My control key is hard to reach, so I hold spacebar instead, and I configured Emacs to interpret a rapid temperature rise as \"control\"e Admin writes: That's horrifying. LongtimeUser4 writes: Look, my setup works for me. Just add an option to reenable spacebar heating.]] {{Title text: There are probably children out there holding down spacebar to stay warm in the winter! YOUR UPDATE MURDERS CHILDREN.}}",
-      "image": {
-        "src": "data/images/8c0381b2e80fd394.png",
-        "alt": "There are probably children out there holding down spacebar to stay warm in the winter! YOUR UPDATE MURDERS CHILDREN.",
-        "credit": "xkcd #1172 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/1172/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2013-02-11"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-28T16:43:14.641Z",
-      "hash": "f1a2c61346f11c28"
-    },
-    {
-      "id": "comic:xkcd:3330",
-      "type": "comic",
-      "title": "Tiny Squirrels",
-      "summary": "It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number.",
-      "image": {
-        "src": "data/images/5fd9883444f6c88f.png",
-        "alt": "It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number.",
-        "credit": "xkcd #3330 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/3330/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2026-11-27"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-28T16:43:14.543Z",
-      "hash": "f3dbd0b5905a4fb9"
-    },
-    {
-      "id": "craft:69ade8e85cc8ebea",
-      "type": "craft",
-      "title": "‘The Book of the Human Body’ Surveys 2,000 Years of Remarkable Anatomical Inquiry",
-      "summary": "We've long wanted to understand our innards.",
-      "body": "We've long wanted to understand our innards.",
-      "image": {
-        "src": "data/images/c28813114193d197.jpg",
-        "alt": "‘The Book of the Human Body’ Surveys 2,000 Years of Remarkable Anatomical Inquiry",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/11/the-book-of-the-human-body-taschen-anthology/",
-        "trustTier": "publication",
-        "author": "Kate Mothes",
-        "date": "Fri, 27 Nov 2026 14:00:0"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "books",
-        "history",
-        "illustration",
-        "science",
-        "anatomy",
-        "diagrams",
-        "health"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:14.405Z",
-      "hash": "69ade8e85cc8ebea"
-    },
-    {
-      "id": "word:b1e57b21fb46da07",
-      "type": "word",
-      "title": "eudaimonia",
-      "summary": "Noun: Alternative form of Eudaimonia.",
-      "body": "1. Alternative form of Eudaimonia.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/eudaimonia",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:43:14.110Z",
-      "hash": "b1e57b21fb46da07"
-    },
-    {
-      "id": "word:92b7cdbb8ce6c8d2",
-      "type": "word",
-      "title": "melancholy",
-      "summary": "Noun: Black bile, formerly thought to be one of the four \"cardinal humours\" of animal bodies.",
-      "body": "1. Black bile, formerly thought to be one of the four \"cardinal humours\" of animal bodies.\n2. Great sadness or depression, especially of a thoughtful or introspective nature.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/melancholy",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:43:13.615Z",
-      "hash": "92b7cdbb8ce6c8d2"
-    },
-    {
-      "id": "quote:99bb1502b0ac3d81",
-      "type": "quote",
-      "title": "“As a matter of fact is an expression that precedes many an expression that isn't.”",
-      "summary": "— Laurence J. Peter",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Laurence_J._Peter",
-        "trustTier": "community",
-        "author": "Laurence J. Peter"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:43:12.944Z",
-      "hash": "99bb1502b0ac3d81"
-    },
-    {
-      "id": "quote:e1fb2afb67f78888",
-      "type": "quote",
-      "title": "“However difficult life may seem, there is always something you can do and succeed at.”",
-      "summary": "— Stephen Hawking",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Stephen_Hawking",
-        "trustTier": "community",
-        "author": "Stephen Hawking"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:43:12.944Z",
-      "hash": "e1fb2afb67f78888"
-    },
-    {
-      "id": "quote:2ccf443e03fe18af",
-      "type": "quote",
-      "title": "“Be willing to be a beginner every single morning.”",
-      "summary": "— Meister Eckhart",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Meister_Eckhart",
-        "trustTier": "community",
-        "author": "Meister Eckhart"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:43:12.944Z",
-      "hash": "2ccf443e03fe18af"
-    },
-    {
-      "id": "article:d5fdd00704ad9a29",
-      "type": "article",
-      "title": "Tap water boiling time",
-      "summary": "Since I live in West Philadelphia, I paid attention to this headline: \"Warning for West Philadelphia as 18,000 Customers Must Boil Tap Water for at Least 48 Hours\", SNJ Today 11/27/2026. My immediate reaction was that boiling water for 48 hours is hard to do safely, and should not plausibly be…",
-      "body": "Since I live in West Philadelphia, I paid attention to this headline: \"Warning for West Philadelphia as 18,000 Customers Must Boil Tap Water for at Least 48 Hours\", SNJ Today 11/27/2026. My immediate reaction was that boiling water for 48 hours is hard to do safely, and should not plausibly be needed in any case. […]",
-      "source": {
-        "name": "Language Log",
-        "url": "https://languagelog.ldc.upenn.edu/nll/?p=74680&utm_source=rss&utm_medium=rss&utm_campaign=tap-water-boiling-time",
-        "trustTier": "community",
-        "author": "Mark Liberman",
-        "date": "Sat, 28 Nov 2026 12:13:5"
-      },
-      "tags": [
-        "linguistics",
-        "language",
-        "ambiguity"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:08.797Z",
-      "hash": "d5fdd00704ad9a29"
-    },
-    {
-      "id": "article:a361982171f2d4bb",
-      "type": "article",
-      "title": "None Were Faster",
-      "summary": "The California gold rush and America’s great acceleration.",
-      "body": "The California gold rush and America’s great acceleration.",
-      "source": {
-        "name": "Lapham's Quarterly",
-        "url": "https://www.laphamsquarterly.org/roundtable/none-were-faster",
-        "trustTier": "publication"
-      },
-      "tags": [
-        "history",
-        "culture",
-        "literature"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:05.620Z",
-      "hash": "a361982171f2d4bb"
     },
     {
       "id": "curated:handwriting-beats-typing",

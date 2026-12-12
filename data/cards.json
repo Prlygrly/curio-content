@@ -1,7 +1,793 @@
 {
-  "generatedAt": "2026-12-11T01:18:12.298Z",
+  "generatedAt": "2026-12-12T01:19:30.660Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:lagr7",
+      "type": "chess",
+      "title": "White to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 1838. Find the best line for white.",
+      "body": "Solution, from → to: g3→g4, h3→g4, e2→g4. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "r4rk1/pp1q1ppp/2n5/2p3N1/3p1P2/3P2Pb/PPPBBK1P/R2Q4 w - - 1 1",
+        "lastMove": "d8d7"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/lagr7",
+        "trustTier": "community",
+        "date": "Sat, 12 Dec 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "middlegame",
+        "advantage",
+        "short",
+        "quietmove"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-12T01:19:27.170Z",
+      "hash": "5696bde919eedbfa"
+    },
+    {
+      "id": "game:d77f838735475bfe",
+      "type": "game",
+      "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
+      "summary": "Xbox has also responded to a call to action by Big Walk co-designer Jake Strasser for players to boycott the platform as part of the 'boycott, divest, sanction' (BDS) movement.",
+      "body": "Xbox has also responded to a call to action by Big Walk co-designer Jake Strasser for players to boycott the platform as part of the 'boycott, divest, sanction' (BDS) movement.",
+      "image": {
+        "src": "data/images/b49dfe9cc00f3fb5.jpg",
+        "alt": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
+        "credit": "Game Developer"
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend",
+        "trustTier": "publication",
+        "author": "Bryant Francis",
+        "date": "Fri, 11 Dec 2026 20:01:4"
+      },
+      "tags": [
+        "game design",
+        "games",
+        "industry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T01:19:27.030Z",
+      "hash": "d77f838735475bfe",
+      "expires": "2027-03-12T01:19:27.030Z"
+    },
+    {
+      "id": "game:6659be7131774c68",
+      "type": "game",
+      "title": "End-of-year reflections on 2026, ft. Mark DeLoura",
+      "summary": "Let's look back at 2026.",
+      "body": "Let's look back at 2026.",
+      "image": {
+        "src": "data/images/cd7404a2bea2b66c.png",
+        "alt": "End-of-year reflections on 2026, ft. Mark DeLoura",
+        "credit": "Game Developer"
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura",
+        "trustTier": "publication",
+        "author": "Game Developer Podcast",
+        "date": "Fri, 11 Dec 2026 15:30:0"
+      },
+      "tags": [
+        "game design",
+        "games",
+        "industry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T01:19:27.030Z",
+      "hash": "6659be7131774c68",
+      "expires": "2027-03-12T01:19:27.030Z"
+    },
+    {
+      "id": "game:944232593e70de0a",
+      "type": "game",
+      "title": "Grand Theft Auto VI dominates the 2026 Game Awards",
+      "summary": "Rockstar's latest title walked away as the winner in almost every category it was nominated in, leaving the rest of the industry to fight over scraps.",
+      "body": "Rockstar's latest title walked away as the winner in almost every category it was nominated in, leaving the rest of the industry to fight over scraps.",
+      "image": {
+        "src": "data/images/eab360f526fd47dc.png",
+        "alt": "Grand Theft Auto VI dominates the 2026 Game Awards",
+        "credit": "Game Developer"
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/console/untitled",
+        "trustTier": "publication",
+        "author": "Imran Khan",
+        "date": "Fri, 11 Dec 2026 16:52:1"
+      },
+      "tags": [
+        "game design",
+        "games",
+        "industry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T01:19:27.030Z",
+      "hash": "944232593e70de0a",
+      "expires": "2027-03-12T01:19:27.030Z"
+    },
+    {
+      "id": "trivia:1f1048ee962e9b02",
+      "type": "trivia",
+      "title": "What is the atomic mass of Carbon?",
+      "summary": "Is it: 12 · 16 · 10 · 14?",
+      "body": "Answer: 12.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "science & nature"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:19:24.680Z",
+      "hash": "1f1048ee962e9b02"
+    },
+    {
+      "id": "trivia:50c9ed442596458a",
+      "type": "trivia",
+      "title": "The Lego Group was founded in 1932.",
+      "summary": "True — or false?",
+      "body": "Answer: True.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "general knowledge"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:19:24.680Z",
+      "hash": "50c9ed442596458a"
+    },
+    {
+      "id": "trivia:285448f2341c3dff",
+      "type": "trivia",
+      "title": "Who is the lead singer of the Smashing Pumpkins?",
+      "summary": "Is it: Billy Corgan · Brett Scallions · Eddie Vedder · Chino Moreno?",
+      "body": "Answer: Billy Corgan.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "music"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T01:19:24.680Z",
+      "hash": "285448f2341c3dff"
+    },
+    {
+      "id": "passage:gutenberg:174",
+      "type": "passage",
+      "title": "The Picture of Dorian Gray",
+      "summary": "The studio was filled with the rich odour of roses, and when the light summer wind stirred amidst the trees of the garden, there came through the open door the heavy scent of the lilac, or the more delicate perfume of the pink-flowering thorn. From the corner of the divan of Persian saddle-bags on which he was lying, smoking, as was his custom, innumerable…",
+      "body": "The studio was filled with the rich odour of roses, and when the light summer wind stirred amidst the trees of the garden, there came through the open door the heavy scent of the lilac, or the more delicate perfume of the pink-flowering thorn. From the corner of the divan of Persian saddle-bags on which he was lying, smoking, as was his custom, innumerable cigarettes, Lord Henry Wotton could just catch the gleam of the honey-sweet and honey-coloured blossoms of a laburnum, whose tremulous branches seemed hardly able to bear the burden of a beauty so flamelike as theirs; and now and then the fantastic shadows of birds in flight flitted across the long tussore-silk curtains that were…",
+      "source": {
+        "name": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/174",
+        "trustTier": "publication",
+        "author": "Oscar Wilde",
+        "date": "1890"
+      },
+      "tags": [
+        "classic",
+        "literature",
+        "novel",
+        "gothic",
+        "aesthetics"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:19:24.225Z",
+      "hash": "617160afbde68505"
+    },
+    {
+      "id": "comic:smbc:36a2bc21e2382231",
+      "type": "comic",
+      "title": "Yay",
+      "summary": "In the future, you have to meet the Amazon Man in secret to exchange one-time pads.",
+      "image": {
+        "src": "data/images/fcbb64c2f70fe10d.webp",
+        "alt": "In the future, you have to meet the Amazon Man in secret to exchange one-time pads.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/yay",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Fri, 11 Dec 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-12T01:19:23.470Z",
+      "hash": "36a2bc21e2382231"
+    },
+    {
+      "id": "comic:xkcd:1844",
+      "type": "comic",
+      "title": "Voting Systems",
+      "summary": "Kenneth Arrow hated me because the ordering of my preferences changes based on which voting systems have what level of support. But it tells me a lot about the people I'm going to be voting with!",
+      "image": {
+        "src": "data/images/8e0ae1a57371e36b.png",
+        "alt": "Kenneth Arrow hated me because the ordering of my preferences changes based on which voting systems have what level of support. But it tells me a lot about the people I'm going to be voting with!",
+        "credit": "xkcd #1844 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/1844/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2017-05-31"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-12T01:19:23.324Z",
+      "hash": "9f064236018c1a2b"
+    },
+    {
+      "id": "comic:xkcd:3336",
+      "type": "comic",
+      "title": "Bank Exchange",
+      "summary": "Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.",
+      "image": {
+        "src": "data/images/2bddba5ff724a352.png",
+        "alt": "Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.",
+        "credit": "xkcd #3336 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/3336/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2026-12-11"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-12T01:19:23.044Z",
+      "hash": "018baa720af09957"
+    },
+    {
+      "id": "craft:dcb8103485279060",
+      "type": "craft",
+      "title": "Christina Keith’s ‘Ancestral Inheritance’ Superimposes Vivid Portraits Atop Astral Maps",
+      "summary": "In 'Ancestral Inheritance,' Christina Keith presents intimate portraits atop cosmic mappings.",
+      "body": "In 'Ancestral Inheritance,' Christina Keith presents intimate portraits atop cosmic mappings.",
+      "image": {
+        "src": "data/images/a481eb5b35b6c658.jpg",
+        "alt": "Christina Keith’s ‘Ancestral Inheritance’ Superimposes Vivid Portraits Atop Astral Maps",
+        "credit": "Colossal"
+      },
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/12/christina-keith-ancestral-inheritance-paintings/",
+        "trustTier": "publication",
+        "author": "Grace Ebert",
+        "date": "Fri, 11 Dec 2026 16:13:4"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "animals",
+        "astrology",
+        "christina keith",
+        "painting",
+        "portraits"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T01:19:22.853Z",
+      "hash": "dcb8103485279060"
+    },
+    {
+      "id": "quote:a1b452524f5acd57",
+      "type": "quote",
+      "title": "“Life is what happens to you while you're busy making other plans.”",
+      "summary": "— John Lennon",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/John_Lennon",
+        "trustTier": "community",
+        "author": "John Lennon"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:19:17.194Z",
+      "hash": "a1b452524f5acd57"
+    },
+    {
+      "id": "quote:19bbaabcde048d6c",
+      "type": "quote",
+      "title": "“Life goes by fast. Enjoy it. Calm down. It's all funny.”",
+      "summary": "— Joan Rivers",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Joan_Rivers",
+        "trustTier": "community",
+        "author": "Joan Rivers"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:19:17.194Z",
+      "hash": "19bbaabcde048d6c"
+    },
+    {
+      "id": "quote:04111b190f4a8e23",
+      "type": "quote",
+      "title": "“To handle yourself, use your head; to handle others, use your heart.”",
+      "summary": "— Eleanor Roosevelt",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Eleanor_Roosevelt",
+        "trustTier": "community",
+        "author": "Eleanor Roosevelt"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:19:17.194Z",
+      "hash": "04111b190f4a8e23"
+    },
+    {
+      "id": "book-review:5d138265d2ecf0f1",
+      "type": "book-review",
+      "title": "Voyage to Monticello",
+      "summary": "“With a Jefferson impersonator roaming the lawn above carefully reconstructed slave quarters, visitors experience a fog of confusion. Is this a man to be revered, or dreaded?” The post Voyage to Monticello appeared first on Public Books.",
+      "body": "“With a Jefferson impersonator roaming the lawn above carefully reconstructed slave quarters, visitors experience a fog of confusion. Is this a man to be revered, or dreaded?” The post Voyage to Monticello appeared first on Public Books.",
+      "source": {
+        "name": "Public Books",
+        "url": "https://www.publicbooks.org/voyage-to-monticello/",
+        "trustTier": "publication",
+        "author": "Morgan Barry",
+        "date": "Fri, 11 Dec 2026 16:00:0"
+      },
+      "tags": [
+        "books",
+        "review",
+        "ideas",
+        "essays",
+        "american history",
+        "history",
+        "independence",
+        "museums",
+        "politics",
+        "race"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T01:19:16.060Z",
+      "hash": "5d138265d2ecf0f1"
+    },
+    {
+      "id": "article:313fd7d788113b7d",
+      "type": "article",
+      "title": "[Outliers] How to Persuade Like David Ogilvy",
+      "summary": "Everyone asks themselves the same thing: what’s in it for me? David Ogilvy spent his whole career answering that question. People call him the father of advertising, and for good reason. He wrote iconic campaigns for Rolls-Royce, Dove, and Hathaway shirts, and his book, Ogilvy on Advertising, is…",
+      "body": "Everyone asks themselves the same thing: what’s in it for me? David Ogilvy spent his whole career answering that question. People call him the father of advertising, and for good reason. He wrote iconic campaigns for Rolls-Royce, Dove, and Hathaway shirts, and his book, Ogilvy on Advertising, is still in print forty years later. Yet … The post [Outliers] How to Persuade Like David Ogilvy appeared first on Farnam Street.",
+      "source": {
+        "name": "Farnam Street",
+        "url": "https://fs.blog/knowledge-project-podcast/outliers-david-ogilvy/",
+        "trustTier": "community",
+        "author": "Craig",
+        "date": "Thu, 26 Nov 2026 10:55:0"
+      },
+      "tags": [
+        "ideas",
+        "psychology",
+        "decision-making"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T01:19:07.807Z",
+      "hash": "313fd7d788113b7d"
+    },
+    {
+      "id": "article:8325d0585380a890",
+      "type": "article",
+      "title": "Some Deer Tails Glow in the Dark",
+      "summary": "But why? The post Some Deer Tails Glow in the Dark appeared first on Nautilus.",
+      "body": "But why? The post Some Deer Tails Glow in the Dark appeared first on Nautilus.",
+      "image": {
+        "src": "data/images/107ede2be6aa26c3.png",
+        "alt": "Some Deer Tails Glow in the Dark",
+        "credit": "Nautilus"
+      },
+      "source": {
+        "name": "Nautilus",
+        "url": "https://nautil.us/some-deer-tails-glow-in-the-dark-1287582/",
+        "trustTier": "publication",
+        "author": "Jake Currie",
+        "date": "Fri, 11 Dec 2026 23:00:0"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "nature",
+        "zoology"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T01:19:07.727Z",
+      "hash": "8325d0585380a890"
+    },
+    {
+      "id": "article:7de7d4f2d309d7a4",
+      "type": "article",
+      "title": "Spinosaurs Engaged in Fierce Face-Biting Battles",
+      "summary": "A jawbone offers clues to spinosaur-on-spinosaur violence The post Spinosaurs Engaged in Fierce Face-Biting Battles appeared first on Nautilus.",
+      "body": "A jawbone offers clues to spinosaur-on-spinosaur violence The post Spinosaurs Engaged in Fierce Face-Biting Battles appeared first on Nautilus.",
+      "image": {
+        "src": "data/images/83d5967bfd115e0c.jpg",
+        "alt": "Spinosaurs Engaged in Fierce Face-Biting Battles",
+        "credit": "Nautilus"
+      },
+      "source": {
+        "name": "Nautilus",
+        "url": "https://nautil.us/spinosaurs-engaged-in-fierce-face-biting-battles-1287554/",
+        "trustTier": "publication",
+        "author": "Jake Currie",
+        "date": "Fri, 11 Dec 2026 21:00:0"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "nature",
+        "paleontology"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T01:19:07.727Z",
+      "hash": "7de7d4f2d309d7a4"
+    },
+    {
+      "id": "article:82570bf5b99001c9",
+      "type": "article",
+      "title": "I Keep Learning Life’s Big Lessons, Then Forgetting Them",
+      "summary": "Tragedy can teach us life’s deepest truths, but they rarely stick. Stories help us find them again, so we should be pickier about the ones we consume, writes Adam Mastroianni.",
+      "body": "Tragedy can teach us life’s deepest truths, but they rarely stick. Stories help us find them again, so we should be pickier about the ones we consume, writes Adam Mastroianni.",
+      "image": {
+        "src": "data/images/2f693b8392115952.jpg",
+        "alt": "I Keep Learning Life’s Big Lessons, Then Forgetting Them",
+        "credit": "The Free Press"
+      },
+      "source": {
+        "name": "The Free Press",
+        "url": "https://www.thefp.com/p/life-lessons-learning-memory-stories",
+        "trustTier": "publication",
+        "author": "Adam Mastroianni",
+        "date": "Fri, 11 Dec 2026 21:32:0"
+      },
+      "tags": [
+        "news",
+        "culture",
+        "opinion"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T01:19:06.740Z",
+      "hash": "82570bf5b99001c9",
+      "expires": "2027-01-11T01:19:06.740Z"
+    },
+    {
+      "id": "article:e67662b480771941",
+      "type": "article",
+      "title": "They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?",
+      "summary": "The post They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave? appeared first on ProPublica.",
+      "body": "The post They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave? appeared first on ProPublica.",
+      "image": {
+        "src": "data/images/e418fadeb5632174.jpg",
+        "alt": "They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?",
+        "credit": "ProPublica"
+      },
+      "source": {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/they-were-freed-from-ice-detention-then-they-faced-a-choice-fight-to-stay-or-leave",
+        "trustTier": "publication",
+        "author": "Susan Du",
+        "date": "Fri, 11 Dec 2026 11:05:0"
+      },
+      "tags": [
+        "investigative",
+        "news",
+        "accountability",
+        "immigration",
+        "trump administration"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T01:19:06.635Z",
+      "hash": "e67662b480771941",
+      "expires": "2027-03-12T01:19:06.635Z"
+    },
+    {
+      "id": "greek:6886080b12b3ff94",
+      "type": "greek",
+      "title": "ἄγγελος",
+      "summary": "ἄγγελος — “angel, messenger” · noun",
+      "body": "Note: ὁ ἄγγελος; literal sense is \"messenger\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%E1%BC%84%CE%B3%CE%B3%CE%B5%CE%BB%CE%BF%CF%82#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "noun",
+        "noun_masc_2nd"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:19:03.203Z",
+      "hash": "6886080b12b3ff94"
+    },
+    {
+      "id": "poetry:a2e348db7987c708",
+      "type": "poem",
+      "title": "The Sunset",
+      "summary": "There late was One within whose subtle being,\nAs light and wind within some delicate cloud\nThat fades amid the blue noon's burning sky,\nGenius and death contended. None may know",
+      "body": "There late was One within whose subtle being,\nAs light and wind within some delicate cloud\nThat fades amid the blue noon's burning sky,\nGenius and death contended. None may know\nThe sweetness of the joy which made his breath\nFail, like the trances of the summer air,\nWhen, with the Lady of his love, who then\nFirst knew the unreserve of mingled being,\nHe walked along the pathway of a field\nWhich to the east a hoar wood shadowed o'er,\nBut to the west was open to the sky.\nThere now the sun had sunk, but lines of gold\nHung on the ashen clouds, and on the points\nOf the far level grass and nodding flowers\nAnd the old dandelion's hoary beard,\nAnd, mingled with the shades of twilight, lay\nOn the brown massy woods--and in the east\nThe broad and burning moon lingeringly rose\nBetween the black trunks of the crowded trees,\nWhile the faint stars were gathering overhead.--\n'Is it not strange, Isabel,' said the youth,\n'I never saw the sun? We will walk here\nTo-morrow; thou shalt look on it with me.'\n\nThat night the youth and lady mingled lay\nIn love and sleep--but when the morning came\nThe lady found her lover dead and cold.\nLet none believe that God in mercy gave\nThat stroke. The lady died not, nor grew wild,\nBut year by year lived on--in truth I think\nHer gentleness and patience and sad smiles,\nAnd that she did not die, but lived to tend\nHer aged father, were a kind of madness,\nIf madness 'tis to be unlike the world.\nFor but to see her were to read the tale\nWoven by some subtlest bard, to make hard hearts\nDissolve away in wisdom-working grief;--\nHer eyes were black and lustreless and wan:\nHer eyelashes were worn away with tears,\nHer lips and cheeks were like things dead--so pale;\nHer hands were thin, and through their wandering veins\nAnd weak articulations might be seen\nDay's ruddy light. The tomb of thy dead self\nWhich one vexed ghost inhabits, night and day,\nIs all, lost child, that now remains of thee!\n\n'Inheritor of more than earth can give,\nPassionless calm and silence unreproved,\nWhether the dead find, oh, not sleep! but rest,\nAnd are the uncomplaining things they seem,\nOr live, or drop in the deep sea of Love;\nOh, that like thine, mine epitaph were--Peace!'\nThis was the only moan she ever made.",
+      "source": {
+        "name": "Percy Bysshe Shelley · PoetryDB",
+        "url": "https://poetrydb.org/title/The%20Sunset",
+        "trustTier": "community",
+        "author": "Percy Bysshe Shelley"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-12T01:19:03.202Z",
+      "hash": "a2e348db7987c708"
+    },
+    {
+      "id": "onthisday:12-12:1936:b7f10846c2ecb9a6",
+      "type": "history",
+      "title": "1936: Republic of China (1912–1949)",
+      "summary": "Republic of China leader Chiang Kai-shek (pictured) was kidnapped by Marshal Chang Hsueh-liang, a former warlord of Manchuria.",
+      "body": "Republic of China leader Chiang Kai-shek (pictured) was kidnapped by Marshal Chang Hsueh-liang, a former warlord of Manchuria.",
+      "image": {
+        "src": "data/images/5895a9e2117e78b3.png",
+        "alt": "Republic of China (1912–1949)",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)",
+        "trustTier": "encyclopedic",
+        "date": "12-12"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:17:53.099Z",
+      "hash": "eb5f67e9e038e739",
+      "expires": "2026-12-15T01:17:53.099Z"
+    },
+    {
+      "id": "onthisday:12-12:627:b982687b25905a19",
+      "type": "history",
+      "title": "627: Battle of Nineveh (627)",
+      "summary": "At the Battle of Nineveh, the Byzantine army under Emperor Heraclius defeated the forces of Sasanian emperor Khosrow II, commanded by Rhahzadh, near present-day Mosul, Iraq.",
+      "body": "At the Battle of Nineveh, the Byzantine army under Emperor Heraclius defeated the forces of Sasanian emperor Khosrow II, commanded by Rhahzadh, near present-day Mosul, Iraq.",
+      "image": {
+        "src": "data/images/e4b9b4e29f7bb662.jpg",
+        "alt": "Battle of Nineveh (627)",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627)",
+        "trustTier": "encyclopedic",
+        "date": "12-12"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:17:53.099Z",
+      "hash": "ec8ed5449c97d981",
+      "expires": "2026-12-15T01:17:53.099Z"
+    },
+    {
+      "id": "onthisday:12-12:1979:0ec7147dac0b1550",
+      "type": "history",
+      "title": "1979: 1979 Tumaco earthquake",
+      "summary": "A magnitude-8.2 earthquake struck just off the shore of Tumaco, Colombia, causing at least 300 deaths, mostly by the resulting tsunami.",
+      "body": "A magnitude-8.2 earthquake struck just off the shore of Tumaco, Colombia, causing at least 300 deaths, mostly by the resulting tsunami.",
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/1979_Tumaco_earthquake",
+        "trustTier": "encyclopedic",
+        "date": "12-12"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:17:53.099Z",
+      "hash": "8ff1d00693f76543",
+      "expires": "2026-12-15T01:17:53.099Z"
+    },
+    {
+      "id": "wikipedia:63658974",
+      "type": "wiki",
+      "title": "Ulukbek Zholdoshbekov",
+      "summary": "Ulukbek Zholdoshbekov is a Kyrgyzstani freestyle wrestler. He won the gold medal in the 61 kg event at the 2020 Asian Wrestling Championships held in New Delhi, India.",
+      "body": "Ulukbek Zholdoshbekov is a Kyrgyzstani freestyle wrestler. He won the gold medal in the 61 kg event at the 2020 Asian Wrestling Championships held in New Delhi, India.",
+      "image": {
+        "src": "data/images/65f16795c5c348a2.jpg",
+        "alt": "Ulukbek Zholdoshbekov",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ulukbek_Zholdoshbekov",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:17:52.427Z",
+      "hash": "338486366def730f"
+    },
+    {
+      "id": "wikipedia:3101130",
+      "type": "wiki",
+      "title": "Jean Carson",
+      "summary": "Jean Leete Carson was an American stage, film and television actress best known for her work on the classic 1960s sitcom The Andy Griffith Show as one of the \"fun girls\".",
+      "body": "Jean Leete Carson was an American stage, film and television actress best known for her work on the classic 1960s sitcom The Andy Griffith Show as one of the \"fun girls\".",
+      "image": {
+        "src": "data/images/b218916b83f78e26.jpg",
+        "alt": "Jean Carson",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jean_Carson",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:17:52.312Z",
+      "hash": "c5b8807ead866cf3"
+    },
+    {
+      "id": "wikipedia:245180",
+      "type": "wiki",
+      "title": "Dilmun",
+      "summary": "Dilmun, or Telmun, was an ancient East Semitic–speaking civilization in Eastern Arabia mentioned from the 3rd millennium BC onwards, covering the transition from Prehistoric Arabia into the historic period. Based on contextual evidence, it was located in the Persian Gulf, on a trade route between Mesopotamia and the…",
+      "body": "Dilmun, or Telmun, was an ancient East Semitic–speaking civilization in Eastern Arabia mentioned from the 3rd millennium BC onwards, covering the transition from Prehistoric Arabia into the historic period. Based on contextual evidence, it was located in the Persian Gulf, on a trade route between Mesopotamia and the Indus Valley Civilisation, close to the sea and to artesian springs. Dilmun encompassed Bahrain, Kuwait, and eastern Saudi Arabia.",
+      "image": {
+        "src": "data/images/a22b7b0af5ce8b91.png",
+        "alt": "Dilmun",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dilmun",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:17:52.194Z",
+      "hash": "c2f34598660617a6"
+    },
+    {
+      "id": "wikipedia:4068072",
+      "type": "wiki",
+      "title": "Oscar Fredrik Church",
+      "summary": "Oscar Fredrik Church is a church in Olivedal in Gothenburg, Sweden. It was drawn by Helgo Zetterwall and erected in the 1890s. Belonging to the Gothenburg Oscar Fredrik Parish of the Church of Sweden, it was inaugurated on Easter Sunday, Sunday, 2 April 1893.",
+      "body": "Oscar Fredrik Church is a church in Olivedal in Gothenburg, Sweden. It was drawn by Helgo Zetterwall and erected in the 1890s. Belonging to the Gothenburg Oscar Fredrik Parish of the Church of Sweden, it was inaugurated on Easter Sunday, Sunday, 2 April 1893.",
+      "image": {
+        "src": "data/images/27283b0b440389ea.jpg",
+        "alt": "Oscar Fredrik Church",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oscar_Fredrik_Church",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-12T01:17:52.062Z",
+      "hash": "9bd9d8912bee7269"
+    },
     {
       "id": "chess:OzLhC",
       "type": "chess",
@@ -11633,791 +12419,6 @@
       "difficulty": 3,
       "fetchedAt": "2026-11-28T16:43:05.620Z",
       "hash": "a361982171f2d4bb"
-    },
-    {
-      "id": "article:2f3d944e411433c3",
-      "type": "article",
-      "title": "Watch Transformers: The Movie (1986) for Free This Weekend",
-      "summary": "Just for this weekend, you can watch the 1986 animated classic Transformers: The Movie for free on YouTube, starting tonight at 8pm ET. The showing also includes a 2026 short film based on the movie called Optimus Prime: Awakening. Transformers: The Movie was stacked with voice talent: Eric Idle,…",
-      "body": "Just for this weekend, you can watch the 1986 animated classic Transformers: The Movie for free on YouTube, starting tonight at 8pm ET. The showing also includes a 2026 short film based on the movie called Optimus Prime: Awakening. Transformers: The Movie was stacked with voice talent: Eric Idle, Judd Nelson, Leonard Nimoy, Casey Kasem, Robert Stack, and even Orson Welles, in his final film role. The movie didn’t do very well at the box office, but over time it’s become a bit of a cult classic. (via tim carmody) Tags: movies · transformers · video",
-      "source": {
-        "name": "Kottke",
-        "url": "https://kottke.org/26/11/watch-transformers-the-movie-1986-for-free-this-weekend",
-        "trustTier": "community",
-        "author": "Jason Kottke",
-        "date": "2026-11-27T18:00:00Z"
-      },
-      "tags": [
-        "curiosities",
-        "culture",
-        "design"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:05.223Z",
-      "hash": "2f3d944e411433c3"
-    },
-    {
-      "id": "article:5a709a3cb894b7b1",
-      "type": "article",
-      "title": "Heat Can Kill. It Can Also Heal",
-      "summary": "From sauna sessions to hospital hyperthermia, it is emerging as a promising healing tool The post Heat Can Kill. It Can Also Heal appeared first on Nautilus.",
-      "body": "From sauna sessions to hospital hyperthermia, it is emerging as a promising healing tool The post Heat Can Kill. It Can Also Heal appeared first on Nautilus.",
-      "image": {
-        "src": "data/images/f040ac9238244e4e.jpg",
-        "alt": "Heat Can Kill. It Can Also Heal",
-        "credit": "Nautilus"
-      },
-      "source": {
-        "name": "Nautilus",
-        "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/",
-        "trustTier": "publication",
-        "author": "Lina Zeldovich",
-        "date": "Sat, 28 Nov 2026 15:00:0"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "nature",
-        "health",
-        "special feature",
-        "the hot issue"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:04.546Z",
-      "hash": "5a709a3cb894b7b1"
-    },
-    {
-      "id": "article:7941aa9ff3a9947b",
-      "type": "article",
-      "title": "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity",
-      "summary": "When AI first began colonizing language — which is still our best instrument for bridging the abyss between us, a container for thought and feeling that shapes the contents — I asked chatGPT to compose a poem about a solar eclipse in the style of Walt Whitman. It returned a ledger of cliches in…",
-      "body": "When AI first began colonizing language — which is still our best instrument for bridging the abyss between us, a container for thought and feeling that shapes the contents — I asked chatGPT to compose a poem about a solar eclipse in the style of Walt Whitman. It returned a ledger of cliches in rhymed couplets. Getting the form wrong — Whitman did not rhyme — seemed like an easy correction by a line of code. Getting poetry itself wrong was the interesting question, the question that gets at the heart of why we make poems (or paintings or novels… read article",
-      "image": {
-        "src": "data/images/182781836c2c46dc.jpg",
-        "alt": "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity",
-        "credit": "The Marginalian"
-      },
-      "source": {
-        "name": "The Marginalian",
-        "url": "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/",
-        "trustTier": "publication",
-        "author": "Maria Popova",
-        "date": "Fri, 27 Nov 2026 21:51:0"
-      },
-      "tags": [
-        "ideas",
-        "literature",
-        "art",
-        "philosophy",
-        "culture",
-        "psychology",
-        "books",
-        "carl jung",
-        "creativity",
-        "letters"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:04.404Z",
-      "hash": "7941aa9ff3a9947b"
-    },
-    {
-      "id": "article:cb386bdb12dcadcd",
-      "type": "article",
-      "title": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
-      "summary": "In early September 1948, a year after she rewilded the landscape of literature with Goodnight Moon, Margaret Wise Brown watched the love of her life fade to black. Michael Strange, born Blanche Oelrichs, had cast an instant spell on Margaret — outspoken, sophisticated, and self-possessed, so tall…",
-      "body": "In early September 1948, a year after she rewilded the landscape of literature with Goodnight Moon, Margaret Wise Brown watched the love of her life fade to black. Michael Strange, born Blanche Oelrichs, had cast an instant spell on Margaret — outspoken, sophisticated, and self-possessed, so tall Margaret had to lift her grey-blue eyes to meet the black of Michael’s, her tall frame clad in masculine clothing she herself had designed to cling to her curves, with a musical voice unspooling from her haunting dark beauty, a deep velvet laugh, and a reputation for rarely keeping a promise. In…",
-      "image": {
-        "src": "data/images/c7536b0aaa20c8c4.jpg",
-        "alt": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
-        "credit": "The Marginalian"
-      },
-      "source": {
-        "name": "The Marginalian",
-        "url": "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/",
-        "trustTier": "publication",
-        "author": "Maria Popova",
-        "date": "Sat, 28 Nov 2026 04:47:1"
-      },
-      "tags": [
-        "ideas",
-        "literature",
-        "art",
-        "philosophy",
-        "culture",
-        "books",
-        "children's books",
-        "illustration",
-        "margaret wise brown",
-        "marginalian editions"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:04.404Z",
-      "hash": "cb386bdb12dcadcd"
-    },
-    {
-      "id": "article:5fbb24f09d77095e",
-      "type": "article",
-      "title": "The “International Institute of Literature and Arts” honors top literary scholars. Is it a fiction invented by Chinese spies?",
-      "summary": "The “International Institute of Literature and Arts” honors top literary scholars. Is it a fiction invented by Chinese spies?",
-      "body": "The “International Institute of Literature and Arts” honors top literary scholars. Is it a fiction invented by Chinese spies?",
-      "source": {
-        "name": "Arts & Letters Daily",
-        "url": "https://www.vanityfair.com/story/worlds-top-literary-scholars-targeted-by-chinese-spy-op",
-        "trustTier": "publication"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "criticism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:03.346Z",
-      "hash": "5fbb24f09d77095e"
-    },
-    {
-      "id": "article:92547122a0eb6549",
-      "type": "article",
-      "title": "Saturday assorted links",
-      "summary": "1. When the Great Stagnation ended. Me from 2020. 2. How history’s great minds architecht their days. 3. Is regulating robots the key? 4. “Not merely another scriptural portal—an original, end-to-end verse-by-verse translation and classical commentary synthesis of India’s greatest epics, authored…",
-      "body": "1. When the Great Stagnation ended. Me from 2020. 2. How history’s great minds architecht their days. 3. Is regulating robots the key? 4. “Not merely another scriptural portal—an original, end-to-end verse-by-verse translation and classical commentary synthesis of India’s greatest epics, authored by Google Gemini (via the Antigravity Harness). Rich in philological insight—comparing living traditional […] The post Saturday assorted links appeared first on Marginal REVOLUTION.",
-      "source": {
-        "name": "Marginal Revolution",
-        "url": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588",
-        "trustTier": "community",
-        "author": "Tyler Cowen",
-        "date": "Sat, 28 Nov 2026 15:29:0"
-      },
-      "tags": [
-        "economics",
-        "ideas",
-        "blog"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:01.969Z",
-      "hash": "92547122a0eb6549"
-    },
-    {
-      "id": "greek:d6ec919479d8a208",
-      "type": "greek",
-      "title": "λέγω",
-      "summary": "λέγω — “I say, speak” · verb",
-      "body": "Note: regular -ω verb; 3sg λέγει\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%BB%CE%AD%CE%B3%CF%89#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "verb"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:43:00.804Z",
-      "hash": "d6ec919479d8a208"
-    },
-    {
-      "id": "poetry:399e0b974646427c",
-      "type": "poem",
-      "title": "The Canterbury Tales: The Wife of Bath's Tale",
-      "summary": "THE PROLOGUE.\nExperience, though none authority\nWere in this world, is right enough for me\nTo speak of woe that is in marriage:",
-      "body": "THE PROLOGUE.\n\nExperience, though none authority\nWere in this world, is right enough for me\nTo speak of woe that is in marriage:\nFor, lordings, since I twelve year was of age,\n(Thanked be God that is etern on live),\nHusbands at the church door have I had five,\nFor I so often have y-wedded be,\nAnd all were worthy men in their degree.\nBut me was told, not longe time gone is\nThat sithen Christe went never but ones\nTo wedding, in the Cane of Galilee,\nThat by that ilk example taught he me,\nThat I not wedded shoulde be but once.\nLo, hearken eke a sharp word for the nonce,\nBeside a welle Jesus, God and man,\nSpake in reproof of the Samaritan:\n\"Thou hast y-had five husbandes,\" said he;\n\"And thilke man, that now hath wedded thee,\nIs not thine husband:\"  thus said he certain;\nWhat that he meant thereby, I cannot sayn.\nBut that I aske, why the fifthe man\nWas not husband to the Samaritan?\nHow many might she have in marriage?\nYet heard I never tellen in mine age\nUpon this number definitioun.\nMen may divine, and glosen up and down;\nBut well I wot, express without a lie,\nGod bade us for to wax and multiply;\nThat gentle text can I well understand.\nEke well I wot, he said, that mine husband\nShould leave father and mother, and take to me;\nBut of no number mention made he,\nOf bigamy or of octogamy;\nWhy then should men speak of it villainy?\n\nLo here, the wise king Dan Solomon,\nI trow that he had wives more than one;\nAs would to God it lawful were to me\nTo be refreshed half so oft as he!\nWhat gift of God had he for all his wives?\nNo man hath such, that in this world alive is.\nGod wot, this noble king, as to my wit,\nThe first night had many a merry fit\nWith each of them, so well was him on live.\nBlessed be God that I have wedded five!\nWelcome the sixth whenever that he shall.\nFor since I will not keep me chaste in all,\nWhen mine husband is from the world y-gone,\nSome Christian man shall wedde me anon.\nFor then th' apostle saith that I am free\nTo wed, a' God's half, where it liketh me.\nHe saith, that to be wedded is no sin;\nBetter is to be wedded than to brin.\nWhat recketh me though folk say villainy\nOf shrewed Lamech, and his bigamy?\nI wot well Abraham was a holy man,\nAnd Jacob eke, as far as ev'r I can.\nAnd each of them had wives more than two;\nAnd many another holy man also.\nWhere can ye see, in any manner age,\nThat highe God defended marriage\nBy word express? I pray you tell it me;\nOr where commanded he virginity?\nI wot as well as you, it is no dread,\nTh' apostle, when he spake of maidenhead,\nHe said, that precept thereof had he none:\nMen may counsel a woman to be one,\nBut counseling is no commandement;\nHe put it in our owen judgement.\nFor, hadde God commanded maidenhead,\nThen had he damned wedding out of dread;\nAnd certes, if there were no seed y-sow,\nVirginity then whereof should it grow?\nPaul durste not commanden, at the least,\nA thing of which his Master gave no hest.\nThe dart is set up for virginity;\nCatch whoso may, who runneth best let see.\nBut this word is not ta'en of every wight,\nBut there as God will give it of his might.\nI wot well that th' apostle was a maid,\nBut natheless, although he wrote and said,\nHe would that every wight were such as he,\nAll is but counsel to virginity.\nAnd, since to be a wife he gave me leave\nOf indulgence, so is it no repreve\nTo wedde me, if that my make should die,\nWithout exception of bigamy;\nAll were it good no woman for to touch\n(He meant as in his bed or in his couch),\nFor peril is both fire and tow t'assemble\nYe know what this example may resemble.\nThis is all and some, he held virginity\nMore profit than wedding in frailty:\n(Frailty clepe I, but if that he and she\nWould lead their lives all in chastity),\nI grant it well, I have of none envy\nWho maidenhead prefer to bigamy;\nIt liketh them t' be clean in body and ghost;\nOf mine estate I will not make a boast.\n\nFor, well ye know, a lord in his household\nHath not every vessel all of gold;\nSome are of tree, and do their lord service.\nGod calleth folk to him in sundry wise,\nAnd each one hath of God a proper gift,\nSome this, some that, as liketh him to shift.\nVirginity is great perfection,\nAnd continence eke with devotion:\nBut Christ, that of perfection is the well,\nBade not every wight he should go sell\nAll that he had, and give it to the poor,\nAnd in such wise follow him and his lore:\nHe spake to them that would live perfectly, --\nAnd, lordings, by your leave, that am not I;\nI will bestow the flower of mine age\nIn th' acts and in the fruits of marriage.\nTell me also, to what conclusion\nWere members made of generation,\nAnd of so perfect wise a wight y-wrought?\nTrust me right well, they were not made for nought.\nGlose whoso will, and say both up and down,\nThat they were made for the purgatioun\nOf urine, and of other thinges smale,\nAnd eke to know a female from a male:\nAnd for none other cause? say ye no?\nExperience wot well it is not so.\nSo that the clerkes be not with me wroth,\nI say this, that they were made for both,\nThat is to say, for office, and for ease\nOf engendrure, there we God not displease.\nWhy should men elles in their bookes set,\nThat man shall yield unto his wife her debt?\nNow wherewith should he make his payement,\nIf he us'd not his silly instrument?\nThen were they made upon a creature\nTo purge urine, and eke for engendrure.\nBut I say not that every wight is hold,\nThat hath such harness as I to you told,\nTo go and use them in engendrure;\nThen should men take of chastity no cure.\nChrist was a maid, and shapen as a man,\nAnd many a saint, since that this world began,\nYet ever liv'd in perfect chastity.\nI will not vie with no virginity.\nLet them with bread of pured wheat be fed,\nAnd let us wives eat our barley bread.\nAnd yet with barley bread, Mark tell us can,\nOur Lord Jesus refreshed many a man.\nIn such estate as God hath cleped us,\nI'll persevere, I am not precious,\nIn wifehood I will use mine instrument\nAs freely as my Maker hath it sent.\nIf I be dangerous God give me sorrow;\nMine husband shall it have, both eve and morrow,\nWhen that him list come forth and pay his debt.\nA husband will I have, I will no let,\nWhich shall be both my debtor and my thrall,\nAnd have his tribulation withal\nUpon his flesh, while that I am his wife.\nI have the power during all my life\nUpon his proper body, and not he;\nRight thus th' apostle told it unto me,\nAnd bade our husbands for to love us well;\nAll this sentence me liketh every deal.\n\nUp start the Pardoner, and that anon;\n\"Now, Dame,\" quoth he, \"by God and by Saint John,\nYe are a noble preacher in this case.\nI was about to wed a wife, alas!\nWhat? should I bie it on my flesh so dear?\nYet had I lever wed no wife this year.\"\n\"Abide,\" quoth she; \"my tale is not begun\nNay, thou shalt drinken of another tun\nEre that I go, shall savour worse than ale.\nAnd when that I have told thee forth my tale\nOf tribulation in marriage,\nOf which I am expert in all mine age,\n(This is to say, myself hath been the whip),\nThen mayest thou choose whether thou wilt sip\nOf thilke tunne, that I now shall broach.\nBeware of it, ere thou too nigh approach,\nFor I shall tell examples more than ten:\nWhoso will not beware by other men,\nBy him shall other men corrected be:\nThese same wordes writeth Ptolemy;\nRead in his Almagest, and take it there.\"\n\"Dame, I would pray you, if your will it were,\"\nSaide this Pardoner, \"as ye began,\nTell forth your tale, and spare for no man,\nAnd teach us younge men of your practique.\"\n\"Gladly,\" quoth she, \"since that it may you like.\nBut that I pray to all this company,\nIf that I speak after my fantasy,\nTo take nought agrief what I may say;\nFor mine intent is only for to play.\n\nNow, Sirs, then will I tell you forth my tale.\nAs ever may I drinke wine or ale\nI shall say sooth; the husbands that I had\nThree of them were good, and two were bad\nThe three were goode men, and rich, and old\nUnnethes mighte they the statute hold\nIn which that they were bounden unto me.\nYet wot well what I mean of this, pardie.\nAs God me help, I laugh when that I think\nHow piteously at night I made them swink,\nBut, by my fay, I told of it no store:\nThey had me giv'n their land and their treasor,\nMe needed not do longer diligence\nTo win their love, or do them reverence.\nThey loved me so well, by God above,\nThat I tolde no dainty of their love.\nA wise woman will busy her ever-in-one\nTo get their love, where that she hath none.\nBut, since I had them wholly in my hand,\nAnd that they had me given all their land,\nWhy should I take keep them for to please,\nBut it were for my profit, or mine ease?\nI set them so a-worke, by my fay,\nThat many a night they sange, well-away!\nThe bacon was not fetched for them, I trow,\nThat some men have in Essex at Dunmow.\nI govern'd them so well after my law,\nThat each of them full blissful was and fawe\nTo bringe me gay thinges from the fair.\nThey were full glad when that I spake them fair,\nFor, God it wot, I chid them spiteously.\nNow hearken how I bare me properly.\n\nYe wise wives, that can understand,\nThus should ye speak, and bear them wrong on hand,\nFor half so boldely can there no man\nSwearen and lien as a woman can.\n(I say not this by wives that be wise,\nBut if it be when they them misadvise.)\nA wise wife, if that she can her good,\nShall beare them on hand the cow is wood,\nAnd take witness of her owen maid\nOf their assent: but hearken how I said.\n\"Sir olde  kaynard, is this thine array?\nWhy is my neigheboure's wife so gay?\nShe is honour'd over all where she go'th,\nI sit at home, I have no thrifty cloth.\nWhat dost thou at my neigheboure's house?\nIs she so fair? art thou so amorous?\nWhat rown'st thou with our maid? benedicite,\nSir olde lechour, let thy japes be.\nAnd if I have a gossip, or a friend\n(Withoute guilt), thou chidest as a fiend,\nIf that I walk or play unto his house.\nThou comest home as drunken as a mouse,\nAnd preachest on thy bench, with evil prefe:\nThou say'st to me, it is a great mischief\nTo wed a poore woman, for costage:\nAnd if that she be rich, of high parage;\nThen say'st thou, that it is a tormentry\nTo suffer her pride and melancholy.\nAnd if that she be fair, thou very knave,\nThou say'st that every holour will her have;\nShe may no while in chastity abide,\nThat is assailed upon every side.\nThou say'st some folk desire us for richess,\nSome for our shape, and some for our fairness,\nAnd some, for she can either sing or dance,\nAnd some for gentiless and dalliance,\nSome for her handes and her armes smale:\nThus goes all to the devil, by thy tale;\nThou say'st, men may not keep a castle wall\nThat may be so assailed over all.\nAnd if that she be foul, thou say'st that she\nCoveteth every man that she may see;\nFor as a spaniel she will on him leap,\nTill she may finde some man her to cheap;\nAnd none so grey goose goes there in the lake,\n(So say'st thou) that will be without a make.\nAnd say'st, it is a hard thing for to weld\nA thing that no man will, his thankes, held.\nThus say'st thou, lorel, when thou go'st to bed,\nAnd that no wise man needeth for to wed,\nNor no man that intendeth unto heaven.\nWith wilde thunder dint and fiery leven\nMote thy wicked necke be to-broke.\nThou say'st, that dropping houses, and eke smoke,\nAnd chiding wives, make men to flee\nOut of their owne house; ah! ben'dicite,\nWhat aileth such an old man for to chide?\nThou say'st, we wives will our vices hide,\nTill we be fast, and then we will them shew.\nWell may that be a proverb of a shrew.\nThou say'st, that oxen, asses, horses, hounds,\nThey be assayed at diverse stounds,\nBasons and lavers, ere that men them buy,\nSpoones, stooles, and all such husbandry,\nAnd so be pots, and clothes, and array,\nBut folk of wives make none assay,\nTill they be wedded, -- olde dotard shrew! --\nAnd then, say'st thou, we will our vices shew.\nThou say'st also, that it displeaseth me,\nBut if  that thou wilt praise my beauty,\nAnd but thou pore alway upon my face,\nAnd call me faire dame in every place;\nAnd but thou make a feast on thilke day\nThat I was born, and make me fresh and gay;\nAnd but thou do to my norice honour,\nAnd to my chamberere within my bow'r,\nAnd to my father's folk, and mine allies;\nThus sayest thou, old barrel full of lies.\nAnd yet also of our prentice Jenkin,\nFor his crisp hair, shining as gold so fine,\nAnd for he squireth me both up and down,\nYet hast thou caught a false suspicioun:\nI will him not, though thou wert dead to-morrow.\nBut tell me this, why hidest thou, with sorrow,\nThe keyes of thy chest away from me?\nIt is my good as well as thine, pardie.\nWhat, think'st to make an idiot of our dame?\nNow, by that lord that called is Saint Jame,\nThou shalt not both, although that thou wert wood,\nBe master of my body, and my good,\nThe one thou shalt forego, maugre thine eyen.\nWhat helpeth it of me t'inquire and spyen?\nI trow thou wouldest lock me in thy chest.\nThou shouldest say, 'Fair wife, go where thee lest;\nTake your disport; I will believe no tales;\nI know you for a true wife, Dame Ales.'\nWe love no man, that taketh keep or charge\nWhere that we go; we will be at our large.\nOf alle men most blessed may he be,\nThe wise astrologer Dan Ptolemy,\nThat saith this proverb in his Almagest:\n'Of alle men his wisdom is highest,\nThat recketh not who hath the world in hand.\nBy this proverb thou shalt well understand,\nHave thou enough, what thar thee reck or care\nHow merrily that other folkes fare?\nFor certes, olde dotard, by your leave,\nYe shall have [pleasure]  right enough at eve.\nHe is too great a niggard that will werne\nA man to light a candle at his lantern;\nHe shall have never the less light, pardie.\nHave thou enough, thee thar not plaine thee\nThou say'st also, if that we make us gay\nWith clothing and with precious array,\nThat it is peril of our chastity.\nAnd yet, -- with sorrow! -- thou enforcest thee,\nAnd say'st these words in the apostle's name:\n'In habit made with chastity and shame\nYe women shall apparel you,' quoth he,\n'And not in tressed hair and gay perrie,\nAs pearles, nor with gold, nor clothes rich.'\nAfter thy text nor after thy rubrich\nI will not work as muchel as a gnat.\nThou say'st also, I walk out like a cat;\nFor whoso woulde singe the catte's skin\nThen will the catte well dwell in her inn;\nAnd if the catte's skin be sleek and gay,\nShe will not dwell in house half a day,\nBut forth she will, ere any day be daw'd,\nTo shew her skin, and go a caterwaw'd.\nThis is to say, if I be gay, sir shrew,\nI will run out, my borel for to shew.\nSir olde fool, what helpeth thee to spyen?\nThough thou pray Argus with his hundred eyen\nTo be my wardecorps, as he can best\nIn faith he shall not keep me, but me lest:\nYet could I make his beard, so may I the.\n\n\"Thou sayest eke, that there be thinges three,\nWhich thinges greatly trouble all this earth,\nAnd that no wighte may endure the ferth:\nO lefe sir shrew, may Jesus short thy life.\nYet preachest thou, and say'st, a hateful wife\nY-reckon'd is for one of these mischances.\nBe there none other manner resemblances\nThat ye may liken your parables unto,\nBut if a silly wife be one of tho?\nThou likenest a woman's love to hell;\nTo barren land where water may not dwell.\nThou likenest it also to wild fire;\nThe more it burns, the more it hath desire\nTo consume every thing that burnt will be.\nThou sayest, right as wormes shend a tree,\nRight so a wife destroyeth her husbond;\nThis know they well that be to wives bond.\"\n\nLordings, right thus, as ye have understand,\nBare I stiffly mine old husbands on hand,\nThat thus they saiden in their drunkenness;\nAnd all was false, but that I took witness\nOn Jenkin, and upon my niece also.\nO Lord! the pain I did them, and the woe,\n'Full guilteless, by Godde's sweete pine;\nFor as a horse I coulde bite and whine;\nI coulde plain, an' I was in the guilt,\nOr elles oftentime I had been spilt\nWhoso first cometh to the nilll, first grint;\nI plained first, so was our war y-stint.\nThey were full glad to excuse them full blive\nOf things that they never aguilt their live.\n\nOf wenches would I beare them on hand,\nWhen that for sickness scarcely might they stand,\nYet tickled I his hearte for that he\nWeen'd that I had of him so great cherte:\nI swore that all my walking out by night\nWas for to espy wenches that he dight:\nUnder that colour had I many a mirth.\nFor all such wit is given us at birth;\nDeceit, weeping, and spinning, God doth give\nTo women kindly, while that they may live.\nAnd thus of one thing I may vaunte me,\nAt th' end I had the better in each degree,\nBy sleight, or force, or by some manner thing,\nAs by continual murmur or grudging,\nNamely a-bed, there hadde they mischance,\nThere would I chide, and do them no pleasance:\nI would no longer in the bed abide,\nIf that I felt his arm over my side,\nTill he had made his ransom unto me,\nThen would I suffer him do his nicety.\nAnd therefore every man this tale I tell,\nWin whoso may, for all is for to sell;\nWith empty hand men may no hawkes lure;\nFor winning would I all his will endure,\nAnd make me a feigned appetite,\nAnd yet in bacon had I never delight:\nThat made me that I ever would them chide.\nFor, though the Pope had sitten them beside,\nI would not spare them at their owen board,\nFor, by my troth, I quit them word for word\nAs help me very God omnipotent,\nThough I right now should make my testament\nI owe them not a word, that is not quit\nI brought it so aboute by my wit,\nThat they must give it up, as for the best\nOr elles had we never been in rest.\nFor, though he looked as a wood lion,\nYet should he fail of his conclusion.\nThen would I say, \"Now, goode lefe tak keep\nHow meekly looketh Wilken oure sheep!\nCome near, my spouse, and let me ba thy cheek\nYe shoulde be all patient and meek,\nAnd have a sweet y-spiced conscience,\nSince ye so preach of Jobe's patience.\nSuffer alway, since ye so well can preach,\nAnd but ye do, certain we shall you teach\nThat it is fair to have a wife in peace.\nOne of us two must bowe doubteless:\nAnd since a man is more reasonable\nThan woman is, ye must be suff'rable.\nWhat aileth you to grudge thus and groan?\nIs it for ye would have my [love]  alone?\nWhy, take it all: lo, have it every deal,\nPeter!  shrew you but ye love it well\nFor if I woulde sell my belle chose,\nI coulde walk as fresh as is a rose,\nBut I will keep it for your owen tooth.\nYe be to blame, by God, I say you sooth.\"\nSuch manner wordes hadde we on hand.\n\nNow will I speaken of my fourth husband.\nMy fourthe husband was a revellour;\nThis is to say, he had a paramour,\nAnd I was young and full of ragerie,\nStubborn and strong, and jolly as a pie.\nThen could I dance to a harpe smale,\nAnd sing, y-wis, as any nightingale,\nWhen I had drunk a draught of sweete wine.\nMetellius, the foule churl, the swine,\nThat with a staff bereft his wife of life\nFor she drank wine, though I had been his wife,\nNever should he have daunted me from drink:\nAnd, after wine, of Venus most I think.\nFor all so sure as cold engenders hail,\nA liquorish mouth must have a liquorish tail.\nIn woman vinolent is no defence,\nThis knowe lechours by experience.\nBut, lord Christ, when that it rememb'reth me\nUpon my youth, and on my jollity,\nIt tickleth me about mine hearte-root;\nUnto this day it doth mine hearte boot,\nThat I have had my world as in my time.\nBut age, alas! that all will envenime,\nHath me bereft my beauty and my pith:\nLet go; farewell; the devil go therewith.\nThe flour is gon, there is no more to tell,\nThe bran, as I best may, now must I sell.\nBut yet to be right merry will I fand.\nNow forth to tell you of my fourth husband,\nI say, I in my heart had great despite,\nThat he of any other had delight;\nBut he was quit, by God and by Saint Joce:\nI made for him of the same wood a cross;\nNot of my body in no foul mannere,\nBut certainly I made folk such cheer,\nThat in his owen grease I made him fry\nFor anger, and for very jealousy.\nBy God, in earth I was his purgatory,\nFor which I hope his soul may be in glory.\nFor, God it wot, he sat full oft and sung,\nWhen that his shoe full bitterly him wrung.\nThere was no wight, save God and he, that wist\nIn many wise how sore I did him twist.\nHe died when I came from Jerusalem,\nAnd lies in grave under the roode beam:\nAlthough his tomb is not so curious\nAs was the sepulchre of Darius,\nWhich that Apelles wrought so subtlely.\nIt is but waste to bury them preciously.\nLet him fare well, God give his soule rest,\nHe is now in his grave and in his chest.\n\nNow of my fifthe husband will I tell:\nGod let his soul never come into hell.\nAnd yet was he to me the moste shrew;\nThat feel I on my ribbes all by rew,\nAnd ever shall, until mine ending day.\nBut in our bed he was so fresh and gay,\nAnd therewithal so well he could me glose,\nWhen that he woulde have my belle chose,\nThough he had beaten me on every bone,\nYet could he win again my love anon.\nI trow, I lov'd him better, for that he\nWas of his love so dangerous to me.\nWe women have, if that I shall not lie,\nIn this matter a quainte fantasy.\nWhatever thing we may not lightly have,\nThereafter will we cry all day and crave.\nForbid us thing, and that desire we;\nPress on us fast, and thenne will we flee.\nWith danger utter we all our chaffare;\nGreat press at market maketh deare ware,\nAnd too great cheap is held at little price;\nThis knoweth every woman that is wise.\nMy fifthe husband, God his soule bless,\nWhich that I took for love and no richess,\nHe some time was a clerk of Oxenford,\nAnd had left school, and went at home to board\nWith my gossip, dwelling in oure town:\nGod have her soul, her name was Alisoun.\nShe knew my heart, and all my privity,\nBet than our parish priest, so may I the.\nTo her betrayed I my counsel all;\nFor had my husband pissed on a wall,\nOr done a thing that should have cost his life,\nTo her, and to another worthy wife,\nAnd to my niece, which that I loved well,\nI would have told his counsel every deal.\nAnd so I did full often, God it wot,\nThat made his face full often red and hot\nFor very shame, and blam'd himself, for he\nHad told to me so great a privity.\nAnd so befell that ones in a Lent\n(So oftentimes I to my gossip went,\nFor ever yet I loved to be gay,\nAnd for to walk in March, April, and May\nFrom house to house, to heare sundry tales),\nThat Jenkin clerk, and my gossip, Dame Ales,\nAnd I myself, into the fieldes went.\nMine husband was at London all that Lent;\nI had the better leisure for to play,\nAnd for to see, and eke for to be sey\nOf lusty folk; what wist I where my grace\nWas shapen for to be, or in what place?\nTherefore made I my visitations\nTo vigilies, and to processions,\nTo preachings eke, and to these pilgrimages,\nTo plays of miracles, and marriages,\nAnd weared upon me gay scarlet gites.\nThese wormes, nor these mothes, nor these mites\nOn my apparel frett them never a deal\nAnd know'st thou why? for they were used well.\nNow will I telle forth what happen'd me:\nI say, that in the fieldes walked we,\nTill truely we had such dalliance,\nThis clerk and I, that of my purveyance\nI spake to him, and told him how that he,\nIf I were widow, shoulde wedde me.\nFor certainly, I say for no bobance,\nYet was I never without purveyance\nOf marriage, nor of other thinges eke:\nI hold a mouse's wit not worth a leek,\nThat hath but one hole for to starte to,\nAnd if that faile, then is all y-do.\n[I bare him on hand he had enchanted me\n(My dame taughte me that subtilty);\nAnd eke I said, I mette of him all night,\nHe would have slain me, as I lay upright,\nAnd all my bed was full of very blood;\nBut yet I hop'd that he should do me good;\nFor blood betoken'd gold, as me was taught.\nAnd all was false, I dream'd of him right naught,\nBut as I follow'd aye my dame's lore,\nAs well of that as of other things more.]\nBut now, sir, let me see, what shall I sayn?\nAha! by God, I have my tale again.\nWhen that my fourthe husband was on bier,\nI wept algate and made a sorry cheer,\nAs wives must, for it is the usage;\nAnd with my kerchief covered my visage;\nBut, for I was provided with a make,\nI wept but little, that I undertake\nTo churche was mine husband borne a-morrow\nWith neighebours that for him made sorrow,\nAnd Jenkin, oure clerk, was one of tho:\nAs help me God, when that I saw him go\nAfter the bier, methought he had a pair\nOf legges and of feet so clean and fair,\nThat all my heart I gave unto his hold.\nHe was, I trow, a twenty winter old,\nAnd I was forty, if I shall say sooth,\nBut yet I had always a colte's tooth.\nGat-toothed I was, and that became me well,\nI had the print of Sainte Venus' seal.\n[As help me God, I was a lusty one,\nAnd fair, and rich, and young, and well begone:\nFor certes I am all venerian\nIn feeling, and my heart is martian;\nVenus me gave my lust and liquorishness,\nAnd Mars gave me my sturdy hardiness.]\nMine ascendant was Taure, and Mars therein:\nAlas, alas, that ever love was sin!\nI follow'd aye mine inclination\nBy virtue of my constellation:\nThat made me that I coulde not withdraw\nMy chamber of Venus from a good fellaw.\n[Yet have I Marte's mark upon my face,\nAnd also in another privy place.\nFor God so wisly be my salvation,\nI loved never by discretion,\nBut ever follow'd mine own appetite,\nAll were he short, or long, or black, or white,\nI took no keep, so that he liked me,\nHow poor he was, neither of what degree.]\nWhat should I say? but that at the month's end\nThis jolly clerk Jenkin, that was so hend,\nHad wedded me with great solemnity,\nAnd to him gave I all the land and fee\nThat ever was me given therebefore:\nBut afterward repented me full sore.\nHe woulde suffer nothing of my list.\nBy God, he smote me ones with his fist,\nFor that I rent out of his book a leaf,\nThat of the stroke mine eare wax'd all deaf.\nStubborn I was, as is a lioness,\nAnd of my tongue a very jangleress,\nAnd walk I would, as I had done beforn,\nFrom house to house, although he had it sworn:\nFor which he oftentimes woulde preach\nAnd me of olde Roman gestes teach\nHow that Sulpitius Gallus left his wife\nAnd her forsook for term of all his\nFor nought but open-headed he her say\nLooking out at his door upon a day.\nAnother Roman  told he me by name,\nThat, for his wife was at a summer game\nWithout his knowing, he forsook her eke.\nAnd then would he upon his Bible seek\nThat ilke proverb of Ecclesiast,\nWhere he commandeth, and forbiddeth fast,\nMan shall not suffer his wife go roll about.\nThen would he say right thus withoute doubt:\n\"Whoso that buildeth his house all of sallows,\nAnd pricketh his blind horse over the fallows,\nAnd suff'reth his wife to go seeke hallows,\nIs worthy to be hanged on the gallows.\"\nBut all for nought; I sette not a haw\nOf his proverbs, nor of his olde saw;\nNor would I not of him corrected be.\nI hate them that my vices telle me,\nAnd so do more of us (God wot) than I.\nThis made him wood with me all utterly;\nI woulde not forbear him in no case.\nNow will I say you sooth, by Saint Thomas,\nWhy that I rent out of his book a leaf,\nFor which he smote me, so that I was deaf.\nHe had a book, that gladly night and day\nFor his disport he would it read alway;\nHe call'd it Valerie, and Theophrast,\nAnd with that book he laugh'd alway full fast.\nAnd eke there was a clerk sometime at Rome,\nA cardinal, that highte Saint Jerome,\nThat made a book against Jovinian,\nWhich book was there; and eke Tertullian,\nChrysippus, Trotula, and Heloise,\nThat was an abbess not far from Paris;\nAnd eke the Parables of Solomon,\nOvide's Art,  and bourdes many one;\nAnd alle these were bound in one volume.\nAnd every night and day was his custume\n(When he had leisure and vacation\nFrom other worldly occupation)\nTo readen in this book of wicked wives.\nHe knew of them more legends and more lives\nThan be of goodde wives in the Bible.\nFor, trust me well, it is an impossible\nThat any clerk will speake good of wives,\n(But if it be of holy saintes' lives)\nNor of none other woman never the mo'.\nWho painted the lion, tell it me, who?\nBy God, if women haddde written stories,\nAs clerkes have within their oratories,\nThey would have writ of men more wickedness\nThan all the mark of Adam  may redress\nThe children of Mercury and of Venus,\nBe in their working full contrarious.\nMercury loveth wisdom and science,\nAnd Venus loveth riot and dispence.\nAnd for their diverse disposition,\nEach falls in other's exaltation.\nAs thus, God wot, Mercury is desolate\nIn Pisces, where Venus is exaltate,\nAnd Venus falls where Mercury is raised.\nTherefore no woman by no clerk is praised.\nThe clerk, when he is old, and may not do\nOf Venus' works not worth his olde shoe,\nThen sits he down, and writes in his dotage,\nThat women cannot keep their marriage.\nBut now to purpose, why I tolde thee\nThat I was beaten for a book, pardie.\n\nUpon a night Jenkin, that was our sire,\nRead on his book, as he sat by the fire,\nOf Eva first, that for her wickedness\nWas all mankind brought into wretchedness,\nFor which that Jesus Christ himself was slain,\nThat bought us with his hearte-blood again.\nLo here express of women may ye find\nThat woman was the loss of all mankind.\nThen read he me how Samson lost his hairs\nSleeping, his leman cut them with her shears,\nThrough whiche treason lost he both his eyen.\nThen read he me, if that I shall not lien,\nOf Hercules, and of his Dejanire,\nThat caused him to set himself on fire.\nNothing forgot he of the care and woe\nThat Socrates had with his wives two;\nHow Xantippe cast piss upon his head.\nThis silly man sat still, as he were dead,\nHe wip'd his head, and no more durst he sayn,\nBut, \"Ere the thunder stint there cometh rain.\"\nOf Phasiphae, that was queen of Crete,\nFor shrewedness he thought the tale sweet.\nFy, speak no more, it is a grisly thing,\nOf her horrible lust and her liking.\nOf Clytemnestra, for her lechery\nThat falsely made her husband for to die,\nHe read it with full good devotion.\nHe told me eke, for what occasion\nAmphiorax at Thebes lost his life:\nMy husband had a legend of his wife\nEryphile, that for an ouche of gold\nHad privily unto the Greekes told,\nWhere that her husband hid him in a place,\nFor which he had at Thebes sorry grace.\nOf Luna told he me, and of Lucie;\nThey bothe made their husbands for to die,\nThat one for love, that other was for hate.\nLuna her husband on an ev'ning late\nEmpoison'd had, for that she was his foe:\nLucia liquorish lov'd her husband so,\nThat, for he should always upon her think,\nShe gave him such a manner love-drink,\nThat he was dead before it were the morrow:\nAnd thus algates husbands hadde sorrow.\nThen told he me how one Latumeus\nComplained to his fellow Arius\nThat in his garden growed such a tree,\nOn which he said how that his wives three\nHanged themselves for heart dispiteous.\n\"O leve brother,\" quoth this Arius,\n\"Give me a plant of thilke blessed tree,\nAnd in my garden planted shall it be.\"\nOf later date of wives hath he read,\nThat some have slain their husbands in their bed,\nAnd let their lechour dight them all the night,\nWhile that the corpse lay on the floor upright:\nAnd some have driven nails into their brain,\nWhile that they slept, and thus they have them slain:\nSome have them given poison in their drink:\nHe spake more harm than hearte may bethink.\nAnd therewithal he knew of more proverbs,\nThan in this world there groweth grass or herbs.\n\"Better (quoth he) thine habitation\nBe with a lion, or a foul dragon,\nThan with a woman using for to chide.\nBetter (quoth he) high in the roof abide,\nThan with an angry woman in the house,\nThey be so wicked and contrarious:\nThey hate that their husbands loven aye.\"\nHe said, \"A woman cast her shame away\nWhen she cast off her smock;\" and farthermo',\n\"A fair woman, but she be chaste also,\nIs like a gold ring in a sowe's nose.\nWho coulde ween, or who coulde suppose\nThe woe that in mine heart was, and the pine?\nAnd when I saw that he would never fine\nTo readen on this cursed book all night,\nAll suddenly three leaves have I plight\nOut of his book, right as he read, and eke\nI with my fist so took him on the cheek,\nThat in our fire he backward fell adown.\nAnd he up start, as doth a wood lion,\nAnd with his fist he smote me on the head,\nThat on the floor I lay as I were dead.\nAnd when he saw how still that there I lay,\nHe was aghast, and would have fled away,\nTill at the last out of my swoon I braid,\n\"Oh, hast thou slain me, thou false thief?\" I said\n\"And for my land thus hast thou murder'd me?\nEre I be dead, yet will I kisse thee.\"\nAnd near he came, and kneeled fair adown,\nAnd saide\", \"Deare sister Alisoun,\nAs help me God, I shall thee never smite:\nThat I have done it is thyself to wite,\nForgive it me, and that I thee beseek.\"\nAnd yet eftsoons I hit him on the cheek,\nAnd saidde, \"Thief, thus much am I awreak.\nNow will I die, I may no longer speak.\"\n\nBut at the last, with muche care and woe\nWe fell accorded by ourselves two:\nHe gave me all the bridle in mine hand\nTo have the governance of house and land,\nAnd of his tongue, and of his hand also.\nI made him burn his book anon right tho.\nAnd when that I had gotten unto me\nBy mast'ry all the sovereignety,\nAnd that he said, \"Mine owen true wife,\nDo as thee list, the term of all thy life,\nKeep thine honour, and eke keep mine estate;\nAfter that day we never had debate.\nGod help me so, I was to him as kind\nAs any wife from Denmark unto Ind,\nAnd also true, and so was he to me:\nI pray to God that sits in majesty\nSo bless his soule, for his mercy dear.\nNow will I say my tale, if ye will hear. --\n\nThe Friar laugh'd when he had heard all this:\n\"Now, Dame,\" quoth he, \"so have I joy and bliss,\nThis is a long preamble of a tale.\"\nAnd when the Sompnour heard the Friar gale,\n\"Lo,\" quoth this Sompnour, \"Godde's armes two,\nA friar will intermete him evermo':\nLo, goode men, a fly and eke a frere\nWill fall in ev'ry dish and eke mattere.\nWhat speak'st thou of perambulation?\nWhat? amble or trot; or peace, or go sit down:\nThou lettest our disport in this mattere.\"\n\"Yea, wilt thou so, Sir Sompnour?\" quoth the Frere;\n\"Now by my faith I shall, ere that I go,\nTell of a Sompnour such a tale or two,\nThat all the folk shall laughen in this place.\"\n\"Now do, else, Friar, I beshrew thy face,\"\nQuoth this Sompnour; \"and I beshrewe me,\nBut if I telle tales two or three\nOf friars, ere I come to Sittingbourne,\nThat I shall make thine hearte for to mourn:\nFor well I wot thy patience is gone.\"\nOur Hoste cried, \"Peace, and that anon;\"\nAnd saide, \"Let the woman tell her tale.\nYe fare as folk that drunken be of ale.\nDo, Dame, tell forth your tale, and that is best.\"\n\"All ready, sir,\" quoth she, \"right as you lest,\nIf I have licence of this worthy Frere.\"\n\"Yes, Dame,\" quoth he, \"tell forth, and I will hear.\"\n\nTHE TALE.\n\nIn olde dayes of the king Arthour,\nOf which that Britons speake great honour,\nAll was this land full fill'd of faerie;\nThe Elf-queen, with her jolly company,\nDanced full oft in many a green mead\nThis was the old opinion, as I read;\nI speak of many hundred years ago;\nBut now can no man see none elves mo',\nFor now the great charity and prayeres\nOf limitours, and other holy freres,\nThat search every land and ev'ry stream\nAs thick as motes in the sunne-beam,\nBlessing halls, chambers, kitchenes, and  bowers,\nCities and burghes, castles high and towers,\nThorpes and barnes, shepens and dairies,\nThis makes that there be now no faeries:\nFor there as wont to walke was an elf,\nThere walketh now the limitour himself,\nIn undermeles and in morrowings,\nAnd saith his matins and his holy things,\nAs he goes in his limitatioun.\nWomen may now go safely up and down,\nIn every bush, and under every tree;\nThere is none other incubus  but he;\nAnd he will do to them no dishonour.\n\nAnd so befell it, that this king Arthour\nHad in his house a lusty bacheler,\nThat on a day came riding from river:\nAnd happen'd, that, alone as she was born,\nHe saw a maiden walking him beforn,\nOf which maiden anon, maugre her head,\nBy very force he reft her maidenhead:\nFor which oppression was such clamour,\nAnd such pursuit unto the king Arthour,\nThat damned was this knight for to be dead\nBy course of law, and should have lost his head;\n(Paraventure such was the statute tho),\nBut that the queen and other ladies mo'\nSo long they prayed the king of his grace,\nTill he his life him granted in the place,\nAnd gave him to the queen, all at her will\nTo choose whether she would him save or spill\nThe queen thanked the king with all her might;\nAnd, after this, thus spake she to the knight,\nWhen that she saw her time upon a day.\n\"Thou standest yet,\" quoth she, \"in such array,\nThat of thy life yet hast thou no surety;\nI grant thee life, if thou canst tell to me\nWhat thing is it that women most desiren:\nBeware, and keep thy neck-bone from the iron\nAnd if thou canst not tell it me anon,\nYet will I give thee leave for to gon\nA twelvemonth and a day, to seek and lear\nAn answer suffisant in this mattere.\nAnd surety will I have, ere that thou pace,\nThy body for to yielden in this place.\"\nWoe was the knight, and sorrowfully siked;\nBut what? he might not do all as him liked.\nAnd at the last he chose him for to wend,\nAnd come again, right at the yeare's end,\nWith such answer as God would him purvey:\nAnd took his leave, and wended forth his way.\n\nHe sought in ev'ry house and ev'ry place,\nWhere as he hoped for to finde grace,\nTo learne what thing women love the most:\nBut he could not arrive in any coast,\nWhere as he mighte find in this mattere\nTwo creatures according in fere.\nSome said that women loved best richess,\nSome said honour, and some said jolliness,\nSome rich array, and some said lust a-bed,\nAnd oft time to be widow and be wed.\nSome said, that we are in our heart most eased\nWhen that we are y-flatter'd and y-praised.\nHe went full nigh the sooth, I will not lie;\nA man shall win us best with flattery;\nAnd with attendance, and with business\nBe we y-limed, bothe more and less.\nAnd some men said that we do love the best\nFor to be free, and do right as us lest,\nAnd that no man reprove us of our vice,\nBut say that we are wise, and nothing nice,\nFor truly there is none among us all,\nIf any wight will claw us on the gall,\nThat will not kick, for that he saith us sooth:\nAssay, and he shall find it, that so do'th.\nFor be we never so vicious within,\nWe will be held both wise and clean of sin.\nAnd some men said, that great delight have we\nFor to be held stable and eke secre,\nAnd in one purpose steadfastly to dwell,\nAnd not bewray a thing that men us tell.\nBut that tale is not worth a rake-stele.\nPardie, we women canne nothing hele,\nWitness on Midas; will ye hear the tale?\nOvid, amonges other thinges smale\nSaith, Midas had, under his longe hairs,\nGrowing upon his head two ass's ears;\nThe whiche vice he hid, as best he might,\nFull subtlely from every man's sight,\nThat, save his wife, there knew of it no mo';\nHe lov'd her most, and trusted her also;\nHe prayed her, that to no creature\nShe woulde tellen of his disfigure.\nShe swore him, nay, for all the world to win,\nShe would not do that villainy or sin,\nTo make her husband have so foul a name:\nShe would not tell it for her owen shame.\nBut natheless her thoughte that she died,\nThat she so longe should a counsel hide;\nHer thought it swell'd so sore about her heart\nThat needes must some word from her astart\nAnd, since she durst not tell it unto man\nDown to a marish fast thereby she ran,\nTill she came there, her heart was all afire:\nAnd, as a bittern bumbles in the mire,\nShe laid her mouth unto the water down\n\"Bewray me not, thou water, with thy soun'\"\nQuoth she, \"to thee I tell it, and no mo',\nMine husband hath long ass's eares two!\nNow is mine heart all whole; now is it out;\nI might no longer keep it, out of doubt.\"\nHere may ye see, though we a time abide,\nYet out it must, we can no counsel hide.\nThe remnant of the tale, if ye will hear,\nRead in Ovid, and there ye may it lear.\n\nThis knight, of whom my tale is specially,\nWhen that he saw he might not come thereby,\nThat is to say, what women love the most,\nWithin his breast full sorrowful was his ghost.\nBut home he went, for he might not sojourn,\nThe day was come, that homeward he must turn.\nAnd in his way it happen'd him to ride,\nIn all his care, under a forest side,\nWhere as he saw upon a dance go\nOf ladies four-and-twenty, and yet mo',\nToward this ilke dance he drew full yern,\nThe hope that he some wisdom there should learn;\nBut certainly, ere he came fully there,\nY-vanish'd was this dance, he knew not where;\nNo creature saw he that bare life,\nSave on the green he sitting saw a wife,\nA fouler wight there may no man devise.\nAgainst this knight this old wife gan to rise,\nAnd said, \"Sir Knight, hereforth lieth no way.\nTell me what ye are seeking, by your fay.\nParaventure it may the better be:\nThese olde folk know muche thing.\" quoth she.\nMy leve mother,\" quoth this knight, \"certain,\nI am but dead, but if that I can sayn\nWhat thing it is that women most desire:\nCould ye me wiss, I would well quite your hire.\"\n\"Plight me thy troth here in mine hand,\" quoth she,\n\"The nexte thing that I require of thee\nThou shalt it do, if it be in thy might,\nAnd I will tell it thee ere it be night.\"\n\"Have here my trothe,\" quoth the knight; \"I grant.\"\n\"Thenne,\" quoth she, \"I dare me well avaunt,\nThy life is safe, for I will stand thereby,\nUpon my life the queen will say as I:\nLet see, which is the proudest of them all,\nThat wears either a kerchief or a caul,\nThat dare say nay to that I shall you teach.\nLet us go forth withoute longer speech\nThen rowned she a pistel in his ear,\nAnd bade him to be glad, and have no fear.\n\nWhen they were come unto the court, this knight\nSaid, he had held his day, as he had hight,\nAnd ready was his answer, as he said.\nFull many a noble wife, and many a maid,\nAnd many a widow, for that they be wise, --\nThe queen herself sitting as a justice, --\nAssembled be, his answer for to hear,\nAnd afterward this knight was bid appear.\nTo every wight commanded was silence,\nAnd that the knight should tell in audience,\nWhat thing that worldly women love the best.\nThis knight he stood not still, as doth a beast,\nBut to this question anon answer'd\nWith manly voice, that all the court it heard,\n\"My liege lady, generally,\" quoth he,\n\"Women desire to have the sovereignty\nAs well over their husband as their love\nAnd for to be in mast'ry him above.\nThis is your most desire, though ye me kill,\nDo as you list, I am here at your will.\"\nIn all the court there was no wife nor maid\nNor widow, that contraried what he said,\nBut said, he worthy was to have his life.\nAnd with that word up start that olde wife\nWhich that the knight saw sitting on the green.\n\n\"Mercy,\" quoth she, \"my sovereign lady queen,\nEre that your court departe, do me right.\nI taughte this answer unto this knight,\nFor which he plighted me his trothe there,\nThe firste thing I would of him requere,\nHe would it do, if it lay in his might.\nBefore this court then pray I thee, Sir Knight,\"\nQuoth she, \"that thou me take unto thy wife,\nFor well thou know'st that I have kept thy life.\nIf I say false, say nay, upon thy fay.\"\nThis knight answer'd, \"Alas, and well-away!\nI know right well that such was my behest.\nFor Godde's love choose a new request\nTake all my good, and let my body go.\"\n\"Nay, then,\" quoth she, \"I shrew us bothe two,\nFor though that I be old, and foul, and poor,\nI n'ould for all the metal nor the ore,\nThat under earth is grave, or lies above\nBut if thy wife I were and eke thy love.\"\n\"My love?\" quoth he, \"nay, my damnation,\nAlas! that any of my nation\nShould ever so foul disparaged be.\nBut all for nought; the end is this, that he\nConstrained was, that needs he muste wed,\nAnd take this olde wife, and go to bed.\n\nNow woulde some men say paraventure\nThat for my negligence I do no cure\nTo tell you all the joy and all th' array\nThat at the feast was made that ilke day.\nTo which thing shortly answeren I shall:\nI say there was no joy nor feast at all,\nThere was but heaviness and muche sorrow:\nFor privily he wed her on the morrow;\nAnd all day after hid him as an owl,\nSo woe was him, his wife look'd so foul\nGreat was the woe the knight had in his thought\nWhen he was with his wife to bed y-brought;\nHe wallow'd, and he turned to and fro.\nThis olde wife lay smiling evermo',\nAnd said, \"Dear husband, benedicite,\nFares every knight thus with his wife as ye?\nIs this the law of king Arthoures house?\nIs every knight of his thus dangerous?\nI am your owen love, and eke your wife\nI am she, which that saved hath your life\nAnd certes yet did I you ne'er unright.\nWhy fare ye thus with me this firste night?\nYe fare like a man had lost his wit.\nWhat is my guilt? for God's love tell me it,\nAnd it shall be amended, if I may.\"\n\"Amended!\" quoth this knight; \"alas, nay, nay,\nIt will not be amended, never mo';\nThou art so loathly, and so old also,\nAnd thereto comest of so low a kind,\nThat little wonder though I wallow and wind;\nSo woulde God, mine hearte woulde brest!\"\n\"Is this,\" quoth she, \"the cause of your unrest?\"\n\"Yea, certainly,\" quoth he; \"no wonder is.\"\n\"Now, Sir,\" quoth she, \"I could amend all this,\nIf that me list, ere it were dayes three,\nSo well ye mighte bear you unto me.\nBut, for ye speaken of such gentleness\nAs is descended out of old richess,\nThat therefore shalle ye be gentlemen;\nSuch arrogancy is not worth a hen.\nLook who that is most virtuous alway,\nPrive and apert, and most intendeth aye\nTo do the gentle deedes that he can;\nAnd take him for the greatest gentleman.\nChrist will, we claim of him our gentleness,\nNot of our elders for their old richess.\nFor though they gave us all their heritage,\nFor which we claim to be of high parage,\nYet may they not bequeathe, for no thing,\nTo none of us, their virtuous living\nThat made them gentlemen called to be,\nAnd bade us follow them in such degree.\nWell can the wise poet of Florence,\nThat highte Dante, speak of this sentence:\nLo, in such manner rhyme is Dante's tale.\n'Full seld' upriseth by his branches smale\nProwess of man, for God of his goodness\nWills that we claim of him our gentleness;'\nFor of our elders may we nothing claim\nBut temp'ral things that man may hurt and maim.\nEke every wight knows this as well as I,\nIf gentleness were planted naturally\nUnto a certain lineage down the line,\nPrive and apert, then would they never fine\nTo do of gentleness the fair office\nThen might they do no villainy nor vice.\nTake fire, and bear it to the darkest house\nBetwixt this and the mount of Caucasus,\nAnd let men shut the doores, and go thenne,\nYet will the fire as fair and lighte brenne\nAs twenty thousand men might it behold;\nIts office natural aye will it hold,\nOn peril of my life, till that it die.\nHere may ye see well how that gentery\nIs not annexed to possession,\nSince folk do not their operation\nAlway, as doth the fire, lo, in its kind\nFor, God it wot, men may full often find\nA lorde's son do shame and villainy.\nAnd he that will have price of his gent'ry,\nFor he was boren of a gentle house,\nAnd had his elders noble and virtuous,\nAnd will himselfe do no gentle deedes,\nNor follow his gentle ancestry, that dead is,\nHe is not gentle, be he duke or earl;\nFor villain sinful deedes make a churl.\nFor gentleness is but the renomee\nOf thine ancestors, for their high bounte,\nWhich is a strange thing to thy person:\nThy gentleness cometh from God alone.\nThen comes our very gentleness of grace;\nIt was no thing bequeath'd us with our place.\nThink how noble, as saith Valerius,\nWas thilke Tullius Hostilius,\nThat out of povert' rose to high\nRead in Senec, and read eke in Boece,\nThere shall ye see express, that it no drede is,\nThat he is gentle that doth gentle deedes.\nAnd therefore, leve husband, I conclude,\nAlbeit that mine ancestors were rude,\nYet may the highe God, -- and so hope I, --\nGrant me His grace to live virtuously:\nThen am I gentle when that I begin\nTo live virtuously, and waive sin.\n\n\"And whereas ye of povert' me repreve,\nThe highe God, on whom that we believe,\nIn wilful povert' chose to lead his life:\nAnd certes, every man, maiden, or wife\nMay understand that Jesus, heaven's king,\nNe would not choose a virtuous living.\nGlad povert' is an honest thing, certain;\nThis will Senec and other clerkes sayn\nWhoso that holds him paid of his povert',\nI hold him rich though he hath not a shirt.\nHe that coveteth is a poore wight\nFor he would have what is not in his might\nBut he that nought hath, nor coveteth to have,\nIs rich, although ye hold him but a knave.\nVery povert' is sinne, properly.\nJuvenal saith of povert' merrily:\nThe poore man, when he goes by the way\nBefore the thieves he may sing and play\nPovert' is hateful good, and, as I guess,\nA full great bringer out of business;\nA great amender eke of sapience\nTo him that taketh it in patience.\nPovert' is this, although it seem elenge\nPossession that no wight will challenge\nPovert' full often, when a man is low,\nMakes him his God and eke himself to know\nPovert' a spectacle is, as thinketh me\nThrough which he may his very friendes see.\nAnd, therefore, Sir, since that I you not grieve,\nOf my povert' no more me repreve.\n\"Now, Sir, of elde ye repreve me:\nAnd certes, Sir, though none authority\nWere in no book, ye gentles of honour\nSay, that men should an olde wight honour,\nAnd call him father, for your gentleness;\nAnd authors shall I finden, as I guess.\nNow there ye say that I am foul and old,\nThen dread ye not to be a cokewold.\nFor filth, and elde, all so may I the,\nBe greate wardens upon chastity.\nBut natheless, since I know your delight,\nI shall fulfil your wordly appetite.\nChoose now,\" quoth she, \"one of these thinges tway,\nTo have me foul and old till that I dey,\nAnd be to you a true humble wife,\nAnd never you displease in all my life:\nOr elles will ye have me young and fair,\nAnd take your aventure of the repair\nThat shall be to your house because of me, --\nOr in some other place, it may well be?\nNow choose yourselfe whether that you liketh.\n\nThis knight adviseth him and sore he siketh,\nBut at the last he said in this mannere;\n\"My lady and my love, and wife so dear,\nI put me in your wise governance,\nChoose for yourself which may be most pleasance\nAnd most honour to you and me also;\nI do no force the whether of the two:\nFor as you liketh, it sufficeth me.\"\n\"Then have I got the mastery,\" quoth she,\n\"Since I may choose and govern as me lest.\"\n\"Yea, certes wife,\" quoth he, \"I hold it best.\"\n\"Kiss me,\" quoth she, \"we are no longer wroth,\nFor by my troth I will be to you both;\nThis is to say, yea, bothe fair and good.\nI pray to God that I may sterve wood,\nBut I to you be all so good and true,\nAs ever was wife since the world was new;\nAnd but I be to-morrow as fair to seen,\nAs any lady, emperess or queen,\nThat is betwixt the East and eke the West\nDo with my life and death right as you lest.\nCast up the curtain, and look how it is.\"\n\nAnd when the knight saw verily all this,\nThat she so fair was, and so young thereto,\nFor joy he hent her in his armes two:\nHis hearte bathed in a bath of bliss,\nA thousand times on row he gan her kiss:\nAnd she obeyed him in every thing\nThat mighte do him pleasance or liking.\nAnd thus they live unto their lives' end\nIn  perfect joy; and Jesus Christ us send\nHusbandes meek and young, and fresh in bed,\nAnd grace to overlive them that we wed.\nAnd eke I pray Jesus to short their lives,\nThat will not be governed by their wives.\nAnd old and angry niggards of dispence,\nGod send them soon a very pestilence!",
-      "source": {
-        "name": "Geoffrey Chaucer · PoetryDB",
-        "url": "https://poetrydb.org/title/The%20Canterbury%20Tales%3A%20The%20Wife%20of%20Bath's%20Tale",
-        "trustTier": "community",
-        "author": "Geoffrey Chaucer"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:00.802Z",
-      "hash": "399e0b974646427c"
-    },
-    {
-      "id": "poetry:b181cf891d5eabaf",
-      "type": "poem",
-      "title": "A Dream",
-      "summary": "In visions of the dark night\n  I have dreamed of joy departed--\nBut a waking dream of life and light\n  Hath left me broken-hearted.",
-      "body": "In visions of the dark night\n  I have dreamed of joy departed--\nBut a waking dream of life and light\n  Hath left me broken-hearted.\n\nAh! what is not a dream by day\n  To him whose eyes are cast\nOn things around him with a ray\n  Turned back upon the past?\n\nThat holy dream--that holy dream,\n  While all the world were chiding,\nHath cheered me as a lovely beam,\n  A lonely spirit guiding.\n\nWhat though that light, thro' storm and night,\n  So trembled from afar--\nWhat could there be more purely bright\n  In Truth's day star?",
-      "source": {
-        "name": "Edgar Allan Poe · PoetryDB",
-        "url": "https://poetrydb.org/title/A%20Dream",
-        "trustTier": "community",
-        "author": "Edgar Allan Poe"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-28T16:43:00.802Z",
-      "hash": "b181cf891d5eabaf"
-    },
-    {
-      "id": "apod:2000-11-27",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap001127.html",
-        "trustTier": "encyclopedic",
-        "date": "2000-11-27"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:42:56.614Z",
-      "hash": "61950a15dc8eee64"
-    },
-    {
-      "id": "apod:2023-06-01",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap230601.html",
-        "trustTier": "encyclopedic",
-        "date": "2023-06-01"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:42:56.614Z",
-      "hash": "bcf640e1b9296a58"
-    },
-    {
-      "id": "apod:2004-08-27",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap040827.html",
-        "trustTier": "encyclopedic",
-        "date": "2004-08-27"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:42:56.614Z",
-      "hash": "529eda03cc462e26"
-    },
-    {
-      "id": "apod:2026-10-25",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's…",
-      "body": "Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV camera, this parking place was also known as the VIP Site. In December of 1972, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans orbited overhead. The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt are still the last to walk (or drive) on the Moon.Tomorrow's picture: dark cloud",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "NASA APOD (public domain)"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap261025.html",
-        "trustTier": "encyclopedic",
-        "date": "2026-10-25"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:42:56.614Z",
-      "hash": "2afe8cc246e08ea2"
-    },
-    {
-      "id": "apod:2011-05-21",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© Daniel Herron"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap110521.html",
-        "trustTier": "encyclopedic",
-        "date": "2011-05-21"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:42:56.613Z",
-      "hash": "18b99359af860b09"
-    },
-    {
-      "id": "onthisday:11-28:1971:986569e5198f1f23",
-      "type": "history",
-      "title": "1971: Wasfi Tal",
-      "summary": "Wasfi Tal (pictured), Prime Minister of Jordan, was assassinated in Cairo by gunmen from the Black September Organization.",
-      "body": "Wasfi Tal (pictured), Prime Minister of Jordan, was assassinated in Cairo by gunmen from the Black September Organization.",
-      "image": {
-        "src": "data/images/64307ace1cd05f45.png",
-        "alt": "Wasfi Tal",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Wasfi_Tal",
-        "trustTier": "encyclopedic",
-        "date": "11-28"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:42:50.350Z",
-      "hash": "24d061693ca0d91c",
-      "expires": "2026-12-01T16:42:50.350Z"
-    },
-    {
-      "id": "onthisday:11-28:1443:fa582bcbcb886b62",
-      "type": "history",
-      "title": "1443: Ottoman Empire",
-      "summary": "Having deserted the Ottoman army, Skanderbeg (pictured) arrived in the Albanian city of Krujë and, using a forged letter from Sultan Murad II to the governor of Krujë, became lord of the city.",
-      "body": "Having deserted the Ottoman army, Skanderbeg (pictured) arrived in the Albanian city of Krujë and, using a forged letter from Sultan Murad II to the governor of Krujë, became lord of the city.",
-      "image": {
-        "src": "data/images/434ce8d7cebfdd6c.png",
-        "alt": "Ottoman Empire",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Ottoman_Empire",
-        "trustTier": "encyclopedic",
-        "date": "11-28"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:42:50.350Z",
-      "hash": "297c4b3b7dc620b9",
-      "expires": "2026-12-01T16:42:50.350Z"
-    },
-    {
-      "id": "onthisday:11-28:1967:45846bb2465d72e6",
-      "type": "history",
-      "title": "1967: Jocelyn Bell Burnell",
-      "summary": "Jocelyn Bell Burnell noticed a \"bit of scruff\" in data from a radio telescope, which turned out to be from PSR B1919+21, the first discovered pulsar.",
-      "body": "Jocelyn Bell Burnell noticed a \"bit of scruff\" in data from a radio telescope, which turned out to be from PSR B1919+21, the first discovered pulsar.",
-      "image": {
-        "src": "data/images/e888896934e5e3a0.jpg",
-        "alt": "Jocelyn Bell Burnell",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
-        "trustTier": "encyclopedic",
-        "date": "11-28"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:42:50.350Z",
-      "hash": "03c95f5c5bbc9479",
-      "expires": "2026-12-01T16:42:50.350Z"
-    },
-    {
-      "id": "wikipedia:83087416",
-      "type": "wiki",
-      "title": "Outbuilding of the Snail Gate Barracks",
-      "summary": "The outbuilding of the Snail Gate Barracks, also simply referred to as the Snail Gate Barracks, is a historical neoclassical residential building in Szczecin, Poland, located at 1A Dworcowa Street, within the neighbourhood of New Town in the Downtown district. It was developed in 1818, as an outbuilding to barracks…",
-      "body": "The outbuilding of the Snail Gate Barracks, also simply referred to as the Snail Gate Barracks, is a historical neoclassical residential building in Szczecin, Poland, located at 1A Dworcowa Street, within the neighbourhood of New Town in the Downtown district. It was developed in 1818, as an outbuilding to barracks of the Royal Prussian Army on Podchale Street, which were later demolished at the beginning of the 19th century. Currently, it is used as an office building, housing the Szczecin branch of the insurance company TUiR Warta.",
-      "image": {
-        "src": "data/images/3baec47fd1794aa5.jpg",
-        "alt": "Outbuilding of the Snail Gate Barracks",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Outbuilding_of_the_Snail_Gate_Barracks",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:42:50.341Z",
-      "hash": "268e0c58cf41d4bc"
-    },
-    {
-      "id": "wikipedia:2296161",
-      "type": "wiki",
-      "title": "Aquarius Dwarf",
-      "summary": "The Aquarius Dwarf is a dwarf irregular galaxy, first catalogued in 1959 by the DDO survey. It is located within the boundaries of the constellation of Aquarius. It is a member of the Local Group of galaxies, albeit an extremely isolated one; it is one of only a few known Local Group members for which a past close…",
-      "body": "The Aquarius Dwarf is a dwarf irregular galaxy, first catalogued in 1959 by the DDO survey. It is located within the boundaries of the constellation of Aquarius. It is a member of the Local Group of galaxies, albeit an extremely isolated one; it is one of only a few known Local Group members for which a past close approach to the Milky Way or Andromeda Galaxy can be ruled out, based on its current location and velocity.",
-      "image": {
-        "src": "data/images/f7288f10023b81ef.jpg",
-        "alt": "Aquarius Dwarf",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Aquarius_Dwarf",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:42:49.477Z",
-      "hash": "634d9298be947443"
-    },
-    {
-      "id": "wikipedia:35889669",
-      "type": "wiki",
-      "title": "Edwin Francis Jemison",
-      "summary": "Edwin Francis Jemison was a Confederate soldier who served in the 2nd Louisiana Infantry Regiment from May 1861 until he was killed in action at the Battle of Malvern Hill.",
-      "body": "Edwin Francis Jemison was a Confederate soldier who served in the 2nd Louisiana Infantry Regiment from May 1861 until he was killed in action at the Battle of Malvern Hill.",
-      "image": {
-        "src": "data/images/a62849a70a6a6ac9.jpg",
-        "alt": "Edwin Francis Jemison",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Edwin_Francis_Jemison",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:42:49.353Z",
-      "hash": "071af3a07663eefc"
-    },
-    {
-      "id": "wikipedia:40640174",
-      "type": "wiki",
-      "title": "Pilotrochus",
-      "summary": "Pilotrochus is a genus of ants in the subfamily Myrmicinae containing the single species Pilotrochus besmerus. It is known from Madagascar.",
-      "body": "Pilotrochus is a genus of ants in the subfamily Myrmicinae containing the single species Pilotrochus besmerus. It is known from Madagascar.",
-      "image": {
-        "src": "data/images/8fdcbc357f95db4c.jpg",
-        "alt": "Pilotrochus",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Pilotrochus",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-28T16:42:48.814Z",
-      "hash": "6b4a9871b67a53bd"
-    },
-    {
-      "id": "chess:9jL9E",
-      "type": "chess",
-      "title": "White to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 1872. Find the best line for white.",
-      "body": "Solution, from → to: h6→h8, g8→h8, g6→f7. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "r1b1r1k1/pp3qb1/5nQR/3p2p1/3P4/3BP1P1/PPP2PP1/R3K3 w Q - 1 1",
-        "lastMove": "c7f7"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/9jL9E",
-        "trustTier": "community",
-        "date": "Fri, 27 Nov 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "deflection",
-        "middlegame",
-        "short",
-        "advantage"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-27T17:57:55.951Z",
-      "hash": "4a139a4752e4cfa8"
-    },
-    {
-      "id": "trivia:221ee5d3351f3b04",
-      "type": "trivia",
-      "title": "In the show Stranger Things, what is Eleven's favorite breakfast food?",
-      "summary": "Is it: Captain Crunch · Toast · Bacon and Eggs · Eggo Waffles?",
-      "body": "Answer: Eggo Waffles.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "television"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-27T17:57:53.270Z",
-      "hash": "221ee5d3351f3b04"
-    },
-    {
-      "id": "trivia:2abe1ae318685003",
-      "type": "trivia",
-      "title": "The \"Tibia\" is found in which part of the body?",
-      "summary": "Is it: Leg · Head · Hand · Arm?",
-      "body": "Answer: Leg.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "science & nature"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-27T17:57:53.270Z",
-      "hash": "2abe1ae318685003"
-    },
-    {
-      "id": "trivia:6263b6af58732b06",
-      "type": "trivia",
-      "title": "In the \"Harry Potter\" series, what is Headmaster Dumbledore's full name?",
-      "summary": "Is it: Albus Percival Wulfric Brian Dumbledore · Albus James Lunae Otto Dumbledore · Albus Valum Jetta Mobius Dumbledore · Albus Valencium Horatio Kul Dumbledore?",
-      "body": "Answer: Albus Percival Wulfric Brian Dumbledore.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "books"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-27T17:57:53.270Z",
-      "hash": "6263b6af58732b06"
-    },
-    {
-      "id": "trivia:fdc90fc07650f599",
-      "type": "trivia",
-      "title": "What is the smallest number that can be expressed as the sum of two positive cubes in two different ways?",
-      "summary": "Is it: 561 · 1729 · 91 · 4104?",
-      "body": "Answer: 1729.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "mathematics"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-27T17:57:53.270Z",
-      "hash": "fdc90fc07650f599"
-    },
-    {
-      "id": "comic:smbc:a372c0e70b1f3173",
-      "type": "comic",
-      "title": "Breed",
-      "summary": "The worst part is how they kept asking to be probed and looking at you with puppydog eyes.",
-      "image": {
-        "src": "data/images/a04824f0d4cff786.jpg",
-        "alt": "The worst part is how they kept asking to be probed and looking at you with puppydog eyes.",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/breed",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Fri, 27 Nov 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-27T17:57:42.574Z",
-      "hash": "a372c0e70b1f3173"
-    },
-    {
-      "id": "comic:xkcd:1468",
-      "type": "comic",
-      "title": "Worrying",
-      "summary": "If the breaking news is about an event at a hospital or a lab, move it all the way over to the right.",
-      "body": "((There's a 2D chart.)) ((The vertical axis reads:)) not very worried very worried ((The chart itself includes the following items:)) * ... on your right side * ... on your left side * Getting knocked out by a punch * \"We need to talk.\" * Persistent cough * Parking ticket * Breaking news * Spilling a drink on your shirt * Nosebleed ((The horizontal axis reads:)) not very worried very worried {{Title text: If the breaking news is about an event at a hospital or a lab, move it all the way over to the right.}}",
-      "image": {
-        "src": "data/images/e42686f773ebc87c.png",
-        "alt": "If the breaking news is about an event at a hospital or a lab, move it all the way over to the right.",
-        "credit": "xkcd #1468 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/1468/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2015-01-02"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-27T17:57:42.324Z",
-      "hash": "008dab0f1afdf59a"
-    },
-    {
-      "id": "food:ef8faf64f36d94c3",
-      "type": "food",
-      "title": "Vegetable Pot Pie",
-      "summary": "This hearty vegetable pot pie is made with a flaky, all-butter pie crust encasing a creamy, herbed potato, carrot, pea and onion filling. A homemade savory pie like this is such a treat! There are a couple tips you should know to help you take it from good to exceptional. Continue reading…",
-      "body": "This hearty vegetable pot pie is made with a flaky, all-butter pie crust encasing a creamy, herbed potato, carrot, pea and onion filling. A homemade savory pie like this is such a treat! There are a couple tips you should know to help you take it from good to exceptional. Continue reading Vegetable Pot Pie on 101 Cookbooks",
-      "image": {
-        "src": "data/images/342edbe77fc2b780.jpg",
-        "alt": "Vegetable Pot Pie",
-        "credit": "101 Cookbooks"
-      },
-      "source": {
-        "name": "101 Cookbooks",
-        "url": "https://www.101cookbooks.com/vegetable-pot-pie/",
-        "trustTier": "community",
-        "author": "Heidi Swanson",
-        "date": "Mon, 12 Oct 2026 23:07:4"
-      },
-      "tags": [
-        "cooking",
-        "recipe",
-        "food",
-        "100+ vegetarian recipes",
-        "baking recipes",
-        "dinner ideas",
-        "fall",
-        "main course recipes",
-        "pies and tart recipes",
-        "winter"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-27T17:57:41.831Z",
-      "hash": "ef8faf64f36d94c3"
-    },
-    {
-      "id": "craft:a2c6e5dbfbdab259",
-      "type": "craft",
-      "title": "December 2026 Opportunities: Open Calls, Residencies, and Grants for Artists",
-      "summary": "Get planning for 2027 fellowships, prizes, and more.",
-      "body": "Get planning for 2027 fellowships, prizes, and more.",
-      "image": {
-        "src": "data/images/631da8fd5a70e26a.jpg",
-        "alt": "December 2026 Opportunities: Open Calls, Residencies, and Grants for Artists",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/11/december-2026-opportunities-open-calls-residencies-grants-for-artists/",
-        "trustTier": "publication",
-        "author": "Colossal",
-        "date": "Wed, 25 Nov 2026 18:00:0"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "opportunities"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-27T17:57:41.693Z",
-      "hash": "a2c6e5dbfbdab259"
     },
     {
       "id": "curated:handwriting-beats-typing",

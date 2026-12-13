@@ -1,7 +1,724 @@
 {
-  "generatedAt": "2026-12-12T23:52:56.683Z",
+  "generatedAt": "2026-12-13T23:36:48.476Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:tAG8m",
+      "type": "chess",
+      "title": "Black to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 1899. Find the best line for black.",
+      "body": "Solution, from → to: c8→c3, d3→c3, b4→c3. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "2r5/8/8/p7/1p1pk1P1/1P1R3P/P2K4/8 b - - 1 1",
+        "lastMove": "e2d2"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/tAG8m",
+        "trustTier": "community",
+        "date": "Sun, 13 Dec 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "endgame",
+        "short",
+        "rookendgame",
+        "crushing"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-13T23:36:44.518Z",
+      "hash": "c03aa39f819a6a0a"
+    },
+    {
+      "id": "trivia:a2db9f1ea5c56c76",
+      "type": "trivia",
+      "title": "What is the orange and white bot's name in \"Star Wars: The Force Awakens\"?",
+      "summary": "Is it: AA-A · BB-8 · R2-D2 · BB-3?",
+      "body": "Answer: BB-8.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "film"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:36:41.888Z",
+      "hash": "a2db9f1ea5c56c76"
+    },
+    {
+      "id": "trivia:15b845838e598a9b",
+      "type": "trivia",
+      "title": "Why were only only 300,000 copies of Uniracers were produced?",
+      "summary": "Is it: There was a disagreement between DMA Designs and Nintendo · No public information is available · It didn't sell well due to poor review scores · DMA Designs was sued by Pixar, preventing more copies from being produced?",
+      "body": "Answer: DMA Designs was sued by Pixar, preventing more copies from being produced.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "video games"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-13T23:36:41.888Z",
+      "hash": "15b845838e598a9b"
+    },
+    {
+      "id": "trivia:52d3d29e0963a651",
+      "type": "trivia",
+      "title": "According to the RIAA: Which artist has sold the most albums by the million?",
+      "summary": "Is it: The Beatles · Michael Jackson · Elvis Presley · Pink Floyd?",
+      "body": "Answer: The Beatles.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "music"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-13T23:36:41.888Z",
+      "hash": "52d3d29e0963a651"
+    },
+    {
+      "id": "trivia:f10336bc0d9311cc",
+      "type": "trivia",
+      "title": "Which is the largest city in Morocco?",
+      "summary": "Is it: Sale · Casablanca · Fes · Rabat?",
+      "body": "Answer: Casablanca.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "geography"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-13T23:36:41.888Z",
+      "hash": "f10336bc0d9311cc"
+    },
+    {
+      "id": "comic:smbc:636bdd6fcebcff37",
+      "type": "comic",
+      "title": "Clearing",
+      "summary": "Tell me the answer or I'll show you my wetlab!",
+      "image": {
+        "src": "data/images/e40864fcf2929c22.webp",
+        "alt": "Tell me the answer or I'll show you my wetlab!",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/clearing",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Sun, 13 Dec 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-13T23:36:40.382Z",
+      "hash": "636bdd6fcebcff37"
+    },
+    {
+      "id": "comic:xkcd:666",
+      "type": "comic",
+      "title": "Silent Hammer",
+      "summary": "I bet he'll keep quiet for a couple weeks and then-- wait, did you nail a piece of scrap wood to my antique table a moment ago?",
+      "body": "[[Hat guy is hammering something on a table.]] Guy: What-- Hat Guy: Silent hammer. I've made a set of silent tools. Guy: Why? Hammer: > Hat Guy: Stealth carpentry. Breaking into a house at night and moving windows, adjusting walls, etc. [[He takes his silent hammer over to a tool bench with other things on it. Two boxes underneath are labeled \"Drills\" and \"Non-Drills.\"]] Hat Guy, narrating: After a week or so of questioning his own sanity, the owner will stay up to watch the house at night. I'll make scratching noises in the walls, pipe in knockout gas, move him up to his bed, and never bother him again. [[The events he's describing are shown in two mini-panels below.]] Guy, off-panel:…",
+      "image": {
+        "src": "data/images/f6e24a5efc3e4660.png",
+        "alt": "I bet he'll keep quiet for a couple weeks and then-- wait, did you nail a piece of scrap wood to my antique table a moment ago?",
+        "credit": "xkcd #666 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/666/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2009-11-23"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-13T23:36:40.169Z",
+      "hash": "b1192e5c8e23fa32"
+    },
+    {
+      "id": "craft:0a04a12fefd56389",
+      "type": "craft",
+      "title": "Making Room for Possibility: Inside Hudson Montessori’s School Maker Faire",
+      "summary": "At Hudson Montessori School in Jersey City, New Jersey, making has become more than an occasional classroom activity. It has grown into a culture of experimentation, collaboration, and creative problem-solving, one that culminates each year in a School Maker Faire, the next of which will be held n…",
+      "body": "At Hudson Montessori School in Jersey City, New Jersey, making has become more than an occasional classroom activity. It has grown into a culture of experimentation, collaboration, and creative problem-solving, one that culminates each year in a School Maker Faire, the next of which will be held n January 25, 2027. STEAM Curriculum Coordinator Michelle […] The post Making Room for Possibility: Inside Hudson Montessori’s School Maker Faire appeared first on Make: DIY Projects and Ideas for Makers.",
+      "image": {
+        "src": "data/images/ccaa3e8149c0a38b.png",
+        "alt": "Making Room for Possibility: Inside Hudson Montessori’s School Maker Faire",
+        "credit": "Make:"
+      },
+      "source": {
+        "name": "Make:",
+        "url": "https://makezine.com/article/maker-news/making-room-for-possibility-inside-hudson-montessoris-school-maker-faire/",
+        "trustTier": "publication",
+        "author": "Jennifer Blakeslee",
+        "date": "Sat, 12 Dec 2026 01:22:3"
+      },
+      "tags": [
+        "making",
+        "diy",
+        "craft",
+        "maker news"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-13T23:36:39.332Z",
+      "hash": "0a04a12fefd56389"
+    },
+    {
+      "id": "word:0e8e6560b14acc0b",
+      "type": "word",
+      "title": "hubris",
+      "summary": "Noun: Excessive arrogance or pride, or presumption; originally toward the gods; a feeling of overwhelming and all-encompassing pride.",
+      "body": "1. Excessive arrogance or pride, or presumption; originally toward the gods; a feeling of overwhelming and all-encompassing pride.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/hubris",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:36:34.608Z",
+      "hash": "0e8e6560b14acc0b"
+    },
+    {
+      "id": "word:15bd1480b47b7d74",
+      "type": "word",
+      "title": "phronesis",
+      "summary": "Noun: The virtue of \"practical wisdom\" as posited by Aristotle.",
+      "body": "1. The virtue of \"practical wisdom\" as posited by Aristotle.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/phronesis",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:36:34.092Z",
+      "hash": "15bd1480b47b7d74"
+    },
+    {
+      "id": "quote:32da8f7995894b9c",
+      "type": "quote",
+      "title": "“The day is for honest men, the night for thieves.”",
+      "summary": "— Euripides",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Euripides",
+        "trustTier": "community",
+        "author": "Euripides"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:36:33.156Z",
+      "hash": "32da8f7995894b9c"
+    },
+    {
+      "id": "quote:db0931d9e72fd73d",
+      "type": "quote",
+      "title": "“Convinced myself, I seek not to convince.”",
+      "summary": "— Edgar Allan Poe",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Edgar_Allan_Poe",
+        "trustTier": "community",
+        "author": "Edgar Allan Poe"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:36:33.156Z",
+      "hash": "db0931d9e72fd73d"
+    },
+    {
+      "id": "quote:631b0586d516c109",
+      "type": "quote",
+      "title": "“If you want others to be happy, practice compassion. If you want to be happy, practice compassion.”",
+      "summary": "— Dalai Lama",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Dalai_Lama",
+        "trustTier": "community",
+        "author": "Dalai Lama"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:36:33.156Z",
+      "hash": "631b0586d516c109"
+    },
+    {
+      "id": "article:a1d9fdf7e52958ac",
+      "type": "article",
+      "title": "Out Now: Low-tech Magazine Volume IV",
+      "summary": "Image: Low-tech Magazine Volume IV (2022-2026). Photo: Juliette Demaret. Low-tech Magazine presents the fourth volume in the chronological book series. It contains twenty articles that were published online between 2022 and 2026. Three earlier volumes collect articles written and published online…",
+      "body": "Image: Low-tech Magazine Volume IV (2022-2026). Photo: Juliette Demaret. Low-tech Magazine presents the fourth volume in the chronological book series. It contains twenty articles that were published online between 2022 and 2026. Three earlier volumes collect articles written and published online between 2007 and 2021, which are also bundled in the &ldquo;Compressed Edition&rdquo;. This new volume is a bit different from the earlier books: eight of the articles are DIY guides or manuals, and we have grouped them together in the second part of the book. This volume covers the period that…",
+      "image": {
+        "src": "data/images/136a0ca50b519ad9.png",
+        "alt": "Out Now: Low-tech Magazine Volume IV",
+        "credit": "Low-Tech Magazine"
+      },
+      "source": {
+        "name": "Low-Tech Magazine",
+        "url": "https://solar.lowtechmagazine.com/2026/09/out-now-low-tech-magazine-volume-iv/",
+        "trustTier": "publication",
+        "date": "Thu, 24 Sep 2026 00:00:0"
+      },
+      "tags": [
+        "technology",
+        "sustainability",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-13T23:36:29.769Z",
+      "hash": "a1d9fdf7e52958ac"
+    },
+    {
+      "id": "article:a361982171f2d4bb",
+      "type": "article",
+      "title": "None Were Faster",
+      "summary": "The California gold rush and America’s great acceleration.",
+      "body": "The California gold rush and America’s great acceleration.",
+      "source": {
+        "name": "Lapham's Quarterly",
+        "url": "https://www.laphamsquarterly.org/roundtable/none-were-faster",
+        "trustTier": "publication"
+      },
+      "tags": [
+        "history",
+        "culture",
+        "literature"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-13T23:36:26.004Z",
+      "hash": "a361982171f2d4bb"
+    },
+    {
+      "id": "article:7caa3c9ac41dfe8c",
+      "type": "article",
+      "title": "Inside the New Normal of AI Cyberattacks",
+      "summary": "They certainly seem like an everyday occurrence now The post Inside the New Normal of AI Cyberattacks appeared first on Nautilus.",
+      "body": "They certainly seem like an everyday occurrence now The post Inside the New Normal of AI Cyberattacks appeared first on Nautilus.",
+      "image": {
+        "src": "data/images/d62803615ed675aa.jpg",
+        "alt": "Inside the New Normal of AI Cyberattacks",
+        "credit": "Nautilus"
+      },
+      "source": {
+        "name": "Nautilus",
+        "url": "https://nautil.us/inside-the-new-normal-of-ai-cyberattacks-1287570/",
+        "trustTier": "publication",
+        "author": "Ahmed M. Hamza",
+        "date": "Sat, 12 Dec 2026 15:00:0"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "nature",
+        "technology"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-13T23:36:24.595Z",
+      "hash": "7caa3c9ac41dfe8c"
+    },
+    {
+      "id": "article:5b6dc9670201ac3f",
+      "type": "article",
+      "title": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”",
+      "summary": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”",
+      "body": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”",
+      "source": {
+        "name": "Arts & Letters Daily",
+        "url": "https://chronicleofhighereducation.substack.com/p/michael-clune-i-was-wrong-about-ai",
+        "trustTier": "publication"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "criticism"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-13T23:36:23.021Z",
+      "hash": "5b6dc9670201ac3f"
+    },
+    {
+      "id": "article:9a5920c9b7cdef94",
+      "type": "article",
+      "title": "Demanding the Impossible: Bruno Taut’s Alpine Architektur (1919)",
+      "summary": "Paper architecture from an idealist city planner who imagined renovating the Alps.",
+      "body": "Paper architecture from an idealist city planner who imagined renovating the Alps.",
+      "image": {
+        "src": "data/images/895fb9e8840612f9.jpg",
+        "alt": "Demanding the Impossible: Bruno Taut’s Alpine Architektur (1919)",
+        "credit": "The Public Domain Review"
+      },
+      "source": {
+        "name": "The Public Domain Review",
+        "url": "https://publicdomainreview.org/collection/alpine-architecture",
+        "trustTier": "publication",
+        "date": "Wed, 09 Dec 2026 15:25:0"
+      },
+      "tags": [
+        "essay",
+        "history",
+        "culture"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-13T23:36:21.744Z",
+      "hash": "9a5920c9b7cdef94"
+    },
+    {
+      "id": "article:e5dac4b4819b8d6e",
+      "type": "article",
+      "title": "The vindication of Ernst Mach?",
+      "summary": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled- by Katharine MullenRead on Aeon",
+      "body": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled- by Katharine MullenRead on Aeon",
+      "image": {
+        "src": "data/images/ef28637b6e547179.jpg",
+        "alt": "The vindication of Ernst Mach?",
+        "credit": "Aeon"
+      },
+      "source": {
+        "name": "Aeon",
+        "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+        "trustTier": "publication",
+        "author": "Katharine Mullen",
+        "date": "Fri, 11 Dec 2026 11:00:0"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "philosophy"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-13T23:36:20.810Z",
+      "hash": "e5dac4b4819b8d6e"
+    },
+    {
+      "id": "greek:6f6f3d5338ff7a99",
+      "type": "greek",
+      "title": "πρός",
+      "summary": "πρός — “to, toward, with” · preposition",
+      "body": "Note: takes accusative (usually); \"with\" in sense of \"in the presence of\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%CF%80%CF%81%CF%8C%CF%82#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "preposition",
+        "function_word"
+      ],
+      "lang": "grc",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-13T23:36:20.640Z",
+      "hash": "6f6f3d5338ff7a99"
+    },
+    {
+      "id": "poetry:d857dd59fdad3b80",
+      "type": "poem",
+      "title": "The Canterbury Tales: The Prioress's Tale",
+      "summary": "THE PROLOGUE.\n\"WELL said, by corpus Domini,\" quoth our Host;\n\"Now longe may'st thou saile by the coast,\nThou gentle Master, gentle Marinere.",
+      "body": "THE PROLOGUE.\n\n\"WELL said, by corpus Domini,\" quoth our Host;\n\"Now longe may'st thou saile by the coast,\nThou gentle Master, gentle Marinere.\nGod give the monk a thousand last quad year!\nAha! fellows, beware of such a jape.\nThe monk put in the manne's hood an ape,\nAnd in his wife's eke, by Saint Austin.\nDrawe no monkes more into your inn.\nBut now pass over, and let us seek about,\nWho shall now telle first of all this rout\nAnother tale;\" and with that word he said,\nAs courteously as it had been a maid;\n\"My Lady Prioresse, by your leave,\nSo that I wist I shoulde you not grieve,\nI woulde deeme that ye telle should\nA tale next, if so were that ye would.\nNow will ye vouchesafe, my lady dear?\"\n\"Gladly,\" quoth she; and said as ye shall hear.\n\nTHE TALE.\n\nO Lord our Lord! thy name how marvellous\nIs in this large world y-spread!  (quoth she)\nFor not only thy laude precious\nPerformed is by men of high degree,\nBut by the mouth of children thy bounte\nPerformed is, for on the breast sucking\nSometimes showe they thy herying.\n\nWherefore in laud, as I best can or may\nOf thee, and of the white lily flow'r\nWhich that thee bare, and is a maid alway,\nTo tell a story I will do my labour;\nNot that I may increase her honour,\nFor she herselven is honour and root\nOf bounte, next her son, and soules' boot.\n\nO mother maid, O maid and mother free!\nO bush unburnt, burning in Moses' sight,\nThat ravished'st down from the deity,\nThrough thy humbless, the ghost that in thee light;\nOf whose virtue, when he thine hearte light,\nConceived was the Father's sapience;\nHelp me to tell it to thy reverence.\n\nLady! thy bounty, thy magnificence,\nThy virtue, and thy great humility,\nThere may no tongue express in no science:\nFor sometimes, Lady! ere men pray to thee,\nThou go'st before, of thy benignity,\nAnd gettest us the light, through thy prayere,\nTo guiden us unto thy son so dear.\n\nMy conning is so weak, O blissful queen,\nFor to declare thy great worthiness,\nThat I not may the weight of it sustene;\nBut as a child of twelvemonth old, or less,\nThat can unnethes any word express,\nRight so fare I; and therefore, I you pray,\nGuide my song that I shall of you say.\n\nThere was in Asia, in a great city,\nAmonges Christian folk, a Jewery,\nSustained by a lord of that country,\nFor foul usure, and lucre of villainy,\nHateful to Christ, and to his company;\nAnd through the street men mighte ride and wend,\nFor it was free, and open at each end.\n\nA little school of Christian folk there stood\nDown at the farther end, in which there were\nChildren an heap y-come of Christian blood,\nThat learned in that schoole year by year\nSuch manner doctrine as men used there;\nThis is to say, to singen and to read,\nAs smalle children do in their childhead.\n\nAmong these children was a widow's son,\nA little clergion, seven year of age,\nThat day by day to scholay was his won,\nAnd eke also, whereso he saw th' image\nOf Christe's mother, had he in usage,\nAs him was taught, to kneel adown, and say\nAve Maria as he went by the way.\n\nThus had this widow her little son y-taught\nOur blissful Lady, Christe's mother dear,\nTo worship aye, and he forgot it not;\nFor sely child will always soone lear.\nBut aye when I remember on this mattere,\nSaint Nicholas  stands ever in my presence;\nFor he so young to Christ did reverence.\n\nThis little child his little book learning,\nAs he sat in the school at his primere,\nHe Alma redemptoris  hearde sing,\nAs children learned their antiphonere;\nAnd as he durst, he drew him nere and nere,\nAnd hearken'd aye the wordes and the note,\nTill he the firste verse knew all by rote.\n\nNought wist he what this Latin was tosay,\nFor he so young and tender was of age;\nBut on a day his fellow gan he pray\nTo expound him this song in his language,\nOr tell him why this song was in usage:\nThis pray'd he him to construe and declare,\nFull oftentime upon his knees bare.\n\nHis fellow, which that elder was than he,\nAnswer'd him thus: \"This song, I have heard say,\nWas maked of our blissful Lady free,\nHer to salute, and eke her to pray\nTo be our help and succour when we dey.\nI can no more expound in this mattere:\nI learne song, I know but small grammere.\"\n\n\"And is this song y-made in reverence\nOf Christe's mother?\" said this innocent;\nNow certes I will do my diligence\nTo conne it all, ere Christemas be went;\nThough that I for my primer shall be shent,\nAnd shall be beaten thries in an hour,\nI will it conne, our Lady to honour.\"\n\nHis fellow taught him homeward privily\nFrom day to day, till he coud it by rote,\nAnd then he sang it well and boldely\nFrom word to word according with the note;\nTwice in a day it passed through his throat;\nTo schoole-ward, and homeward when he went;\nOn Christ's mother was set all his intent.\n\nAs I have said, throughout the Jewery,\nThis little child, as he came to and fro,\nFull merrily then would he sing and cry,\nO Alma redemptoris, evermo';\nThe sweetness hath his hearte pierced so\nOf Christe's mother, that to her to pray\nHe cannot stint of singing by the way.\n\nOur firste foe, the serpent Satanas,\nThat hath in Jewes' heart his waspe's nest,\nUpswell'd and said, \"O Hebrew people, alas!\nIs this to you a thing that is honest,\nThat such a boy shall walken as him lest\nIn your despite, and sing of such sentence,\nWhich is against your lawe's reverence?\"\n\nFrom thenceforth the Jewes have conspired\nThis innocent out of the world to chase;\nA homicide thereto have they hired,\nThat in an alley had a privy place,\nAnd, as the child gan forth by for to pace,\nThis cursed Jew him hent, and held him fast\nAnd cut his throat, and in a pit him cast.\n\nI say that in a wardrobe he him threw,\nWhere as the Jewes purged their entrail.\nO cursed folk! O Herodes all new!\nWhat may your evil intente you avail?\nMurder will out, certain it will not fail,\nAnd namely where th' honour of God shall spread;\nThe blood out crieth on your cursed deed.\n\nO martyr souded to virginity,\nNow may'st thou sing, and follow ever-in-one\nThe white Lamb celestial (quoth she),\nOf which the great Evangelist Saint John\nIn Patmos wrote, which saith that they that gon\nBefore this Lamb, and sing a song all new,\nThat never fleshly woman they ne knew.\n\nThis poore widow waited all that night\nAfter her little child, but he came not;\nFor which, as soon as it was daye's light,\nWith face pale, in dread and busy thought,\nShe hath at school and elleswhere him sought,\nTill finally she gan so far espy,\nThat he was last seen in the Jewery.\n\nWith mother's pity in her breast enclosed,\nShe went, as she were half out of her mind,\nTo every place, where she hath supposed\nBy likelihood her little child to find:\nAnd ever on Christ's mother meek and kind\nShe cried, and at the laste thus she wrought,\nAmong the cursed Jewes she him sought.\n\nShe freined, and she prayed piteously\nTo every Jew that dwelled in that place,\nTo tell her, if her childe went thereby;\nThey saide, \"Nay;\" but Jesus of his grace\nGave in her thought, within a little space,\nThat in that place after her son she cried,\nWhere he was cast into a pit beside.\n\nO greate God, that preformest thy laud\nBy mouth of innocents, lo here thy might!\nThis gem of chastity, this emeraud,\nAnd eke of martyrdom the ruby bright,\nWhere he with throat y-carven lay upright,\nHe Alma Redemptoris gan to sing\nSo loud, that all the place began to ring.\n\nThe Christian folk, that through the streete went,\nIn came, for to wonder on this thing:\nAnd hastily they for the provost sent.\nHe came anon withoute tarrying,\nAnd heried Christ, that is of heaven king,\nAnd eke his mother, honour of mankind;\nAnd after that the Jewes let he bind.\n\nWith torment, and with shameful death each one\nThe provost did these Jewes for to sterve\nThat of this murder wist, and that anon;\nHe woulde no such cursedness observe\nEvil shall have that evil will deserve;\nTherefore with horses wild he did them draw,\nAnd after that he hung them by the law.\n\nThe child, with piteous lamentation,\nWas taken up, singing his song alway:\nAnd with honour and great procession,\nThey crry him unto the next abbay.\nHis mother swooning by the biere lay;\nUnnethes might the people that were there\nThis newe Rachel bringe from his bier.\n\nUpon his biere lay this innocent\nBefore the altar while the masses last';\nAnd, after that, th' abbot with his convent\nHave sped them for to bury him full fast;\nAnd when they holy water on him cast,\nYet spake this child, when sprinkled was the water,\nAnd sang, O Alma redemptoris mater!\n\nThis abbot, which that was a holy man,\nAs monkes be, or elles ought to be,\nThis younger child to conjure he began,\nAnd said; \"O deare child! I halse thee,\nIn virtue of the holy Trinity;\nTell me what is thy cause for to sing,\nSince that thy throat is cut, to my seeming.\"\n\n\"My throat is cut unto my necke-bone,\"\nSaide this child, \"and, as by way of kind,\nI should have died, yea long time agone;\nBut Jesus Christ, as ye in bookes find,\nWill that his glory last and be in mind;\nAnd, for the worship of his mother dear,\nYet may I sing O Alma loud and clear.\n\n\"This well of mercy, Christe's mother sweet,\nI loved alway, after my conning:\nAnd when that I my life should forlete,\nTo me she came, and bade me for to sing\nThis anthem verily in my dying,\nAs ye have heard; and, when that I had sung,\nMe thought she laid a grain upon my tongue.\n\n\"Wherefore I sing, and sing I must certain,\nIn honour of that blissful maiden free,\nTill from my tongue off taken is the grain.\nAnd after that thus saide she to me;\n'My little child, then will I fetche thee,\nWhen that the grain is from thy tongue take:\nBe not aghast, I will thee not forsake.'\"\n\nThis holy monk, this abbot him mean I,\nHis tongue out caught, and took away the grain;\nAnd he gave up the ghost full softely.\nAnd when this abbot had this wonder seen,\nHis salte teares trickled down as rain:\nAnd groff he fell all flat upon the ground,\nAnd still he lay, as he had been y-bound.\n\nThe convent lay eke on the pavement\nWeeping, and herying Christ's mother dear.\nAnd after that they rose, and forth they went,\nAnd took away this martyr from his bier,\nAnd in a tomb of marble stones clear\nEnclosed they his little body sweet;\nWhere he is now, God lene us for to meet.\n\nO younge Hugh of Lincoln! slain also\nWith cursed Jewes, -- as it is notable,\nFor it is but a little while ago, --\nPray eke for us, we sinful folk unstable,\nThat, of his mercy, God so merciable\nOn us his greate mercy multiply,\nFor reverence of his mother Mary.",
+      "source": {
+        "name": "Geoffrey Chaucer · PoetryDB",
+        "url": "https://poetrydb.org/title/The%20Canterbury%20Tales%3A%20The%20Prioress's%20Tale",
+        "trustTier": "community",
+        "author": "Geoffrey Chaucer"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-13T23:36:20.639Z",
+      "hash": "d857dd59fdad3b80"
+    },
+    {
+      "id": "poetry:5374e40a4566d92f",
+      "type": "poem",
+      "title": "To Mary Wollstonecraft Godwin",
+      "summary": "Mine eyes were dim with tears unshed;\nYes, I was firm--thus wert not thou;--\nMy baffled looks did fear yet dread\nTo meet thy looks--I could not know",
+      "body": "Mine eyes were dim with tears unshed;\nYes, I was firm--thus wert not thou;--\nMy baffled looks did fear yet dread\nTo meet thy looks--I could not know\nHow anxiously they sought to shine\nWith soothing pity upon mine.\n\nTo sit and curb the soul's mute rage\nWhich preys upon itself alone;\nTo curse the life which is the cage\nOf fettered grief that dares not groan,\nHiding from many a careless eye\nThe scorned load of agony.\n\nWhilst thou alone, then not regarded,\nThe ... thou alone should be,\nTo spend years thus, and be rewarded,\nAs thou, sweet love, requited me\nWhen none were near--Oh! I did wake\nFrom torture for that moment's sake.\n\nUpon my heart thy accents sweet\nOf peace and pity fell like dew\nOn flowers half dead;--thy lips did meet\nMine tremblingly; thy dark eyes threw\nTheir soft persuasion on my brain,\nCharming away its dream of pain.\n\nWe are not happy, sweet! our state\nIs strange and full of doubt and fear;\nMore need of words that ills abate;--\nReserve or censure come not near\nOur sacred friendship, lest there be\nNo solace left for thee and me.\n\nGentle and good and mild thou art,\nNor can I live if thou appear\nAught but thyself, or turn thine heart\nAway from me, or stoop to wear\nThe mask of scorn, although it be\nTo hide the love thou feel'st for me.",
+      "source": {
+        "name": "Percy Bysshe Shelley · PoetryDB",
+        "url": "https://poetrydb.org/title/To%20Mary%20Wollstonecraft%20Godwin",
+        "trustTier": "community",
+        "author": "Percy Bysshe Shelley"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-13T23:36:20.639Z",
+      "hash": "5374e40a4566d92f"
+    },
+    {
+      "id": "onthisday:12-13:2001:a54e0aedfae9cc6c",
+      "type": "history",
+      "title": "2001: Lashkar-e-Taiba",
+      "summary": "Armed militants from Lashkar-e-Taiba and Jaish-e-Mohammed attacked the Old Parliament House in New Delhi, India.",
+      "body": "Armed militants from Lashkar-e-Taiba and Jaish-e-Mohammed attacked the Old Parliament House in New Delhi, India.",
+      "image": {
+        "src": "data/images/81ff4434863b1e76.png",
+        "alt": "Lashkar-e-Taiba",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Lashkar-e-Taiba",
+        "trustTier": "encyclopedic",
+        "date": "12-13"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:35:59.161Z",
+      "hash": "9a578569decb7f6a",
+      "expires": "2026-12-16T23:35:59.161Z"
+    },
+    {
+      "id": "onthisday:12-13:1769:de52d3f324f14037",
+      "type": "history",
+      "title": "1769: Dartmouth College",
+      "summary": "Dartmouth College (campus pictured) was established by royal charter in present-day Hanover, New Hampshire.",
+      "body": "Dartmouth College (campus pictured) was established by royal charter in present-day Hanover, New Hampshire.",
+      "image": {
+        "src": "data/images/059d261291a8b540.png",
+        "alt": "Dartmouth College",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Dartmouth_College",
+        "trustTier": "encyclopedic",
+        "date": "12-13"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:35:59.161Z",
+      "hash": "b9f4871a04705db1",
+      "expires": "2026-12-16T23:35:59.161Z"
+    },
+    {
+      "id": "onthisday:12-13:1937:3e624dedfb5f47e5",
+      "type": "history",
+      "title": "1937: Second Sino-Japanese War",
+      "summary": "Second Sino-Japanese War: Japanese forces, capturing the Chinese city of Nanjing, began committing numerous atrocities over the next several weeks, including looting, rape and the execution of prisoners of war and civilians.",
+      "body": "Second Sino-Japanese War: Japanese forces, capturing the Chinese city of Nanjing, began committing numerous atrocities over the next several weeks, including looting, rape and the execution of prisoners of war and civilians.",
+      "image": {
+        "src": "data/images/a3243f81f5f51dbb.jpg",
+        "alt": "Second Sino-Japanese War",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
+        "trustTier": "encyclopedic",
+        "date": "12-13"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:35:59.161Z",
+      "hash": "9c0e046148125ec9",
+      "expires": "2026-12-16T23:35:59.161Z"
+    },
+    {
+      "id": "wikipedia:31440751",
+      "type": "wiki",
+      "title": "Basilica di Santo Stefano Maggiore",
+      "summary": "Basilica di Santo Stefano Maggiore is a church in Milan, Italy. It was established in the 5th century. Originally dedicated to both Saint Zechariah and Saint Stephen, it was later dedicated to Saint Stephen only. Throughout its history, has undergone several reconstructions, expansion and restoration.",
+      "body": "Basilica di Santo Stefano Maggiore is a church in Milan, Italy. It was established in the 5th century. Originally dedicated to both Saint Zechariah and Saint Stephen, it was later dedicated to Saint Stephen only. Throughout its history, has undergone several reconstructions, expansion and restoration.",
+      "image": {
+        "src": "data/images/3fa298099df64d17.jpg",
+        "alt": "Basilica di Santo Stefano Maggiore",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Basilica_di_Santo_Stefano_Maggiore",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:35:59.131Z",
+      "hash": "6557e9d438a736d8"
+    },
+    {
+      "id": "wikipedia:57192246",
+      "type": "wiki",
+      "title": "Opsius stactogalus",
+      "summary": "Opsius stactogalus, the tamarix leafhopper, is a species of leafhopper in the family Cicadellidae. It is found in Europe and Africa.",
+      "body": "Opsius stactogalus, the tamarix leafhopper, is a species of leafhopper in the family Cicadellidae. It is found in Europe and Africa.",
+      "image": {
+        "src": "data/images/ebbfec0935e80fc5.jpg",
+        "alt": "Opsius stactogalus",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Opsius_stactogalus",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:35:59.006Z",
+      "hash": "aa55b53378c14318"
+    },
+    {
+      "id": "wikipedia:216192",
+      "type": "wiki",
+      "title": "New product development",
+      "summary": "In business and engineering, new product development (NPD) or simply product development is the complete process of bringing a new product to market. Product development also includes renewing an existing product and introducing a product into a new market. New product development is the realization of a market…",
+      "body": "In business and engineering, new product development (NPD) or simply product development is the complete process of bringing a new product to market. Product development also includes renewing an existing product and introducing a product into a new market. New product development is the realization of a market opportunity by making a product available for purchase. The products developed by a commercial organization provide the means to generate income. A central aspect of NPD is product design.",
+      "image": {
+        "src": "data/images/53ea4d6d769a24c8.png",
+        "alt": "New product development",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_product_development",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:35:58.612Z",
+      "hash": "447524ddcbb9e5f4"
+    },
+    {
+      "id": "wikipedia:22361197",
+      "type": "wiki",
+      "title": "Me and You (Kenny Chesney song)",
+      "summary": "\"Me and You\" is a song written by Skip Ewing and Ray Herndon, the latter of whom was a former guitarist of the band McBride & the Ride. It was recorded by American country music singer, Kenny Chesney, who included it on two albums: All I Need to Know (1995) and Me and You (1996). It was released in July 1996 as the…",
+      "body": "\"Me and You\" is a song written by Skip Ewing and Ray Herndon, the latter of whom was a former guitarist of the band McBride & the Ride. It was recorded by American country music singer, Kenny Chesney, who included it on two albums: All I Need to Know (1995) and Me and You (1996). It was released in July 1996 as the second single and title track from the latter album, peaking at number 2 on the US country singles charts in 1996.",
+      "image": {
+        "src": "data/images/ba41e479e88fcb84.jpg",
+        "alt": "Me and You (Kenny Chesney song)",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Me_and_You_(Kenny_Chesney_song)",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-13T23:35:58.467Z",
+      "hash": "7608a43995f8e8a3"
+    },
     {
       "id": "chess:ZV6wD",
       "type": "chess",
@@ -11708,736 +12425,6 @@
       "difficulty": 2,
       "fetchedAt": "2026-11-30T20:58:47.405Z",
       "hash": "ace879c83ce6513b"
-    },
-    {
-      "id": "apod:2015-03-21",
-      "type": "space",
-      "title": "NASA Science",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "body": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "image": {
-        "src": "data/images/08cedcd96d82efe9.png",
-        "alt": "NASA Science",
-        "credit": "© Stan Honda"
-      },
-      "source": {
-        "name": "NASA Astronomy Picture of the Day",
-        "url": "https://apod.nasa.gov/apod/ap150321.html",
-        "trustTier": "encyclopedic",
-        "date": "2015-03-21"
-      },
-      "tags": [
-        "space",
-        "astronomy",
-        "science"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-30T20:58:47.405Z",
-      "hash": "8a3ed24efefdd5dc"
-    },
-    {
-      "id": "onthisday:11-30:1934:5e57baf7e0db96d0",
-      "type": "history",
-      "title": "1934: LNER Class A3 4472 Flying Scotsman",
-      "summary": "Flying Scotsman became the first steam locomotive officially to exceed 100 miles per hour (161 km/h).",
-      "body": "Flying Scotsman became the first steam locomotive officially to exceed 100 miles per hour (161 km/h).",
-      "image": {
-        "src": "data/images/27a933f1b9c2ec86.jpg",
-        "alt": "LNER Class A3 4472 Flying Scotsman",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/LNER_Class_A3_4472_Flying_Scotsman",
-        "trustTier": "encyclopedic",
-        "date": "11-30"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-30T20:58:39.588Z",
-      "hash": "e614b38d9cf09962",
-      "expires": "2026-12-03T20:58:39.588Z"
-    },
-    {
-      "id": "onthisday:11-30:1872:d70c56d4fac5a95f",
-      "type": "history",
-      "title": "1872: 1872 Scotland v England football match",
-      "summary": "The first international football match (pictured) took place at Hamilton Crescent, Glasgow, between Scotland and England.",
-      "body": "The first international football match (pictured) took place at Hamilton Crescent, Glasgow, between Scotland and England.",
-      "image": {
-        "src": "data/images/deb03062103096ab.jpg",
-        "alt": "1872 Scotland v England football match",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/1872_Scotland_v_England_football_match",
-        "trustTier": "encyclopedic",
-        "date": "11-30"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-30T20:58:39.588Z",
-      "hash": "95f62b161791b873",
-      "expires": "2026-12-03T20:58:39.588Z"
-    },
-    {
-      "id": "onthisday:11-30:1700:810e05dff4d55f2a",
-      "type": "history",
-      "title": "1700: Great Northern War",
-      "summary": "Great Northern War: Swedish forces led by King Charles XII defeated the Russian army at the Battle of Narva.",
-      "body": "Great Northern War: Swedish forces led by King Charles XII defeated the Russian army at the Battle of Narva.",
-      "image": {
-        "src": "data/images/a94b26f60947e3f9.jpg",
-        "alt": "Great Northern War",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Great_Northern_War",
-        "trustTier": "encyclopedic",
-        "date": "11-30"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-30T20:58:39.587Z",
-      "hash": "99a8ab52bdecc9e0",
-      "expires": "2026-12-03T20:58:39.588Z"
-    },
-    {
-      "id": "wikipedia:405787",
-      "type": "wiki",
-      "title": "Professor Oak",
-      "summary": "Professor Samuel Oak, known in Japan as Dr. Yukinari Ohkido , is a fictional character in the Pokémon franchise that debuted in 1996 video game Pokémon Red and Green. In these games, he is responsible both for teaching the player about how the world of Pokémon works, as well as giving the player-character their first…",
-      "body": "Professor Samuel Oak, known in Japan as Dr. Yukinari Ohkido , is a fictional character in the Pokémon franchise that debuted in 1996 video game Pokémon Red and Green. In these games, he is responsible both for teaching the player about how the world of Pokémon works, as well as giving the player-character their first Pokémon. He has since gone on to appear in subsequent entries in the series as well as spin-off games such as Pokémon Snap and Pokémon Channel. He also has a prominent recurring role in Pokémon: The Series, acting as a guide and starting off the journey for series protagonist Ash Ketchum by giving him a Pikachu.",
-      "image": {
-        "src": "data/images/53abb326906e7456.png",
-        "alt": "Professor Oak",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Professor_Oak",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-30T20:58:39.551Z",
-      "hash": "d6b4468b829a1582"
-    },
-    {
-      "id": "wikipedia:67705383",
-      "type": "wiki",
-      "title": "Oresitrophe",
-      "summary": "Oresitrophe rupifraga is a species of flowering plant belonging to the family Saxifragaceae. It is the sole species in genus Oresitrophe. It is a perennial native to northern China, ranging from eastern Shanxi Province to western Liaoning Province.",
-      "body": "Oresitrophe rupifraga is a species of flowering plant belonging to the family Saxifragaceae. It is the sole species in genus Oresitrophe. It is a perennial native to northern China, ranging from eastern Shanxi Province to western Liaoning Province.",
-      "image": {
-        "src": "data/images/501932e4e69a3e85.jpg",
-        "alt": "Oresitrophe",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Oresitrophe",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-30T20:58:38.674Z",
-      "hash": "0b6c6e84258dcd66"
-    },
-    {
-      "id": "wikipedia:75174881",
-      "type": "wiki",
-      "title": "Carroll Webb",
-      "summary": "Carroll Webb is an American politician. He served as a Democratic member for the 12th district of the Florida House of Representatives.",
-      "body": "Carroll Webb is an American politician. He served as a Democratic member for the 12th district of the Florida House of Representatives.",
-      "image": {
-        "src": "data/images/630937fdfd13b89c.jpg",
-        "alt": "Carroll Webb",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Carroll_Webb",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-30T20:58:38.568Z",
-      "hash": "441f0bcb9f28760b"
-    },
-    {
-      "id": "wikipedia:695423",
-      "type": "wiki",
-      "title": "Cephalosporin",
-      "summary": "The cephalosporins are a class of β-lactam antibiotics originally derived from the fungal genus Acremonium, which was previously known as Cephalosporium.",
-      "body": "The cephalosporins are a class of β-lactam antibiotics originally derived from the fungal genus Acremonium, which was previously known as Cephalosporium.",
-      "image": {
-        "src": "data/images/97aff88999453349.png",
-        "alt": "Cephalosporin",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Cephalosporin",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-30T20:58:38.450Z",
-      "hash": "5821c895cc87be10"
-    },
-    {
-      "id": "chess:qbMtk",
-      "type": "chess",
-      "title": "White to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 2020. Find the best line for white.",
-      "body": "Solution, from → to: e7→e8, g6→g5, f6→f7. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "8/4R3/4pPpk/4r2p/3p3P/6K1/6P1/8 w - - 0 1",
-        "lastMove": "d5d4"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/qbMtk",
-        "trustTier": "community",
-        "date": "Sun, 29 Nov 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "endgame",
-        "advancedpawn",
-        "master",
-        "short"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-29T16:50:20.968Z",
-      "hash": "f6a7a0837ffa05c0"
-    },
-    {
-      "id": "trivia:bfb0587c70ad0e93",
-      "type": "trivia",
-      "title": "What is the name of the planet that the Doctor from television series \"Doctor Who\" comes from?",
-      "summary": "Is it: Mondas · Skaro · Gallifrey · Sontar?",
-      "body": "Answer: Gallifrey.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "television"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:50:18.249Z",
-      "hash": "bfb0587c70ad0e93"
-    },
-    {
-      "id": "trivia:b67e40e5ca276a80",
-      "type": "trivia",
-      "title": "Donald Trump won the popular vote in the 2016 United States presidential election.",
-      "summary": "True — or false?",
-      "body": "Answer: False.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "politics"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:50:18.249Z",
-      "hash": "b67e40e5ca276a80"
-    },
-    {
-      "id": "trivia:06b70c21964d0ae5",
-      "type": "trivia",
-      "title": "What North American tourist attraction is served by the \"Maid of the Mist\" tour company?",
-      "summary": "Is it: Yosemite National Park · Niagara Falls · Whistler, British Columbia · Disney World?",
-      "body": "Answer: Niagara Falls.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "geography"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-11-29T16:50:18.249Z",
-      "hash": "06b70c21964d0ae5"
-    },
-    {
-      "id": "trivia:67e0281896d8ec4e",
-      "type": "trivia",
-      "title": "Scotland voted to become an independent country during the referendum from September 2014.",
-      "summary": "True — or false?",
-      "body": "Answer: False.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "general knowledge"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:50:18.249Z",
-      "hash": "67e0281896d8ec4e"
-    },
-    {
-      "id": "comic:smbc:7ea3492d9980e20b",
-      "type": "comic",
-      "title": "Pray",
-      "summary": "Watch over him lord, for he is as trainwrecks are.",
-      "image": {
-        "src": "data/images/9a95d2c2acf506e1.jpg",
-        "alt": "Watch over him lord, for he is as trainwrecks are.",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/pray-3",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Sun, 29 Nov 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-29T16:50:06.950Z",
-      "hash": "7ea3492d9980e20b"
-    },
-    {
-      "id": "comic:xkcd:770",
-      "type": "comic",
-      "title": "All the Girls",
-      "summary": "You know that I'll never leave you. Not as long as she's with someone.",
-      "body": "[[Guy and girl are standing together.]] Guy: I'm so lucky to have you. Guy: I love you most out of all the girls in all the world [[They embrace.]] Guy: who love me back. {{Title text: You know that I'll never leave you. Not as long as she's with someone.}}",
-      "image": {
-        "src": "data/images/393de8a67b235796.png",
-        "alt": "You know that I'll never leave you. Not as long as she's with someone.",
-        "credit": "xkcd #770 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/770/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2010-07-23"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-29T16:50:06.760Z",
-      "hash": "739e7d4f1cd3a8ba"
-    },
-    {
-      "id": "word:93a66f4a0b17ece4",
-      "type": "word",
-      "title": "paradox",
-      "summary": "Noun: An apparently self-contradictory statement, which can only be true if it is false, and vice versa.",
-      "body": "1. An apparently self-contradictory statement, which can only be true if it is false, and vice versa.\n2. A counterintuitive conclusion or outcome.\n3. A claim that two apparently contradictory ideas are true.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/paradox",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:50:05.949Z",
-      "hash": "93a66f4a0b17ece4"
-    },
-    {
-      "id": "word:781d7f603e7bf391",
-      "type": "word",
-      "title": "philology",
-      "summary": "Noun: The humanistic study of texts and their languages, especially ancient or classical languages.",
-      "body": "1. The humanistic study of texts and their languages, especially ancient or classical languages.\n2. Historical or comparative linguistics.\n3. Love and study of learning and literature, broadly speaking.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/philology",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:50:05.379Z",
-      "hash": "781d7f603e7bf391"
-    },
-    {
-      "id": "word:2498fe925ce2ca11",
-      "type": "word",
-      "title": "solitude",
-      "summary": "Noun: Aloneness; the state of being alone, solitary, or by oneself.",
-      "body": "1. Aloneness; the state of being alone, solitary, or by oneself.\n2. A lonely or deserted place.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/solitude",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:50:04.849Z",
-      "hash": "2498fe925ce2ca11"
-    },
-    {
-      "id": "quote:84f63856d0ad4551",
-      "type": "quote",
-      "title": "“Money poisons you when you've got it, and starves you when you haven't.”",
-      "summary": "— D. H. Lawrence",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/D._H._Lawrence",
-        "trustTier": "community",
-        "author": "D. H. Lawrence"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:50:04.605Z",
-      "hash": "84f63856d0ad4551"
-    },
-    {
-      "id": "quote:3b4e44aaa92e5be9",
-      "type": "quote",
-      "title": "“Do not ignore the passion that burns in you. Spend time to discover your gift.”",
-      "summary": "— Steve Harvey",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Steve_Harvey",
-        "trustTier": "community",
-        "author": "Steve Harvey"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:50:04.605Z",
-      "hash": "3b4e44aaa92e5be9"
-    },
-    {
-      "id": "quote:b34948bedbe38a3b",
-      "type": "quote",
-      "title": "“You can avoid reality, but you cannot avoid the consequences of avoiding reality.”",
-      "summary": "— Ayn Rand",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Ayn_Rand",
-        "trustTier": "community",
-        "author": "Ayn Rand"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:50:04.605Z",
-      "hash": "b34948bedbe38a3b"
-    },
-    {
-      "id": "article:4f338998f32d7bf6",
-      "type": "article",
-      "title": "These are the Hottest Things",
-      "summary": "From the most extreme heat in the universe (8 trillion degrees F) to the best-selling book of all time (Don Quixote ~ 500 million copies) The post These are the Hottest Things appeared first on Nautilus.",
-      "body": "From the most extreme heat in the universe (8 trillion degrees F) to the best-selling book of all time (Don Quixote ~ 500 million copies) The post These are the Hottest Things appeared first on Nautilus.",
-      "image": {
-        "src": "data/images/b8ce66ed001d7d45.jpg",
-        "alt": "These are the Hottest Things",
-        "credit": "Nautilus"
-      },
-      "source": {
-        "name": "Nautilus",
-        "url": "https://nautil.us/these-are-the-hottest-things-1287054/",
-        "trustTier": "publication",
-        "author": "Jason Socrates Bardi",
-        "date": "Sun, 29 Nov 2026 15:00:0"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "nature",
-        "arts",
-        "special feature",
-        "the hot issue"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-29T16:49:53.100Z",
-      "hash": "4f338998f32d7bf6"
-    },
-    {
-      "id": "article:05b1b424b0209128",
-      "type": "article",
-      "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-      "summary": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
-      "body": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
-      "image": {
-        "src": "data/images/b5ef143f186fc0a0.webp",
-        "alt": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-        "credit": "Quanta Magazine"
-      },
-      "source": {
-        "name": "Quanta Magazine",
-        "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
-        "trustTier": "publication",
-        "author": "Jay Bennett",
-        "date": "Wed, 25 Nov 2026 14:00:4"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "mathematics",
-        "physics"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-29T16:49:49.781Z",
-      "hash": "05b1b424b0209128"
-    },
-    {
-      "id": "greek:074bd106f5f7a96a",
-      "type": "greek",
-      "title": "ἔχω",
-      "summary": "ἔχω — “I have” · verb",
-      "body": "Note: regular -ω verb; 3sg ἔχει\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%E1%BC%94%CF%87%CF%89#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "verb"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-11-29T16:49:49.249Z",
-      "hash": "074bd106f5f7a96a"
-    },
-    {
-      "id": "poetry:98762afea557e89f",
-      "type": "poem",
-      "title": "Evening Primrose",
-      "summary": "When once the sun sinks in the west,\nAnd dew-drops pearl the evening's breast;\nAlmost as pale as moonbeams are,\nOr its companionable star,",
-      "body": "When once the sun sinks in the west,\nAnd dew-drops pearl the evening's breast;\nAlmost as pale as moonbeams are,\nOr its companionable star,\nThe evening primrose opes anew\nIts delicate blossoms to the dew;\nAnd, shunning-hermit of the light,\nWastes its fair bloom upon the night;\nWho, blindfold to its fond caresses,\nKnows not the beauty he possesses.\nThus it blooms on till night is bye\nAnd day looks out with open eye,\nAbashed at the gaze it cannot shun,\nIt faints and withers, and is done.",
-      "source": {
-        "name": "John Clare · PoetryDB",
-        "url": "https://poetrydb.org/title/Evening%20Primrose",
-        "trustTier": "community",
-        "author": "John Clare"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-29T16:49:49.247Z",
-      "hash": "98762afea557e89f"
-    },
-    {
-      "id": "poetry:3a8b6570eead9ebf",
-      "type": "poem",
-      "title": "To the Sighing Strephon",
-      "summary": "Your pardon, my friend,\nIf my rhymes did offend,\nYour pardon, a thousand times o'er;\nFrom friendship I strove,",
-      "body": "Your pardon, my friend,\nIf my rhymes did offend,\nYour pardon, a thousand times o'er;\nFrom friendship I strove,\nYour pangs to remove,\nBut, I swear, I will do so no more.\n\nSince your _beautiful_ maid,\nYour flame has repaid,\nNo more I your folly regret;\nShe's now most divine,\nAnd I bow at the shrine,\nOf this quickly reformèd coquette.\n\nYet still, I must own,\nI should never have known,\nFrom _your verses_, what else she deserv'd;\nYour pain seem'd so great,\nI pitied your fate,\nAs your fair was so dev'lish reserv'd.\n\nSince the balm-breathing kiss\nOf this magical Miss,\nCan such wonderful transports produce;\nSince the _\"world you forget,\nWhen your lips once have met,\"_\nMy counsel will get but abuse.\n\nYou say, \"When I rove,\"\n\"I know nothing of love;\"\nTis true, I am given to range;\nIf I rightly remember,\n_I've lov'd_ a good number;\nYet there's pleasure, at least, in a change.\n\nI will not advance,\nBy the rules of romance,\nTo humour a whimsical fair;\nThough a smile may delight,\nYet a _frown_ will _affright,_\nOr drive me to dreadful despair.\n\nWhile my blood is thus warm,\nI ne'er shall reform,\nTo mix in the Platonists' school;\nOf this I am sure,\nWas my Passion so pure,\nThy _Mistress_ would think me a fool.\n\nAnd if I should shun,\nEvery _woman_ for _one,_\nWhose _image_ must fill my whole breast;\nWhom I must _prefer,_\nAnd _sigh_ but for _her,_\nWhat an _insult_ 'twould be to the _rest!_\n\nNow Strephon, good-bye;\nI cannot deny,\nYour _passion_ appears most _absurd;_\nSuch _love_ as you plead,\nIs _pure_ love, indeed,\nFor it _only_ consists in the _word_.",
-      "source": {
-        "name": "George Gordon, Lord Byron · PoetryDB",
-        "url": "https://poetrydb.org/title/To%20the%20Sighing%20Strephon",
-        "trustTier": "community",
-        "author": "George Gordon, Lord Byron"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-11-29T16:49:49.247Z",
-      "hash": "3a8b6570eead9ebf"
-    },
-    {
-      "id": "art:si:ld1-1674813123617-1674813132895-0",
-      "type": "art",
-      "title": "Caribbean to New York Sailing Ship cover",
-      "summary": "National Postal Museum · 1840s · Correspondence",
-      "body": "National Postal Museum\n1840s · Correspondence",
-      "image": {
-        "src": "data/images/9017919be80b2110.jpg",
-        "alt": "Caribbean to New York Sailing Ship cover",
-        "credit": "National Postal Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://postalmuseum.si.edu/object/npm_1995.2049.3",
-        "trustTier": "encyclopedic",
-        "date": "1840s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "ship",
-        "correspondence"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-29T16:49:48.852Z",
-      "hash": "78da676f34c7623b"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399894193-1",
-      "type": "art",
-      "title": "Two Sailing Ships",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1840s · Drawings",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1840s · Drawings",
-      "image": {
-        "src": "data/images/c3c5e1d102f6f5a4.jpg",
-        "alt": "Two Sailing Ships",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22788",
-        "trustTier": "encyclopedic",
-        "date": "1840s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "ship",
-        "drawings"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-29T16:49:48.852Z",
-      "hash": "d8073e83b42ef0da"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399929169-1",
-      "type": "art",
-      "title": "Ship cloth (palepai)",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1800s · Ship cloth (palepai)",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1800s · Ship cloth (palepai)",
-      "image": {
-        "src": "data/images/c3f4ff6abdf46cd2.jpg",
-        "alt": "Ship cloth (palepai)",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/120288",
-        "trustTier": "encyclopedic",
-        "date": "1800s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "ship",
-        "ship cloth (palepai)"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-11-29T16:49:48.852Z",
-      "hash": "c059da33468f8f21"
     },
     {
       "id": "curated:handwriting-beats-typing",

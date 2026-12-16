@@ -1,7 +1,980 @@
 {
-  "generatedAt": "2026-12-16T03:35:10.594Z",
+  "generatedAt": "2026-12-16T18:46:16.031Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:qk5tG",
+      "type": "chess",
+      "title": "White to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 1919. Find the best line for white.",
+      "body": "Solution, from → to: g4→h4, g5→h5, a7→e3, h6→h7, h4→h5. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "8/B3bK2/5p1k/6r1/6R1/p7/6p1/8 w - - 1 1",
+        "lastMove": "e5g5"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/qk5tG",
+        "trustTier": "community",
+        "date": "Wed, 16 Dec 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "exposedking",
+        "deflection",
+        "endgame",
+        "master"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-16T18:46:07.911Z",
+      "hash": "40d81a47526f689b"
+    },
+    {
+      "id": "game:b5506e6938c7e624",
+      "type": "game",
+      "title": "1047 Games shares candid postmortem of Splitgate, Empulse struggles",
+      "summary": "Thought to be closed after layoffs and the failure of Empulse, 1047 Games is still around and sharing details about its struggles.",
+      "body": "Thought to be closed after layoffs and the failure of Empulse, 1047 Games is still around and sharing details about its struggles.",
+      "image": {
+        "src": "data/images/5457035b45972903.png",
+        "alt": "1047 Games shares candid postmortem of Splitgate, Empulse struggles",
+        "credit": "Game Developer"
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment",
+        "trustTier": "publication",
+        "author": "Imran Khan",
+        "date": "Wed, 16 Dec 2026 18:15:0"
+      },
+      "tags": [
+        "game design",
+        "games",
+        "industry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:46:07.730Z",
+      "hash": "b5506e6938c7e624",
+      "expires": "2027-03-16T18:46:07.730Z"
+    },
+    {
+      "id": "game:e19492132aa231e2",
+      "type": "game",
+      "title": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO",
+      "summary": "EA CEO Andrew Wilson will be in charge of the merged company, now called Savvy Entertainment.",
+      "body": "EA CEO Andrew Wilson will be in charge of the merged company, now called Savvy Entertainment.",
+      "image": {
+        "src": "data/images/94af9e40354c9e20.jpg",
+        "alt": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO",
+        "credit": "Game Developer"
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
+        "trustTier": "publication",
+        "author": "Imran Khan",
+        "date": "Wed, 16 Dec 2026 17:09:0"
+      },
+      "tags": [
+        "game design",
+        "games",
+        "industry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:46:07.730Z",
+      "hash": "e19492132aa231e2",
+      "expires": "2027-03-16T18:46:07.730Z"
+    },
+    {
+      "id": "trivia:89157e62eead7ee0",
+      "type": "trivia",
+      "title": "In what year did William the Conqueror take control of England?",
+      "summary": "Is it: 1066 · 1205 · 901 · 1123?",
+      "body": "Answer: 1066.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:46:05.312Z",
+      "hash": "89157e62eead7ee0"
+    },
+    {
+      "id": "trivia:0a60a0d744c605e2",
+      "type": "trivia",
+      "title": "Which Beatle wrote and sang the song \"Why Don't We Do It in the Road\" after being inspired by seeing two monkeys copulating in the street?",
+      "summary": "Is it: Ringo · George · Paul · John?",
+      "body": "Answer: Paul.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "music"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:46:05.312Z",
+      "hash": "0a60a0d744c605e2"
+    },
+    {
+      "id": "trivia:46d7d73e8e54cf33",
+      "type": "trivia",
+      "title": "What country has had prime ministers named Eden, Major, Peel, Law, Brown and Heath?",
+      "summary": "Is it: United Kingdom · Canada · New Zealand · Australia?",
+      "body": "Answer: United Kingdom.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "general knowledge"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:46:05.312Z",
+      "hash": "46d7d73e8e54cf33"
+    },
+    {
+      "id": "trivia:f8bf4c4dda0b893e",
+      "type": "trivia",
+      "title": "Which country gifted the Statue of Liberty to the United States of America?",
+      "summary": "Is it: England · Spain · Germany · France?",
+      "body": "Answer: France.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:46:05.312Z",
+      "hash": "f8bf4c4dda0b893e"
+    },
+    {
+      "id": "comic:smbc:bb570a314ae5bfa4",
+      "type": "comic",
+      "title": "Hook",
+      "summary": "The monster is appalled.",
+      "image": {
+        "src": "data/images/6401f8f71a8184e8.webp",
+        "alt": "The monster is appalled.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/hook-2",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Wed, 16 Dec 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-16T18:46:03.237Z",
+      "hash": "bb570a314ae5bfa4"
+    },
+    {
+      "id": "comic:xkcd:3244",
+      "type": "comic",
+      "title": "Pullback Drive",
+      "summary": "\"How does the spring not run out almost immediately?\" \"We pull it back REALLY far.\"",
+      "image": {
+        "src": "data/images/fe0f9684f8dbad6f.png",
+        "alt": "\"How does the spring not run out almost immediately?\" \"We pull it back REALLY far.\"",
+        "credit": "xkcd #3244 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/3244/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2026-05-11"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-16T18:46:03.033Z",
+      "hash": "a20a23ccad5ddb1d"
+    },
+    {
+      "id": "comic:xkcd:3338",
+      "type": "comic",
+      "title": "Internet Friends",
+      "summary": "Hello, internet friends.",
+      "image": {
+        "src": "data/images/8c326eb1d050447e.png",
+        "alt": "Hello, internet friends.",
+        "credit": "xkcd #3338 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/3338/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2026-12-16"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-16T18:46:02.824Z",
+      "hash": "6a692967406283d1"
+    },
+    {
+      "id": "craft:f0208b0183134b8c",
+      "type": "craft",
+      "title": "Take the Colossal Reader Survey and Enter to Win a $100 Colossal Shop Gift Card",
+      "summary": "It only takes one to two minutes to complete.",
+      "body": "It only takes one to two minutes to complete.",
+      "image": {
+        "src": "data/images/637d04e8aeafd9c5.jpg",
+        "alt": "Take the Colossal Reader Survey and Enter to Win a $100 Colossal Shop Gift Card",
+        "credit": "Colossal"
+      },
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/12/take-the-colossal-reader-survey-and-enter-to-win/",
+        "trustTier": "publication",
+        "author": "Colossal",
+        "date": "Wed, 16 Dec 2026 14:45:3"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "colossal"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:46:02.559Z",
+      "hash": "f0208b0183134b8c"
+    },
+    {
+      "id": "craft:25cb06b313ad43de",
+      "type": "craft",
+      "title": "Open Source Hardware Certifications for November 2026",
+      "summary": "In November, OSHWA added 41 new certifications, from poker chips to wearable health devices and everything in between. The post Open Source Hardware Certifications for November 2026 appeared first on Make: DIY Projects and Ideas for Makers.",
+      "body": "In November, OSHWA added 41 new certifications, from poker chips to wearable health devices and everything in between. The post Open Source Hardware Certifications for November 2026 appeared first on Make: DIY Projects and Ideas for Makers.",
+      "image": {
+        "src": "data/images/59d5f4a8a3403ea8.jpg",
+        "alt": "Open Source Hardware Certifications for November 2026",
+        "credit": "Make:"
+      },
+      "source": {
+        "name": "Make:",
+        "url": "https://makezine.com/article/technology/open-source/open-source-hardware-certifications-for-november-2026/",
+        "trustTier": "publication",
+        "author": "Sid Drmay",
+        "date": "Wed, 16 Dec 2026 18:19:4"
+      },
+      "tags": [
+        "making",
+        "diy",
+        "craft",
+        "maker news",
+        "open source",
+        "technology",
+        "nfc",
+        "open source hardware",
+        "oshwa"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:46:02.282Z",
+      "hash": "25cb06b313ad43de"
+    },
+    {
+      "id": "craft:0cd5ed4f04ee77a1",
+      "type": "craft",
+      "title": "Guide to Boards 2027: Back to Our Maker Roots",
+      "summary": "2027 is the year to pick up a once-loved dev board and send the market a message that the AI bubble won’t put you off building and making. The post Guide to Boards 2027: Back to Our Maker Roots appeared first on Make: DIY Projects and Ideas for Makers.",
+      "body": "2027 is the year to pick up a once-loved dev board and send the market a message that the AI bubble won’t put you off building and making. The post Guide to Boards 2027: Back to Our Maker Roots appeared first on Make: DIY Projects and Ideas for Makers.",
+      "image": {
+        "src": "data/images/407267450fb79969.jpg",
+        "alt": "Guide to Boards 2027: Back to Our Maker Roots",
+        "credit": "Make:"
+      },
+      "source": {
+        "name": "Make:",
+        "url": "https://makezine.com/article/technology/microcontrollers/guide-to-boards-2027-back-to-our-maker-roots/",
+        "trustTier": "publication",
+        "author": "Gareth Halfacree",
+        "date": "Wed, 16 Dec 2026 18:20:0"
+      },
+      "tags": [
+        "making",
+        "diy",
+        "craft",
+        "other boards",
+        "technology",
+        "arduino",
+        "board guide",
+        "bunnie huang",
+        "espressif",
+        "make99"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:46:02.282Z",
+      "hash": "0cd5ed4f04ee77a1"
+    },
+    {
+      "id": "word:d8157b09fd7c5f66",
+      "type": "word",
+      "title": "palimpsest",
+      "summary": "Noun: A manuscript or document that has been erased or scraped clean, for reuse of the paper, parchment, vellum, or other medium on which it was written.",
+      "body": "1. A manuscript or document that has been erased or scraped clean, for reuse of the paper, parchment, vellum, or other medium on which it was written.\n2. Monumental brasses that have been reused by engraving of the blank back side.\n3. Circular features believed to be lunar craters that have been obliterated by later volcanic activity.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/palimpsest",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:46:01.762Z",
+      "hash": "d8157b09fd7c5f66"
+    },
+    {
+      "id": "word:b1e57b21fb46da07",
+      "type": "word",
+      "title": "eudaimonia",
+      "summary": "Noun: Alternative form of Eudaimonia.",
+      "body": "1. Alternative form of Eudaimonia.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/eudaimonia",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:58.938Z",
+      "hash": "b1e57b21fb46da07"
+    },
+    {
+      "id": "quote:32b08f2e9d320af6",
+      "type": "quote",
+      "title": "“If you build the guts to do something, anything, then you better save enough to face the consequences.”",
+      "summary": "— Criss Jami",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Criss_Jami",
+        "trustTier": "community",
+        "author": "Criss Jami"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:58.609Z",
+      "hash": "32b08f2e9d320af6"
+    },
+    {
+      "id": "quote:0ed01a34f401a983",
+      "type": "quote",
+      "title": "“Wrong turns are as important as right turns. More important, sometimes.”",
+      "summary": "— Richard Bach",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Richard_Bach",
+        "trustTier": "community",
+        "author": "Richard Bach"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:58.609Z",
+      "hash": "0ed01a34f401a983"
+    },
+    {
+      "id": "quote:4bbe4560cc6ea375",
+      "type": "quote",
+      "title": "“The more something threatens your identity, the more you will avoid it.”",
+      "summary": "— Mark Manson",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Mark_Manson",
+        "trustTier": "community",
+        "author": "Mark Manson"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:58.609Z",
+      "hash": "4bbe4560cc6ea375"
+    },
+    {
+      "id": "book-review:c1264c2c533002d3",
+      "type": "book-review",
+      "title": "Gulliver in the House of Hermès",
+      "summary": "Could there be a connection between “Gulliver's Travels” and the Birkin bag? The post Gulliver in the House of Hermès appeared first on Public Books.",
+      "body": "Could there be a connection between “Gulliver's Travels” and the Birkin bag? The post Gulliver in the House of Hermès appeared first on Public Books.",
+      "source": {
+        "name": "Public Books",
+        "url": "https://www.publicbooks.org/gulliver-in-the-house-of-hermes/",
+        "trustTier": "publication",
+        "author": "Morgan Barry",
+        "date": "Wed, 16 Dec 2026 16:00:0"
+      },
+      "tags": [
+        "books",
+        "review",
+        "ideas",
+        "essays",
+        "consumerism",
+        "design",
+        "fashion",
+        "imperialism",
+        "literature",
+        "material culture"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:45:55.990Z",
+      "hash": "c1264c2c533002d3"
+    },
+    {
+      "id": "article:afdb6f079a11903c",
+      "type": "article",
+      "title": "AI Comes for Quantum Field Theory, Partially Solving...",
+      "summary": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem. “A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.”",
+      "body": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem. “A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.”",
+      "source": {
+        "name": "Kottke",
+        "url": "https://kottke.org/26/12/0050175-ai-comes-for-quantum-fiel",
+        "trustTier": "community",
+        "author": "Jason Kottke",
+        "date": "2026-12-16T17:44:00Z"
+      },
+      "tags": [
+        "curiosities",
+        "culture",
+        "design"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:45:47.382Z",
+      "hash": "afdb6f079a11903c"
+    },
+    {
+      "id": "article:d6a3b6974907d2bb",
+      "type": "article",
+      "title": "Why Your Holiday Memories Keep Changing",
+      "summary": "And how misremembering together can be a gift The post Why Your Holiday Memories Keep Changing appeared first on Nautilus.",
+      "body": "And how misremembering together can be a gift The post Why Your Holiday Memories Keep Changing appeared first on Nautilus.",
+      "image": {
+        "src": "data/images/a2ca34345c598586.jpg",
+        "alt": "Why Your Holiday Memories Keep Changing",
+        "credit": "Nautilus"
+      },
+      "source": {
+        "name": "Nautilus",
+        "url": "https://nautil.us/why-your-holiday-memories-keep-changing-1287668/",
+        "trustTier": "publication",
+        "author": "Gabrielle Principe",
+        "date": "Wed, 16 Dec 2026 15:00:0"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "nature",
+        "psychology"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:45:46.665Z",
+      "hash": "d6a3b6974907d2bb"
+    },
+    {
+      "id": "article:373f92775158e886",
+      "type": "article",
+      "title": "How to Be a Dragonfly: Notes on Living Through Transformation",
+      "summary": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side. We don’t choose what transforms us. We…",
+      "body": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side. We don’t choose what transforms us. We almost never know we are undergoing a fundamental change, until we see the stranger in the rearview mirror. True transformation is therefore the supreme act of unselfing. It cannot be willed, for the will is the servant of the self. It cannot be forestalled, for it has a will of… read article",
+      "image": {
+        "src": "data/images/e969747a99f532ef.jpg",
+        "alt": "How to Be a Dragonfly: Notes on Living Through Transformation",
+        "credit": "The Marginalian"
+      },
+      "source": {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/12/15/dragonfly/",
+        "trustTier": "publication",
+        "author": "Maria Popova",
+        "date": "Wed, 16 Dec 2026 00:27:1"
+      },
+      "tags": [
+        "ideas",
+        "literature",
+        "art",
+        "philosophy",
+        "culture",
+        "science",
+        "brooke williams"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:45:46.157Z",
+      "hash": "373f92775158e886"
+    },
+    {
+      "id": "article:89b39154b3a1eb65",
+      "type": "article",
+      "title": "The Trouble with Love (and What to Do About It)",
+      "summary": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of…",
+      "body": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of generations to come with their art and their ideas about life. We call them the Romantics, keep quoting their poems in our vows and keep paging through their textbook for suffering. Pulsating through our culture as unexamined dogma is their idea that there is a hierarchy of the affections and that……",
+      "image": {
+        "src": "data/images/1c94a2e92344544b.jpg",
+        "alt": "The Trouble with Love (and What to Do About It)",
+        "credit": "The Marginalian"
+      },
+      "source": {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/",
+        "trustTier": "publication",
+        "author": "Maria Popova",
+        "date": "Tue, 15 Dec 2026 15:25:4"
+      },
+      "tags": [
+        "ideas",
+        "literature",
+        "art",
+        "philosophy",
+        "culture",
+        "psychology",
+        "books",
+        "fernando pessoa",
+        "love"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:45:46.157Z",
+      "hash": "89b39154b3a1eb65"
+    },
+    {
+      "id": "article:767451045ada3dd1",
+      "type": "article",
+      "title": "Wednesday assorted links",
+      "summary": "1. Has Tom Whitwell become less interesting? 2. Greatest classical music written during WWII? I’ll say Ludus Tonalis, or Prokofiev sonata #7. For popular music maybe it is Kern-Hammerstein “All the Things You Are,” from October 1939? 3. Which universities are now receiving more federal funding?…",
+      "body": "1. Has Tom Whitwell become less interesting? 2. Greatest classical music written during WWII? I’ll say Ludus Tonalis, or Prokofiev sonata #7. For popular music maybe it is Kern-Hammerstein “All the Things You Are,” from October 1939? 3. Which universities are now receiving more federal funding? (NYT) 4. The dominant research fields in economics are […] The post Wednesday assorted links appeared first on Marginal REVOLUTION.",
+      "source": {
+        "name": "Marginal Revolution",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584",
+        "trustTier": "community",
+        "author": "Tyler Cowen",
+        "date": "Wed, 16 Dec 2026 16:50:4"
+      },
+      "tags": [
+        "economics",
+        "ideas",
+        "blog"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:45:43.781Z",
+      "hash": "767451045ada3dd1"
+    },
+    {
+      "id": "greek:0333963034ce697f",
+      "type": "greek",
+      "title": "ἀγάπη",
+      "summary": "ἀγάπη — “love” · noun",
+      "body": "Note: ἡ ἀγάπη\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CE%B3%CE%AC%CF%80%CE%B7#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "noun",
+        "noun_fem_1st"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:42.411Z",
+      "hash": "0333963034ce697f"
+    },
+    {
+      "id": "greek:fd18039c95c245aa",
+      "type": "greek",
+      "title": "λόγος",
+      "summary": "λόγος — “word” · noun",
+      "body": "Note: ὁ λόγος; also \"message, reason, account\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%CE%BB%CF%8C%CE%B3%CE%BF%CF%82#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "noun",
+        "noun_masc_2nd"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:42.411Z",
+      "hash": "fd18039c95c245aa"
+    },
+    {
+      "id": "poetry:20d88a5283851c97",
+      "type": "poem",
+      "title": "The Thrush",
+      "summary": "WHEN Winter's ahead,\nWhat can you read in November\nThat you read in April\nWhen Winter's dead?",
+      "body": "WHEN Winter's ahead,\nWhat can you read in November\nThat you read in April\nWhen Winter's dead?\n\nI hear the thrush, and I see\nHim alone at the end of the lane\nNear the bare poplar's tip,\nSinging continuously.\n\nIs it more that you know\nThan that, even as in April,\nSo in November,\nWinter is gone that must go?\n\nOr is all your lore\nNot to call November November,\nAnd April April,\nAnd Winter Winter--no more?\n\nBut I know the months all,\nAnd their sweet names, April,\nMay and June and October,\nAs you call and call\n\nI must remember\nWhat died into April\nAnd consider what will be born\nOf a fair November;\n\nAnd April I love for what\nIt was born of, and November\nFor what it will die in,\nWhat they are and what they are not,\n\nWhile you love what is kind,\nWhat you can sing in\nAnd love and forget in\nAll that's ahead and behind.",
+      "source": {
+        "name": "Edward Thomas · PoetryDB",
+        "url": "https://poetrydb.org/title/The%20Thrush",
+        "trustTier": "community",
+        "author": "Edward Thomas"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-16T18:45:42.410Z",
+      "hash": "20d88a5283851c97"
+    },
+    {
+      "id": "art:si:ld1-1643399857816-1643399861719-0",
+      "type": "art",
+      "title": "Standing Female Nude",
+      "summary": "Hirshhorn Museum and Sculpture Garden · 1900s · Sculpture",
+      "body": "Hirshhorn Museum and Sculpture Garden\n1900s · Sculpture",
+      "image": {
+        "src": "data/images/ef9c37c74e66b24a.jpg",
+        "alt": "Standing Female Nude",
+        "credit": "Hirshhorn Museum and Sculpture Garden · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_72.210",
+        "trustTier": "encyclopedic",
+        "date": "1900s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "sculpture"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-16T18:45:41.543Z",
+      "hash": "b251edd3134ef9eb"
+    },
+    {
+      "id": "art:si:ld1-1643399857816-1643399862407-0",
+      "type": "art",
+      "title": "Crouching Woman",
+      "summary": "Hirshhorn Museum and Sculpture Garden · 1880s · Sculpture",
+      "body": "Hirshhorn Museum and Sculpture Garden\n1880s · Sculpture",
+      "image": {
+        "src": "data/images/5dacf5a5792625e2.jpg",
+        "alt": "Crouching Woman",
+        "credit": "Hirshhorn Museum and Sculpture Garden · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_66.4342",
+        "trustTier": "encyclopedic",
+        "date": "1880s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "sculpture"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-16T18:45:41.543Z",
+      "hash": "b106fa37b119cfb1"
+    },
+    {
+      "id": "art:si:ld1-1643399857816-1643399861693-1",
+      "type": "art",
+      "title": "Full-Length Figure of Mrs. Thomas Eakins",
+      "summary": "Hirshhorn Museum and Sculpture Garden · 1890s · Sculpture",
+      "body": "Hirshhorn Museum and Sculpture Garden\n1890s · Sculpture",
+      "image": {
+        "src": "data/images/c3c6aa5ca98fff72.jpg",
+        "alt": "Full-Length Figure of Mrs. Thomas Eakins",
+        "credit": "Hirshhorn Museum and Sculpture Garden · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_66.3754",
+        "trustTier": "encyclopedic",
+        "date": "1890s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "sculpture"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-16T18:45:41.543Z",
+      "hash": "b19e0e98ebd34339"
+    },
+    {
+      "id": "onthisday:12-16:1930:b76704c9fe083f1c",
+      "type": "history",
+      "title": "1930: Herman Lamm",
+      "summary": "German-American gangster Herman Lamm killed himself during a botched robbery attempt in Clinton, Indiana, to avoid being captured by police.",
+      "body": "German-American gangster Herman Lamm killed himself during a botched robbery attempt in Clinton, Indiana, to avoid being captured by police.",
+      "image": {
+        "src": "data/images/e807dad70d317cf2.jpg",
+        "alt": "Herman Lamm",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Herman_Lamm",
+        "trustTier": "encyclopedic",
+        "date": "12-16"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:12.531Z",
+      "hash": "c05146e76a786f40",
+      "expires": "2026-12-19T18:45:12.531Z"
+    },
+    {
+      "id": "onthisday:12-16:1914:4e36c8d007882752",
+      "type": "history",
+      "title": "1914: World War I",
+      "summary": "First World War: The Imperial German Navy attacked ports in northern England, resulting in hundreds of civilian casualties.",
+      "body": "First World War: The Imperial German Navy attacked ports in northern England, resulting in hundreds of civilian casualties.",
+      "image": {
+        "src": "data/images/37fd173e52361e38.jpg",
+        "alt": "World War I",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/World_War_I",
+        "trustTier": "encyclopedic",
+        "date": "12-16"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:12.531Z",
+      "hash": "cf2e862031fa753a",
+      "expires": "2026-12-19T18:45:12.531Z"
+    },
+    {
+      "id": "onthisday:12-16:1740:bfa31b9bd30a0a28",
+      "type": "history",
+      "title": "1740: Frederick the Great",
+      "summary": "Prussian forces, led by Frederick the Great, moved into the Habsburg region of Silesia, starting the First Silesian War.",
+      "body": "Prussian forces, led by Frederick the Great, moved into the Habsburg region of Silesia, starting the First Silesian War.",
+      "image": {
+        "src": "data/images/ded0817e43b2c97b.jpg",
+        "alt": "Frederick the Great",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Frederick_the_Great",
+        "trustTier": "encyclopedic",
+        "date": "12-16"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:12.531Z",
+      "hash": "7cebdc8cad7f16b7",
+      "expires": "2026-12-19T18:45:12.531Z"
+    },
+    {
+      "id": "wikipedia:44015127",
+      "type": "wiki",
+      "title": "Evert Huttunen",
+      "summary": "Evert Johan Valdemar Huttunen was a Finnish journalist and politician. He was a member of the Parliament of Finland from 1916 until his death in 1924, representing the Social Democratic Party of Finland (SDP). He did not take part in the Finnish Civil War, maintaining a neutral attitude.",
+      "body": "Evert Johan Valdemar Huttunen was a Finnish journalist and politician. He was a member of the Parliament of Finland from 1916 until his death in 1924, representing the Social Democratic Party of Finland (SDP). He did not take part in the Finnish Civil War, maintaining a neutral attitude.",
+      "image": {
+        "src": "data/images/3a03a56c396a6577.jpg",
+        "alt": "Evert Huttunen",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Evert_Huttunen",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:12.479Z",
+      "hash": "e3674a99c06810e2"
+    },
+    {
+      "id": "wikipedia:28762784",
+      "type": "wiki",
+      "title": "Wolves (1930 film)",
+      "summary": "Wolves is a 1930 British crime film directed by Albert de Courville and starring Charles Laughton, Dorothy Gish and Malcolm Keen. It was written by Reginald Berkeley based on the play Parmi Les Loups by Georges Toudouze It was Gish's first sound film and was Laughton's second talkie, having completed a film of a…",
+      "body": "Wolves is a 1930 British crime film directed by Albert de Courville and starring Charles Laughton, Dorothy Gish and Malcolm Keen. It was written by Reginald Berkeley based on the play Parmi Les Loups by Georges Toudouze It was Gish's first sound film and was Laughton's second talkie, having completed a film of a musical variety performance earlier the same year.",
+      "image": {
+        "src": "data/images/000042ce363c7e6a.jpg",
+        "alt": "Wolves (1930 film)",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wolves_(1930_film)",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:11.765Z",
+      "hash": "f7240057f37a128e"
+    },
+    {
+      "id": "wikipedia:81625116",
+      "type": "wiki",
+      "title": "The Real Housewives of South Netherlands",
+      "summary": "The Real Housewives of South Netherlands, often abbreviated as RHVHZ, is a Dutch reality television series that premiered on Videoland on 18 April 2025. Created as an international installment of the Real Housewives franchise, it documents the personal and professional lives of eight different 'high society'…",
+      "body": "The Real Housewives of South Netherlands, often abbreviated as RHVHZ, is a Dutch reality television series that premiered on Videoland on 18 April 2025. Created as an international installment of the Real Housewives franchise, it documents the personal and professional lives of eight different 'high society' housewives from the south of the country, in the Dutch Provinces of North Brabant and Limburg in the South of the Netherlands. This is the second Dutch version of The Real Housewives, after The Real Housewives of Amsterdam. This series is the 28th international installment of the American series The Real Housewives.",
+      "image": {
+        "src": "data/images/574afa251f0e5069.jpg",
+        "alt": "The Real Housewives of South Netherlands",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Real_Housewives_of_South_Netherlands",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:11.551Z",
+      "hash": "7bdd07983d4aec8b"
+    },
+    {
+      "id": "wikipedia:39499678",
+      "type": "wiki",
+      "title": "Ministry of Regional Development (Czech Republic)",
+      "summary": "The Ministry of Regional Development of the Czech Republic is a government ministry, which was established in 1996 and is a central government authority in the following areas: Regional policy, Housing policy, Development of housing stock, Letting of flats and non-residential premises, Spatial planning, Building…",
+      "body": "The Ministry of Regional Development of the Czech Republic is a government ministry, which was established in 1996 and is a central government authority in the following areas: Regional policy, Housing policy, Development of housing stock, Letting of flats and non-residential premises, Spatial planning, Building rules, Expropriation, Investment policy, Tourism and Funeral services.",
+      "image": {
+        "src": "data/images/89e5ca940e75edc1.jpg",
+        "alt": "Ministry of Regional Development (Czech Republic)",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ministry_of_Regional_Development_(Czech_Republic)",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-16T18:45:11.349Z",
+      "hash": "0155f04b9a859c35"
+    },
     {
       "id": "chess:ibEyB",
       "type": "chess",
@@ -11486,981 +12459,6 @@
       "difficulty": 4,
       "fetchedAt": "2026-12-03T10:00:14.963Z",
       "hash": "21e87835c16000c4"
-    },
-    {
-      "id": "trivia:4c323a77a76d950d",
-      "type": "trivia",
-      "title": "The ancient Roman god of war was commonly known as which of the following?",
-      "summary": "Is it: Ares · Juno · Mars · Jupiter?",
-      "body": "Answer: Mars.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "mythology"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T10:00:14.963Z",
-      "hash": "4c323a77a76d950d"
-    },
-    {
-      "id": "trivia:e1459503e2858295",
-      "type": "trivia",
-      "title": "Which gas forms about 78% of the Earth’s atmosphere?",
-      "summary": "Is it: Oxygen · Nitrogen · Argon · Carbon Dioxide?",
-      "body": "Answer: Nitrogen.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "science & nature"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T10:00:14.963Z",
-      "hash": "e1459503e2858295"
-    },
-    {
-      "id": "comic:smbc:f1a82ca7dd427b26",
-      "type": "comic",
-      "title": "Hem",
-      "summary": "Hemingway does okay but it kills him that Fitz's relationship drama gets so much engagement.",
-      "image": {
-        "src": "data/images/4ccef6bc28c5324c.jpg",
-        "alt": "Hemingway does okay but it kills him that Fitz's relationship drama gets so much engagement.",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/hem",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Wed, 02 Dec 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-03T10:00:04.764Z",
-      "hash": "f1a82ca7dd427b26"
-    },
-    {
-      "id": "comic:xkcd:2367",
-      "type": "comic",
-      "title": "Masks",
-      "summary": "Haunted Halloween masks from a mysterious costume shop that turn you evil and grow into your skin score a surprisingly high 80% filtration efficiency in R. L. Stine-sponsored NIOSH tests.",
-      "image": {
-        "src": "data/images/8b024fe4730b9ce4.png",
-        "alt": "Haunted Halloween masks from a mysterious costume shop that turn you evil and grow into your skin score a surprisingly high 80% filtration efficiency in R. L. Stine-sponsored NIOSH tests.",
-        "credit": "xkcd #2367 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/2367/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2020-10-02"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-03T10:00:03.062Z",
-      "hash": "324594bed9b6e082"
-    },
-    {
-      "id": "comic:xkcd:3332",
-      "type": "comic",
-      "title": "Dark Water",
-      "summary": "The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.",
-      "image": {
-        "src": "data/images/75d0a0709214e438.png",
-        "alt": "The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.",
-        "credit": "xkcd #3332 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/3332/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2026-12-02"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-03T10:00:02.666Z",
-      "hash": "2ab2c98706d8dd22"
-    },
-    {
-      "id": "craft:717528e5abfc459c",
-      "type": "craft",
-      "title": "Nicola Delicately Carves Plump Pigeons and Peppy Parrots from Magnolia Wood",
-      "summary": "The diversity of feathered creatures provides endless inspiration in a series of carved wood sculptures.",
-      "body": "The diversity of feathered creatures provides endless inspiration in a series of carved wood sculptures.",
-      "image": {
-        "src": "data/images/1085252567c86895.jpg",
-        "alt": "Nicola Delicately Carves Plump Pigeons and Peppy Parrots from Magnolia Wood",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/12/nicola-carved-wood-bird-sculptures/",
-        "trustTier": "publication",
-        "author": "Kate Mothes",
-        "date": "Wed, 02 Dec 2026 15:46:2"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "nature",
-        "animals",
-        "birds",
-        "gouache",
-        "nicola",
-        "wood",
-        "woodworking"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T10:00:02.483Z",
-      "hash": "717528e5abfc459c"
-    },
-    {
-      "id": "craft:88c7353e97385704",
-      "type": "craft",
-      "title": "Meet the Artist Who Spent One Summer Growing 81 Natural Pigments in Her Chicago Garden",
-      "summary": "From May to October of 2025, Kristin Field grew 77 plants that she then harvested and processed to create 81 different pigments.",
-      "body": "From May to October of 2025, Kristin Field grew 77 plants that she then harvested and processed to create 81 different pigments.",
-      "image": {
-        "src": "data/images/2adf386c5ee7cbe5.jpg",
-        "alt": "Meet the Artist Who Spent One Summer Growing 81 Natural Pigments in Her Chicago Garden",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/12/kristin-field-garden-pigments/",
-        "trustTier": "publication",
-        "author": "Grace Ebert",
-        "date": "Wed, 02 Dec 2026 20:51:1"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "nature",
-        "gardening",
-        "kristin field",
-        "pigment",
-        "plants"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T10:00:02.482Z",
-      "hash": "88c7353e97385704"
-    },
-    {
-      "id": "craft:1980fb7b49718574",
-      "type": "craft",
-      "title": "Make: Live — Inside Volume 99: The 2027 Boards Guide",
-      "summary": "Thursday, December 3, 2026 @ 4 PM Pacific Time Join us live for a chat with the authors of Make: Vol. 99 about hot new boards for 2027, and what it takes to build an adorable Star Wars duck droid! We’ll dive into the trends for boards in 2027, talk about diverse new offerings of […] The post Make:…",
-      "body": "Thursday, December 3, 2026 @ 4 PM Pacific Time Join us live for a chat with the authors of Make: Vol. 99 about hot new boards for 2027, and what it takes to build an adorable Star Wars duck droid! We’ll dive into the trends for boards in 2027, talk about diverse new offerings of […] The post Make: Live — Inside Volume 99: The 2027 Boards Guide appeared first on Make: DIY Projects and Ideas for Makers.",
-      "image": {
-        "src": "data/images/9fe1b954ea4decd5.jpg",
-        "alt": "Make: Live — Inside Volume 99: The 2027 Boards Guide",
-        "credit": "Make:"
-      },
-      "source": {
-        "name": "Make:",
-        "url": "https://makezine.com/article/electronics/make-live-inside-volume-99-the-2027-boards-guide/",
-        "trustTier": "publication",
-        "author": "Make: Editors",
-        "date": "Mon, 30 Nov 2026 20:45:0"
-      },
-      "tags": [
-        "making",
-        "diy",
-        "craft",
-        "electronics",
-        "technology",
-        "board guide",
-        "microcontrollers"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T10:00:02.111Z",
-      "hash": "1980fb7b49718574"
-    },
-    {
-      "id": "word:fce4bc957b4963e7",
-      "type": "word",
-      "title": "pathos",
-      "summary": "Noun: The quality or property of anything which touches the feelings or excites emotions and passions, especially that which awakens tender emotions, such as pity, sorrow, and the like; contagious warmth of feeling, action, or expression; pathetic quality.",
-      "body": "1. The quality or property of anything which touches the feelings or excites emotions and passions, especially that which awakens tender emotions, such as pity, sorrow, and the like; contagious warmth of feeling, action, or expression; pathetic quality.\n2. A form of rhetoric in which the writer or speaker uses emotional appeals to the audience as the main form of persuasion.\n3. An author's attempt to evoke a feeling of pity or sympathetic sorrow for a character.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/pathos",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T10:00:02.023Z",
-      "hash": "fce4bc957b4963e7"
-    },
-    {
-      "id": "word:d8e9d17c544494ff",
-      "type": "word",
-      "title": "logos",
-      "summary": "Noun: A form of rhetoric in which the writer or speaker uses logical argument as the main form of persuasion.",
-      "body": "1. A form of rhetoric in which the writer or speaker uses logical argument as the main form of persuasion.\n2. Alternative letter-case form of Logos.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/logos",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:39.167Z",
-      "hash": "d8e9d17c544494ff"
-    },
-    {
-      "id": "quote:2ecf489d6d4ddd62",
-      "type": "quote",
-      "title": "“Do one thing every day that scares you.”",
-      "summary": "— Eleanor Roosevelt",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Eleanor_Roosevelt",
-        "trustTier": "community",
-        "author": "Eleanor Roosevelt"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:38.691Z",
-      "hash": "2ecf489d6d4ddd62"
-    },
-    {
-      "id": "quote:5350c893387a61c0",
-      "type": "quote",
-      "title": "“Yesterday is the past, tomorrow is the future, today is a gift - that's why it's called the present.”",
-      "summary": "— George Bernard Shaw",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/George_Bernard_Shaw",
-        "trustTier": "community",
-        "author": "George Bernard Shaw"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:38.691Z",
-      "hash": "5350c893387a61c0"
-    },
-    {
-      "id": "quote:03b5c955382c0e0b",
-      "type": "quote",
-      "title": "“Whenever you find yourself on the side of the majority, it is time to reform.”",
-      "summary": "— Mark Twain",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Mark_Twain",
-        "trustTier": "community",
-        "author": "Mark Twain"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:38.691Z",
-      "hash": "03b5c955382c0e0b"
-    },
-    {
-      "id": "book-review:434c899867ff0d7d",
-      "type": "book-review",
-      "title": "We Have Always Lived Outside the Castle",
-      "summary": "Today, “feudalism” has become a catch-all phrase for the predatory overreach of corporations and the rich. But what if we've got the Middle Ages all wrong? The post We Have Always Lived Outside the Castle appeared first on Public Books.",
-      "body": "Today, “feudalism” has become a catch-all phrase for the predatory overreach of corporations and the rich. But what if we've got the Middle Ages all wrong? The post We Have Always Lived Outside the Castle appeared first on Public Books.",
-      "source": {
-        "name": "Public Books",
-        "url": "https://www.publicbooks.org/we-have-always-lived-outside-the-castle/",
-        "trustTier": "publication",
-        "author": "Imani Radney",
-        "date": "Wed, 02 Dec 2026 16:00:0"
-      },
-      "tags": [
-        "books",
-        "review",
-        "ideas",
-        "reviews",
-        "capitalism",
-        "democracy",
-        "marxism",
-        "middle ages",
-        "silicon valley",
-        "technology"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T09:59:38.624Z",
-      "hash": "434c899867ff0d7d"
-    },
-    {
-      "id": "article:17bfca91f8ee1a4e",
-      "type": "article",
-      "title": "How To Live A Good Life: 6 Secrets From Ancient Wisdom",
-      "summary": "To say Michel de Montaigne had a run of bad luck would be a massive understatement. First his best friend dies, probably of the plague. Then his father passes away from a kidney stone. Then his younger brother is killed by a tennis ball. Then Montaigne’s firstborn dies at two months old, the first…",
-      "body": "To say Michel de Montaigne had a run of bad luck would be a massive understatement. First his best friend dies, probably of the plague. Then his father passes away from a kidney stone. Then his younger brother is killed by a tennis ball. Then Montaigne’s firstborn dies at two months old, the first of […] Reading this in a feed reader? My free newsletter gets you every post plus email-only extras, and a free PDF of the opening of my bestseller Plays Well With Others. Sign up here. (Prefer to keep it in your reader? Feedly and Inoreader can receive newsletters too.) The post How To Live A Good…",
-      "image": {
-        "src": "data/images/ff7fe151a4ac8963.jpg",
-        "alt": "How To Live A Good Life: 6 Secrets From Ancient Wisdom",
-        "credit": "Barking Up the Wrong Tree"
-      },
-      "source": {
-        "name": "Barking Up the Wrong Tree",
-        "url": "https://bakadesuyo.com/2026/11/montaigne/",
-        "trustTier": "community",
-        "author": "Eric Barker",
-        "date": "Sun, 08 Nov 2026 16:09:2"
-      },
-      "tags": [
-        "psychology",
-        "self-improvement",
-        "science",
-        "live the good life"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T09:59:31.465Z",
-      "hash": "17bfca91f8ee1a4e"
-    },
-    {
-      "id": "article:395836db40400ba6",
-      "type": "article",
-      "title": "How Made-Up Words Help Us Understand Each Other",
-      "summary": "The power of a guitar cloud or a MacGuffin The post How Made-Up Words Help Us Understand Each Other appeared first on Nautilus.",
-      "body": "The power of a guitar cloud or a MacGuffin The post How Made-Up Words Help Us Understand Each Other appeared first on Nautilus.",
-      "image": {
-        "src": "data/images/f80b5f8705487b42.jpg",
-        "alt": "How Made-Up Words Help Us Understand Each Other",
-        "credit": "Nautilus"
-      },
-      "source": {
-        "name": "Nautilus",
-        "url": "https://nautil.us/how-made-up-words-help-us-understand-each-other-1287287/",
-        "trustTier": "publication",
-        "author": "Kristen French",
-        "date": "Wed, 02 Dec 2026 21:00:0"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "nature",
-        "psychology"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T09:59:30.022Z",
-      "hash": "395836db40400ba6"
-    },
-    {
-      "id": "article:0e3db4c9a5d7b3d6",
-      "type": "article",
-      "title": "How Blue Is Blue: The Color of Wonder and the Chemical Code of Creation",
-      "summary": "This essay is adapted from Traversal. We look at a thing — a bird, a ball, a planet — and perceive it to be a certain color. But what we are really seeing is the color that does not inhere in it—the portion of the spectrum it shirks, the wavelength of light it reflects back unabsorbed. Our world…",
-      "body": "This essay is adapted from Traversal. We look at a thing — a bird, a ball, a planet — and perceive it to be a certain color. But what we are really seeing is the color that does not inhere in it—the portion of the spectrum it shirks, the wavelength of light it reflects back unabsorbed. Our world appears a swirling miracle of blue, but its blueness is only a perceptual phenomenon arising from how our particular atmosphere, with its particular chemistry and its insentient stubbornness toward a particular portion of the spectrum, absorbs and reflects light. In the living… read article",
-      "image": {
-        "src": "data/images/fe6ceda33cf3da60.jpg",
-        "alt": "How Blue Is Blue: The Color of Wonder and the Chemical Code of Creation",
-        "credit": "The Marginalian"
-      },
-      "source": {
-        "name": "The Marginalian",
-        "url": "https://www.themarginalian.org/2026/12/01/traversal-blue/",
-        "trustTier": "publication",
-        "author": "Maria Popova",
-        "date": "Tue, 01 Dec 2026 21:31:5"
-      },
-      "tags": [
-        "ideas",
-        "literature",
-        "art",
-        "philosophy",
-        "culture",
-        "science",
-        "books",
-        "carl sagan",
-        "humphry davy",
-        "traversal"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T09:59:29.831Z",
-      "hash": "0e3db4c9a5d7b3d6"
-    },
-    {
-      "id": "article:38dc855ce2aca417",
-      "type": "article",
-      "title": "Ross Douthat: Why No One’s Watching New TV",
-      "summary": "Old shows are winning out against the latest releases. But there’s nothing inevitable about television’s decline, writes Ross Douthat.",
-      "body": "Old shows are winning out against the latest releases. But there’s nothing inevitable about television’s decline, writes Ross Douthat.",
-      "image": {
-        "src": "data/images/e315d43b84f51c43.jpg",
-        "alt": "Ross Douthat: Why No One’s Watching New TV",
-        "credit": "The Free Press"
-      },
-      "source": {
-        "name": "The Free Press",
-        "url": "https://www.thefp.com/p/ross-douthat-no-one-watching-tv",
-        "trustTier": "publication",
-        "author": "Ross Douthat",
-        "date": "Thu, 03 Dec 2026 02:08:4"
-      },
-      "tags": [
-        "news",
-        "culture",
-        "opinion"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T09:59:29.360Z",
-      "hash": "38dc855ce2aca417",
-      "expires": "2027-01-02T09:59:29.360Z"
-    },
-    {
-      "id": "article:95b5ced7b4171664",
-      "type": "article",
-      "title": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
-      "summary": "The post ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared. appeared first on ProPublica.",
-      "body": "The post ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared. appeared first on ProPublica.",
-      "image": {
-        "src": "data/images/8d9e086f578c1a2f.jpg",
-        "alt": "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappeared.",
-        "credit": "ProPublica"
-      },
-      "source": {
-        "name": "ProPublica",
-        "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared",
-        "trustTier": "publication",
-        "author": "Christopher Magan",
-        "date": "Wed, 02 Dec 2026 12:00:0"
-      },
-      "tags": [
-        "investigative",
-        "news",
-        "accountability",
-        "immigration"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T09:59:29.251Z",
-      "hash": "95b5ced7b4171664",
-      "expires": "2027-03-03T09:59:29.251Z"
-    },
-    {
-      "id": "article:00cf3b1142a54877",
-      "type": "article",
-      "title": "Extraordinary, but Ordinary: Reading Homeric Ideology Through Disney’s “Zombies”",
-      "summary": "How do we know what a work of art like the Iliad wants us to believe? Pour a cup of coffee (or maybe something stronger), because the answer’s not a simple one. Iliad 2.203-6 “There’s no way all of us Achaeans here can rule!The rule of many isn’t a good thing. Let there be one … Continue reading…",
-      "body": "How do we know what a work of art like the Iliad wants us to believe? Pour a cup of coffee (or maybe something stronger), because the answer’s not a simple one. Iliad 2.203-6 “There’s no way all of us Achaeans here can rule!The rule of many isn’t a good thing. Let there be one … Continue reading Extraordinary, but Ordinary: Reading Homeric Ideology Through Disney’s “Zombies”",
-      "image": {
-        "src": "data/images/bca0e2b9fbe840bf.jpg",
-        "alt": "Extraordinary, but Ordinary: Reading Homeric Ideology Through Disney’s “Zombies”",
-        "credit": "Sententiae Antiquae"
-      },
-      "source": {
-        "name": "Sententiae Antiquae",
-        "url": "https://sententiaeantiquae.com/2026/10/09/extraordinary-but-ordinary-reading-homeric-ideology-through-disneys-zombies/",
-        "trustTier": "community",
-        "author": "Joel",
-        "date": "Fri, 09 Oct 2026 18:37:4"
-      },
-      "tags": [
-        "classics",
-        "greek",
-        "antiquity",
-        "homer",
-        "ideology",
-        "painful signs"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T09:59:28.856Z",
-      "hash": "00cf3b1142a54877"
-    },
-    {
-      "id": "article:4d5cc2c3f1bf196e",
-      "type": "article",
-      "title": "Yates Mill in Raleigh, North Carolina",
-      "summary": "Just outside the North Carolina Sate capitol, Raleigh, Yates Mill is a true anachronism as the sole operational example of a working 19th century water-powered grist mill. The original mill was constructed in the 1750s during the colonial period, but the current structure was built in the 1820s.…",
-      "body": "Just outside the North Carolina Sate capitol, Raleigh, Yates Mill is a true anachronism as the sole operational example of a working 19th century water-powered grist mill. The original mill was constructed in the 1750s during the colonial period, but the current structure was built in the 1820s. It ground its last commercial grain 1n the 1950s before being rescued and restored to working operation in the 1960s. Today, the mill is maintained by a local non-profit group in partnership with Wake County that successfully brought it back to full working order. Serving as the centerpiece of a…",
-      "image": {
-        "src": "data/images/51699827a9fd64af.jpg",
-        "alt": "Yates Mill in Raleigh, North Carolina",
-        "credit": "Atlas Obscura"
-      },
-      "source": {
-        "name": "Atlas Obscura",
-        "url": "https://www.atlasobscura.com/places/yates-mill",
-        "trustTier": "publication",
-        "date": "Wed, 02 Dec 2026 16:00:0"
-      },
-      "tags": [
-        "curiosities",
-        "places",
-        "history",
-        "colonial america",
-        "water",
-        "mills"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T09:59:28.785Z",
-      "hash": "4d5cc2c3f1bf196e"
-    },
-    {
-      "id": "article:ed0c9b3f78f7be10",
-      "type": "article",
-      "title": "Agatha Christie's prose could be workaday, her stories clunky and rushed. Yet she remains mercilessly compelling",
-      "summary": "Agatha Christie's prose could be workaday, her stories clunky and rushed. Yet she remains mercilessly compelling",
-      "body": "Agatha Christie's prose could be workaday, her stories clunky and rushed. Yet she remains mercilessly compelling",
-      "source": {
-        "name": "Arts & Letters Daily",
-        "url": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing",
-        "trustTier": "publication"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "criticism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T09:59:28.678Z",
-      "hash": "ed0c9b3f78f7be10"
-    },
-    {
-      "id": "article:0775524be2ea653b",
-      "type": "article",
-      "title": "Has any American writer enjoyed as much fame off a single short story as Washington Irving did off of “The Legend of Sleepy Hollow”?",
-      "summary": "Has any American writer enjoyed as much fame off a single short story as Washington Irving did off of “The Legend of Sleepy Hollow”?",
-      "body": "Has any American writer enjoyed as much fame off a single short story as Washington Irving did off of “The Legend of Sleepy Hollow”?",
-      "source": {
-        "name": "Arts & Letters Daily",
-        "url": "https://hedgehogreview.com/issues/why-america-needs-a-third-founding/articles/restless-in-sleepy-hollow",
-        "trustTier": "publication"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "criticism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T09:59:28.678Z",
-      "hash": "0775524be2ea653b"
-    },
-    {
-      "id": "greek:5bf3b645e83602c0",
-      "type": "greek",
-      "title": "δέ",
-      "summary": "δέ — “but, and” · conjunction",
-      "body": "Note: postpositive — never appears first in clause\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%B4%CE%AD#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "conjunction",
-        "function_word"
-      ],
-      "lang": "grc",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-03T09:59:26.708Z",
-      "hash": "5bf3b645e83602c0"
-    },
-    {
-      "id": "greek:1cbe93511fcb4ae9",
-      "type": "greek",
-      "title": "οὐ",
-      "summary": "οὐ / οὐκ / οὐχ — “not” · adverb",
-      "body": "Note: οὐ before consonants; οὐκ before smooth breathing; οὐχ before rough breathing\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%BF%E1%BD%90#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "adverb",
-        "function_word"
-      ],
-      "lang": "grc",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-03T09:59:26.708Z",
-      "hash": "1cbe93511fcb4ae9"
-    },
-    {
-      "id": "greek:0ae85978994e704d",
-      "type": "greek",
-      "title": "οὐρανός",
-      "summary": "οὐρανός — “heaven” · noun",
-      "body": "Note: ὁ οὐρανός; often plural οἱ οὐρανοί\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%BF%E1%BD%90%CF%81%CE%B1%CE%BD%CF%8C%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_masc_2nd"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:26.708Z",
-      "hash": "0ae85978994e704d"
-    },
-    {
-      "id": "greek:46649385866cc949",
-      "type": "greek",
-      "title": "ἀδελφός",
-      "summary": "ἀδελφός — “brother” · noun",
-      "body": "Note: ὁ ἀδελφός; plural can mean \"brothers and sisters\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CE%B4%CE%B5%CE%BB%CF%86%CF%8C%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_masc_2nd"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:26.708Z",
-      "hash": "46649385866cc949"
-    },
-    {
-      "id": "poetry:3ad392a5cde32daa",
-      "type": "poem",
-      "title": "The Bishop Orders His Tomb at Saint Praxed's Church (Rome, 15--)",
-      "summary": "Vanity, saith the preacher, vanity!\nDraw round my bed: is Anselm keeping back?\nNephews--sons mine ... ah God, I know not! Well,\nShe, men would have to be your mother once,",
-      "body": "Vanity, saith the preacher, vanity!\nDraw round my bed: is Anselm keeping back?\nNephews--sons mine ... ah God, I know not! Well,\nShe, men would have to be your mother once,\nOld Gandolf envied me, so fair she was!\nWhat's done is done, and she is dead beside,\nDead long ago, and I am Bishop since.\nAnd as she died so must we die ourselves,\nAnd thence ye may perceive the world's a dream.\nLife, how and what is it? As here I lie\nIn this state-chamber, dying by degrees,\nHours and long hours in the dead night, I ask\n\"Do I live, am I dead?\" Peace, peace seems all.\nSaint Praxed's ever was the church for peace;\nAnd so, about this tomb of mine. I fought\nWith tooth and nail to save my niche, ye know:\n--Old Gandolf cozened me, despite my care;\nShrewd was that snatch from out the corner South\nHe graced his carrion with, God curse the same!\nYet still my niche is not so cramped but thence\nOne sees the pulpit o' the epistle-side,\nAnd somewhat of the choir, those silent seats,\nAnd up into the aery dome where live\nThe angels, and a sunbeam's sure to lurk:\nAnd I shall fill my slab of basalt there,\nAnd 'neath my tabernacle take my rest,\nWith those nine columns round me, two and two,\nThe odd one at my feet where Anselm stands:\nPeach-blossom marble all, the rare, the ripe\nAs fresh-poured red wine of a mighty pulse,\n--Old Gandolf with his paltry onion-stone,\nPut me where I may look at him! True peach,\nRosy and flawless: how I earned the prize!\nDraw close: that conflagration of my church\n--What then? So much was saved if aught were missed!\nMy sons, ye would not be my death? Go dig\nThe white-grape vineyard where the oil-press stood,\nDrop water gently till the surface sink,\nAnd if ye find... Ah God, I know not, I!...\nBedded in store of rotten fig-leaves soft,\nAnd corded up in a tight olive-frail,\nSome lump, ah God, oflapis lazuli_,\nBig as a Jew's head cut off at the nape,\nBlue as a vein o'er the Madonna's breast...\nSons, all have I bequeathed you, villas, all,\nThat brave Frascati villa, with its bath,\nSo, let the blue lump poise between my knees,\nLike God the Father's globe on both his hands\nYe worship in the Jesu Church, so gay,\nFor Gandolf shall not choose but see and burst!\nSwift as a weaver's shuttle fleet our years:\nMan goeth to the grave, and where is he?\nDid I say, basalt for my slab, sons? Black--\n'Twas ever antique-black I meant! How else\nShall ye contrast my frieze to come beneath?\nThe bas-relief in bronze ye promised me,\nThose Pans and Nymphs ye wot of, and perchance\nSome tripod, thyrsus, with a vase or so,\nThe Saviour at his sermon on the mount,\nSaint Praxed in a glory, and one Pan\nReady to twitch the Nymph's last garment off,\nAnd Moses with the tables ... but I know\nYe mark me not! What do they whisper thee,\nChild of my bowels, Anselm? Ah, ye hope\nTo revel down my villas while I gasp\nBricked o'er with beggar's mouldy travertine\nWhich Gandolf from his tomb-top chuckles at!\nNay, boys, ye love me--all of jasper, then!\n'Tis jasper ye stand pledged to, lest I grieve\nMy bath must needs be left behind, alas!\nOne block, pure green as a pistachio-nut,\nThere's plenty jasper somewhere in the world--\nAnd have I not Saint Praxed's ear to pray\nHorses for ye, and brown Greek manuscripts,\nAnd mistresses with great smooth marbly limbs?\n--That's if ye carve my epitaph aright,\nChoice Latin, picked phrase, Tully's every word,\nNo gaudy ware like Gandolf's second line--\nTully, my masters? Ulpian serves his need!\nAnd then how I shall lie thro' centuries,\nAnd hear the blessed mutter of the mass,\nAnd see God made and eaten all day long,\nAnd feel the steady candle-flame, and taste\nGood strong thick stupefying incense-smoke!\nFor as I lie here, hours of the dead night,\nDying in state and by such slow degrees,\nI fold my arms as if they clasped a crook,\nAnd stretch my feet forth straight as stone can point,\nAnd let the bedclothes, for a mortcloth, drop\nInto great laps and folds of sculptor's-work:\nAnd as yon tapers dwindle, and strange thoughts\nGrow, with a certain humming in my ears,\nAbout the life before I lived this life,\nAnd this life too, popes, cardinals, and priests,\nSaint Praxed at his sermon on the mount,\nYour tall pale mother with her talking eyes,\nAnd new-found agate urns as fresh as day,\nAnd marble's language, Latin pure, discreet,\n--Aha, ELUCESCEBAT quoth our friend?\nNo Tully, said I, Ulpian at the best!\nEvil and brief hath been my pilgrimage.\nAlllapis_, all, sons! Else I give the Pope\nMy villas! Will ye ever eat my heart?\nEver your eyes were as a lizard's quick,\nThey glitter like your mother's for my soul.\nOr ye would heighten my impoverished frieze,\nPiece out its starved design, and fill my vase\nWith grapes, and add a visor and a Term,\nAnd to the tripod ye would tie a lynx\nThat in his struggle throws the thyrsus down,\nTo comfort me on my entablature\nWhereon I am to lie till I must ask\n\"Do I live, am I dead?\" There, leave me, there!\nFor ye have stabbed me with ingratitude\nTo death--ye wish it--God, ye wish it! stone--\nGritstone, a-crumble! clammy squares which sweat\nAs if the corpse they keep were oozing through--\nAnd no morelapis_ to delight the world!\nWell, go! I bless ye. Fewer tapers there,\nBut in a row: and, going, turn your backs\n--Ay, like departing altar-ministrants,\nAnd leave me in my church, the church for peace,\nThat I may watch, at leisure if he leers--\nOld Gandolf--at me, from his onion-stone,\nAs still he envied me, so fair she was!",
-      "source": {
-        "name": "Robert Browning · PoetryDB",
-        "url": "https://poetrydb.org/title/The%20Bishop%20Orders%20His%20Tomb%20at%20Saint%20Praxed's%20Church%20(Rome%2C%2015--)",
-        "trustTier": "community",
-        "author": "Robert Browning"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T09:59:26.707Z",
-      "hash": "3ad392a5cde32daa"
-    },
-    {
-      "id": "poetry:9456fed7df01ad80",
-      "type": "poem",
-      "title": "Ugolino",
-      "summary": "INFERNO 33, 22-75.\nNow had the loophole of that dungeon, still\nWhich bears the name of Famine's Tower from me,\nAnd where 'tis fit that many another will",
-      "body": "INFERNO 33, 22-75.\n\nNow had the loophole of that dungeon, still\nWhich bears the name of Famine's Tower from me,\nAnd where 'tis fit that many another will\n\nBe doomed to linger in captivity,\nShown through its narrow opening in my cell\n'Moon after moon slow waning', when a sleep,\n\n'That of the future burst the veil, in dream\nVisited me. It was a slumber deep\nAnd evil; for I saw, or I did seem'\n\nTo see, 'that' tyrant Lord his revels keep\nThe leader of the cruel hunt to them,\nChasing the wolf and wolf-cubs up the steep\n\nAscent, that from 'the Pisan is the screen'\nOf 'Lucca'; with him Gualandi came,\nSismondi, and Lanfranchi, 'bloodhounds lean,\n\nTrained to the sport and eager for the game\nWide ranging in his front;' but soon were seen\nThough by so short a course, with 'spirits tame,'\n\nThe father and 'his whelps' to flag at once,\nAnd then the sharp fangs gored their bosoms deep.\nEre morn I roused myself, and heard my sons,\n\nFor they were with me, moaning in their sleep,\nAnd begging bread. Ah, for those darling ones!\nRight cruel art thou, if thou dost not weep\n\nIn thinking of my soul's sad augury;\nAnd if thou weepest not now, weep never more!\nThey were already waked, as wont drew nigh\n\nThe allotted hour for food, and in that hour\nEach drew a presage from his dream. When I\n'Heard locked beneath me of that horrible tower\n\nThe outlet; then into their eyes alone\nI looked to read myself,' without a sign\nOr word. I wept not--turned within to stone.\n\nThey wept aloud, and little Anselm mine,\nSaid--'twas my youngest, dearest little one,--\n\"What ails thee, father? Why look so at thine?\"\n\nIn all that day, and all the following night,\nI wept not, nor replied; but when to shine\nUpon the world, not us, came forth the light\n\nOf the new sun, and thwart my prison thrown\nGleamed through its narrow chink, a doleful sight,\n'Three faces, each the reflex of my own,\n\nWere imaged by its faint and ghastly ray;'\nThen I, of either hand unto the bone,\nGnawed, in my agony; and thinking they\n\nTwas done from sudden pangs, in their excess,\nAll of a sudden raise themselves, and say,\n\"Father! our woes, so great, were yet the less\n\nWould you but eat of us,--twas 'you who clad\nOur bodies in these weeds of wretchedness;\nDespoil them'.\" Not to make their hearts more sad,\n\nI 'hushed' myself. That day is at its close,--\nAnother--still we were all mute. Oh, had\nThe obdurate earth opened to end our woes!\n\nThe fourth day dawned, and when the new sun shone,\nOutstretched himself before me as it rose\nMy Gaddo, saying, \"Help, father! hast thou none\n\nFor thine own child--is there no help from thee?\"\nHe died--there at my feet--and one by one,\nI saw them fall, plainly as you see me.\n\nBetween the fifth and sixth day, ere twas dawn,\nI found 'myself blind-groping o'er the three.'\nThree days I called them after they were gone.\n\nFamine of grief can get the mastery.",
-      "source": {
-        "name": "Percy Bysshe Shelley · PoetryDB",
-        "url": "https://poetrydb.org/title/Ugolino",
-        "trustTier": "community",
-        "author": "Percy Bysshe Shelley"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-03T09:59:26.706Z",
-      "hash": "9456fed7df01ad80"
-    },
-    {
-      "id": "onthisday:12-03:2024:e6af1f0f73e05a93",
-      "type": "history",
-      "title": "2024: Yoon Suk Yeol",
-      "summary": "South Korean President Yoon Suk Yeol (pictured) declares martial law.",
-      "body": "South Korean President Yoon Suk Yeol (pictured) declares martial law.",
-      "image": {
-        "src": "data/images/98208f42e3bbc36b.jpg",
-        "alt": "Yoon Suk Yeol",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Yoon_Suk_Yeol",
-        "trustTier": "encyclopedic",
-        "date": "12-03"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:06.575Z",
-      "hash": "dd95b4fecc6af25e",
-      "expires": "2026-12-06T09:59:06.575Z"
-    },
-    {
-      "id": "onthisday:12-03:1994:2d7ce33130c34188",
-      "type": "history",
-      "title": "1994: Sony Interactive Entertainment",
-      "summary": "Sony released the PlayStation, the first computer entertainment platform to ship 100 million units.",
-      "body": "Sony released the PlayStation, the first computer entertainment platform to ship 100 million units.",
-      "image": {
-        "src": "data/images/648d65ad983bb40c.jpg",
-        "alt": "Sony Interactive Entertainment",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment",
-        "trustTier": "encyclopedic",
-        "date": "12-03"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:06.575Z",
-      "hash": "6723e85478db94f7",
-      "expires": "2026-12-06T09:59:06.575Z"
-    },
-    {
-      "id": "onthisday:12-03:1937:e1b31d35661f00e0",
-      "type": "history",
-      "title": "1937: Rupert Bruce-Mitford",
-      "summary": "Rupert Bruce-Mitford, the spiritus rector of research on the Sutton Hoo ship burial, joined the British Museum.",
-      "body": "Rupert Bruce-Mitford, the spiritus rector of research on the Sutton Hoo ship burial, joined the British Museum.",
-      "image": {
-        "src": "data/images/007a7c8dffabd32a.png",
-        "alt": "Rupert Bruce-Mitford",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Rupert_Bruce-Mitford",
-        "trustTier": "encyclopedic",
-        "date": "12-03"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:06.575Z",
-      "hash": "2e7c3c687071c8b0",
-      "expires": "2026-12-06T09:59:06.575Z"
-    },
-    {
-      "id": "wikipedia:13023949",
-      "type": "wiki",
-      "title": "Saavedra, Buenos Aires",
-      "summary": "Saavedra is a barrio or neighbourhood of Buenos Aires, Argentina. It is located in the Northern end of the city, close to Nuñez and Villa Urquiza. Its northern border is Avenida General Paz. Among the main features of the neighbourhood is the Parque Saavedra, which has large picnic areas and sports facilities. During…",
-      "body": "Saavedra is a barrio or neighbourhood of Buenos Aires, Argentina. It is located in the Northern end of the city, close to Nuñez and Villa Urquiza. Its northern border is Avenida General Paz. Among the main features of the neighbourhood is the Parque Saavedra, which has large picnic areas and sports facilities. During weekends, many wealthy inhabitants of Buenos Aires pass through Saavedra en route to their larger estates and country clubs. The barrio was named after Cornelio Saavedra, president of the First Governing Board, during the May Revolution of 1810.",
-      "image": {
-        "src": "data/images/c06a75a4de8a5f51.jpg",
-        "alt": "Saavedra, Buenos Aires",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Saavedra%2C_Buenos_Aires",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:06.559Z",
-      "hash": "ebaccdc3251b46f3"
-    },
-    {
-      "id": "wikipedia:70944077",
-      "type": "wiki",
-      "title": "Once Upon a River (novel)",
-      "summary": "Once Upon a River is a novel by British author Diane Setterfield, published in 2018. The story centres around a mysterious girl who returns to life after drowning in the River Thames. Setterfield's third novel, the book received praise for its strong characterisations and powerful storytelling.",
-      "body": "Once Upon a River is a novel by British author Diane Setterfield, published in 2018. The story centres around a mysterious girl who returns to life after drowning in the River Thames. Setterfield's third novel, the book received praise for its strong characterisations and powerful storytelling.",
-      "image": {
-        "src": "data/images/8cb2a5018b8e118f.jpg",
-        "alt": "Once Upon a River (novel)",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Once_Upon_a_River_(novel)",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:06.445Z",
-      "hash": "9736ebc3929b835b"
-    },
-    {
-      "id": "wikipedia:4285730",
-      "type": "wiki",
-      "title": "Jim Kajiya",
-      "summary": "James Kajiya is a pioneer in the field of computer graphics. He is perhaps best known for the development of the rendering equation.",
-      "body": "James Kajiya is a pioneer in the field of computer graphics. He is perhaps best known for the development of the rendering equation.",
-      "image": {
-        "src": "data/images/2733a9ac2754e719.jpg",
-        "alt": "Jim Kajiya",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Jim_Kajiya",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:06.239Z",
-      "hash": "cbb5d0f29b2866d1"
-    },
-    {
-      "id": "wikipedia:77189632",
-      "type": "wiki",
-      "title": "Clementina (novel)",
-      "summary": "Clementina is a 1901 historical adventure romance novel by A. E. W. Mason. It is a fictionalised account of the rescue in 1719 of Maria Clementina Sobieska, later mother of Charles Edward Stuart, from her imprisonment at the hands of Charles VI, Holy Roman Emperor prior to her marriage to James Stuart, Jacobite…",
-      "body": "Clementina is a 1901 historical adventure romance novel by A. E. W. Mason. It is a fictionalised account of the rescue in 1719 of Maria Clementina Sobieska, later mother of Charles Edward Stuart, from her imprisonment at the hands of Charles VI, Holy Roman Emperor prior to her marriage to James Stuart, Jacobite claimant to the British and Irish thrones.",
-      "image": {
-        "src": "data/images/42320eee8ba2c14a.png",
-        "alt": "Clementina (novel)",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Clementina_(novel)",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-03T09:59:06.144Z",
-      "hash": "f8526b7755aa1e61"
-    },
-    {
-      "id": "chess:hXNHy",
-      "type": "chess",
-      "title": "White to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 1904. Find the best line for white.",
-      "body": "Solution, from → to: e2→f2, e3→f2, c2→h7, g8→h7, f4→f8. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "5rk1/6p1/4b2p/1p1p4/p2P1R2/2P1p1P1/P1B1RrK1/8 w - - 1 1",
-        "lastMove": "f3f2"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/hXNHy",
-        "trustTier": "community",
-        "date": "Wed, 02 Dec 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "endgame",
-        "long",
-        "deflection",
-        "advantage"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-12-02T05:34:15.840Z",
-      "hash": "93e4cf8b3a2c82d2"
     },
     {
       "id": "curated:handwriting-beats-typing",

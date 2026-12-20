@@ -1,7 +1,999 @@
 {
-  "generatedAt": "2026-12-19T13:57:58.052Z",
+  "generatedAt": "2026-12-20T14:12:21.458Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:3XuAm",
+      "type": "chess",
+      "title": "White to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 1961. Find the best line for white.",
+      "body": "Solution, from → to: f5→g5, h6→h7, g5→f6. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "r5k1/p4pp1/1pp2n1r/q2p1Q1P/5P2/1PN1P3/PK1P4/3B2R1 w - - 0 1",
+        "lastMove": "b7b6"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/3XuAm",
+        "trustTier": "community",
+        "date": "Sun, 20 Dec 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "middlegame",
+        "short",
+        "crushing",
+        "pin"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-20T14:12:18.190Z",
+      "hash": "030ac5caa0f0f894"
+    },
+    {
+      "id": "trivia:33242191b5c10a37",
+      "type": "trivia",
+      "title": "In which year did the Tokyo Subway Sarin Attack occur?",
+      "summary": "Is it: 2001 · 1995 · 2011 · 1991?",
+      "body": "Answer: 1995.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-20T14:12:15.263Z",
+      "hash": "33242191b5c10a37"
+    },
+    {
+      "id": "trivia:ef3cd4af19532eeb",
+      "type": "trivia",
+      "title": "TF2: What code does Soldier put into the door keypad in \"Meet the Spy\"?",
+      "summary": "Is it: 1432 · 1111 · No code · 1337?",
+      "body": "Answer: 1111.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "video games"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:12:15.263Z",
+      "hash": "ef3cd4af19532eeb"
+    },
+    {
+      "id": "trivia:51beeda55f7804b3",
+      "type": "trivia",
+      "title": "\"Return to Castle Wolfenstein\" was the only game of the Wolfenstein series where you don't play as William \"B.J.\" Blazkowicz.",
+      "summary": "True — or false?",
+      "body": "Answer: False.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "video games"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:15.263Z",
+      "hash": "51beeda55f7804b3"
+    },
+    {
+      "id": "trivia:5db9e9c84aea19d3",
+      "type": "trivia",
+      "title": "Which of the following car models has been badge-engineered (rebadged) the most?",
+      "summary": "Is it: Isuzu Trooper · Chevy Camaro · Suzuki Swift · Holden Monaro?",
+      "body": "Answer: Isuzu Trooper.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "vehicles"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:15.263Z",
+      "hash": "5db9e9c84aea19d3"
+    },
+    {
+      "id": "passage:gutenberg:84",
+      "type": "passage",
+      "title": "Frankenstein",
+      "summary": "You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings. I arrived here yesterday, and my first task is to assure my dear sister of my welfare and increasing confidence in the success of my undertaking. I am already far north of London, and as I walk in the streets of…",
+      "body": "You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings. I arrived here yesterday, and my first task is to assure my dear sister of my welfare and increasing confidence in the success of my undertaking. I am already far north of London, and as I walk in the streets of Petersburgh, I feel a cold northern breeze play upon my cheeks, which braces my nerves and fills me with delight. Do you understand this feeling? This breeze, which has travelled from the regions towards which I am advancing, gives me a foretaste of those icy climes. Inspirited by this wind of promise, my daydreams become more fervent and…",
+      "source": {
+        "name": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/84",
+        "trustTier": "publication",
+        "author": "Mary Shelley",
+        "date": "1818"
+      },
+      "tags": [
+        "classic",
+        "literature",
+        "novel",
+        "gothic",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:12:15.079Z",
+      "hash": "6cad170a13629ac3"
+    },
+    {
+      "id": "passage:gutenberg:1260",
+      "type": "passage",
+      "title": "Jane Eyre",
+      "summary": "There was no possibility of taking a walk that day. We had been wandering, indeed, in the leafless shrubbery an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further outdoor exercise was now out of the question. I was glad…",
+      "body": "There was no possibility of taking a walk that day. We had been wandering, indeed, in the leafless shrubbery an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further outdoor exercise was now out of the question. I was glad of it: I never liked long walks, especially on chilly afternoons: dreadful to me was the coming home in the raw twilight, with nipped fingers and toes, and a heart saddened by the chidings of Bessie, the nurse, and humbled by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed. The said Eliza, John, and…",
+      "source": {
+        "name": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/1260",
+        "trustTier": "publication",
+        "author": "Charlotte Brontë",
+        "date": "1847"
+      },
+      "tags": [
+        "classic",
+        "literature",
+        "novel",
+        "romance",
+        "gothic"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:12:14.823Z",
+      "hash": "1f6a6118b636cfc1"
+    },
+    {
+      "id": "passage:gutenberg:1232",
+      "type": "passage",
+      "title": "The Prince",
+      "summary": "All states, all powers, that have held and hold rule over men have been and are either republics or principalities. Principalities are either hereditary, in which the family has been long established; or they are new. The new are either entirely new, as was Milan to Francesco Sforza, or they are, as it were, members annexed to the hereditary state of the…",
+      "body": "All states, all powers, that have held and hold rule over men have been and are either republics or principalities. Principalities are either hereditary, in which the family has been long established; or they are new. The new are either entirely new, as was Milan to Francesco Sforza, or they are, as it were, members annexed to the hereditary state of the prince who has acquired them, as was the kingdom of Naples to that of the King of Spain. Such dominions thus acquired are either accustomed to live under a prince, or to live in freedom; and are acquired either by the arms of the prince himself, or of others, or else by fortune or by ability. CHAPTER II. CONCERNING HEREDITARY…",
+      "source": {
+        "name": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/1232",
+        "trustTier": "publication",
+        "author": "Niccolò Machiavelli",
+        "date": "1532"
+      },
+      "tags": [
+        "classic",
+        "literature",
+        "philosophy",
+        "politics",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:12:14.271Z",
+      "hash": "493aa7cd7a7a847b"
+    },
+    {
+      "id": "comic:smbc:64cd57b0d0a0ea67",
+      "type": "comic",
+      "title": "Below",
+      "summary": "Panel 4 is the greatest animal drawing of my career.",
+      "image": {
+        "src": "data/images/e14b15af3c8a11d9.webp",
+        "alt": "Panel 4 is the greatest animal drawing of my career.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/below-2",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Sat, 19 Dec 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-20T14:12:13.681Z",
+      "hash": "64cd57b0d0a0ea67"
+    },
+    {
+      "id": "comic:xkcd:1002",
+      "type": "comic",
+      "title": "Game AIs",
+      "summary": "The top computer champion at Seven Minutes in Heaven is a Honda-built Realdoll, but to date it has been unable to outperform the human Seven Minutes in Heaven champion, Ken Jennings.",
+      "body": "Difficulty of Various Games for Computers [[A diagram. The left column describes various levels of skill for the most capable computers in decreasing performance against humans. The right side lists games in each particular section, in increasing game difficulty. There are labels denoting the hard and easy ends of the diagram.]] Easy Solved - Computers can play perfectly Solved for all possible positions Tic-Tac-Toe NIM Ghost(1989) Connect Four(1995) Solved for starting positions Gomoku Checkers(2007) Computers can beat top humans Scrabble CounterStrike Beer Pong (UIUC robot) Reversi Chess (February 10, 1996 - First win by computer against top human; November 21, 2005 - Last win by human…",
+      "image": {
+        "src": "data/images/f0666c3f888cb650.png",
+        "alt": "The top computer champion at Seven Minutes in Heaven is a Honda-built Realdoll, but to date it has been unable to outperform the human Seven Minutes in Heaven champion, Ken Jennings.",
+        "credit": "xkcd #1002 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/1002/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2012-01-11"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-20T14:12:13.507Z",
+      "hash": "d300a6ed3249fa56"
+    },
+    {
+      "id": "food:2de75b3e5f0e4b54",
+      "type": "food",
+      "title": "Holiday Baking Beyond Cookies",
+      "summary": "Let's talk about holiday baking that goes beyond cookies! These are the festive winter bakes to try. The list includes an ultra fragrant gingerbread cake, a bright citrus loaf, and the perfect flourless chocolate cake. Continue reading Holiday Baking Beyond Cookies on 101 Cookbooks",
+      "body": "Let's talk about holiday baking that goes beyond cookies! These are the festive winter bakes to try. The list includes an ultra fragrant gingerbread cake, a bright citrus loaf, and the perfect flourless chocolate cake. Continue reading Holiday Baking Beyond Cookies on 101 Cookbooks",
+      "image": {
+        "src": "data/images/5e18c555c3ffff7c.jpg",
+        "alt": "Holiday Baking Beyond Cookies",
+        "credit": "101 Cookbooks"
+      },
+      "source": {
+        "name": "101 Cookbooks",
+        "url": "https://www.101cookbooks.com/holiday-baking-beyond-cookies/",
+        "trustTier": "community",
+        "author": "Heidi Swanson",
+        "date": "Wed, 02 Dec 2026 18:10:4"
+      },
+      "tags": [
+        "cooking",
+        "recipe",
+        "food",
+        "baking recipes",
+        "chocolate recipes",
+        "dessert recipes",
+        "holiday recipes",
+        "winter"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:12.986Z",
+      "hash": "2de75b3e5f0e4b54"
+    },
+    {
+      "id": "food:20335892456c9250",
+      "type": "food",
+      "title": "Creamy Polenta",
+      "summary": "If you want to make beautifully creamy polenta on the stovetop, you're on the right page. The ingredient list is short, and the leftovers deliver meals for days. Continue reading Creamy Polenta on 101 Cookbooks",
+      "body": "If you want to make beautifully creamy polenta on the stovetop, you're on the right page. The ingredient list is short, and the leftovers deliver meals for days. Continue reading Creamy Polenta on 101 Cookbooks",
+      "image": {
+        "src": "data/images/49f0c76c44461011.jpg",
+        "alt": "Creamy Polenta",
+        "credit": "101 Cookbooks"
+      },
+      "source": {
+        "name": "101 Cookbooks",
+        "url": "https://www.101cookbooks.com/creamy-polenta/",
+        "trustTier": "community",
+        "author": "Heidi Swanson",
+        "date": "Wed, 21 Oct 2026 20:48:2"
+      },
+      "tags": [
+        "cooking",
+        "recipe",
+        "food",
+        "100+ vegetarian recipes",
+        "basic techniques",
+        "fall",
+        "gluten free recipes",
+        "side dish recipes",
+        "whole grain recipes",
+        "winter"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:12.986Z",
+      "hash": "20335892456c9250"
+    },
+    {
+      "id": "craft:497d90d070a88631",
+      "type": "craft",
+      "title": "Creality Falcon T1 Laser – Multitools Aren’t Just for 3D Printers",
+      "summary": "Creality’s Falcon T1 laser cutter has fantastically capable hardware, but the documentation has room to improve. The post Creality Falcon T1 Laser – Multitools Aren’t Just for 3D Printers appeared first on Make: DIY Projects and Ideas for Makers.",
+      "body": "Creality’s Falcon T1 laser cutter has fantastically capable hardware, but the documentation has room to improve. The post Creality Falcon T1 Laser – Multitools Aren’t Just for 3D Printers appeared first on Make: DIY Projects and Ideas for Makers.",
+      "image": {
+        "src": "data/images/3ba5b07429ee7d17.jpg",
+        "alt": "Creality Falcon T1 Laser – Multitools Aren’t Just for 3D Printers",
+        "credit": "Make:"
+      },
+      "source": {
+        "name": "Make:",
+        "url": "https://makezine.com/article/digital-fabrication/laser-cutting-digital-fabrication/creality-falcon-t1-laser-multitools-arent-just-for-3d-printers/",
+        "trustTier": "publication",
+        "author": "Sam Freeman",
+        "date": "Fri, 18 Dec 2026 23:30:0"
+      },
+      "tags": [
+        "making",
+        "diy",
+        "craft",
+        "digital fabrication",
+        "laser cutting",
+        "creality",
+        "engraving",
+        "laser cutter",
+        "laser etching",
+        "review"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:12.629Z",
+      "hash": "497d90d070a88631"
+    },
+    {
+      "id": "word:2498fe925ce2ca11",
+      "type": "word",
+      "title": "solitude",
+      "summary": "Noun: Aloneness; the state of being alone, solitary, or by oneself.",
+      "body": "1. Aloneness; the state of being alone, solitary, or by oneself.\n2. A lonely or deserted place.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/solitude",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:12:12.533Z",
+      "hash": "2498fe925ce2ca11"
+    },
+    {
+      "id": "word:8d66c2538c4cfa37",
+      "type": "word",
+      "title": "threnody",
+      "summary": "Noun: A song or poem of lamentation or mourning for a dead person; a dirge; an elegy.",
+      "body": "1. A song or poem of lamentation or mourning for a dead person; a dirge; an elegy.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/threnody",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:12:11.597Z",
+      "hash": "8d66c2538c4cfa37"
+    },
+    {
+      "id": "quote:56c1d5d2626d8c18",
+      "type": "quote",
+      "title": "“There is always risk, so learn to manage risk instead of avoiding it.”",
+      "summary": "— Robert Kiyosaki",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Robert_Kiyosaki",
+        "trustTier": "community",
+        "author": "Robert Kiyosaki"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:12:11.366Z",
+      "hash": "56c1d5d2626d8c18"
+    },
+    {
+      "id": "quote:a8a6afcd6f8a9b2d",
+      "type": "quote",
+      "title": "“The difference between ordinary and extraordinary is that little extra.”",
+      "summary": "— Colin R. Davis",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Colin_R._Davis",
+        "trustTier": "community",
+        "author": "Colin R. Davis"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:12:11.366Z",
+      "hash": "a8a6afcd6f8a9b2d"
+    },
+    {
+      "id": "quote:6b6528be99039c9b",
+      "type": "quote",
+      "title": "“Greatest success comes just one step beyond the point at which defeat overtakes you.”",
+      "summary": "— Unknown",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:12:11.366Z",
+      "hash": "6b6528be99039c9b"
+    },
+    {
+      "id": "article:9584969dad80ab43",
+      "type": "article",
+      "title": "The Shop Around the Corner: Dear Friends",
+      "summary": "Respectfully, may I submit that we please move on from “the Lubitsch touch”? There is so much more to the films of Ernst Lubitsch—the greatest director of European comedy America has ever had—than the innuendo and filigree signified by that frequently invoked phrase. But before we say goodbye, a…",
+      "body": "Respectfully, may I submit that we please move on from “the Lubitsch touch”? There is so much more to the films of Ernst Lubitsch—the greatest director of European comedy America has ever had—than the innuendo and filigree signified by that frequently invoked phrase. But before we say goodbye, a gracious thanks is due to whoever came up with it (though the evidence is hardly conclusive, Warner Bros. producer Hal B. Wallis is alleged to have coined the term), for it certainly helped brand the master for years to come in the minds of moviegoers looking to grasp something of his ungraspable…",
+      "image": {
+        "src": "data/images/98893d4a4138882e.jpg",
+        "alt": "The Shop Around the Corner: Dear Friends",
+        "credit": "The Current (Criterion)"
+      },
+      "source": {
+        "name": "The Current (Criterion)",
+        "url": "https://www.criterion.com/current/posts/9373-the-shop-around-the-corner-dear-friends",
+        "trustTier": "publication",
+        "author": "Sam Wasson",
+        "date": "Tue, 15 Dec 2026 17:17:0"
+      },
+      "tags": [
+        "film",
+        "essay",
+        "criticism"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:08.513Z",
+      "hash": "9584969dad80ab43"
+    },
+    {
+      "id": "article:3cd07d7872017102",
+      "type": "article",
+      "title": "The Criterion Channel’s January 2027 Lineup",
+      "summary": "Channel Calendars This January, turn a new page with Second Chances, a collection of films exploring the fantasy of starting life over again. Hacker Thrillers highlights some of the most stylish and thought-provoking genre films of the digital age, while an expansive collection of first features…",
+      "body": "Channel Calendars This January, turn a new page with Second Chances, a collection of films exploring the fantasy of starting life over again. Hacker Thrillers highlights some of the most stylish and thought-provoking genre films of the digital age, while an expansive collection of first features by major filmmakers explores the starting points of hallowed careers. And a comprehensive retrospective brings together the films of Frederick Wiseman, perhaps the single most influential and acclaimed documentary filmmaker in American cinema. There’s so much more to choose from this month, including…",
+      "image": {
+        "src": "data/images/94f3f6fafe55d1c3.jpg",
+        "alt": "The Criterion Channel’s January 2027 Lineup",
+        "credit": "The Current (Criterion)"
+      },
+      "source": {
+        "name": "The Current (Criterion)",
+        "url": "https://www.criterion.com/current/posts/9364-the-criterion-channel-s-january-2027-lineup",
+        "trustTier": "publication",
+        "date": "Thu, 17 Dec 2026 05:05:0"
+      },
+      "tags": [
+        "film",
+        "essay",
+        "criticism"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:08.513Z",
+      "hash": "3cd07d7872017102"
+    },
+    {
+      "id": "article:48d81cd37182987f",
+      "type": "article",
+      "title": "Three Years On",
+      "summary": "Help us with the &lt;em&gt;Quarterly&lt;/em&gt;’s next chapter.",
+      "body": "Help us with the &lt;em&gt;Quarterly&lt;/em&gt;’s next chapter.",
+      "source": {
+        "name": "Lapham's Quarterly",
+        "url": "https://www.laphamsquarterly.org/roundtable/three-years",
+        "trustTier": "publication"
+      },
+      "tags": [
+        "history",
+        "culture",
+        "literature"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:03.288Z",
+      "hash": "48d81cd37182987f"
+    },
+    {
+      "id": "article:77f17d08858e9ca2",
+      "type": "article",
+      "title": "Could Environmental DNA — in Air, in Dust — Help Identify Those Who Were at Crime Scenes?",
+      "summary": "We shed genetic material all the time, in sloughed-off skin cells and as we breathe or cough. A group of scientists are testing whether detecting those tiny traces could become a forensic tool in carjacking, robberies and more The post Could Environmental DNA — in Air, in Dust — Help Identify…",
+      "body": "We shed genetic material all the time, in sloughed-off skin cells and as we breathe or cough. A group of scientists are testing whether detecting those tiny traces could become a forensic tool in carjacking, robberies and more The post Could Environmental DNA — in Air, in Dust — Help Identify Those Who Were at Crime Scenes? appeared first on Nautilus.",
+      "image": {
+        "src": "data/images/363907a2ed6500b8.jpg",
+        "alt": "Could Environmental DNA — in Air, in Dust — Help Identify Those Who Were at Crime Scenes?",
+        "credit": "Nautilus"
+      },
+      "source": {
+        "name": "Nautilus",
+        "url": "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759/",
+        "trustTier": "publication",
+        "author": "Priyanka Runwal",
+        "date": "Sat, 19 Dec 2026 15:00:0"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "nature",
+        "genetics"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:01.564Z",
+      "hash": "77f17d08858e9ca2"
+    },
+    {
+      "id": "article:4df3a77a8d335398",
+      "type": "article",
+      "title": "Self-Driving Labs Will Revolutionize How New Materials Are Discovered",
+      "summary": "Fully automated setups would conduct experiments from A to Z — designing, executing, analyzing, then planning the next round — to find better catalysts, alloys and more, in record time The post Self-Driving Labs Will Revolutionize How New Materials Are Discovered appeared first on Nautilus.",
+      "body": "Fully automated setups would conduct experiments from A to Z — designing, executing, analyzing, then planning the next round — to find better catalysts, alloys and more, in record time The post Self-Driving Labs Will Revolutionize How New Materials Are Discovered appeared first on Nautilus.",
+      "image": {
+        "src": "data/images/5006407750ccd016.jpg",
+        "alt": "Self-Driving Labs Will Revolutionize How New Materials Are Discovered",
+        "credit": "Nautilus"
+      },
+      "source": {
+        "name": "Nautilus",
+        "url": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/",
+        "trustTier": "publication",
+        "author": "Rachel Brazil",
+        "date": "Sun, 20 Dec 2026 13:00:0"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "nature",
+        "technology"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:01.564Z",
+      "hash": "4df3a77a8d335398"
+    },
+    {
+      "id": "article:875a8216ffefbf04",
+      "type": "article",
+      "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
+      "summary": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book, seven years in the making, until long after its publication. The infinite…",
+      "body": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book, seven years in the making, until long after its publication. The infinite hours I poured into searching for meaning in matter — lichen and serpentine, clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with the touch of the timeless. Here are… read article",
+      "image": {
+        "src": "data/images/ecd79fbdc5a70214.jpg",
+        "alt": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
+        "credit": "The Marginalian"
+      },
+      "source": {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/12/19/best-books-2026/",
+        "trustTier": "publication",
+        "author": "Maria Popova",
+        "date": "Sat, 19 Dec 2026 17:26:0"
+      },
+      "tags": [
+        "ideas",
+        "literature",
+        "art",
+        "philosophy",
+        "culture",
+        "science",
+        "andrea wulf",
+        "azita ardakani",
+        "best of",
+        "books"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:01.120Z",
+      "hash": "875a8216ffefbf04"
+    },
+    {
+      "id": "article:806cc3a413fcdf1e",
+      "type": "article",
+      "title": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling",
+      "summary": "“The love for and dedication to one’s work seems to me the basis for happiness,” the Nobel-winning biochemist Gerty Cori reflected in her short and splendid meditation on the good life. Pulsating beneath this elemental truth is the disquieting reminder that the hardest thing in life isn’t getting…",
+      "body": "“The love for and dedication to one’s work seems to me the basis for happiness,” the Nobel-winning biochemist Gerty Cori reflected in her short and splendid meditation on the good life. Pulsating beneath this elemental truth is the disquieting reminder that the hardest thing in life isn’t getting what you want but knowing what you want — knowing what kind of life you would like to make of your finite store of hours. This is why it is so wonderful, so strangely assuring, to encounter people who do what they do with passionate rigor, whether it is carpentry or cosmology… read article",
+      "image": {
+        "src": "data/images/123dc19fa54136aa.jpg",
+        "alt": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling",
+        "credit": "The Marginalian"
+      },
+      "source": {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/12/19/the-weather-keeper/",
+        "trustTier": "publication",
+        "author": "Maria Popova",
+        "date": "Sun, 20 Dec 2026 02:24:2"
+      },
+      "tags": [
+        "ideas",
+        "literature",
+        "art",
+        "philosophy",
+        "culture",
+        "books",
+        "children's books",
+        "elizabeth haidle",
+        "enchanted lion",
+        "illstration"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:01.120Z",
+      "hash": "806cc3a413fcdf1e"
+    },
+    {
+      "id": "article:ffe3f205e34af52c",
+      "type": "article",
+      "title": "Luigi Goes to Prison—But His Movement Lives On",
+      "summary": "At Luigi Mangione’s Friday sentencing, a dark feature of our political age was on display, writes Olivia Reingold.",
+      "body": "At Luigi Mangione’s Friday sentencing, a dark feature of our political age was on display, writes Olivia Reingold.",
+      "image": {
+        "src": "data/images/057f9516f42d5e88.jpg",
+        "alt": "Luigi Goes to Prison—But His Movement Lives On",
+        "credit": "The Free Press"
+      },
+      "source": {
+        "name": "The Free Press",
+        "url": "https://www.thefp.com/p/luigi-mangione-sentencing-political-violence",
+        "trustTier": "publication",
+        "author": "Olivia Reingold",
+        "date": "Sun, 20 Dec 2026 00:09:3"
+      },
+      "tags": [
+        "news",
+        "culture",
+        "opinion"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:00.770Z",
+      "hash": "ffe3f205e34af52c",
+      "expires": "2027-01-19T14:12:00.770Z"
+    },
+    {
+      "id": "article:440b65b57b6f52ee",
+      "type": "article",
+      "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
+      "summary": "The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica.",
+      "body": "The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica.",
+      "image": {
+        "src": "data/images/ace4ee93722b1ee3.jpg",
+        "alt": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
+        "credit": "ProPublica"
+      },
+      "source": {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting",
+        "trustTier": "publication",
+        "author": "Jake Pearson",
+        "date": "Fri, 18 Dec 2026 20:50:0"
+      },
+      "tags": [
+        "investigative",
+        "news",
+        "accountability",
+        "regulation"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:12:00.677Z",
+      "hash": "440b65b57b6f52ee",
+      "expires": "2027-03-20T14:12:00.677Z"
+    },
+    {
+      "id": "greek:46649385866cc949",
+      "type": "greek",
+      "title": "ἀδελφός",
+      "summary": "ἀδελφός — “brother” · noun",
+      "body": "Note: ὁ ἀδελφός; plural can mean \"brothers and sisters\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CE%B4%CE%B5%CE%BB%CF%86%CF%8C%CF%82#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "noun",
+        "noun_masc_2nd"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:11:58.256Z",
+      "hash": "46649385866cc949"
+    },
+    {
+      "id": "greek:13dacb465838174e",
+      "type": "greek",
+      "title": "ἀκούω",
+      "summary": "ἀκούω — “I hear” · verb",
+      "body": "Note: regular -ω verb; takes genitive or accusative object\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CE%BA%CE%BF%CF%8D%CF%89#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "verb"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:11:58.256Z",
+      "hash": "13dacb465838174e"
+    },
+    {
+      "id": "poetry:5b1d1183f1691a12",
+      "type": "poem",
+      "title": "Double Ballade on the Nothingness of Things",
+      "summary": "The big teetotum twirls,\nAnd epochs wax and wane\nAs chance subsides or swirls;\nBut of the loss and gain",
+      "body": "The big teetotum twirls,\nAnd epochs wax and wane\nAs chance subsides or swirls;\nBut of the loss and gain\nThe sum is always plain.\nRead on the mighty pall,\nThe weed of funeral\nThat covers praise and blame,\nThe -isms and the -anities,\nMagnificence and shame:--\n\"O Vanity of Vanities!\"\n\nThe Fates are subtle girls!\nThey give us chaff for grain.\nAnd Time, the Thunderer, hurls,\nLike bolted death, disdain\nAt all that heart and brain\nConceive, or great or small,\nUpon this earthly ball.\nWould you be knight and dame?\nOr woo the sweet humanities?\nOr illustrate a name?\nO Vanity of Vanities!\n\nWe sound the sea for pearls,\nOr drown them in a drain;\nWe flute it with the merles,\nOr tug and sweat and strain;\nWe grovel, or we reign;\nWe saunter, or we brawl;\nWe search the stars for Fame,\nOr sink her subterranities;\nThe legend's still the same:--\n\"O Vanity of Vanities!\"\n\nHere at the wine one birls,\nThere some one clanks a chain.\nThe flag that this man furls\nThat man to float is fain.\nPleasure gives place to pain:\nThese in the kennel crawl,\nWhile others take the wall.\nShe has a glorious aim,\nHe lives for the inanities.\nWhat come of every claim?\nO Vanity of Vanities!\n\nAlike are clods and earls.\nFor sot, and seer, and swain,\nFor emperors and for churls,\nFor antidote and bane,\nThere is but one refrain:\nBut one for king and thrall,\nFor David and for Saul,\nFor fleet of foot and lame,\nFor pieties and profanities,\nThe picture and the frame:--\n\"O Vanity of Vanities!\"\n\nLife is a smoke that curls--\nCurls in a flickering skein,\nThat winds and whisks and whirls,\nA figment thin and vain,\nInto the vast Inane.\nOne end for hut and hall!\nOne end for cell and stall!\nBurned in one common flame\nAre wisdoms and insanities.\nFor this alone we came:--\n\"O Vanity of Vanities!\"\n\nEnvoy\nPrince, pride must have a fall.\nWhat is the worth of all\nYour state's supreme urbanities?\nBad at the best's the game.\nWell might the Sage exclaim:--\n\"O Vanity of Vanities!\"",
+      "source": {
+        "name": "William Ernest Henley · PoetryDB",
+        "url": "https://poetrydb.org/title/Double%20Ballade%20on%20the%20Nothingness%20of%20Things",
+        "trustTier": "community",
+        "author": "William Ernest Henley"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:11:58.254Z",
+      "hash": "5b1d1183f1691a12"
+    },
+    {
+      "id": "poetry:f27d7cbc987c1bec",
+      "type": "poem",
+      "title": "To a Blackbird and His Mate Who Died in the Spring",
+      "summary": "(For Kenton)\nAn iron hand has stilled the throats\nThat throbbed with loud and rhythmic glee\nAnd dammed the flood of silver notes",
+      "body": "(For Kenton)\n\nAn iron hand has stilled the throats\nThat throbbed with loud and rhythmic glee\nAnd dammed the flood of silver notes\nThat drenched the world in melody.\nThe blosmy apple boughs are yearning\nFor their wild choristers' returning,\nBut no swift wings flash through the tree.\nYe that were glad and fleet and strong,\nShall Silence take you in her net?\nAnd shall Death quell that radiant song\nWhose echo thrills the meadow yet?\nBurst the frail web about you clinging\nAnd charm Death's cruel heart with singing\nTill with strange tears his eyes are wet.\nThe scented morning of the year\nIs old and stale now ye are gone.\nNo friendly songs the children hear\nAmong the bushes on the lawn.\nWhen babies wander out a-Maying\nWill ye, their bards, afar be straying?\nUnhymned by you, what is the dawn?\nNay, since ye loved ye cannot die.\nAbove the stars is set your nest.\nThrough Heaven's fields ye sing and fly\nAnd in the trees of Heaven rest.\nAnd little children in their dreaming\nShall see your soft black plumage gleaming\nAnd smile, by your clear music blest.",
+      "source": {
+        "name": "Joyce Kilmer · PoetryDB",
+        "url": "https://poetrydb.org/title/To%20a%20Blackbird%20and%20His%20Mate%20Who%20Died%20in%20the%20Spring",
+        "trustTier": "community",
+        "author": "Joyce Kilmer"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-20T14:11:58.254Z",
+      "hash": "f27d7cbc987c1bec"
+    },
+    {
+      "id": "onthisday:12-20:2007:981f3b676bd6f963",
+      "type": "history",
+      "title": "2007: Pablo Picasso",
+      "summary": "Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.",
+      "body": "Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.",
+      "image": {
+        "src": "data/images/e992a3c98401e22d.jpg",
+        "alt": "Pablo Picasso",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+        "trustTier": "encyclopedic",
+        "date": "12-20"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:10:48.579Z",
+      "hash": "4fae3158d2f879b2",
+      "expires": "2026-12-23T14:10:48.579Z"
+    },
+    {
+      "id": "onthisday:12-20:1980:1da6d180ab5553a8",
+      "type": "history",
+      "title": "1980: NBC",
+      "summary": "NBC aired the American football match between the New York Jets and the Miami Dolphins without announcers.",
+      "body": "NBC aired the American football match between the New York Jets and the Miami Dolphins without announcers.",
+      "image": {
+        "src": "data/images/7af50ea782156a29.png",
+        "alt": "NBC",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/NBC",
+        "trustTier": "encyclopedic",
+        "date": "12-20"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:10:48.579Z",
+      "hash": "1b69cc75a4fd5f1e",
+      "expires": "2026-12-23T14:10:48.579Z"
+    },
+    {
+      "id": "onthisday:12-20:1987:8e5e44ecf949f742",
+      "type": "history",
+      "title": "1987: List of maritime disasters",
+      "summary": "The deadliest peacetime maritime disaster in history occurred when the MV Doña Paz (pictured) sank after colliding with an oil tanker in the Tablas Strait in the Philippines, resulting in an estimated 4,385 deaths.",
+      "body": "The deadliest peacetime maritime disaster in history occurred when the MV Doña Paz (pictured) sank after colliding with an oil tanker in the Tablas Strait in the Philippines, resulting in an estimated 4,385 deaths.",
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/List_of_maritime_disasters",
+        "trustTier": "encyclopedic",
+        "date": "12-20"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:10:48.579Z",
+      "hash": "ffe2d35ab5a39806",
+      "expires": "2026-12-23T14:10:48.579Z"
+    },
+    {
+      "id": "wikipedia:1771986",
+      "type": "wiki",
+      "title": "British Rail Class 171",
+      "summary": "The British Rail Class 171 Turbostar is a type of diesel-hydraulic multiple unit passenger train built by Bombardier Transportation at Derby Litchurch Lane Works in England. It is identical to the Class 170, except for the replacement of the BSI coupler with a Dellner coupler. This provision was made to allow…",
+      "body": "The British Rail Class 171 Turbostar is a type of diesel-hydraulic multiple unit passenger train built by Bombardier Transportation at Derby Litchurch Lane Works in England. It is identical to the Class 170, except for the replacement of the BSI coupler with a Dellner coupler. This provision was made to allow emergency joining with Class 377 DC third-rail electric units, which Southern runs extensively on most lines. The units work on the southern regions of the British railway system, operating services from London Bridge to Uckfield and from Eastbourne to Ashford International, these routes being unelectrified between Hurst Green Junction and Uckfield and between Ore and Ashford International, respectively.",
+      "image": {
+        "src": "data/images/8718b5b28c672a48.jpg",
+        "alt": "British Rail Class 171",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/British_Rail_Class_171",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:10:48.549Z",
+      "hash": "e9ce9e76d9627fd9"
+    },
+    {
+      "id": "wikipedia:12723333",
+      "type": "wiki",
+      "title": "Live at the N.E.C.",
+      "summary": "Live at the N.E.C. is the second live album by British rock band Status Quo. It was recorded at the National Exhibition Centre in Birmingham on 14 May 1982. It had originally been released as part of the 3-LP box set From the Makers of... in 1982. In 1984 the recording became available as a separate album.",
+      "body": "Live at the N.E.C. is the second live album by British rock band Status Quo. It was recorded at the National Exhibition Centre in Birmingham on 14 May 1982. It had originally been released as part of the 3-LP box set From the Makers of... in 1982. In 1984 the recording became available as a separate album.",
+      "image": {
+        "src": "data/images/de3c352f7290e587.jpg",
+        "alt": "Live at the N.E.C.",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Live_at_the_N.E.C.",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:10:48.443Z",
+      "hash": "e92fde523c678b88"
+    },
+    {
+      "id": "wikipedia:47719831",
+      "type": "wiki",
+      "title": "Woodland Park railway station",
+      "summary": "Woodland Park was an unstaffed halt on the Dyserth branch line in North Wales.",
+      "body": "Woodland Park was an unstaffed halt on the Dyserth branch line in North Wales.",
+      "image": {
+        "src": "data/images/6d6bc0bd86401d81.jpg",
+        "alt": "Woodland Park railway station",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Woodland_Park_railway_station",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:10:48.330Z",
+      "hash": "c04e2f99dd1b9a98"
+    },
+    {
+      "id": "wikipedia:485267",
+      "type": "wiki",
+      "title": "Alexandra Adler",
+      "summary": "Alexandra Adler was an Austrian-born neurologist and the daughter of psychoanalyst Alfred Adler and Raissa Adler. She has been described as one of the \"leading systematizers and interpreters\" of Adlerian psychology. Adler has also been said to be a founding individual in psychology, specifically modern psychology Her…",
+      "body": "Alexandra Adler was an Austrian-born neurologist and the daughter of psychoanalyst Alfred Adler and Raissa Adler. She has been described as one of the \"leading systematizers and interpreters\" of Adlerian psychology. Adler has also been said to be a founding individual in psychology, specifically modern psychology Her sister was socialist activist Valentine Adler. Alexandra Adler's husband was Halfdan Gregersen.",
+      "image": {
+        "src": "data/images/c038cbc9b7d5301e.jpg",
+        "alt": "Alexandra Adler",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alexandra_Adler",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-20T14:10:47.880Z",
+      "hash": "350c2ec663030cfa"
+    },
     {
       "id": "chess:TpQ6K",
       "type": "chess",
@@ -11500,971 +12492,6 @@
       "difficulty": 3,
       "fetchedAt": "2026-12-07T21:34:09.648Z",
       "hash": "444e495dc0361700"
-    },
-    {
-      "id": "greek:4bbb5e9bfb47d245",
-      "type": "greek",
-      "title": "Ἰησοῦς",
-      "summary": "Ἰησοῦς — “Jesus” · noun",
-      "body": "Note: irregular declension: gen/dat Ἰησοῦ, acc Ἰησοῦν\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%E1%BC%B8%CE%B7%CF%83%CE%BF%E1%BF%A6%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_masc_proper"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-07T21:34:06.795Z",
-      "hash": "4bbb5e9bfb47d245"
-    },
-    {
-      "id": "greek:a3fb4baa29941699",
-      "type": "greek",
-      "title": "ἀγαθός",
-      "summary": "ἀγαθός, -ή, -όν — “good” · adjective",
-      "body": "Note: declines like 2-1-2 (masc 2nd / fem 1st / neut 2nd)\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CE%B3%CE%B1%CE%B8%CF%8C%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "adjective"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-07T21:34:06.795Z",
-      "hash": "a3fb4baa29941699"
-    },
-    {
-      "id": "greek:468925ba1a4bcffd",
-      "type": "greek",
-      "title": "εἰς",
-      "summary": "εἰς — “into, to” · preposition",
-      "body": "Note: takes accusative\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%B5%E1%BC%B0%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "preposition",
-        "function_word"
-      ],
-      "lang": "grc",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-07T21:34:06.795Z",
-      "hash": "468925ba1a4bcffd"
-    },
-    {
-      "id": "greek:f34cc1f630b7ffb3",
-      "type": "greek",
-      "title": "ζωή",
-      "summary": "ζωή — “life” · noun",
-      "body": "Note: ἡ ζωή\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%B6%CF%89%CE%AE#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_fem_1st"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-07T21:34:06.795Z",
-      "hash": "f34cc1f630b7ffb3"
-    },
-    {
-      "id": "poetry:f48bae1f60c945b1",
-      "type": "poem",
-      "title": "Idylls of the King: The Last Tournament (excerpt)",
-      "summary": "Dagonet, the fool, whom Gawain in his mood\nHad made mock-knight of Arthur's Table Round,\nAt Camelot, high above the yellowing woods,\nDanced like a wither'd leaf before the hall.",
-      "body": "Dagonet, the fool, whom Gawain in his mood\nHad made mock-knight of Arthur's Table Round,\nAt Camelot, high above the yellowing woods,\nDanced like a wither'd leaf before the hall.\nAnd toward him from the hall, with harp in hand,\nAnd from the crown thereof a carcanet\nOf ruby swaying to and fro, the prize\nOf Tristram in the jousts of yesterday,\nCame Tristram, saying, \"Why skip ye so, Sir Fool?\"\n\nFor Arthur and Sir Lancelot riding once\nFar down beneath a winding wall of rock\nHeard a child wail. A stump of oak half-dead.\nFrom roots like some black coil of carven snakes,\nClutch'd at the crag, and started thro' mid air\nBearing an eagle's nest: and thro' the tree\nRush'd ever a rainy wind, and thro' the wind\nPierced ever a child's cry: and crag and tree\nScaling, Sir Lancelot from the perilous nest,\nThis ruby necklace thrice around her neck,\nAnd all unscarr'd from beak or talon, brought\nA maiden babe; which Arthur pitying took,\nThen gave it to his Queen to rear: the Queen\nBut coldly acquiescing, in her white arms\nReceived, and after loved it tenderly,\nAnd named it Nestling; so forgot herself\nA moment, and her cares; till that young life\nBeing smitten in mid heaven with mortal cold\nPast from her; and in time the carcanet\nVext her with plaintive memories of the child:\nSo she, delivering it to Arthur, said,\n\"Take thou the jewels of this dead innocence,\nAnd make them, an thou wilt, a tourney-prize.\"\n\nTo whom the King, \"Peace to thine eagle-borne\nDead nestling, and this honour after death,\nFollowing thy will! but, O my Queen, I muse\nWhy ye not wear on arm, or neck, or zone\nThose diamonds that I rescued from the tarn,\nAnd Lancelot won, methought, for thee to wear.\"\n\n\"Would rather you had let them fall,\" she cried,\n\"Plunge and be lost--ill-fated as they were,\nA bitterness to me!--ye look amazed,\nNot knowing they were lost as soon as given--\nSlid from my hands, when I was leaning out\nAbove the river--that unhappy child\nPast in her barge: but rosier luck will go\nWith these rich jewels, seeing that they came\nNot from the skeleton of a brother-slayer,\nBut the sweet body of a maiden babe.\nPerchance--who knows?--the purest of thy knights\nMay win them for the purest of my maids.\"\n\nShe ended, and the cry of a great jousts\nWith trumpet-blowings ran on all the ways\nFrom Camelot in among the faded fields\nTo furthest towers; and everywhere the knights\nArm'd for a day of glory before the King.\n\nBut on the hither side of that loud morn\nInto the hall stagger'd, his visage ribb'd\nFrom ear to ear with dogwhip-weals, his nose\nBridge-broken, one eye out, and one hand off,\nAnd one with shatter'd fingers dangling lame,\nA churl, to whom indignantly the King,\n\n\"My churl, for whom Christ died, what evil beast\nHath drawn his claws athwart thy face? or fiend?\nMan was it who marr'd heaven's image in thee thus?\"\n\nThen, sputtering thro' the hedge of splinter'd teeth,\nYet strangers to the tongue, and with blunt stump\nPitch-blacken'd sawing the air, said the maim'd churl,\n\n\"He took them and he drave them to his tower--\nSome hold he was a table-knight of thine--\nA hundred goodly ones--the Red Knight, he--\nLord, I was tending swine, and the Red Knight\nBrake in upon me and drave them to his tower;\nAnd when I cal'd upon thy name as one\nThat doest right by gentle and by churl,\nMaim'd me and maul'd, and would outright have slain,\nSave that he aware me to a message, saying,\n'Tell thou the King and all his liars, that I\nHave founded my Round Table in the North,\nAnd whatsoever his own knights have sworn\nMy knights have sworn the counter to it--and say\nMy tower is full of harlots, like his court,\nBut mine are worthier, seeing they profess\nTo be none other than themselves--and say\nMy knights are all adulterers like his own,\nBut mine are truer, seeing they profess\nTo be none other; and say his hour is come,\nThe heathen are upon him, his long lance\nBroken, and his Excalibur a straw.' \"\n\nThen Arthur turn'd to Kay the seneschal,\n\"Take thou my churl, and tend him curiously\nLike a king's heir, till all his hurts be whole.\nThe heathen--but that ever-climbing wave,\nHurl'd back again so often in empty foam,\nHath lain for years at rest--and renegades,\nThieves, bandits, leavings of confusion, whom\nThe wholesome realm is purged of otherwhere,\nFriends, thro' your manhood and your fealty,--now\nMake their last head like Satan in the North.\nMy younger knights, new-made, in whom your flower\nWaits to be solid fruit of golden deeds,\nMove with me toward their quelling, which achieved,\nThe loneliest ways are safe from shore to shore.\nBut thou, Sir Lancelot, sitting in my place\nEnchair'd to-morrow, arbitrate the field;\nFor wherefore shouldst thou care to mingle with it\nOnly to yield my Queen her own again?\nSpeak, Lancelot, thou art silent: is it well?\"\n\n\nThereto Sir Lancelot answer'd, \"It is well:\nYet better if the King abide, and leave\nThe leading of his younger knights to me.\nElse, for the King has will'd it, it is well.\"\n\n\nThen Arthur rose and Lancelot follow'd him,\nAnd while they stood without the doors, the King\nTurn'd to him saying, \"Is it then so well?\nOr mine the blame that oft I seem as he\nOf whom was written, 'A sound is in his ears'?\nThe foot that loiters, bidden go,--the glance\nThat only seems half-loyal to command,--\nA manner somewhat fall'n from reverence--\nOr have I dream'd the bearing of our knights\nTells of a manhood ever less and lower?\nOr whence the fear lest this my realm, uprear'd,\nBy noble deeds at one with noble vows,\nFrom flat confusion and brute violence,s\nReel back into the beast, and be no more?\"\n\n\nHe spoke, and taking all his younger knights,\nDown the slope city rode, and sharply turn'd\nNorth by the gate. In her high bower the Queen,\nWorking a tapestry, lifted up her head,\nWatch'd her lord pass, and knew not that she sigh'd.\nThen ran across her memory the strange rhyme\nOf bygone Merlin, \"Where is he who knows?\nFrom the great deep to the great deep he goes.\"\n\n\nBut when the morning of a tournament,\nBy these in earnest those in mockery call'd\nThe Tournament of the Dead Innocence,\nBrake with a wet wind blowing, Lancelot,\nRound whose sick head all night, like birds of prey,\nThe words of Arthur flying shriek'd, arose,\nAnd down a streetway hung with folds of pure\nWhite samite, and by fountains running wine,\nWhere children sat in white with cups of gold,\nMoved to the lists, and there, with slow sad steps\nAscending, fill'd his double-dragon'd chair.\n\n\nHe glanced and saw the stately galleries,\nDame, damsel, each thro' worship of their Queen\nWhite-robed in honour of the stainless child,\nAnd some with scatter'd jewels, like a bank\nOf maiden snow mingled with sparks of fire.\nHe look'd but once, and vail'd his eyes again.\n\n\nThe sudden trumpet sounded as in a dream\nTo ears but half-awaked, then one low roll\nOf Autumn thunder, and the jousts began:\nAnd ever the wind blew, and yellowing leaf\nAnd gloom and gleam, and shower and shorn plume\nWent down it. Sighing weariedly, as one\nWho sits and gazes on a faded fire,\nWhen all the goodlier guests are past away,\nSat their great umpire, looking o'er the lists.\nHe saw the laws that ruled the tournament\nBroken, but spake not; once, a knight cast down\nBefore his throne of arbitration cursed\nThe dead babe and the follies of the King;\nAnd once the laces of a helmet crack'd,\nAnd show'd him, like a vermin in its hole,\nModred, a narrow face: anon he heard\nThe voice that billow'd round the barriers roar\nAn ocean-sounding welcome to one knight,\nBut newly-enter'd, taller than the rest,\nAnd armour'd all in forest green, whereon\nThere tript a hundred tiny silver deer,\nAnd wearing but a holly-spray for crest,\nWith ever-scattering berries, and on shield\nA spear, a harp, a bugle--Tristram--late\nFrom overseas in Brittany return'd,\nAnd marriage with a princess of that realm,\nIsolt the White--Sir Tristram of the Woods--\nWhom Lancelot knew, had held sometime with pain\nHis own against him, and now yearn'd to shake\nThe burthen off his heart in one full shock\nWith Tristram ev'n to death: his strong hands gript\nAnd dinted the gilt dragons right and left,\nUntil he groan'd for wrath--so many of those,\nThat ware their ladies' colours on the casque,\nDrew from before Sir Tristram to the bounds,\nAnd there with gibes and flickering mockeries\nStood, while he mutter'd, \"Craven crests! O shame!\nWhat faith have these in whom they sware to love?\nThe glory of our Round Table is no more.\"\n\n\nSo Tristram won, and Lancelot gave, the gems,\nNot speaking other word than \"Hast thou won?\nArt thou the purest, brother? See, the hand\nWherewith thou takest this, is red!\" to whom\nTristram, half plagued by Lancelot's languorous mood,\nMade answer, \"Ay, but wherefore toss me this\nLike a dry bone cast to some hungry hound?\nLet be thy fair Queen's fantasy. Strength of heart\nAnd might of limb, but mainly use and skill,\nAre winners in this pastime of our King.\nMy hand--belike the lance hath dript upon it--\nNo blood of mine, I trow; but O chief knight,\nRight arm of Arthur in the battlefield,\nGreat brother, thou nor I have made the world;\nBe happy in thy fair Queen as I in mine.\"\n\n\nAnd Tristram round the gallery made his horse\nCaracole; then bow'd his homage, bluntly saying,\n\"Fair damsels, each to him who worships each\nSole Queen of Beauty and of love, behold\nThis day my Queen of Beauty is not here.\"\nAnd most of these were mute, some anger'd, one\nMurmuring, \"All courtesy is dead,\" and one\n\"The glory of our Round Table is no more.\"\n\n\nThen fell thick rain, plume droopt and mantle clung,\nAnd pettish cries awoke, and the wan day\nWent glooming down in wet and weariness:\nBut under her black brows a swarthy one\nLaugh'd shrilly, crying, \"Praise the patient saints,\nOur one white day of Innocence hath past,\nTho' somewhat draggled at the skirt. So be it.\nThe snowdrop only, flowering thro' the year,\nWould make the world as blank as Winter-tide.\nCome--let us gladden their sad eyes, our Queen's\nAnd Lancelot's, at this night's solemnity\nWith all the kindlier colours of the field.\"\n\n\nSo dame and damsel glitter'd at the feast\nVariously gay: for he that tells the tale\nLiken'd them, saying, as when an hour of cold\nFalls on the mountain in midsummer snows,\nAnd all the purple slopes of mountain flowers\nPass under white, till the warm hour returns\nWith veer of wind, and all are flowers again;\nSo dame and damsel cast the simple white,\nAnd glowing in all colours, the live grass,\nRose-campion, bluebell, kingcup, poppy, glanced\nAbout the revels, and with mirth so loud\nBeyond all use, that, half-amazed, the Queen,\nAnd wroth at Tristram and the lawless jousts,\nBrake up their sports, then slowly to her bower\nParted, and in her bosom pain was lord.\n\n\nAnd little Dagonet on the morrow morn,\nHigh over all the yellowing Autumn-tide,\nDanced like a wither'd leaf before the hall.\nThen Tristram saying, \"Why skip ye so, Sir Fool?\"\nWheel'd round on either heel, Dagonet replied,\n\"Belike for lack of wiser company;\nOr being fool, and seeing too much wit\nMakes the world rotten, why, belike I skip\nTo know myself the wisest knight of all.\"\n\"Ay, fool,\" said Tristram, \"but 'tis eating dry\nTo dance without a catch, a roundelay\nTo dance to.\" Then he twangled on his harp,\nAnd while he twangled little Dagonet stood\nQuiet as any water-sodden log\nStay'd in the wandering warble of a brook;\nBut when the twangling ended, skipt again;\nAnd being ask'd, \"Why skipt ye not, Sir Fool?\"\nMade answer, \"I had liefer twenty years\nSkip to the broken music of my brains\nThan any broken music thou canst make.\"\nThen Tristram, waiting for the quip to come,\n\"Good now, what music have I broken, fool?\"\nAnd little Dagonet, skipping, \"Arthur, the King's;\nFor when thou playest that air with Queen Isolt,\nThou makest broken music with thy bride,\nHer daintier namesake down in Brittany--\nAnd so thou breakest Arthur's music, too.\"\n\"Save for that broken music in thy brains,\nSir Fool,\" said Tristram, \"I would break thy head.\nFool, I came late, the heathen wars were o'er,\nThe life had flown, we sware but by the shell--\nI am but a fool to reason with a fool--\nCome, thou art crabb'd and sour: but lean me down,\nSir Dagonet, one of thy long asses' ears,\nAnd harken if my music be not true.\n\n\n\"`Free love--free field--we love but while we may:\nThe woods are hush'd, their music is no more:\nThe leaf is dead, the yearning past away:\nNew leaf, new life--the days of frost are o'er:\nNew life, new love, to suit the newer day:\nNew loves are sweet as those that went before:\nFree love--free field--we love but while we may.'\n\n\n\"Ye might have moved slow-measure to my tune,\nNot stood stockstill. I made it in the woods,\nAnd heard it ring as true as tested gold.\"\n\n\nBut Dagonet with one foot poised in his hand,\n\"Friend, did ye mark that fountain yesterday\nMade to run wine?--but this had run itself\nAll out like a long life to a sour end--\nAnd them that round it sat with golden cups\nTo hand the wine to whosoever came--\nThe twelve small damosels white as Innocence,\nIn honour of poor Innocence the babe,\nWho left the gems which Innocence the Queen\nLent to the King, and Innocence the King\nGave for a prize--and one of those white slips\nHanded her cup and piped, the pretty one,\n'Drink, drink, Sir Fool,' and thereupon I drank,\nSpat--pish--the cup was gold, the draught was mud.\"\n\n\nAnd Tristram, \"Was it muddier than thy gibes?\nIs all the laughter gone dead out of thee?--\nNot marking how the knighthood mock thee, fool--\n'Fear God: honour the King--his one true knight--\nSole follower of the vows'--for here be they\nWho knew thee swine enow before I came,\nSmuttier than blasted grain: but when the King\nHad made thee fool, thy vanity so shot up\nIt frighted all free fool from out thy heart;\nWhich left thee less than fool, and less than swine,\nA naked aught--yet swine I hold thee still,\nFor I have flung thee pearls and find thee swine.\"\n\n\nAnd little Dagonet mincing with his feet,\n\"Knight, an ye fling those rubies round my neck\nIn lieu of hers, I'll hold thou hast some touch\nOf music, since I care not for thy pearls.\nSwine? I have wallow'd, I have wash'd--the world\nIs flesh and shadow--I have had my day.\nThe dirty nurse, Experience, in her kind\nHath foul'd me--an I wallow'd, then I wash'd--\nI have had my day and my philosophies--\nAnd thank the Lord I am King Arthur's fool.\nSwine, say ye? swine, goats, asses, rams and geese\nTroop'd round a Paynim harper once, who thrumm'd\nOn such a wire as musically as thou\nSome such fine song--but never a king's fool.\"\n\n\nAnd Tristram, \"Then were swine, goats, asses, geese\nThe wiser fools, seeing thy Paynim bard\nHad such a mastery of his mystery\nThat he could harp his wife up out of hell.\"\n\n\nThen Dagonet, turning on the ball of his foot,\n\"And whither harp'st thou thine? down! and thyself\nDown! and two more: a helpful harper thou,\nThat harpest downward! dost thou know the star\nWe call the harp of Arthur up in heaven?\"\n\n\nAnd Tristram, \"Ay, Sir Fool, for when our King\nWas victor wellnigh day by day, the knights,\nGlorying in each new glory, set his name\nHigh on all hills, and in the signs of heaven.\"\n\n\nAnd Dagonet answer'd, \"Ay, and when the land\nWas freed, and the Queen false, ye set yourself\nTo babble about him, all to show your wit--\nAnd whether he were King by courtesy,\nOr King by right--and so went harping down\nThe black king's highway, got so far, and grew\nSo witty that we play'd at ducks and drakes\nWith Arthur's vows on the great lake of fire.\nTuwhoo! do ye see it? do ye see the star?\"\n\n\n\"Nay, fool,\" said Tristram, \"not in open day.\"\nAnd Dagonet, \"Nay, nor will: I see it and hear.\nIt makes a silent music up in heaven,\nAnd I, and Arthur and the angels hear,\nAnd then we skip.\" \"Lo, fool,\" he said, \"ye talk\nFool's treason: is the King thy brother fool?\"\nThen little Dagonet clapt his hands and shrill'd,\n\"Ay, ay, my brother fool, the king of fools!\nConceits himself as God that he can make\nFigs out of thistles, silk from bristles, milk\nFrom burning spurge, honey from hornet-combs\nAnd men from beasts--Long live the king of fools!\"\n\n\nAnd down the city Dagonet danced away;\nBut thro' the slowly-mellowing avenues\nAnd solitary passes of the wood\nRode Tristram toward Lyonnesse and the west.\nBefore him fled the face of Queen Isolt\nWith ruby-circled neck, but evermore\nPast, as a rustle or twitter in the wood\nMade dull his inner, keen his outer eye\nFor all that walk'd, or crept, or perch'd, or flew.\nAnon the face, as, when a gust hath blown,\nUnruffling waters re-collect the shape\nOf one that in them sees himself, return'd;\nBut at the slot or fewmets of a deer,\nOr ev'n a fall'n feather, vanish'd again.\n\n\nSo on for all that day from lawn to lawn\nThro' many a league-long bower he rode. At length\nA lodge of intertwisted beechen-boughs\nFurze-cramm'd, and bracken-rooft, the which himself\nBuilt for a summer day with Queen Isolt\nAgainst a shower, dark in the golden grove\nAppearing, sent his fancy back to where\nShe lived a moon in that low lodge with him:\nTill Mark her lord had past, the Cornish King,\nWith six or seven, when Tristram was away,\nAnd snatch'd her thence; yet dreading worse than shame\nHer warrior Tristram, spake not any word,\nBut bode his hour, devising wretchedness.\n\n\nAnd now that desert lodge to Tristram lookt\nSo sweet, that halting, in he past, and sank\nDown on a drift of foliage random-blown;\nBut could not rest for musing how to smoothe\nAnd sleek his marriage over to the Queen.\nPerchance in lone Tintagil far from all\nThe tonguesters of the court she had not heard.\nBut then what folly had sent him overseas\nAfter she left him lonely here? a name?\nWas it the name of one in Brittany,\nIsolt, the daughter of the King? \"Isolt\nOf the white hands\" they call'd her: the sweet name\nAllured him first, and then the maid herself,\nWho served him well with those white hands of hers,\nAnd loved him well, until himself had thought\nHe loved her also, wedded easily,\nBut left her all as easily, and return'd.\nThe black-blue Irish hair and Irish eyes\nHad drawn him home--what marvel? then he laid\nHis brows upon the drifted leaf and dream'd.\n\n\nHe seem'd to pace the strand of Brittany\nBetween Isolt of Britain and his bride,\nAnd show'd them both the ruby-chain, and both\nBegan to struggle for it, till his Queen\nGraspt it so hard, that all her hand was red.\nThen cried the Breton, \"Look, her hand is red!\nThese be no rubies, this is frozen blood,\nAnd melts within her hand--her hand is hot\nWith ill desires, but this I gave thee, look,\nIs all as cool and white as any flower.\"\nFollow'd a rush of eagle's wings, and then\nA whimpering of the spirit of the child,\nBecause the twain had spoil'd her carcanet.\n\n\nHe dream'd; but Arthur with a hundred spears\nRode far, till o'er the illimitable reed,\nAnd many a glancing plash and sallowy isle,\nThe wide-wing'd sunset of the misty marsh\nGlared on a huge machicolated tower\nThat stood with open doors, where out was roll'd\nA roar of riot, as from men secure\nAmid their marshes, ruffians at their ease\nAmong their harlot-brides, an evil song.\n\"Lo there,\" said one of Arthur's youth, for there,\nHigh on a grim dead tree before the tower,\nA goodly brother of the Table Round\nSwung by the neck: and on the boughs a shield\nShowing a shower of blood in a field noir,\nAnd therebeside a horn, inflamed the knights\nAt that dishonour done the gilded spur,\nTill each would clash the shield, and blow the horn.\nBut Arthur waved them back. Alone he rode.\nThen at the dry harsh roar of the great horn,\nThat sent the face of all the marsh aloft\nAn ever upward-rushing storm and cloud\nOf shriek and plume, the Red Knight heard, and all,\nEven to tipmost lance and topmost helm\nIn blood-red armour sallying, howl'd to the King,\n\n\n\"The teeth of Hell flay bare and gnash thee flat!\nLo! art thou not that eunuch-hearted King\nWho fain had clipt free manhood from the world--\nThe woman-worshipper? Yea, God's curse, and I!\nSlain was the brother of my paramour\nBy a knight of thine, and I that heard her whine\nAnd snivel, being eunuch-hearted too,\nSware by the scorpion-worm that twists in hell,\nAnd stings itself to everlasting death,\nTo hang whatever knight of thine I fought\nAnd tumbled. Art thou King?--Look to thy life!\"\n\n\nHe ended: Arthur knew the voice; the face\nWellnigh was helmet-hidden, and the name\nWent wandering somewhere darkling in his mind.\nAnd Arthur deign'd not use of word or sword,\nBut let the drunkard, as he stretch'd from horse\nTo strike him, overbalancing his bulk,\nDown from the causeway heavily to the swamp\nFall, as the crest of some slow-arching wave,\nHeard in dead night along that table-shore,\nDrops flat, and after the great waters break\nWhitening for half a league, and thin themselves,\nFar over sands marbled with moon and cloud,\nFrom less and less to nothing; thus he fell\nHead-heavy; then the knights, who watch'd him, roar'd\nAnd shouted and leapt down upon the fall'n;\nThere trampled out his face from being known,\nAnd sank his head in mire, and slimed themselves:\nNor heard the King for their own cries, but sprang\nThro' open doors, and swording right and left\nMen, women, on their sodden faces, hurl'd\nThe tables over and the wines, and slew\nTill all the rafters rang with woman-yells,\nAnd all the pavement stream'd with massacre:\nThen, echoing yell with yell, they fired the tower,\nWhich half that autumn night, like the live North,\nRed-pulsing up thro' Alioth and Alcor,\nMade all above it, and a hundred meres\nAbout it, as the water Moab saw\nCome round by the East, and out beyond them flush'd\nThe long low dune, and lazy-plunging sea.\n\n\nSo all the ways were safe from shore to shore,\nBut in the heart of Arthur pain was lord.\n\n\nThen, out of Tristram waking, the red dream\nFled with a shout, and that low lodge return'd,\nMid-forest, and the wind among the boughs.\nHe whistled his good warhorse left to graze\nAmong the forest greens, vaulted upon him,\nAnd rode beneath an ever-showering leaf,\nTill one lone woman, weeping near a cross,\nStay'd him. \"Why weep ye?\" \"Lord,\" she said, \"my man\nHath left me or is dead\"; whereon he thought--\n\"What, if she hate me now? I would not this.\nWhat, if she love me still? I would not that.\nI know not what I would\"--but said to her,\n\"Yet weep not thou, lest, if thy mate return,\nHe find thy favour changed and love thee not\"--\nThen pressing day by day thro' Lyonnesse\nLast in a roky hollow, belling, heard\nThe hounds of Mark, and felt the goodly hounds\nYelp at his heart, but turning, past and gain'd\nTintagil, half in sea, and high on land,\nA crown of towers. Down in a casement sat,\nA low sea-sunset glorying round her hair\nAnd glossy-throated grace, Isolt the Queen.\nAnd when she heard the feet of Tristram grind\nThe spiring stone that scaled about her tower,\nFlush'd, started, met him at the doors, and there\nBelted his body with her white embrace,\nCrying aloud, \"Not Mark--not Mark, my soul!\nThe footstep flutter'd me at first: not he:\nCatlike thro' his own castle steals my Mark,\nBut warrior-wise thou stridest thro' his halls\nWho hates thee, as I him--ev'n to the death.\nMy soul, I felt my hatred for my Mark\nQuicken within me, and knew that thou wert nigh.\"\nTo whom Sir Tristram smiling, \"I am here.\nLet be thy Mark, seeing he is not thine.\"\n\n\nAnd drawing somewhat backward she replied,\n\"Can he be wrong'd who is not ev'n his own,\nBut save for dread of thee had beaten me,\nScratch'd, bitten, blinded, marr'd me somehow--Mark?\nWhat rights are his that dare not strike for them?\nNot lift a hand--not, tho' he found me thus!\nBut harken! have ye met him? hence he went\nTo-day for three days' hunting--as he said--\nAnd so returns belike within an hour.\nMark's way, my soul!--but eat not thou with Mark,\nBecause he hates thee even more than fears;\nNor drink: and when thou passest any wood\nClose vizor, lest an arrow from the bush\nShould leave me all alone with Mark and hell.\nMy God, the measure of my hate for Mark\nIs as the measure of my love for thee.''\n\n\nSo, pluck'd one way by hate and one by love,\nDrain'd of her force, again she sat, and spake\nTo Tristram, as he knelt before her, saying,\n\"O hunter, and O blower of the horn,\nHarper, and thou hast been a rover too,\nFor, ere I mated with my shambling king,\nYe twain had fallen out about the bride\nOf one--his name is out of me--the prize,\nIf prize she were--(what marvel--she could see)\nThine, friend; and ever since my craven seeks\nTo wreck thee villainously: but, O Sir Knight,\nWhat dame or damsel have ye kneel'd to last?\"\n\n\nAnd Tristram, \"Last to my Queen Paramount,\nHere now to my Queen Paramount of love\nAnd loveliness--ay, lovelier than when first\nHer light feet fell on our rough Lyonnesse,\nSailing from Ireland.\" Softly laugh'd Isolt;\n\"Flatter me not, for hath not our great Queen\nMy dole of beauty trebled?\" and he said,\n\"Her beauty is her beauty, and thine thine,\nAnd thine is more to me--soft, gracious, kind--\nSave when thy Mark is kindled on thy lips\nMost gracious; but she, haughty ev'n to him,\nLancelot; for I have seen him wan enow\nTo make one doubt if ever the great Queen\nHave yielded him her love.\"\n\n\nTo whom Isolt,\n\"Ah then, false hunter and false harper, thou\nWho brakest thro' the scruple of my bond,\nCalling me thy white hind, and saying to me\nThat Guinevere had sinn'd against the highest,\nAnd I--misyoked with such a want of man--\nThat I could hardly sin against the lowest.\"\n\n\nHe answer'd, \"O my soul, be comforted!\nIf this be sweet, to sin in leading-strings,\nIf here be comfort, and if ours be sin,\nCrown'd warrant had we for the crowning sin\nThat made us happy: but how ye greet me--fear\nAnd fault and doubt--no word of that fond tale--\nThy deep heart-yearnings, thy sweet memories\nOf Tristram in that year he was away.\"\n\n\nAnd, saddening on the sudden, spake Isolt,\n\"I had forgotten all in my strong joy\nTo see thee--yearnings?--ay! for, hour by hour,\nHere in the never-ended afternoon,\nO sweeter than all memories of thee,\nDeeper than any yearnings after thee\nSeem'd those far-rolling, westward-smiling seas,\nWatch'd from this tower. Isolt of Britain dash'd\nBefore Isolt of Brittany on the strand,\nWould that have chill'd her bride-kiss? Wedded her?\nFought in her father's battles? wounded there?\nThe King was all fulfill'd with gratefulness,\nAnd she, my namesake of the hands, that heal'd\nThy hurt and heart with unguent and caress--\nWell--can I wish her any huger wrong\nThan having known thee? her too hast thou left\nTo pine and waste in those sweet memories.\nO were I not my Mark's, by whom all men\nAre noble, I should hate thee more than love.\"\n\n\nAnd Tristram, fondling her light hands, replied,\n\"Grace, Queen, for being loved: she loved me well.\nDid I love her? the name at least I loved.\nIsolt?--I fought his battles, for Isolt!\nThe night was dark; the true star set. Isolt!\nThe name was ruler of the dark--Isolt?\nCare not for her! patient, and prayerful, meek,\nPale-blooded, she will yield herself to God.\"\n\n\nAnd Isolt answer'd, \"Yea, and why not I?\nMine is the larger need, who am not meek,\nPale-blooded, prayerful. Let me tell thee now.\nHere one black, mute midsummer night I sat,\nLonely, but musing on thee, wondering where,\nMurmuring a light song I had heard thee sing,\nAnd once or twice I spake thy name aloud.\nThen flash'd a levin-brand; and near me stood,\nIn fuming sulphur blue and green, a fiend--\nMark's way to steal behind one in the dark--\nFor there was Mark: 'He has wedded her,' he said,\nNot said, but hiss'd it: then this crown of towers\nSo shook to such a roar of all the sky,\nThat here in utter dark I swoon'd away,\nAnd woke again in utter dark, and cried,\n'I will flee hence and give myself to God'--\nAnd thou wert lying in thy new leman's arms.\"\n\n\nThen Tristram, ever dallying with her hand,\n\"May God be with thee, sweet, when old and gray,\nAnd past desire!\" a saying that anger'd her.'\n\"`May God be with thee, sweet, when thou art old,\nAnd sweet no more to me!' I need Him now.\nFor when had Lancelot utter'd aught so gross\nEv'n to the swineherd's malkin in the mast?\nThe greater man, the greater courtesy.\nFar other was the Tristram, Arthur's knight!\nBut thou, thro' ever harrying thy wild beasts--\nSave that to touch a harp, tilt with a lance\nBecomes thee well--art grown wild beast thyself.\nHow darest thou, if lover, push me even\nIn fancy from thy side, and set me far\nIn the gray distance, half a life away,\nHer to be loved no more? Unsay it, unswear!\nFlatter me rather, seeing me so weak,\nBroken with Mark and hate and solitude,\nThy marriage and mine own, that I should suck\nLies like sweet wines: lie to me: I believe.\nWill ye not lie? not swear, as there ye kneel,\nAnd solemnly as when ye sware to him\nThe man of men, our King--My God, the power\nWas once in vows when men believed the King!\nThey lied not then, who sware, and thro' their vows\nThe King prevailing made his realm:--I say,\nSwear to me thou wilt love me ev'n when old,\nGray-hair'd, and past desire, and in despair.\"\n\n\nThen Tristram, pacing moodily up and down,\n\"Vows! did you keep the vow you made to Mark\nMore than I mine? Lied, say ye? Nay, but learnt,\nThe vow that binds too strictly snaps itself--\nMy knighthood taught me this--ay, being snapt--\nWe run more counter to the soul thereof\nThan had we never sworn. I swear no more.\nI swore to the great King, and am forsworn.\nFor once--ev'n to the height--I honour'd him.\n'Man, is he man at all?' methought, when first\nI rode from our rough Lyonnesse, and beheld\nThat victor of the Pagan throned in hall--\nHis hair, a sun that ray'd from off a brow\nLike hillsnow high in heaven, the steel-blue eyes,\nThe golden beard that clothed his lips with light--\nMoreover, that weird legend of his birth,\nWith Merlin's mystic babble about his end\nAmazed me; then his foot was on a stool\nShaped as a dragon; he seem'd to me no man,\nBut Michaël trampling Satan; so I sware,\nBeing amazed: but this went by--The vows!\nO ay--the wholesome madness of an hour--\nThey served their use, their time; for every knight\nBelieved himself a greater than himself,\nAnd every follower eyed him as a God;\nTill he, being lifted up beyond himself,\nDid mightier deeds than elsewise he had done,\nAnd so the realm was made; but then their vows--\nFirst mainly thro' that sullying of our Queen--\nBegan to gall the knighthood, asking whence\nHad Arthur right to bind them to himself?\nDropt down from heaven? wash'd up from out the deep?\nThey fail'd to trace him thro' the flesh and blood\nOf our old kings: whence then? a doubtful lord\nTo bind them by inviolable vows,\nWhich flesh and blood perforce would violate:\nFor feel this arm of mine--the tide within\nRed with free chase and heather-scented air,\nPulsing full man; can Arthur make me pure\nAs any maiden child? lock up my tongue\nFrom uttering freely what I freely hear?\nBind me to one? The wide world laughs at it.\nAnd worldling of the world am I, and know\nThe ptarmigan that whitens ere his hour\nWoos his own end; we are not angels here\nNor shall be: vows--I am woodman of the woods,\nAnd hear the garnet-headed yaffingale\nMock them: my soul, we love but while we may;\nAnd therefore is my love so large for thee,\nSeeing it is not bounded save by love.\"\n\n\nHere ending, he moved toward her, and she said,\n\"Good: an I turn'd away my love for thee\nTo some one thrice as courteous as thyself--\nFor courtesy wins woman all as well\nAs valour may, but he that closes both\nIs perfect, he is Lancelot--taller indeed,\nRosier and comelier, thou--but say I loved\nThis knightliest of all knights, and cast thee back\nThine own small saw, 'We love but while we may,'\nWell then, what answer?\" He that while she spake,\nMindful of what he brought to adorn her with,\nThe jewels, had let one finger lightly touch\nThe warm white apple of her throat, replied,\n\"Press this a little closer, sweet, until--\nCome, I am hunger'd and half-anger'd--meat,\nWine, wine--and I will love thee to the death,\nAnd out beyond into the dream to come.\"\n\n\nSo then, when both were brought to full accord,\nShe rose, and set before him all he will'd;\nAnd after these had comforted the blood\nWith meats and wines, and satiated their hearts--\nNow talking of their woodland paradise,\nThe deer, the dews, the fern, the founts, the lawns;\nNow mocking at the much ungainliness,\nAnd craven shifts, and long crane legs of Mark--\nThen Tristram laughing caught the harp, and sang:\n\n\n\"Ay, ay, O ay--the winds that bend the brier!\nA star in heaven, a star within the mere!\nAy, ay, O ay--a star was my desire,\nAnd one was far apart, and one was near:\nAy, ay, O ay--the winds that bow the grass!\nAnd one was water and one star was fire,\nAnd one will ever shine and one will pass.\nAy, ay, O ay--the winds that move the mere.\"\n\n\nThen in the light's last glimmer Tristram show'd\nAnd swung the ruby carcanet. She cried,\n\"The collar of some Order, which our King\nHath newly founded, all for thee, my soul,\nFor thee, to yield thee grace beyond thy peers.\"\n\n\n\"Not so, my Queen,\" he said, \"but the red fruit\nGrown on a magic oak-tree in mid-heaven,\nAnd won by Tristram as a tourney-prize,\nAnd hither brought by Tristram for his last\nLove-offering and peace-offering unto thee.\"\n\n\nHe spoke, he turn'd, then, flinging round her neck,\nClaspt it, and cried \"Thine Order, O my Queen!\"\nBut, while he bow'd to kiss the jewell'd throat,\nOut of the dark, just as the lips had touch'd,\nBehind him rose a shadow and a shriek--\n\"Mark's way,\" said Mark, and clove him thro' the brain.\n\n\nThat night came Arthur home, and while he climb'd,\nAll in a death-dumb autumn-dripping gloom,\nThe stairway to the hall, and look'd and saw\nThe great Queen's bower was dark,--about his feet\nA voice clung sobbing till he question'd it,\n\"What art thou?\" and the voice about his feet\nSent up an answer, sobbing, \"I am thy fool,\nAnd I shall never make thee smile again.\"",
-      "source": {
-        "name": "Lord Alfred Tennyson · PoetryDB",
-        "url": "https://poetrydb.org/title/Idylls%20of%20the%20King%3A%20The%20Last%20Tournament%20(excerpt)",
-        "trustTier": "community",
-        "author": "Lord Alfred Tennyson"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-07T21:34:06.794Z",
-      "hash": "f48bae1f60c945b1"
-    },
-    {
-      "id": "poetry:a75b1f3a0b38edb2",
-      "type": "poem",
-      "title": "Song: Ye Jacobites by Name",
-      "summary": "YE Jacobites by name, give an ear, give an ear,\nYe Jacobites by name, give an ear,\n  Ye Jacobites by name,\n  Your fautes I will proclaim,",
-      "body": "YE Jacobites by name, give an ear, give an ear,\nYe Jacobites by name, give an ear,\n  Ye Jacobites by name,\n  Your fautes I will proclaim,\nYour doctrines I maun blame, you shall hear.\n\n\nWhat is Right, and What is Wrang, by the law, by the law?\nWhat is Right and what is Wrang by the law?\n  What is Right, and what is Wrang?\n  A short sword, and a lang,\nA weak arm and a strang, for to draw.\n\n\nWhat makes heroic strife, famed afar, famed afar?\nWhat makes heroic strife famed afar?\n  What makes heroic strife?\n  To whet th’ assassin’s knife,\nOr hunt a Parent’s life, wi’ bluidy war?\n\n\nThen let your schemes alone, in the state, in the state,\nThen let your schemes alone in the state.\n  Then let your schemes alone,\n  Adore the rising sun,\nAnd leave a man undone, to his fate.",
-      "source": {
-        "name": "Robert Burns · PoetryDB",
-        "url": "https://poetrydb.org/title/Song%3A%20Ye%20Jacobites%20by%20Name",
-        "trustTier": "community",
-        "author": "Robert Burns"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-07T21:34:06.794Z",
-      "hash": "a75b1f3a0b38edb2"
-    },
-    {
-      "id": "art:si:ld1-1643409295870-1643409362197-1",
-      "type": "art",
-      "title": "Dendrobium orchid (Botanical illustration)",
-      "summary": "NMNH - Botany Dept.",
-      "body": "NMNH - Botany Dept.",
-      "image": {
-        "src": "data/images/f6811e5366b82df5.jpg",
-        "alt": "Dendrobium orchid (Botanical illustration)",
-        "credit": "NMNH - Botany Dept. · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "http://n2t.net/ark:/65665/30516e398-0d58-43ee-a408-c402525a9eb7",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "botanical"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-07T21:34:06.244Z",
-      "hash": "6b481c9667233265"
-    },
-    {
-      "id": "art:si:ld1-1643409295870-1643409362193-2",
-      "type": "art",
-      "title": "Phalaenopsis orchid (Botanical illustration)",
-      "summary": "NMNH - Botany Dept.",
-      "body": "NMNH - Botany Dept.",
-      "image": {
-        "src": "data/images/4dfb1e3c7c10921b.jpg",
-        "alt": "Phalaenopsis orchid (Botanical illustration)",
-        "credit": "NMNH - Botany Dept. · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "http://n2t.net/ark:/65665/37f0df618-ea04-4e0b-b12c-c3b889c61791",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "botanical"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-07T21:34:06.244Z",
-      "hash": "289c1892d0283671"
-    },
-    {
-      "id": "onthisday:12-07:574:70f271c6650fd100",
-      "type": "history",
-      "title": "574: Justin II",
-      "summary": "Suffering from mental illness, Eastern Roman emperor Justin II had his general Tiberius proclaimed Caesar, adopting him as his own son.",
-      "body": "Suffering from mental illness, Eastern Roman emperor Justin II had his general Tiberius proclaimed Caesar, adopting him as his own son.",
-      "image": {
-        "src": "data/images/461b3a7d430a7421.jpg",
-        "alt": "Justin II",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Justin_II",
-        "trustTier": "encyclopedic",
-        "date": "12-07"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-07T21:33:33.433Z",
-      "hash": "376b56e5cd0fcfb9",
-      "expires": "2026-12-10T21:33:33.433Z"
-    },
-    {
-      "id": "onthisday:12-07:2014:acc8ef039cda3d8d",
-      "type": "history",
-      "title": "2014: Furry convention",
-      "summary": "The annual furry convention Midwest FurFest was targeted in an unsolved chlorine gas attack.",
-      "body": "The annual furry convention Midwest FurFest was targeted in an unsolved chlorine gas attack.",
-      "image": {
-        "src": "data/images/c02ad34d5d5445d2.jpg",
-        "alt": "Furry convention",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Furry_convention",
-        "trustTier": "encyclopedic",
-        "date": "12-07"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-07T21:33:33.433Z",
-      "hash": "8220864ba01afc43",
-      "expires": "2026-12-10T21:33:33.433Z"
-    },
-    {
-      "id": "onthisday:12-07:1837:457f7d6815da1bf3",
-      "type": "history",
-      "title": "1837: William Lyon Mackenzie",
-      "summary": "British troops swiftly defeated rebels led by William Lyon Mackenzie and Anthony Van Egmond at the Battle of Montgomery's Tavern, the only major confrontation of the Upper Canada Rebellion.",
-      "body": "British troops swiftly defeated rebels led by William Lyon Mackenzie and Anthony Van Egmond at the Battle of Montgomery's Tavern, the only major confrontation of the Upper Canada Rebellion.",
-      "image": {
-        "src": "data/images/b2be2a1186134a9a.jpg",
-        "alt": "William Lyon Mackenzie",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/William_Lyon_Mackenzie",
-        "trustTier": "encyclopedic",
-        "date": "12-07"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-07T21:33:33.433Z",
-      "hash": "dd7b2b96ebbdd389",
-      "expires": "2026-12-10T21:33:33.433Z"
-    },
-    {
-      "id": "wikipedia:3827536",
-      "type": "wiki",
-      "title": "Nureddin al-Atassi",
-      "summary": "Nureddin Mustafa Ali al-Atassi was a Syrian politician who served as the president of Syria from 1966 to 1970. Atassi was the first Syrian president to address the United Nations General Assembly, and the only one until Ahmed al-Sharaa did so in September 2025.",
-      "body": "Nureddin Mustafa Ali al-Atassi was a Syrian politician who served as the president of Syria from 1966 to 1970. Atassi was the first Syrian president to address the United Nations General Assembly, and the only one until Ahmed al-Sharaa did so in September 2025.",
-      "image": {
-        "src": "data/images/6a9c4f8119efd43a.jpg",
-        "alt": "Nureddin al-Atassi",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Nureddin_al-Atassi",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-07T21:33:33.409Z",
-      "hash": "cc89b860ccc98db6"
-    },
-    {
-      "id": "wikipedia:59623979",
-      "type": "wiki",
-      "title": "Michael Elias",
-      "summary": "Michael Herman Elias is an American writer, film director and producer.",
-      "body": "Michael Herman Elias is an American writer, film director and producer.",
-      "image": {
-        "src": "data/images/804cbb3e8facc6af.jpg",
-        "alt": "Michael Elias",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Michael_Elias",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-07T21:33:33.307Z",
-      "hash": "a389e2d76e85b559"
-    },
-    {
-      "id": "wikipedia:9778883",
-      "type": "wiki",
-      "title": "Swarcliffe",
-      "summary": "Swarcliffe, originally the Swarcliffe Estate, is a district of Leeds, West Yorkshire, England. It is 4.9 miles (8 km) east of Leeds city centre, and within the LS14 and LS15 Leeds postcode area. The district falls within the Cross Gates and Whinmoor ward of the Leeds Metropolitan Council.",
-      "body": "Swarcliffe, originally the Swarcliffe Estate, is a district of Leeds, West Yorkshire, England. It is 4.9 miles (8 km) east of Leeds city centre, and within the LS14 and LS15 Leeds postcode area. The district falls within the Cross Gates and Whinmoor ward of the Leeds Metropolitan Council.",
-      "image": {
-        "src": "data/images/ab5833b3aabc162f.jpg",
-        "alt": "Swarcliffe",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Swarcliffe",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-07T21:33:33.207Z",
-      "hash": "e6ab551d2d15693e"
-    },
-    {
-      "id": "wikipedia:55950017",
-      "type": "wiki",
-      "title": "Garzón vive",
-      "summary": "Garzón vive is a Colombian telenovela that premiered on RCN Televisión on 15 January 2018 and ended on 1 June 2018. Created by Juan Carlos Pérez, based on the life of the Colombian comedian, politician and journalist Jaime Garzón. It stars Santiago Alarcón as the titular character.",
-      "body": "Garzón vive is a Colombian telenovela that premiered on RCN Televisión on 15 January 2018 and ended on 1 June 2018. Created by Juan Carlos Pérez, based on the life of the Colombian comedian, politician and journalist Jaime Garzón. It stars Santiago Alarcón as the titular character.",
-      "image": {
-        "src": "data/images/dfaa7be46a54e1fa.jpg",
-        "alt": "Garzón vive",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Garz%C3%B3n_vive",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-07T21:33:33.083Z",
-      "hash": "23a4f9bd74a9d3ff"
-    },
-    {
-      "id": "chess:DWjND",
-      "type": "chess",
-      "title": "Black to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 2159. Find the best line for black.",
-      "body": "Solution, from → to: a5→e5, g2→g3, e5→d4. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "rn2k2r/ppp2ppp/3bpn2/q7/3N2b1/2NP4/PPPBBPPP/R2Q1RK1 b kq - 1 1",
-        "lastMove": "f3d4"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/DWjND",
-        "trustTier": "community",
-        "date": "Sun, 06 Dec 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "opening",
-        "short",
-        "advantage"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-12-06T16:55:16.982Z",
-      "hash": "c52787ee61f12999"
-    },
-    {
-      "id": "trivia:699fc64a54711689",
-      "type": "trivia",
-      "title": "Which famed architect, who died in 2019 aged 102, designed the glass pyramid at the Louvre museum in Paris?",
-      "summary": "Is it: Frank Gehry · Wang Shu · I. M. Pei · Pascale Guédot?",
-      "body": "Answer: I. M. Pei.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "general knowledge"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-06T16:55:12.895Z",
-      "hash": "699fc64a54711689"
-    },
-    {
-      "id": "trivia:a2ea3b336c45d3ca",
-      "type": "trivia",
-      "title": "Which greek god/goddess tossed a golden apple with the words \"for the fairest\" into the middle of the feast of the gods?",
-      "summary": "Is it: Hades · Artemis · Ares · Eris?",
-      "body": "Answer: Eris.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "mythology"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-06T16:55:12.895Z",
-      "hash": "a2ea3b336c45d3ca"
-    },
-    {
-      "id": "trivia:8fa4930243421cf6",
-      "type": "trivia",
-      "title": "What was Rage Against the Machine's debut album?",
-      "summary": "Is it: Bombtrack · The Battle Of Los Angeles · Evil Empire · Rage Against the Machine?",
-      "body": "Answer: Rage Against the Machine.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "music"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-06T16:55:12.895Z",
-      "hash": "8fa4930243421cf6"
-    },
-    {
-      "id": "trivia:edfedd0026994727",
-      "type": "trivia",
-      "title": "What is the official language of Costa Rica?",
-      "summary": "Is it: English · Creole · Portuguese · Spanish?",
-      "body": "Answer: Spanish.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "geography"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-06T16:55:12.895Z",
-      "hash": "edfedd0026994727"
-    },
-    {
-      "id": "passage:gutenberg:11",
-      "type": "passage",
-      "title": "Alice's Adventures in Wonderland",
-      "summary": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?” So she was considering in her own mind (as well as she…",
-      "body": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?” So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her. There was nothing so _very_ remarkable in that; nor did Alice think it so _very_ much out of the way to…",
-      "source": {
-        "name": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/11",
-        "trustTier": "publication",
-        "author": "Lewis Carroll",
-        "date": "1865"
-      },
-      "tags": [
-        "classic",
-        "literature",
-        "fantasy",
-        "childrens"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-06T16:55:12.835Z",
-      "hash": "5161ccae1cb7bb47"
-    },
-    {
-      "id": "passage:gutenberg:1342",
-      "type": "passage",
-      "title": "Pride and Prejudice",
-      "summary": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other…",
-      "body": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters. “My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?” Mr. Bennet replied that he had not. “But it is,” returned she; “for Mrs. Long has just been here, and she told me all about it.” Mr. Bennet made no answer. “Do not you want to know who has taken it?” cried his…",
-      "source": {
-        "name": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/1342",
-        "trustTier": "publication",
-        "author": "Jane Austen",
-        "date": "1813"
-      },
-      "tags": [
-        "classic",
-        "literature",
-        "novel",
-        "romance",
-        "regency"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-06T16:55:12.749Z",
-      "hash": "2c77190f0de913e9"
-    },
-    {
-      "id": "comic:smbc:3d3931af43b3d48c",
-      "type": "comic",
-      "title": "Ego",
-      "summary": "Of course I'm not like this but you probably are.",
-      "image": {
-        "src": "data/images/e5071f7191f36734.jpg",
-        "alt": "Of course I'm not like this but you probably are.",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/ego",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Sun, 06 Dec 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-06T16:55:11.820Z",
-      "hash": "3d3931af43b3d48c"
-    },
-    {
-      "id": "comic:xkcd:2752",
-      "type": "comic",
-      "title": "Salt Dome",
-      "summary": "The US uses hollowed-out salt domes to store the Strategic Petroleum Reserve, and non-hollowed-out ones to store the Strategic Salt Reserve.",
-      "image": {
-        "src": "data/images/976026b2e43f0693.png",
-        "alt": "The US uses hollowed-out salt domes to store the Strategic Petroleum Reserve, and non-hollowed-out ones to store the Strategic Salt Reserve.",
-        "credit": "xkcd #2752 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/2752/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2023-03-20"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-06T16:55:11.701Z",
-      "hash": "a4dc15220fec7757"
-    },
-    {
-      "id": "craft:b84f478de92b76d2",
-      "type": "craft",
-      "title": "Take a ‘Heat Check’ in Jorge Mañes Rubio’s Game of Basketball Made of Glass",
-      "summary": "A series of 24 blown-glass basketballs complement beaded jerseys and trading cards paired with talismans.",
-      "body": "A series of 24 blown-glass basketballs complement beaded jerseys and trading cards paired with talismans.",
-      "image": {
-        "src": "data/images/a6d6bdd2809c973c.jpg",
-        "alt": "Take a ‘Heat Check’ in Jorge Mañes Rubio’s Game of Basketball Made of Glass",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/12/jorge-manes-rubio-heat-check-basketball-glass-exhibition/",
-        "trustTier": "publication",
-        "author": "Kate Mothes",
-        "date": "Thu, 03 Dec 2026 20:00:0"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "basketball",
-        "beads",
-        "glass",
-        "jorge mañes rubio",
-        "mixed media",
-        "sculpture",
-        "sports"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-06T16:55:11.276Z",
-      "hash": "b84f478de92b76d2"
-    },
-    {
-      "id": "word:784de39a42676941",
-      "type": "word",
-      "title": "quintessence",
-      "summary": "Noun: A thing that is the most perfect example of its type; the most perfect embodiment of something; epitome, prototype.",
-      "body": "1. A thing that is the most perfect example of its type; the most perfect embodiment of something; epitome, prototype.\n2. A pure substance.\n3. The essence of a thing in its purest and most concentrated form.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/quintessence",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-06T16:55:10.266Z",
-      "hash": "784de39a42676941"
-    },
-    {
-      "id": "quote:ba5cd50fd9e57a74",
-      "type": "quote",
-      "title": "“Optimism is the one quality more associated with success and happiness than any other.”",
-      "summary": "— Brian Tracy",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Brian_Tracy",
-        "trustTier": "community",
-        "author": "Brian Tracy"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-06T16:55:07.135Z",
-      "hash": "ba5cd50fd9e57a74"
-    },
-    {
-      "id": "quote:92966994ed86f349",
-      "type": "quote",
-      "title": "“Being ignorant is not so much a shame, as being unwilling to learn.”",
-      "summary": "— Benjamin Franklin",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Benjamin_Franklin",
-        "trustTier": "community",
-        "author": "Benjamin Franklin"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-06T16:55:07.135Z",
-      "hash": "92966994ed86f349"
-    },
-    {
-      "id": "quote:144937fae3e4d95c",
-      "type": "quote",
-      "title": "“I skate to where the puck is going to be, not where it has been.”",
-      "summary": "— Wayne Gretzky",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Wayne_Gretzky",
-        "trustTier": "community",
-        "author": "Wayne Gretzky"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-06T16:55:07.135Z",
-      "hash": "144937fae3e4d95c"
-    },
-    {
-      "id": "article:e894bf9a3625dddd",
-      "type": "article",
-      "title": "Rediscovering the Handcart",
-      "summary": "Image: The handcart, equipped with a sail. Photo by Kris De Decker. The human-powered handcart is the oldest of vehicles, and it will likely be the last one around in the future. Of all vehicles, it&rsquo;s the cheapest and least complex to build and use. It offers a large advantage over carrying…",
-      "body": "Image: The handcart, equipped with a sail. Photo by Kris De Decker. The human-powered handcart is the oldest of vehicles, and it will likely be the last one around in the future. Of all vehicles, it&rsquo;s the cheapest and least complex to build and use. It offers a large advantage over carrying a load on your back or dragging it over the ground - the even older concept of the sled. On the other hand, the handcart is cheaper and easier to use than the animal-powered cart. Oxen and donkeys eat more than humans, and they have their own will, which can work against the driver. Like any other…",
-      "image": {
-        "src": "data/images/6d17c143b8bb92d4.png",
-        "alt": "Rediscovering the Handcart",
-        "credit": "Low-Tech Magazine"
-      },
-      "source": {
-        "name": "Low-Tech Magazine",
-        "url": "https://solar.lowtechmagazine.com/2026/04/rediscovering-the-handcart/",
-        "trustTier": "publication",
-        "date": "Wed, 22 Apr 2026 00:00:0"
-      },
-      "tags": [
-        "technology",
-        "sustainability",
-        "history"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-06T16:55:01.716Z",
-      "hash": "e894bf9a3625dddd"
-    },
-    {
-      "id": "article:bc8217b37bbad6d7",
-      "type": "article",
-      "title": "The NAME of it all",
-      "summary": "In a 7/17/2025 podcast \"The Razor-Thin Line Between Conspiracy Theory and Actual Conspiracy\", here's how Adrienne LaFrance re-opens the conversation after a commercial break: Your browser does not support the audio element. Let’s talk for a moment about the Donald Trump of it all. \"How Our…",
-      "body": "In a 7/17/2025 podcast \"The Razor-Thin Line Between Conspiracy Theory and Actual Conspiracy\", here's how Adrienne LaFrance re-opens the conversation after a commercial break: Your browser does not support the audio element. Let’s talk for a moment about the Donald Trump of it all. \"How Our Reporters Distinguish Hype From Facts in the SpaceX I.P.O.\", […]",
-      "source": {
-        "name": "Language Log",
-        "url": "https://languagelog.ldc.upenn.edu/nll/?p=74722&utm_source=rss&utm_medium=rss&utm_campaign=the-name-of-it-all",
-        "trustTier": "community",
-        "author": "Mark Liberman",
-        "date": "Sat, 05 Dec 2026 10:35:5"
-      },
-      "tags": [
-        "linguistics",
-        "language",
-        "language and culture"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-06T16:55:01.102Z",
-      "hash": "bc8217b37bbad6d7"
-    },
-    {
-      "id": "article:6def8fe8f34bd66a",
-      "type": "article",
-      "title": "Some more things about Django I've been enjoying",
-      "summary": "Hello! I&rsquo;m on a funny journey right now where I&rsquo;m trying to learn how to make websites in a sort of 2010 style, where I have an SQL database and render some HTML on the backend. It&rsquo;s kind of an interesting journey because it doesn&rsquo;t necessarily feel &ldquo;easy&rdquo; to me…",
-      "body": "Hello! I&rsquo;m on a funny journey right now where I&rsquo;m trying to learn how to make websites in a sort of 2010 style, where I have an SQL database and render some HTML on the backend. It&rsquo;s kind of an interesting journey because it doesn&rsquo;t necessarily feel &ldquo;easy&rdquo; to me to make websites in this way: I never learned how to do it in the 2000s or 2010s, and there&rsquo;s a lot I need to learn. So here are some Django features that make building this kind of site feel more achievable than when I was trying and failing to use Go&rsquo;s standard library or Flask. And…",
-      "source": {
-        "name": "Julia Evans",
-        "url": "https://jvns.ca/blog/2026/07/21/more-nice-django-things/",
-        "trustTier": "community",
-        "date": "2026-07-21T00:00:00+00:0"
-      },
-      "tags": [
-        "programming",
-        "computers",
-        "technology"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-06T16:54:57.710Z",
-      "hash": "6def8fe8f34bd66a"
-    },
-    {
-      "id": "article:9ebfd72d3c08c2ed",
-      "type": "article",
-      "title": "Replacing the old battery on rechargeable bike lights",
-      "summary": "Hello! Recently I needed bike lights for my bike. And I remembered that I already had rechargeable bike lights that I bought ten years ago, that I hadn&rsquo;t tried in a long time. I tried to recharge them, but after fully charging them, they only worked for maybe 5 minutes before they turned off…",
-      "body": "Hello! Recently I needed bike lights for my bike. And I remembered that I already had rechargeable bike lights that I bought ten years ago, that I hadn&rsquo;t tried in a long time. I tried to recharge them, but after fully charging them, they only worked for maybe 5 minutes before they turned off again. I don&rsquo;t know much about electronics, but I&rsquo;ve been curious about whether it&rsquo;s possible to fix old electronics for a long time, and this seemed like the perfect repair project because I might just need to replace the battery. So I went to the local queer makerspace where…",
-      "image": {
-        "src": "data/images/ea6d089cb287f835.png",
-        "alt": "Replacing the old battery on rechargeable bike lights",
-        "credit": "Julia Evans"
-      },
-      "source": {
-        "name": "Julia Evans",
-        "url": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
-        "trustTier": "community",
-        "date": "2026-09-27T00:00:00+00:0"
-      },
-      "tags": [
-        "programming",
-        "computers",
-        "technology"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-06T16:54:57.710Z",
-      "hash": "9ebfd72d3c08c2ed"
-    },
-    {
-      "id": "article:dfdc0e1cf7bba4f9",
-      "type": "article",
-      "title": "What It’s Like to Be an Owl",
-      "summary": "“We need another and a wiser and perhaps a more mystical concept of animals,” the great nature writer Henry Beston wrote in his lovely century-old meditation on otherness and the web of life. “In a world older and more complete than ours they move finished and complete, gifted with extensions of…",
-      "body": "“We need another and a wiser and perhaps a more mystical concept of animals,” the great nature writer Henry Beston wrote in his lovely century-old meditation on otherness and the web of life. “In a world older and more complete than ours they move finished and complete, gifted with extensions of the senses we have lost or never attained, living by voices we shall never hear.” In the century since, we have come to unravel some of the wonders of the non-human sensorium — from the tetrachromatic vision of bees to the choral communication of migrating birds to the magnificent… read article",
-      "image": {
-        "src": "data/images/896a0d417a18cf20.jpg",
-        "alt": "What It’s Like to Be an Owl",
-        "credit": "The Marginalian"
-      },
-      "source": {
-        "name": "The Marginalian",
-        "url": "https://www.themarginalian.org/2026/12/03/owls-auditory-map/",
-        "trustTier": "publication",
-        "author": "Maria Popova",
-        "date": "Thu, 03 Dec 2026 14:51:4"
-      },
-      "tags": [
-        "ideas",
-        "literature",
-        "art",
-        "philosophy",
-        "culture",
-        "science",
-        "books"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-06T16:54:56.583Z",
-      "hash": "dfdc0e1cf7bba4f9"
-    },
-    {
-      "id": "article:000913519eb1f8cd",
-      "type": "article",
-      "title": "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
-      "summary": "The post A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return. appeared first on ProPublica.",
-      "body": "The post A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return. appeared first on ProPublica.",
-      "image": {
-        "src": "data/images/8d49129dec98113c.jpg",
-        "alt": "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
-        "credit": "ProPublica"
-      },
-      "source": {
-        "name": "ProPublica",
-        "url": "https://www.propublica.org/article/private-school-enrollment-contracts-expulsions",
-        "trustTier": "publication",
-        "author": "Jennifer Berry Hawes",
-        "date": "Sat, 05 Dec 2026 10:00:0"
-      },
-      "tags": [
-        "investigative",
-        "news",
-        "accountability",
-        "education"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-06T16:54:56.090Z",
-      "hash": "000913519eb1f8cd",
-      "expires": "2027-03-06T16:54:56.090Z"
-    },
-    {
-      "id": "article:605c75f52a39da77",
-      "type": "article",
-      "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
-      "summary": "The post Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care appeared first on ProPublica.",
-      "body": "The post Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care appeared first on ProPublica.",
-      "image": {
-        "src": "data/images/50cba825ef09e18e.jpg",
-        "alt": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
-        "credit": "ProPublica"
-      },
-      "source": {
-        "name": "ProPublica",
-        "url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
-        "trustTier": "publication",
-        "author": "Eric Umansky",
-        "date": "Fri, 04 Dec 2026 22:25:0"
-      },
-      "tags": [
-        "investigative",
-        "news",
-        "accountability",
-        "health care",
-        "military",
-        "politics"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-06T16:54:56.090Z",
-      "hash": "605c75f52a39da77",
-      "expires": "2027-03-06T16:54:56.090Z"
-    },
-    {
-      "id": "article:da3572306520ed34",
-      "type": "article",
-      "title": "“Here we stand. We can do no other.”",
-      "summary": "There are two chief goods the College seeks: civil and religious liberty and intelligent piety. It seeks them through sound learning.",
-      "body": "There are two chief goods the College seeks: civil and religious liberty and intelligent piety. It seeks them through sound learning.",
-      "image": {
-        "src": "data/images/954d1236b22d210c.jpg",
-        "alt": "“Here we stand. We can do no other.”",
-        "credit": "Imprimis"
-      },
-      "source": {
-        "name": "Imprimis",
-        "url": "https://imprimis.hillsdale.edu/here-we-stand-we-can-do-no-other/",
-        "trustTier": "publication",
-        "author": "Larry P. Arnn",
-        "date": "Thu, 03 Dec 2026 16:45:4"
-      },
-      "tags": [
-        "ideas",
-        "liberty",
-        "lecture",
-        "conservatism",
-        "education",
-        "government",
-        "history",
-        "religion"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-06T16:54:55.564Z",
-      "hash": "da3572306520ed34"
-    },
-    {
-      "id": "greek:e41ea3017c23bcd8",
-      "type": "greek",
-      "title": "εἰμί",
-      "summary": "εἰμί — “I am” · verb",
-      "body": "Note: irregular; 3sg ἐστίν; learn paradigm early\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%B5%E1%BC%B0%CE%BC%CE%AF#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "verb"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-06T16:54:54.076Z",
-      "hash": "e41ea3017c23bcd8"
     },
     {
       "id": "curated:handwriting-beats-typing",

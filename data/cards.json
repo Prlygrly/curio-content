@@ -1,7 +1,906 @@
 {
-  "generatedAt": "2026-12-21T17:43:25.394Z",
+  "generatedAt": "2026-12-22T15:41:08.151Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:zEkxA",
+      "type": "chess",
+      "title": "White to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 1839. Find the best line for white.",
+      "body": "Solution, from → to: c1→c5, a5→c7, c5→c6, c7→c6, b2→c2, c6→c2, b1→c2. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "2kr3r/pp2Qp2/2b2P2/q1p4p/8/4P3/PR2B3/1KR5 w - - 1 1",
+        "lastMove": "g2c6"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/zEkxA",
+        "trustTier": "community",
+        "date": "Tue, 22 Dec 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "middlegame",
+        "advantage",
+        "verylong",
+        "pin"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-22T15:41:02.110Z",
+      "hash": "44675ff037a949b5"
+    },
+    {
+      "id": "trivia:498769c020ad4c38",
+      "type": "trivia",
+      "title": "The Swedish word \"Grunka\" means what in English?",
+      "summary": "Is it: Thing · People · Place · Pineapple?",
+      "body": "Answer: Thing.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "general knowledge"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-22T15:40:58.987Z",
+      "hash": "498769c020ad4c38"
+    },
+    {
+      "id": "trivia:477ee15e3e5db702",
+      "type": "trivia",
+      "title": "Which one of the following is not made by Ford?",
+      "summary": "Is it: F-150 · Fusion · Camry · Model A?",
+      "body": "Answer: Camry.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "vehicles"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:58.987Z",
+      "hash": "477ee15e3e5db702"
+    },
+    {
+      "id": "trivia:d2cbf1fa7e4cd7b7",
+      "type": "trivia",
+      "title": "What's the race of Invincible's father?",
+      "summary": "Is it: Viltrumite · Kryptonian · Kree · Irken?",
+      "body": "Answer: Viltrumite.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "comics"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:58.987Z",
+      "hash": "d2cbf1fa7e4cd7b7"
+    },
+    {
+      "id": "trivia:cbc15830305e45b6",
+      "type": "trivia",
+      "title": "In Avengers: Infinity War, where was the Soul Stone located?",
+      "summary": "Is it: Knowhere · Vormir · Asgard · Xandar?",
+      "body": "Answer: Vormir.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "film"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:58.987Z",
+      "hash": "cbc15830305e45b6"
+    },
+    {
+      "id": "comic:xkcd:1896",
+      "type": "comic",
+      "title": "Active Ingredients Only",
+      "summary": "Contains the active ingredients from all competing cold medicines, plus the medicines for headaches, arthritis, insomnia, indigestion, and more, because who wants THOSE things?",
+      "image": {
+        "src": "data/images/ebf0aa03ea952bcb.png",
+        "alt": "Contains the active ingredients from all competing cold medicines, plus the medicines for headaches, arthritis, insomnia, indigestion, and more, because who wants THOSE things?",
+        "credit": "xkcd #1896 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/1896/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2017-09-29"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-22T15:40:55.586Z",
+      "hash": "4b23c88322912032"
+    },
+    {
+      "id": "food:d258b7bffb52bf83",
+      "type": "food",
+      "title": "Sheet Pan Frittata",
+      "summary": "You don't need much to make a good sheet pan frittata. This one starts with a dusting of lemon zest across a sheet pan, and uses a simple egg, cream, salt and pepper base. Continue reading Sheet Pan Frittata on 101 Cookbooks",
+      "body": "You don't need much to make a good sheet pan frittata. This one starts with a dusting of lemon zest across a sheet pan, and uses a simple egg, cream, salt and pepper base. Continue reading Sheet Pan Frittata on 101 Cookbooks",
+      "image": {
+        "src": "data/images/7a5bdb67de3abca7.jpg",
+        "alt": "Sheet Pan Frittata",
+        "credit": "101 Cookbooks"
+      },
+      "source": {
+        "name": "101 Cookbooks",
+        "url": "https://www.101cookbooks.com/sheet-pan-frittata/",
+        "trustTier": "community",
+        "author": "Heidi Swanson",
+        "date": "Fri, 27 Nov 2026 23:47:5"
+      },
+      "tags": [
+        "cooking",
+        "recipe",
+        "food",
+        "100+ vegetarian recipes",
+        "breakfast recipes",
+        "dinner ideas",
+        "gluten free recipes",
+        "low carb recipes",
+        "main course recipes",
+        "quick recipes"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:55.146Z",
+      "hash": "d258b7bffb52bf83"
+    },
+    {
+      "id": "craft:58ae35137234f7a1",
+      "type": "craft",
+      "title": "Christopher Dormoy’s ‘Round and Round’ Timelapse Embraces the Cyclical Seasons",
+      "summary": "Some of the shots were created by leaving a camera running continuously for more than a week.",
+      "body": "Some of the shots were created by leaving a camera running continuously for more than a week.",
+      "image": {
+        "src": "data/images/bf67ea14f3c75fe1.gif",
+        "alt": "Christopher Dormoy’s ‘Round and Round’ Timelapse Embraces the Cyclical Seasons",
+        "credit": "Colossal"
+      },
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/12/christopher-dormoy-round-and-round-timelapse-ice-video/",
+        "trustTier": "publication",
+        "author": "Kate Mothes",
+        "date": "Tue, 22 Dec 2026 14:43:5"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "film",
+        "nature",
+        "christopher dormoy",
+        "ice",
+        "plants",
+        "short film",
+        "timelapse"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:55.020Z",
+      "hash": "58ae35137234f7a1"
+    },
+    {
+      "id": "craft:7240594520061c71",
+      "type": "craft",
+      "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
+      "summary": "\"First Light\" is an immersive structure made of steel and iridescent acrylic panels.",
+      "body": "\"First Light\" is an immersive structure made of steel and iridescent acrylic panels.",
+      "image": {
+        "src": "data/images/4f6ce5d72eddafb6.jpg",
+        "alt": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
+        "credit": "Colossal"
+      },
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
+        "trustTier": "publication",
+        "author": "Kate Mothes",
+        "date": "Mon, 21 Dec 2026 20:00:0"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "architecture",
+        "color",
+        "immersive",
+        "light",
+        "plastic",
+        "poh sin studio",
+        "public art"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:55.020Z",
+      "hash": "7240594520061c71"
+    },
+    {
+      "id": "word:784de39a42676941",
+      "type": "word",
+      "title": "quintessence",
+      "summary": "Noun: A thing that is the most perfect example of its type; the most perfect embodiment of something; epitome, prototype.",
+      "body": "1. A thing that is the most perfect example of its type; the most perfect embodiment of something; epitome, prototype.\n2. A pure substance.\n3. The essence of a thing in its purest and most concentrated form.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/quintessence",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:54.543Z",
+      "hash": "784de39a42676941"
+    },
+    {
+      "id": "word:9446ae7742ed7ca7",
+      "type": "word",
+      "title": "anagnorisis",
+      "summary": "Noun: The moment in the plot of a drama in which the hero makes a discovery that explains previously unexplained events or situations; a denouement.",
+      "body": "1. The moment in the plot of a drama in which the hero makes a discovery that explains previously unexplained events or situations; a denouement.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/anagnorisis",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:53.950Z",
+      "hash": "9446ae7742ed7ca7"
+    },
+    {
+      "id": "word:1d256e9ad20cece2",
+      "type": "word",
+      "title": "catharsis",
+      "summary": "Noun: A release of emotional tension after an overwhelming vicarious experience, resulting in the purging or purification of the emotions, as through watching a dramatic production (especially a tragedy).",
+      "body": "1. A release of emotional tension after an overwhelming vicarious experience, resulting in the purging or purification of the emotions, as through watching a dramatic production (especially a tragedy).\n2. Any release of emotional tension to the same effect, more widely.\n3. A purification or cleansing, especially emotional.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/catharsis",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:52.548Z",
+      "hash": "1d256e9ad20cece2"
+    },
+    {
+      "id": "quote:e1abf011030239d6",
+      "type": "quote",
+      "title": "“The road to success and the road to failure are almost exactly the same.”",
+      "summary": "— Colin R. Davis",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Colin_R._Davis",
+        "trustTier": "community",
+        "author": "Colin R. Davis"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:52.284Z",
+      "hash": "e1abf011030239d6"
+    },
+    {
+      "id": "quote:d9581bce0d1e652c",
+      "type": "quote",
+      "title": "“If fear is too strong, the genius is suppressed.”",
+      "summary": "— Robert Kiyosaki",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Robert_Kiyosaki",
+        "trustTier": "community",
+        "author": "Robert Kiyosaki"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:52.284Z",
+      "hash": "d9581bce0d1e652c"
+    },
+    {
+      "id": "quote:1872998c31641f23",
+      "type": "quote",
+      "title": "“It is far easier to start something than it is to finish it.”",
+      "summary": "— Amelia Earhart",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Amelia_Earhart",
+        "trustTier": "community",
+        "author": "Amelia Earhart"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:52.284Z",
+      "hash": "1872998c31641f23"
+    },
+    {
+      "id": "article:e894bf9a3625dddd",
+      "type": "article",
+      "title": "Rediscovering the Handcart",
+      "summary": "Image: The handcart, equipped with a sail. Photo by Kris De Decker. The human-powered handcart is the oldest of vehicles, and it will likely be the last one around in the future. Of all vehicles, it&rsquo;s the cheapest and least complex to build and use. It offers a large advantage over carrying…",
+      "body": "Image: The handcart, equipped with a sail. Photo by Kris De Decker. The human-powered handcart is the oldest of vehicles, and it will likely be the last one around in the future. Of all vehicles, it&rsquo;s the cheapest and least complex to build and use. It offers a large advantage over carrying a load on your back or dragging it over the ground - the even older concept of the sled. On the other hand, the handcart is cheaper and easier to use than the animal-powered cart. Oxen and donkeys eat more than humans, and they have their own will, which can work against the driver. Like any other…",
+      "image": {
+        "src": "data/images/6d17c143b8bb92d4.png",
+        "alt": "Rediscovering the Handcart",
+        "credit": "Low-Tech Magazine"
+      },
+      "source": {
+        "name": "Low-Tech Magazine",
+        "url": "https://solar.lowtechmagazine.com/2026/04/rediscovering-the-handcart/",
+        "trustTier": "publication",
+        "date": "Wed, 22 Apr 2026 00:00:0"
+      },
+      "tags": [
+        "technology",
+        "sustainability",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:48.325Z",
+      "hash": "e894bf9a3625dddd"
+    },
+    {
+      "id": "article:c7c2e1666ae66f3a",
+      "type": "article",
+      "title": "I have to get this out of a browser tab bc I’ve decided...",
+      "summary": "I have to get this out of a browser tab bc I’ve decided I’m not going to watch it. But an extremely busy friend sent this to me saying that he’d watched the whole thing, *all five hours*, and that I had to see it. Like man, I haven’t seen Seven Samurai yet…",
+      "body": "I have to get this out of a browser tab bc I’ve decided I’m not going to watch it. But an extremely busy friend sent this to me saying that he’d watched the whole thing, *all five hours*, and that I had to see it. Like man, I haven’t seen Seven Samurai yet…",
+      "source": {
+        "name": "Kottke",
+        "url": "https://kottke.org/26/12/0050200-ive-decided-im-not-going-",
+        "trustTier": "community",
+        "author": "Jason Kottke",
+        "date": "2026-12-21T21:30:00Z"
+      },
+      "tags": [
+        "curiosities",
+        "culture",
+        "design"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:43.949Z",
+      "hash": "c7c2e1666ae66f3a"
+    },
+    {
+      "id": "article:618ca93f7bc26e9a",
+      "type": "article",
+      "title": "Ae, ae, ae! Case Syncretism in Latin",
+      "summary": "JOSEY WRIGHT Why are so many Latin endings identical? Continue reading Ae, ae, ae! Case Syncretism in Latin",
+      "body": "JOSEY WRIGHT Why are so many Latin endings identical? Continue reading Ae, ae, ae! Case Syncretism in Latin",
+      "image": {
+        "src": "data/images/386b8360e142c937.png",
+        "alt": "Ae, ae, ae! Case Syncretism in Latin",
+        "credit": "Antigone Journal"
+      },
+      "source": {
+        "name": "Antigone Journal",
+        "url": "https://antigonejournal.com/2026/12/latin-case-syncretism/",
+        "trustTier": "publication",
+        "author": "Antigone",
+        "date": "Sun, 20 Dec 2026 21:06:5"
+      },
+      "tags": [
+        "classics",
+        "greek",
+        "antiquity",
+        "history",
+        "latin language"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:43.165Z",
+      "hash": "618ca93f7bc26e9a"
+    },
+    {
+      "id": "article:5687ba003db02103",
+      "type": "article",
+      "title": "This Week in Canada: If Someone Says ‘Don’t Worry,’ It’s Time to Worry",
+      "summary": "In the latest This Week in Canada newsletter: desperately seeking solace after the government’s 19,000-word cyberattack warning, new questions about a 1980 synagogue bombing, an elementary school bans cartwheels, and more.",
+      "body": "In the latest This Week in Canada newsletter: desperately seeking solace after the government’s 19,000-word cyberattack warning, new questions about a 1980 synagogue bombing, an elementary school bans cartwheels, and more.",
+      "image": {
+        "src": "data/images/2bd9f3d67fa16448.jpg",
+        "alt": "This Week in Canada: If Someone Says ‘Don’t Worry,’ It’s Time to Worry",
+        "credit": "The Free Press"
+      },
+      "source": {
+        "name": "The Free Press",
+        "url": "https://www.thefp.com/p/this-week-in-canada-if-someone-says-dont-worry-time-to-worry",
+        "trustTier": "publication",
+        "author": "Rupa Subramanya",
+        "date": "Tue, 22 Dec 2026 14:02:3"
+      },
+      "tags": [
+        "news",
+        "culture",
+        "opinion"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:42.883Z",
+      "hash": "5687ba003db02103",
+      "expires": "2027-01-21T15:40:42.883Z"
+    },
+    {
+      "id": "article:f2daa05d699c2a4f",
+      "type": "article",
+      "title": "On the Road With a Relic of St. Francis of Assisi",
+      "summary": "In late November, a cloth soaked in the blood of St. Francis of Assisi arrived in America for a cross-country road trip. To honor the 800th anniversary of the saint’s death, Franciscan Friars Charities is exhibiting the artifact at churches and missions in 11 U.S. cities, starting in Santa Barbara…",
+      "body": "In late November, a cloth soaked in the blood of St. Francis of Assisi arrived in America for a cross-country road trip. To honor the 800th anniversary of the saint’s death, Franciscan Friars Charities is exhibiting the artifact at churches and missions in 11 U.S. cities, starting in Santa Barbara and ending in New York. This marks the first time the relic has left Italy and perhaps the only time many Americans will ever get to see it in person. In life, St. Francis renounced his inheritance to travel across Italy and the Middle East, caring for the sick and poor, repairing churches, and…",
+      "image": {
+        "src": "data/images/a7035e82c36597e7.jpg",
+        "alt": "On the Road With a Relic of St. Francis of Assisi",
+        "credit": "Atlas Obscura"
+      },
+      "source": {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/articles/st-francis-relic-tour-across-america",
+        "trustTier": "publication",
+        "author": "Holyn Thigpen",
+        "date": "Mon, 21 Dec 2026 17:06:0"
+      },
+      "tags": [
+        "curiosities",
+        "places",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:42.506Z",
+      "hash": "f2daa05d699c2a4f"
+    },
+    {
+      "id": "article:be86e805d628c406",
+      "type": "article",
+      "title": "*The Race for Rare Earths*",
+      "summary": "The author is Keith Bradsher (of the NYT) and the subtitle is Why China is Winning the Contest for the World’s Most Critical Resources. This forthcoming book is clearly the best I have seen on its topic, and it also has plenty of (good) economic reasoning. The reader also learns how much of the…",
+      "body": "The author is Keith Bradsher (of the NYT) and the subtitle is Why China is Winning the Contest for the World’s Most Critical Resources. This forthcoming book is clearly the best I have seen on its topic, and it also has plenty of (good) economic reasoning. The reader also learns how much of the rare […] The post *The Race for Rare Earths* appeared first on Marginal REVOLUTION.",
+      "source": {
+        "name": "Marginal Revolution",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&utm_medium=rss&utm_campaign=the-race-for-rare-earths",
+        "trustTier": "community",
+        "author": "Tyler Cowen",
+        "date": "Tue, 22 Dec 2026 06:11:1"
+      },
+      "tags": [
+        "economics",
+        "ideas",
+        "blog",
+        "books",
+        "history",
+        "law",
+        "political science"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:41.196Z",
+      "hash": "be86e805d628c406"
+    },
+    {
+      "id": "article:b60d5730f6bfca59",
+      "type": "article",
+      "title": "Lost and found",
+      "summary": "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar- by Aeon VideoWatch on Aeon",
+      "body": "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar- by Aeon VideoWatch on Aeon",
+      "image": {
+        "src": "data/images/87b037e352c4c626.jpg",
+        "alt": "Lost and found",
+        "credit": "Aeon"
+      },
+      "source": {
+        "name": "Aeon",
+        "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
+        "trustTier": "publication",
+        "author": "Aeon Video",
+        "date": "Mon, 21 Dec 2026 11:01:0"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "philosophy"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:39.926Z",
+      "hash": "b60d5730f6bfca59"
+    },
+    {
+      "id": "article:05c0f5e237c227b5",
+      "type": "article",
+      "title": "Mapping our dynamic minds",
+      "summary": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible- by Morten L Kringelbach & Gustavo DecoRead on Aeon",
+      "body": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible- by Morten L Kringelbach & Gustavo DecoRead on Aeon",
+      "image": {
+        "src": "data/images/aeedb022002d930f.jpg",
+        "alt": "Mapping our dynamic minds",
+        "credit": "Aeon"
+      },
+      "source": {
+        "name": "Aeon",
+        "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+        "trustTier": "publication",
+        "author": "Morten L Kringelbach & Gustavo Deco",
+        "date": "Tue, 22 Dec 2026 11:00:0"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "philosophy"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:39.925Z",
+      "hash": "05c0f5e237c227b5"
+    },
+    {
+      "id": "greek:a3fb4baa29941699",
+      "type": "greek",
+      "title": "ἀγαθός",
+      "summary": "ἀγαθός, -ή, -όν — “good” · adjective",
+      "body": "Note: declines like 2-1-2 (masc 2nd / fem 1st / neut 2nd)\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CE%B3%CE%B1%CE%B8%CF%8C%CF%82#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "adjective"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:39.789Z",
+      "hash": "a3fb4baa29941699"
+    },
+    {
+      "id": "greek:074bd106f5f7a96a",
+      "type": "greek",
+      "title": "ἔχω",
+      "summary": "ἔχω — “I have” · verb",
+      "body": "Note: regular -ω verb; 3sg ἔχει\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%E1%BC%94%CF%87%CF%89#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "verb"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:39.789Z",
+      "hash": "074bd106f5f7a96a"
+    },
+    {
+      "id": "poetry:01a6bffa97480c8d",
+      "type": "poem",
+      "title": "Israfel",
+      "summary": "In Heaven a spirit doth dwell\n  \"Whose heart-strings are a lute;\"\nNone sing so wildly well\nAs the angel Israfel,",
+      "body": "In Heaven a spirit doth dwell\n  \"Whose heart-strings are a lute;\"\nNone sing so wildly well\nAs the angel Israfel,\nAnd the giddy Stars (so legends tell),\nCeasing their hymns, attend the spell\n  Of his voice, all mute.\n\nTottering above\n  In her highest noon,\n  The enamoured Moon\nBlushes with love,\n  While, to listen, the red levin\n  (With the rapid Pleiads, even,\n  Which were seven),\n  Pauses in Heaven.\n\nAnd they say (the starry choir\n  And the other listening things)\nThat Israfeli's fire\nIs owing to that lyre\n  By which he sits and sings--\nThe trembling living wire\nOf those unusual strings.\n\nBut the skies that angel trod,\n  Where deep thoughts are a duty--\nWhere Love's a grow-up God--\n  Where the Houri glances are\nImbued with all the beauty\n  Which we worship in a star.\n\nTherefore, thou art not wrong,\n  Israfeli, who despisest\nAn unimpassioned song;\nTo thee the laurels belong,\n  Best bard, because the wisest!\nMerrily live and long!\n\nThe ecstasies above\n  With thy burning measures suit--\nThy grief, thy joy, thy hate, thy love,\n  With the fervor of thy lute--\n  Well may the stars be mute!\n\nYes, Heaven is thine; but this\n  Is a world of sweets and sours;\n  Our flowers are merely--flowers,\nAnd the shadow of thy perfect bliss\n  Is the sunshine of ours.\n\nIf I could dwell\nWhere Israfel\n  Hath dwelt, and he where I,\nHe might not sing so wildly well\n  A mortal melody,\nWhile a bolder note than this might swell\n  From my lyre within the sky.",
+      "source": {
+        "name": "Edgar Allan Poe · PoetryDB",
+        "url": "https://poetrydb.org/title/Israfel",
+        "trustTier": "community",
+        "author": "Edgar Allan Poe"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:39.787Z",
+      "hash": "01a6bffa97480c8d"
+    },
+    {
+      "id": "poetry:2ee63bd20570929e",
+      "type": "poem",
+      "title": "Locksley Hall",
+      "summary": "Comrades, leave me here a little, while as yet 't is early morn:\nLeave me here, and when you want me, sound upon the bugle-horn.\n'T is the place, and all around it, as of old, the curlews call,\nDreary gleams about the moorland flying over…",
+      "body": "Comrades, leave me here a little, while as yet 't is early morn:\nLeave me here, and when you want me, sound upon the bugle-horn.\n\n'T is the place, and all around it, as of old, the curlews call,\nDreary gleams about the moorland flying over Locksley Hall;\n\nLocksley Hall, that in the distance overlooks the sandy tracts,\nAnd the hollow ocean-ridges roaring into cataracts.\n\nMany a night from yonder ivied casement, ere I went to rest,\nDid I look on great Orion sloping slowly to the West.\n\nMany a night I saw the Pleiads, rising thro' the mellow shade,\nGlitter like a swarm of fire-flies tangled in a silver braid.\n\nHere about the beach I wander'd, nourishing a youth sublime\nWith the fairy tales of science, and the long result of Time;\n\nWhen the centuries behind me like a fruitful land reposed;\nWhen I clung to all the present for the promise that it closed:\n\nWhen I dipt into the future far as human eye could see;\nSaw the Vision of the world and all the wonder that would be.--\n\nIn the Spring a fuller crimson comes upon the robin's breast;\nIn the Spring the wanton lapwing gets himself another crest;\n\nIn the Spring a livelier iris changes on the burnish'd dove;\nIn the Spring a young man's fancy lightly turns to thoughts of love.\n\nThen her cheek was pale and thinner than should be for one so young,\nAnd her eyes on all my motions with a mute observance hung.\n\nAnd I said, \"My cousin Amy, speak, and speak the truth to me,\nTrust me, cousin, all the current of my being sets to thee.\"\n\nOn her pallid cheek and forehead came a colour and a light,\nAs I have seen the rosy red flushing in the northern night.\n\nAnd she turn'd--her bosom shaken with a sudden storm of sighs--\nAll the spirit deeply dawning in the dark of hazel eyes--\n\nSaying, \"I have hid my feelings, fearing they should do me wrong\";\nSaying, \"Dost thou love me, cousin?\" weeping, \"I have loved thee long.\"\n\nLove took up the glass of Time, and turn'd it in his glowing hands;\nEvery moment, lightly shaken, ran itself in golden sands.\n\nLove took up the harp of Life, and smote on all the chords with might;\nSmote the chord of Self, that, trembling, pass'd in music out of sight.\n\nMany a morning on the moorland did we hear the copses ring,\nAnd her whisper throng'd my pulses with the fulness of the Spring.\n\nMany an evening by the waters did we watch the stately ships,\nAnd our spirits rush'd together at the touching of the lips.\n\nO my cousin, shallow-hearted! O my Amy, mine no more!\nO the dreary, dreary moorland! O the barren, barren shore!\n\nFalser than all fancy fathoms, falser than all songs have sung,\nPuppet to a father's threat, and servile to a shrewish tongue!\n\nIs it well to wish thee happy?--having known me--to decline\nOn a range of lower feelings and a narrower heart than mine!\n\nYet it shall be; thou shalt lower to his level day by day,\nWhat is fine within thee growing coarse to sympathize with clay.\n\nAs the husband is, the wife is: thou art mated with a clown,\nAnd the grossness of his nature will have weight to drag thee down.\n\nHe will hold thee, when his passion shall have spent its novel force,\nSomething better than his dog, a little dearer than his horse.\n\nWhat is this? his eyes are heavy; think not they are glazed with wine.\nGo to him, it is thy duty, kiss him, take his hand in thine.\n\nIt may be my lord is weary, that his brain is overwrought:\nSoothe him with thy finer fancies, touch him with thy lighter thought.\n\nHe will answer to the purpose, easy things to understand--\nBetter thou wert dead before me, tho' I slew thee with my hand!\n\nBetter thou and I were lying, hidden from the heart's disgrace,\nRoll'd in one another's arms, and silent in a last embrace.\n\nCursed be the social wants that sin against the strength of youth!\nCursed be the social lies that warp us from the living truth!\n\nCursed be the sickly forms that err from honest Nature's rule!\nCursed be the gold that gilds the straiten'd forehead of the fool!\n\nWell--'t is well that I should bluster!--Hadst thou less unworthy proved--\nWould to God--for I had loved thee more than ever wife was loved.\n\nAm I mad, that I should cherish that which bears but bitter fruit?\nI will pluck it from my bosom, tho' my heart be at the root.\n\nNever, tho' my mortal summers to such length of years should come\nAs the many-winter'd crow that leads the clanging rookery home.\n\nWhere is comfort? in division of the records of the mind?\nCan I part her from herself, and love her, as I knew her, kind?\n\nI remember one that perish'd; sweetly did she speak and move;\nSuch a one do I remember, whom to look at was to love.\n\nCan I think of her as dead, and love her for the love she bore?\nNo--she never loved me truly; love is love for evermore.\n\nComfort? comfort scorn'd of devils! this is truth the poet sings,\nThat a sorrow's crown of sorrow is remembering happier things.\n\nDrug thy memories, lest thou learn it, lest thy heart be put to proof,\nIn the dead unhappy night, and when the rain is on the roof.\n\nLike a dog, he hunts in dreams, and thou art staring at the wall,\nWhere the dying night-lamp flickers, and the shadows rise and fall.\n\nThen a hand shall pass before thee, pointing to his drunken sleep,\nTo thy widow'd marriage-pillows, to the tears that thou wilt weep.\n\nThou shalt hear the \"Never, never,\" whisper'd by the phantom years,\nAnd a song from out the distance in the ringing of thine ears;\n\nAnd an eye shall vex thee, looking ancient kindness on thy pain.\nTurn thee, turn thee on thy pillow; get thee to thy rest again.\n\nNay, but Nature brings thee solace; for a tender voice will cry.\n'T is a purer life than thine, a lip to drain thy trouble dry.\n\nBaby lips will laugh me down; my latest rival brings thee rest.\nBaby fingers, waxen touches, press me from the mother's breast.\n\nO, the child too clothes the father with a dearness not his due.\nHalf is thine and half is his: it will be worthy of the two.\n\nO, I see thee old and formal, fitted to thy petty part,\nWith a little hoard of maxims preaching down a daughter's heart.\n\n\"They were dangerous guides the feelings--she herself was not exempt--\nTruly, she herself had suffer'd\"--Perish in thy self-contempt!\n\nOverlive it--lower yet--be happy! wherefore should I care?\nI myself must mix with action, lest I wither by despair.\n\nWhat is that which I should turn to, lighting upon days like these?\nEvery door is barr'd with gold, and opens but to golden keys.\n\nEvery gate is throng'd with suitors, all the markets overflow.\nI have but an angry fancy; what is that which I should do?\n\nI had been content to perish, falling on the foeman's ground,\nWhen the ranks are roll'd in vapour, and the winds are laid with sound.\n\nBut the jingling of the guinea helps the hurt that Honour feels,\nAnd the nations do but murmur, snarling at each other's heels.\n\nCan I but relive in sadness? I will turn that earlier page.\nHide me from my deep emotion, O thou wondrous Mother-Age!\n\nMake me feel the wild pulsation that I felt before the strife,\nWhen I heard my days before me, and the tumult of my life;\n\nYearning for the large excitement that the coming years would yield,\nEager-hearted as a boy when first he leaves his father's field,\n\nAnd at night along the dusky highway near and nearer drawn,\nSees in heaven the light of London flaring like a dreary dawn;\n\nAnd his spirit leaps within him to be gone before him then,\nUnderneath the light he looks at, in among the throngs of men:\n\nMen, my brothers, men the workers, ever reaping something new:\nThat which they have done but earnest of the things that they shall do:\n\nFor I dipt into the future, far as human eye could see,\nSaw the Vision of the world, and all the wonder that would be;\n\nSaw the heavens fill with commerce, argosies of magic sails,\nPilots of the purple twilight dropping down with costly bales;\n\nHeard the heavens fill with shouting, and there rain'd a ghastly dew\nFrom the nations' airy navies grappling in the central blue;\n\nFar along the world-wide whisper of the south-wind rushing warm,\nWith the standards of the peoples plunging thro' the thunder-storm;\n\nTill the war-drum throbb'd no longer, and the battle-flags were furl'd\nIn the Parliament of man, the Federation of the world.\n\nThere the common sense of most shall hold a fretful realm in awe,\nAnd the kindly earth shall slumber, lapt in universal law.\n\nSo I triumph'd ere my passion sweeping thro' me left me dry,\nLeft me with the palsied heart, and left me with the jaundiced eye;\n\nEye, to which all order festers, all things here are out of joint:\nScience moves, but slowly, slowly, creeping on from point to point:\n\nSlowly comes a hungry people, as a lion, creeping nigher,\nGlares at one that nods and winks behind a slowly-dying fire.\n\nYet I doubt not thro' the ages one increasing purpose runs,\nAnd the thoughts of men are widen'd with the process of the suns.\n\nWhat is that to him that reaps not harvest of his youthful joys,\nTho' the deep heart of existence beat for ever like a boy's?\n\nKnowledge comes, but wisdom lingers, and I linger on the shore,\nAnd the individual withers, and the world is more and more.\n\nKnowledge comes, but wisdom lingers, and he bears a laden breast,\nFull of sad experience, moving toward the stillness of his rest.\n\nHark, my merry comrades call me, sounding on the bugle-horn,\nThey to whom my foolish passion were a target for their scorn:\n\nShall it not be scorn to me to harp on such a moulder'd string?\nI am shamed thro' all my nature to have loved so slight a thing.\n\nWeakness to be wroth with weakness! woman's pleasure, woman's pain--\nNature made them blinder motions bounded in a shallower brain:\n\nWoman is the lesser man, and all thy passions, match'd with mine,\nAre as moonlight unto sunlight, and as water unto wine--\n\nHere at least, where nature sickens, nothing. Ah, for some retreat\nDeep in yonder shining Orient, where my life began to beat;\n\nWhere in wild Mahratta-battle fell my father evil-starr'd,--\nI was left a trampled orphan, and a selfish uncle's ward.\n\nOr to burst all links of habit--there to wander far away,\nOn from island unto island at the gateways of the day.\n\nLarger constellations burning, mellow moons and happy skies,\nBreadths of tropic shade and palms in cluster, knots of Paradise.\n\nNever comes the trader, never floats an European flag,\nSlides the bird o'er lustrous woodland, swings the trailer from the crag;\n\nDroops the heavy-blossom'd bower, hangs the heavy-fruited tree--\nSummer isles of Eden lying in dark-purple spheres of sea.\n\nThere methinks would be enjoyment more than in this march of mind,\nIn the steamship, in the railway, in the thoughts that shake mankind.\n\nThere the passions cramp'd no longer shall have scope and breathing space;\nI will take some savage woman, she shall rear my dusky race.\n\nIron-jointed, supple-sinew'd, they shall dive, and they shall run,\nCatch the wild goat by the hair, and hurl their lances in the sun;\n\nWhistle back the parrot's call, and leap the rainbows of the brooks,\nNot with blinded eyesight poring over miserable books--\n\nFool, again the dream, the fancy! but I know my words are wild,\nBut I count the gray barbarian lower than the Christian child.\n\nI, to herd with narrow foreheads, vacant of our glorious gains,\nLike a beast with lower pleasures, like a beast with lower pains!\n\nMated with a squalid savage--what to me were sun or clime?\nI the heir of all the ages, in the foremost files of time--\n\nI that rather held it better men should perish one by one,\nThan that earth should stand at gaze like Joshua's moon in Ajalon!\n\nNot in vain the distance beacons. Forward, forward let us range,\nLet the great world spin for ever down the ringing grooves of change.\n\nThro' the shadow of the globe we sweep into the younger day;\nBetter fifty years of Europe than a cycle of Cathay.\n\nMother-Age (for mine I knew not) help me as when life begun:\nRift the hills, and roll the waters, flash the lightnings, weigh the Sun.\n\nO, I see the crescent promise of my spirit hath not set.\nAncient founts of inspiration well thro' all my fancy yet.\n\nHowsoever these things be, a long farewell to Locksley Hall!\nNow for me the woods may wither, now for me the roof-tree fall.\n\nComes a vapour from the margin, blackening over heath and holt,\nCramming all the blast before it, in its breast a thunderbolt.\n\nLet it fall on Locksley Hall, with rain or hail, or fire or snow;\nFor the mighty wind arises, roaring seaward, and I go.",
+      "source": {
+        "name": "Lord Alfred Tennyson · PoetryDB",
+        "url": "https://poetrydb.org/title/Locksley%20Hall",
+        "trustTier": "community",
+        "author": "Lord Alfred Tennyson"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-22T15:40:39.787Z",
+      "hash": "2ee63bd20570929e"
+    },
+    {
+      "id": "art:si:ld1-1643399756728-1643399818771-0",
+      "type": "art",
+      "title": "Moon Kwan",
+      "summary": "National Portrait Gallery · 1920s · Photographs",
+      "body": "National Portrait Gallery\n1920s · Photographs",
+      "image": {
+        "src": "data/images/be30804342ac7af3.jpg",
+        "alt": "Moon Kwan",
+        "credit": "National Portrait Gallery · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://npg.si.edu/object/npg_NPG.2011.21",
+        "trustTier": "encyclopedic",
+        "date": "1920s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "moon",
+        "photographs"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-22T15:40:38.995Z",
+      "hash": "31acc72633067a24"
+    },
+    {
+      "id": "onthisday:12-22:1920:10ae35a6b5cb1f20",
+      "type": "history",
+      "title": "1920: Congress of Soviets",
+      "summary": "The Congress of Soviets approved the GOELRO plan, the first Soviet plan for national economic recovery and development.",
+      "body": "The Congress of Soviets approved the GOELRO plan, the first Soviet plan for national economic recovery and development.",
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Congress_of_Soviets",
+        "trustTier": "encyclopedic",
+        "date": "12-22"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:07.009Z",
+      "hash": "a4ccda43f53db0cf",
+      "expires": "2026-12-25T15:40:07.009Z"
+    },
+    {
+      "id": "onthisday:12-22:2018:fccf34be48b230b8",
+      "type": "history",
+      "title": "2018: 2018 Sunda Strait tsunami",
+      "summary": "A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.",
+      "body": "A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.",
+      "image": {
+        "src": "data/images/80583beaa18f6f7b.jpg",
+        "alt": "2018 Sunda Strait tsunami",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami",
+        "trustTier": "encyclopedic",
+        "date": "12-22"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:07.009Z",
+      "hash": "081ee3e76b97a26f",
+      "expires": "2026-12-25T15:40:07.009Z"
+    },
+    {
+      "id": "onthisday:12-22:1948:70559dceb5cc8cd4",
+      "type": "history",
+      "title": "1948: Sjafruddin Prawiranegara",
+      "summary": "Chaired by Sjafruddin Prawiranegara, the Emergency Government of the Republic of Indonesia was established to counter Dutch attempts to re-assert colonial control.",
+      "body": "Chaired by Sjafruddin Prawiranegara, the Emergency Government of the Republic of Indonesia was established to counter Dutch attempts to re-assert colonial control.",
+      "image": {
+        "src": "data/images/c600f16882f88c5e.jpg",
+        "alt": "Sjafruddin Prawiranegara",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Sjafruddin_Prawiranegara",
+        "trustTier": "encyclopedic",
+        "date": "12-22"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:07.009Z",
+      "hash": "ffc8a7329df15ee7",
+      "expires": "2026-12-25T15:40:07.009Z"
+    },
+    {
+      "id": "wikipedia:55884308",
+      "type": "wiki",
+      "title": "Fatoumata Binta Diallo",
+      "summary": "Fatoumata Binta Diallo is a politician in Guinea. A former Minister of Energy and Water and Minister for Industry, Small and Medium Enterprises and Private Sector Promotion she is currently president of the Forum of Women Parliamentarians of Guinea.",
+      "body": "Fatoumata Binta Diallo is a politician in Guinea. A former Minister of Energy and Water and Minister for Industry, Small and Medium Enterprises and Private Sector Promotion she is currently president of the Forum of Women Parliamentarians of Guinea.",
+      "image": {
+        "src": "data/images/e22fa4027e8b1e71.jpg",
+        "alt": "Fatoumata Binta Diallo",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fatoumata_Binta_Diallo",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:06.978Z",
+      "hash": "8b4b164f8acedbb9"
+    },
+    {
+      "id": "wikipedia:36300530",
+      "type": "wiki",
+      "title": "John Felstiner",
+      "summary": "John Felstiner, was an American literary critic, translator, and poet. His interests included poetry in various languages, environmental and ecologic poems, literary translation, Vietnam era poetry and Holocaust studies. John Felstiner died in February 24, 2017 at the age of 80. He had been suffering from the effects…",
+      "body": "John Felstiner, was an American literary critic, translator, and poet. His interests included poetry in various languages, environmental and ecologic poems, literary translation, Vietnam era poetry and Holocaust studies. John Felstiner died in February 24, 2017 at the age of 80. He had been suffering from the effects of progressive aphasia at his time of death, at a hospice near Stanford.",
+      "image": {
+        "src": "data/images/62e1d5be9a4c50ff.jpg",
+        "alt": "John Felstiner",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Felstiner",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:06.831Z",
+      "hash": "4acd5215d4b6642a"
+    },
+    {
+      "id": "wikipedia:596638",
+      "type": "wiki",
+      "title": "Charles E. Brady Jr.",
+      "summary": "Charles Eldon Brady Jr. was an American physician, a captain in the United States Navy and a NASA astronaut. He spent 16 days in space on the Space Shuttle's STS-78 flight in 1996.",
+      "body": "Charles Eldon Brady Jr. was an American physician, a captain in the United States Navy and a NASA astronaut. He spent 16 days in space on the Space Shuttle's STS-78 flight in 1996.",
+      "image": {
+        "src": "data/images/89d05028e49cec5e.jpg",
+        "alt": "Charles E. Brady Jr.",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_E._Brady_Jr.",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:06.633Z",
+      "hash": "cfa338cf819c23b8"
+    },
+    {
+      "id": "wikipedia:57490670",
+      "type": "wiki",
+      "title": "Zacarias Agatep",
+      "summary": "Father Zacarias Guimmayen Agatep, also known by his nickname Apo Kari, was a Filipino Roman Catholic parish priest who was killed for speaking against foreign and local monopolies in Ilocos Sur's tobacco industry during the dictatorship of President Ferdinand Marcos. He has formally been honored as a hero of…",
+      "body": "Father Zacarias Guimmayen Agatep, also known by his nickname Apo Kari, was a Filipino Roman Catholic parish priest who was killed for speaking against foreign and local monopolies in Ilocos Sur's tobacco industry during the dictatorship of President Ferdinand Marcos. He has formally been honored as a hero of democracy who fought against the dictatorship, having had his name etched on the wall of remembrance of the Philippines' Bantayog ng mga Bayani.",
+      "image": {
+        "src": "data/images/3c24315e6f552688.jpg",
+        "alt": "Zacarias Agatep",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zacarias_Agatep",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-22T15:40:06.432Z",
+      "hash": "0927f75e3be1c017"
+    },
     {
       "id": "chess:aRsBu",
       "type": "chess",
@@ -11577,923 +12476,6 @@
       "difficulty": 1,
       "fetchedAt": "2026-12-09T23:14:23.176Z",
       "hash": "71ec4a5ccc4930f1"
-    },
-    {
-      "id": "onthisday:12-09:2022:a1c4c8924c9c1b5d",
-      "type": "history",
-      "title": "2022: Member of the European Parliament",
-      "summary": "Members of the European Parliament, including Vice President Eva Kaili (pictured), and their associates were arrested in connection with the Qatar corruption scandal.",
-      "body": "Members of the European Parliament, including Vice President Eva Kaili (pictured), and their associates were arrested in connection with the Qatar corruption scandal.",
-      "image": {
-        "src": "data/images/b6495ecb64ab45c5.png",
-        "alt": "Member of the European Parliament",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Member_of_the_European_Parliament",
-        "trustTier": "encyclopedic",
-        "date": "12-09"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:13:43.563Z",
-      "hash": "86869eb6f4054207",
-      "expires": "2026-12-12T23:13:43.563Z"
-    },
-    {
-      "id": "onthisday:12-09:1897:8b7d0923eb7ddc11",
-      "type": "history",
-      "title": "1897: Marguerite Durand",
-      "summary": "French actress, journalist and leading suffragette Marguerite Durand founded the feminist newspaper La Fronde.",
-      "body": "French actress, journalist and leading suffragette Marguerite Durand founded the feminist newspaper La Fronde.",
-      "image": {
-        "src": "data/images/d09b2af0eb1c6b66.jpg",
-        "alt": "Marguerite Durand",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Marguerite_Durand",
-        "trustTier": "encyclopedic",
-        "date": "12-09"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:13:43.563Z",
-      "hash": "d5e9872660bda83e",
-      "expires": "2026-12-12T23:13:43.563Z"
-    },
-    {
-      "id": "onthisday:12-09:1960:b95054b5c2a1beca",
-      "type": "history",
-      "title": "1960: Coronation Street",
-      "summary": "Coronation Street, the longest-running television soap opera in the United Kingdom, was first broadcast on ITV.",
-      "body": "Coronation Street, the longest-running television soap opera in the United Kingdom, was first broadcast on ITV.",
-      "image": {
-        "src": "data/images/a34c2d72f0207909.png",
-        "alt": "Coronation Street",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Coronation_Street",
-        "trustTier": "encyclopedic",
-        "date": "12-09"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:13:43.563Z",
-      "hash": "a7cf2f67e53dcfa8",
-      "expires": "2026-12-12T23:13:43.563Z"
-    },
-    {
-      "id": "wikipedia:64111114",
-      "type": "wiki",
-      "title": "Darko Lungulov",
-      "summary": "Darko Lungulov is a Serbian-American film director, screenwriter, and film producer.",
-      "body": "Darko Lungulov is a Serbian-American film director, screenwriter, and film producer.",
-      "image": {
-        "src": "data/images/12341f9e7b77a4f9.jpg",
-        "alt": "Darko Lungulov",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Darko_Lungulov",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:13:43.525Z",
-      "hash": "d249bebd0c357425"
-    },
-    {
-      "id": "wikipedia:24005939",
-      "type": "wiki",
-      "title": "Krista Kosonen",
-      "summary": "Krista Erika Kosonen is a Finnish actress known for her roles in films such as Jade Warrior (2006), Princess (2010), and The Midwife (2015), for which she won the Golden Goblet Award for Best Actress. She has also appeared in the sketch comedy series Putous and the HBO series Beforeigners, and is a two-time recipient…",
-      "body": "Krista Erika Kosonen is a Finnish actress known for her roles in films such as Jade Warrior (2006), Princess (2010), and The Midwife (2015), for which she won the Golden Goblet Award for Best Actress. She has also appeared in the sketch comedy series Putous and the HBO series Beforeigners, and is a two-time recipient of the Jussi Award for Best Actress.",
-      "image": {
-        "src": "data/images/1a081d6339f1e522.jpg",
-        "alt": "Krista Kosonen",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Krista_Kosonen",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:13:43.260Z",
-      "hash": "18d566e992e33725"
-    },
-    {
-      "id": "wikipedia:16981360",
-      "type": "wiki",
-      "title": "Valea Teilor",
-      "summary": "Valea Teilor is a commune in Tulcea County, Northern Dobruja, Romania. It is composed of a single village, Valea Teilor.",
-      "body": "Valea Teilor is a commune in Tulcea County, Northern Dobruja, Romania. It is composed of a single village, Valea Teilor.",
-      "image": {
-        "src": "data/images/92b7921ce24d0b34.png",
-        "alt": "Valea Teilor",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Valea_Teilor",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:13:43.146Z",
-      "hash": "1ace318ceaea40ca"
-    },
-    {
-      "id": "wikipedia:28603567",
-      "type": "wiki",
-      "title": "Shibatora",
-      "summary": "Shibatora (シバトラ) is a Japanese manga series written by Yuma Ando and illustrated by Masashi Asaki. It was serialized in Kodansha's Weekly Shōnen Magazine from December 2006 to October 2009 and compiled into 15 tankōbon volumes.",
-      "body": "Shibatora (シバトラ) is a Japanese manga series written by Yuma Ando and illustrated by Masashi Asaki. It was serialized in Kodansha's Weekly Shōnen Magazine from December 2006 to October 2009 and compiled into 15 tankōbon volumes.",
-      "image": {
-        "src": "data/images/ebe284df418d3da8.png",
-        "alt": "Shibatora",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Shibatora",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:13:43.044Z",
-      "hash": "9f2c836d4c34b45f"
-    },
-    {
-      "id": "chess:RraDC",
-      "type": "chess",
-      "title": "Black to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 1942. Find the best line for black.",
-      "body": "Solution, from → to: f6→d4, c2→c1, f2→d2. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "5r1k/p5p1/2p2b1p/8/2Q5/1P4PP/P1RB1qPK/8 b - - 0 1",
-        "lastMove": "c1c2"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/RraDC",
-        "trustTier": "community",
-        "date": "Tue, 08 Dec 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "endgame",
-        "short",
-        "advantage",
-        "quietmove"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-12-08T20:09:08.026Z",
-      "hash": "8f34a26cbff1a261"
-    },
-    {
-      "id": "game:d495b4800b1c3d3a",
-      "type": "game",
-      "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
-      "summary": "Rayman Legends: Retold features a hidden code to activate some lines of text that protest the use of AI in games over human developers.",
-      "body": "Rayman Legends: Retold features a hidden code to activate some lines of text that protest the use of AI in games over human developers.",
-      "image": {
-        "src": "data/images/f9ebb170006b0649.jpg",
-        "alt": "Ubisoft developers sneak anti-AI message into new Rayman title",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Tue, 08 Dec 2026 19:16:1"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:09:07.774Z",
-      "hash": "d495b4800b1c3d3a",
-      "expires": "2027-03-08T20:09:07.774Z"
-    },
-    {
-      "id": "game:a9b8ffb6a967ebc3",
-      "type": "game",
-      "title": "Camouflaj rises from the ashes after near-shutdown at Meta",
-      "summary": "'I just felt like we had unfinished business.'",
-      "body": "'I just felt like we had unfinished business.'",
-      "image": {
-        "src": "data/images/f96d93288230130f.jpg",
-        "alt": "Camouflaj rises from the ashes after near-shutdown at Meta",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
-        "trustTier": "publication",
-        "author": "Bryant Francis",
-        "date": "Tue, 08 Dec 2026 19:25:4"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:09:07.774Z",
-      "hash": "a9b8ffb6a967ebc3",
-      "expires": "2027-03-08T20:09:07.774Z"
-    },
-    {
-      "id": "game:71438de7f7169d58",
-      "type": "game",
-      "title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
-      "summary": "Bonfire Studios has shut down after its debut game failed to make a splash, ending a 10-year run that started when Pardo left Blizzard to found the company.",
-      "body": "Bonfire Studios has shut down after its debut game failed to make a splash, ending a 10-year run that started when Pardo left Blizzard to found the company.",
-      "image": {
-        "src": "data/images/3398cabb22e42d57.jpg",
-        "alt": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Tue, 08 Dec 2026 16:23:4"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:09:07.774Z",
-      "hash": "71438de7f7169d58",
-      "expires": "2027-03-08T20:09:07.774Z"
-    },
-    {
-      "id": "trivia:473c6a0d6fb069af",
-      "type": "trivia",
-      "title": "What is Cuba's official, most widely spoken language?",
-      "summary": "Is it: Spanish · French · Portuguese · Italian?",
-      "body": "Answer: Spanish.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "general knowledge"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-08T20:09:04.838Z",
-      "hash": "473c6a0d6fb069af"
-    },
-    {
-      "id": "trivia:5f38be2b95950e7d",
-      "type": "trivia",
-      "title": "The 2016 Disney animated film 'Moana' is based on which culture?",
-      "summary": "Is it: Japanese · Nordic · Polynesian · Native American?",
-      "body": "Answer: Polynesian.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "film"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-08T20:09:04.838Z",
-      "hash": "5f38be2b95950e7d"
-    },
-    {
-      "id": "trivia:2d79b0d70ca90fda",
-      "type": "trivia",
-      "title": "What's the first National Park designated in the United States?",
-      "summary": "Is it: Yosemite · Yellowstone · Rocky Mountain · Sequoia ?",
-      "body": "Answer: Yellowstone.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "geography"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:09:04.838Z",
-      "hash": "2d79b0d70ca90fda"
-    },
-    {
-      "id": "trivia:0e8c1cd5f6486ded",
-      "type": "trivia",
-      "title": "Which Hanna-Barbera cartoon character travelled with a canine companion named Beegle Beagle?",
-      "summary": "Is it: Grape Ape · Boss Gator · Yogi Bear · Wally Gator?",
-      "body": "Answer: Grape Ape.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "cartoon & animations"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:09:04.838Z",
-      "hash": "0e8c1cd5f6486ded"
-    },
-    {
-      "id": "passage:gutenberg:2701",
-      "type": "passage",
-      "title": "Moby-Dick",
-      "summary": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth;…",
-      "body": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul; whenever I find myself involuntarily pausing before coffin warehouses, and bringing up the rear of every funeral I meet; and especially whenever my hypos get such an upper hand of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and…",
-      "source": {
-        "name": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/2701",
-        "trustTier": "publication",
-        "author": "Herman Melville",
-        "date": "1851"
-      },
-      "tags": [
-        "classic",
-        "literature",
-        "novel",
-        "sea",
-        "adventure"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-08T20:09:04.579Z",
-      "hash": "8e8c699abb4bca4a"
-    },
-    {
-      "id": "passage:gutenberg:1400",
-      "type": "passage",
-      "title": "Great Expectations",
-      "summary": "My father’s family name being Pirrip, and my Christian name Philip, my infant tongue could make of both names nothing longer or more explicit than Pip. So, I called myself Pip, and came to be called Pip. I give Pirrip as my father’s family name, on the authority of his tombstone and my sister,—Mrs. Joe Gargery, who married the blacksmith. As I never saw my…",
-      "body": "My father’s family name being Pirrip, and my Christian name Philip, my infant tongue could make of both names nothing longer or more explicit than Pip. So, I called myself Pip, and came to be called Pip. I give Pirrip as my father’s family name, on the authority of his tombstone and my sister,—Mrs. Joe Gargery, who married the blacksmith. As I never saw my father or my mother, and never saw any likeness of either of them (for their days were long before the days of photographs), my first fancies regarding what they were like were unreasonably derived from their tombstones. The shape of the letters on my father’s, gave me an odd idea that he was a square, stout, dark man, with curly black…",
-      "source": {
-        "name": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/1400",
-        "trustTier": "publication",
-        "author": "Charles Dickens",
-        "date": "1861"
-      },
-      "tags": [
-        "classic",
-        "literature",
-        "novel",
-        "coming-of-age"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-08T20:09:04.518Z",
-      "hash": "95492efefd75aec9"
-    },
-    {
-      "id": "comic:smbc:d78ceca6741a44ea",
-      "type": "comic",
-      "title": "Mantis",
-      "summary": "Every time Writing Zach leaves Drawing Zach a non-human creature to draw, they end up hating each other.",
-      "image": {
-        "src": "data/images/43cec481ed4dddf2.webp",
-        "alt": "Every time Writing Zach leaves Drawing Zach a non-human creature to draw, they end up hating each other.",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/mantis",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Tue, 08 Dec 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-08T20:09:03.281Z",
-      "hash": "d78ceca6741a44ea"
-    },
-    {
-      "id": "comic:xkcd:1235",
-      "type": "comic",
-      "title": "Settled",
-      "summary": "Well, we've really only settled the question of ghosts that emit or reflect visible light. Or move objects around. Or make any kind of sound. But that covers all the ones that appear in Ghostbusters, so I think we're good.",
-      "body": "Percentage of the US population carrying cameras everywhere they go, every waking moment of their lives: [[A graph with years from 1975 to 2013 as the X axis and a percentage from 0 to 100 as the Y axis. The sole line starts at just above 0, jumps to 1-2 at around 2000, is at 10% at 2005, 75% at 2010, and around 90% at 2013]] In the last few years, with very little fanfare, we've conclusively settled the questions of flying saucers, lake monsters, ghosts, and Bigfoot. {{Title text: Well, we've really only settled the question of ghosts that emit or reflect visible light. Or move objects around. Or make any kind of sound. But that covers all the ones that appear in Ghostbusters, so I think…",
-      "image": {
-        "src": "data/images/1675b859f7e6afb6.png",
-        "alt": "Well, we've really only settled the question of ghosts that emit or reflect visible light. Or move objects around. Or make any kind of sound. But that covers all the ones that appear in Ghostbusters, so I think we're good.",
-        "credit": "xkcd #1235 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/1235/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2013-07-08"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-08T20:09:03.016Z",
-      "hash": "7d9bacc8d6d28780"
-    },
-    {
-      "id": "craft:6eb81da937231a4a",
-      "type": "craft",
-      "title": "Ratur’s Monumental Still-Life Murals Nod to Nature, Place, and Cultural Identity",
-      "summary": "The interactions of light, scale, and everyday objects coalesce in an evolving mural practice.",
-      "body": "The interactions of light, scale, and everyday objects coalesce in an evolving mural practice.",
-      "image": {
-        "src": "data/images/0045f0ff7c153f4c.jpg",
-        "alt": "Ratur’s Monumental Still-Life Murals Nod to Nature, Place, and Cultural Identity",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/12/ratur-monumental-still-life-murals/",
-        "trustTier": "publication",
-        "author": "Kate Mothes",
-        "date": "Tue, 08 Dec 2026 17:17:4"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "arthur maslard",
-        "murals",
-        "painting",
-        "public art",
-        "sckaro",
-        "street art"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:09:02.562Z",
-      "hash": "6eb81da937231a4a"
-    },
-    {
-      "id": "craft:43414e7490c1e32f",
-      "type": "craft",
-      "title": "Through Ethereal Paintings, Ian Beck Balances Dappled Light and Soft Shadows",
-      "summary": "\"I felt a kind of liberation suddenly just painting what I saw, not what someone else had imagined.\"",
-      "body": "\"I felt a kind of liberation suddenly just painting what I saw, not what someone else had imagined.\"",
-      "image": {
-        "src": "data/images/daa0b2eb50a2c56f.jpg",
-        "alt": "Through Ethereal Paintings, Ian Beck Balances Dappled Light and Soft Shadows",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/12/ian-beck-paintings/",
-        "trustTier": "publication",
-        "author": "Grace Ebert",
-        "date": "Mon, 07 Dec 2026 23:01:3"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "ian beck",
-        "landscapes",
-        "painting"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:09:02.562Z",
-      "hash": "43414e7490c1e32f"
-    },
-    {
-      "id": "quote:fca247a304d8bed2",
-      "type": "quote",
-      "title": "“A man with outward courage dares to die: a man with inner courage dares to live.”",
-      "summary": "— Lao Tzu",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Lao_Tzu",
-        "trustTier": "community",
-        "author": "Lao Tzu"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-08T20:08:59.921Z",
-      "hash": "fca247a304d8bed2"
-    },
-    {
-      "id": "quote:b0d16c0fe45dd505",
-      "type": "quote",
-      "title": "“The only way to 'find out if it will work out' is to do it.”",
-      "summary": "— Simon Sinek",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Simon_Sinek",
-        "trustTier": "community",
-        "author": "Simon Sinek"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-08T20:08:59.921Z",
-      "hash": "b0d16c0fe45dd505"
-    },
-    {
-      "id": "quote:6a3852179ba024db",
-      "type": "quote",
-      "title": "“Hope means hoping when everything seems hopeless.”",
-      "summary": "— Gilbert Chesterton",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Gilbert_Chesterton",
-        "trustTier": "community",
-        "author": "Gilbert Chesterton"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-08T20:08:59.921Z",
-      "hash": "6a3852179ba024db"
-    },
-    {
-      "id": "book-review:cc1aabc4e9d16e89",
-      "type": "book-review",
-      "title": "Why We Need the Black Press",
-      "summary": "“‘A Full Measure of Freedom’ posits that an understanding of the Black Press’ broader impact necessitates questions that expand, and complicate, the idea of the Black Press as a ‘fighting press.’” The post Why We Need the Black Press appeared first on Public Books.",
-      "body": "“‘A Full Measure of Freedom’ posits that an understanding of the Black Press’ broader impact necessitates questions that expand, and complicate, the idea of the Black Press as a ‘fighting press.’” The post Why We Need the Black Press appeared first on Public Books.",
-      "source": {
-        "name": "Public Books",
-        "url": "https://www.publicbooks.org/why-we-need-the-black-press/",
-        "trustTier": "publication",
-        "author": "Imani Radney",
-        "date": "Tue, 08 Dec 2026 16:00:0"
-      },
-      "tags": [
-        "books",
-        "review",
-        "ideas",
-        "essays",
-        "african american",
-        "civil rights",
-        "excerpt",
-        "global black history",
-        "journalism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:08:56.627Z",
-      "hash": "cc1aabc4e9d16e89"
-    },
-    {
-      "id": "article:6e8d6922662fa6bc",
-      "type": "article",
-      "title": "The English Patient: Maps for Lost Lovers",
-      "summary": "We are first invited into a dreamy aerial view of sand dunes, before the shadow of a small plane appears in a corner of the frame. The camera rises to reveal the propeller plane, a fluttering white scarf, and a woman resting her head on the side of the open cockpit, her eyes closed, as the pilot…",
-      "body": "We are first invited into a dreamy aerial view of sand dunes, before the shadow of a small plane appears in a corner of the frame. The camera rises to reveal the propeller plane, a fluttering white scarf, and a woman resting her head on the side of the open cockpit, her eyes closed, as the pilot behind her navigates the vast desert horizon. A strange and ethereal airborne moment, set to a melancholic, otherworldly score that suggests something lyrical is underway. But the poetry is disrupted by a sudden cut to German soldiers on the desert floor below, screaming as they unleash a barrage of…",
-      "image": {
-        "src": "data/images/917db4c0fd93a1cf.jpg",
-        "alt": "The English Patient: Maps for Lost Lovers",
-        "credit": "The Current (Criterion)"
-      },
-      "source": {
-        "name": "The Current (Criterion)",
-        "url": "https://www.criterion.com/current/posts/9362-the-english-patient-maps-for-lost-lovers",
-        "trustTier": "publication",
-        "author": "Bilal Qureshi",
-        "date": "Tue, 08 Dec 2026 08:54:0"
-      },
-      "tags": [
-        "film",
-        "essay",
-        "criticism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:08:54.244Z",
-      "hash": "6e8d6922662fa6bc"
-    },
-    {
-      "id": "article:d94661679e4d0315",
-      "type": "article",
-      "title": "\"Friendly fire\"",
-      "summary": "Sean James, \"Trump Approves Defense Department Ditching ‘Friendly Fire’ Term After F-16 Shot Down\", Mediaite 12/6/2026: The Defense Department is ditching the term “friendly fire,” with Chief Pentagon spokesperson Sean Parnell announcing the move was approved by President Donald Trump on Sunday…",
-      "body": "Sean James, \"Trump Approves Defense Department Ditching ‘Friendly Fire’ Term After F-16 Shot Down\", Mediaite 12/6/2026: The Defense Department is ditching the term “friendly fire,” with Chief Pentagon spokesperson Sean Parnell announcing the move was approved by President Donald Trump on Sunday evening, shortly after a “preliminary assessment” blamed friendly fire for an F-16 fighter […]",
-      "image": {
-        "src": "data/images/d038c77816d2a02b.jpg",
-        "alt": "\"Friendly fire\"",
-        "credit": "Language Log"
-      },
-      "source": {
-        "name": "Language Log",
-        "url": "https://languagelog.ldc.upenn.edu/nll/?p=74740&utm_source=rss&utm_medium=rss&utm_campaign=friendly-fire",
-        "trustTier": "community",
-        "author": "Mark Liberman",
-        "date": "Mon, 07 Dec 2026 11:22:1"
-      },
-      "tags": [
-        "linguistics",
-        "language",
-        "words words words"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:08:52.071Z",
-      "hash": "d94661679e4d0315"
-    },
-    {
-      "id": "article:d14fd1953a9e749f",
-      "type": "article",
-      "title": "This Is How To Give A Great Presentation: 5 Secrets From Neuroscience",
-      "summary": "Okay, so you have to give a presentation at work… First of all, I’m sorry. I truly am. Public speaking is a punishment Dante forgot to include in “Inferno” because he lacked imagination. The thing I find weird is that people think presentations are terrifying because everyone’s staring at you.…",
-      "body": "Okay, so you have to give a presentation at work… First of all, I’m sorry. I truly am. Public speaking is a punishment Dante forgot to include in “Inferno” because he lacked imagination. The thing I find weird is that people think presentations are terrifying because everyone’s staring at you. Wrong. They’re terrifying because nobody […] Reading this in a feed reader? My free newsletter gets you every post plus email-only extras, and a free PDF of the opening of my bestseller Plays Well With Others. Sign up here. (Prefer to keep it in your reader? Feedly and Inoreader can receive newsletters…",
-      "image": {
-        "src": "data/images/3621a1faad9a1c69.jpg",
-        "alt": "This Is How To Give A Great Presentation: 5 Secrets From Neuroscience",
-        "credit": "Barking Up the Wrong Tree"
-      },
-      "source": {
-        "name": "Barking Up the Wrong Tree",
-        "url": "https://bakadesuyo.com/2026/11/give-a-great-presentation/",
-        "trustTier": "community",
-        "author": "Eric Barker",
-        "date": "Mon, 23 Nov 2026 06:33:0"
-      },
-      "tags": [
-        "psychology",
-        "self-improvement",
-        "science",
-        "persuasion and conversation",
-        "success and work"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:08:49.150Z",
-      "hash": "d14fd1953a9e749f"
-    },
-    {
-      "id": "article:cd3c0779c501abfd",
-      "type": "article",
-      "title": "A Handful of Pebbles",
-      "summary": "Remembering the shattered histories of South Asia’s great partition.",
-      "body": "Remembering the shattered histories of South Asia’s great partition.",
-      "source": {
-        "name": "Lapham's Quarterly",
-        "url": "https://www.laphamsquarterly.org/roundtable/handful-pebbles",
-        "trustTier": "publication"
-      },
-      "tags": [
-        "history",
-        "culture",
-        "literature"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:08:49.022Z",
-      "hash": "cd3c0779c501abfd"
-    },
-    {
-      "id": "article:377340a32526a2cd",
-      "type": "article",
-      "title": "Tidal is planning on deleting ~29 million AI-generated...",
-      "summary": "Tidal is planning on deleting ~29 million AI-generated songs from their service this week. “‘AI slop showing up in my feed’ was one of the top complaints from Tidal users this year.”",
-      "body": "Tidal is planning on deleting ~29 million AI-generated songs from their service this week. “‘AI slop showing up in my feed’ was one of the top complaints from Tidal users this year.”",
-      "source": {
-        "name": "Kottke",
-        "url": "https://kottke.org/26/12/0050123-deleting-29-million-ai-ge",
-        "trustTier": "community",
-        "author": "Jason Kottke",
-        "date": "2026-12-08T19:33:00Z"
-      },
-      "tags": [
-        "curiosities",
-        "culture",
-        "design"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:08:48.346Z",
-      "hash": "377340a32526a2cd"
-    },
-    {
-      "id": "article:83507e78c32547ab",
-      "type": "article",
-      "title": "This Week in Canada: A Nativity Scene Freak-Out",
-      "summary": "In the latest This Week in Canada newsletter, why our largest religion is missing from an official government calendar, topsy-turvy talk from the two largest political parties, catching up to America in a bad way, and more, writes Rupa Subramanya.",
-      "body": "In the latest This Week in Canada newsletter, why our largest religion is missing from an official government calendar, topsy-turvy talk from the two largest political parties, catching up to America in a bad way, and more, writes Rupa Subramanya.",
-      "image": {
-        "src": "data/images/cf01d01bb0670d18.jpg",
-        "alt": "This Week in Canada: A Nativity Scene Freak-Out",
-        "credit": "The Free Press"
-      },
-      "source": {
-        "name": "The Free Press",
-        "url": "https://www.thefp.com/p/this-week-in-canada-a-nativity-scene",
-        "trustTier": "publication",
-        "author": "Rupa Subramanya",
-        "date": "Tue, 08 Dec 2026 14:02:2"
-      },
-      "tags": [
-        "news",
-        "culture",
-        "opinion"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:08:46.378Z",
-      "hash": "83507e78c32547ab",
-      "expires": "2027-01-07T20:08:46.378Z"
-    },
-    {
-      "id": "article:8d00a6f0fcc5cfcb",
-      "type": "article",
-      "title": "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
-      "summary": "The post The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It. appeared first on ProPublica.",
-      "body": "The post The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It. appeared first on ProPublica.",
-      "image": {
-        "src": "data/images/500baa14e8c7b808.jpg",
-        "alt": "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
-        "credit": "ProPublica"
-      },
-      "source": {
-        "name": "ProPublica",
-        "url": "https://www.propublica.org/article/health-misinformation-spread-cdc-hhs-trump",
-        "trustTier": "publication",
-        "author": "Annie Waldman",
-        "date": "Tue, 08 Dec 2026 11:00:0"
-      },
-      "tags": [
-        "investigative",
-        "news",
-        "accountability",
-        "health care",
-        "pregnancy"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:08:46.242Z",
-      "hash": "8d00a6f0fcc5cfcb",
-      "expires": "2027-03-08T20:08:46.242Z"
-    },
-    {
-      "id": "article:45c7e87063650967",
-      "type": "article",
-      "title": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach",
-      "summary": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach",
-      "body": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach",
-      "source": {
-        "name": "Arts & Letters Daily",
-        "url": "https://dissentmagazine.org/article/indie-music-pitchfork-memoir-review/",
-        "trustTier": "publication"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "criticism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:08:45.683Z",
-      "hash": "45c7e87063650967"
-    },
-    {
-      "id": "article:4ecd930c2b03a3a5",
-      "type": "article",
-      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
-      "summary": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of Boltzmann Brains? first appeared on Quanta Magazine",
-      "body": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of Boltzmann Brains? first appeared on Quanta Magazine",
-      "image": {
-        "src": "data/images/bcac99111008db43.webp",
-        "alt": "What Can We Learn From the Absurdity of Boltzmann Brains?",
-        "credit": "Quanta Magazine"
-      },
-      "source": {
-        "name": "Quanta Magazine",
-        "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
-        "trustTier": "publication",
-        "author": "Stephen Ornes",
-        "date": "Mon, 07 Dec 2026 15:30:5"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "mathematics",
-        "physics"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-08T20:08:43.637Z",
-      "hash": "4ecd930c2b03a3a5"
-    },
-    {
-      "id": "greek:28eef9c8344550c7",
-      "type": "greek",
-      "title": "κόσμος",
-      "summary": "κόσμος — “world” · noun",
-      "body": "Note: ὁ κόσμος; also \"universe, order\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%BA%CF%8C%CF%83%CE%BC%CE%BF%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_masc_2nd"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-08T20:08:43.102Z",
-      "hash": "28eef9c8344550c7"
     },
     {
       "id": "curated:handwriting-beats-typing",

@@ -1,7 +1,902 @@
 {
-  "generatedAt": "2026-12-22T15:41:08.151Z",
+  "generatedAt": "2026-12-23T15:39:38.916Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:wqaZ8",
+      "type": "chess",
+      "title": "White to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 1999. Find the best line for white.",
+      "body": "Solution, from → to: g3→e3, e6→e3, f2→e3. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "4r3/pp6/3pq1pk/1Q5p/8/6R1/PPP2PP1/6K1 w - - 1 1",
+        "lastMove": "g7h6"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/wqaZ8",
+        "trustTier": "community",
+        "date": "Wed, 23 Dec 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "endgame",
+        "short",
+        "advantage"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-23T15:39:27.754Z",
+      "hash": "5d52ca12e3503ef7"
+    },
+    {
+      "id": "game:77a8551e62e6de6a",
+      "type": "game",
+      "title": "Board Games Direct 2026 | Library Additions",
+      "summary": "Here’s the fully finished games that have been added to the Shut Up & Sit Down Boardgame Library this show, thanks to the publishers for sending them! Mostly new, and all-ly interesting, go try them at your nearest convention!",
+      "body": "Here’s the fully finished games that have been added to the Shut Up & Sit Down Boardgame Library this show, thanks to the publishers for sending them! Mostly new, and all-ly interesting, go try them at your nearest convention!",
+      "image": {
+        "src": "data/images/d7de9d90f5b82af9.png",
+        "alt": "Board Games Direct 2026 | Library Additions",
+        "credit": "Shut Up & Sit Down"
+      },
+      "source": {
+        "name": "Shut Up & Sit Down",
+        "url": "https://www.shutupandsitdown.com/board-games-direct-2026/",
+        "trustTier": "publication",
+        "author": "SU&SD",
+        "date": "Mon, 20 Jul 2026 04:46:0"
+      },
+      "tags": [
+        "board games",
+        "games",
+        "review",
+        "special features"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:39:26.840Z",
+      "hash": "77a8551e62e6de6a"
+    },
+    {
+      "id": "game:ac8554def9488c92",
+      "type": "game",
+      "title": "Board Games Direct 2026 – ALL The Shorts",
+      "summary": "Don’t miss the AWESOME Shorts Dani Standring did for Board Games Direct. Check back every day for new videos for Board Games Direct!",
+      "body": "Don’t miss the AWESOME Shorts Dani Standring did for Board Games Direct. Check back every day for new videos for Board Games Direct!",
+      "source": {
+        "name": "Shut Up & Sit Down",
+        "url": "https://www.shutupandsitdown.com/board-games-direct-2026-all-the-shorts/",
+        "trustTier": "publication",
+        "author": "SU&SD",
+        "date": "Sun, 26 Jul 2026 15:10:5"
+      },
+      "tags": [
+        "board games",
+        "games",
+        "review",
+        "special features",
+        "the great sea",
+        "the brain",
+        "rattlesnake",
+        "altera",
+        "guerre eclair",
+        "loners"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:39:26.839Z",
+      "hash": "ac8554def9488c92"
+    },
+    {
+      "id": "trivia:39126509c887c2ca",
+      "type": "trivia",
+      "title": "The capital of the US State Ohio is the city of Chillicothe.",
+      "summary": "True — or false?",
+      "body": "Answer: False.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "geography"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:39:25.855Z",
+      "hash": "39126509c887c2ca"
+    },
+    {
+      "id": "trivia:16cb72be6fb038c0",
+      "type": "trivia",
+      "title": "In the hexadecimal system, what number comes after 9?",
+      "summary": "Is it: The Number 0 · The Letter A · 10 · 16?",
+      "body": "Answer: The Letter A.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "mathematics"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:39:25.855Z",
+      "hash": "16cb72be6fb038c0"
+    },
+    {
+      "id": "trivia:758a65a6874150d7",
+      "type": "trivia",
+      "title": "How many degrees Fahrenheit is 100 degrees Celsius?",
+      "summary": "Is it: 451 · 326 · 100 · 212?",
+      "body": "Answer: 212.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "science & nature"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:39:25.855Z",
+      "hash": "758a65a6874150d7"
+    },
+    {
+      "id": "trivia:2ab7ee5eac4fd908",
+      "type": "trivia",
+      "title": "Psych-Horror \"Eternal Darkness: Sanity's Requiem\", developed by Silicon Knights in 2002, was published by who and on what platform?",
+      "summary": "Is it: Microsoft® Game Studios™ | XBox™ · Sega® Enterprises Co. Ltd. | Dreamcast™ · Sony® Computer Entertainment™ Inc. | PlayStation® 2 · Nintendo® Co. Ltd. | GameCube™?",
+      "body": "Answer: Nintendo® Co. Ltd. | GameCube™.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "video games"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:39:25.855Z",
+      "hash": "2ab7ee5eac4fd908"
+    },
+    {
+      "id": "passage:gutenberg:2701",
+      "type": "passage",
+      "title": "Moby-Dick",
+      "summary": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth;…",
+      "body": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul; whenever I find myself involuntarily pausing before coffin warehouses, and bringing up the rear of every funeral I meet; and especially whenever my hypos get such an upper hand of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and…",
+      "source": {
+        "name": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/2701",
+        "trustTier": "publication",
+        "author": "Herman Melville",
+        "date": "1851"
+      },
+      "tags": [
+        "classic",
+        "literature",
+        "novel",
+        "sea",
+        "adventure"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:39:25.593Z",
+      "hash": "8e8c699abb4bca4a"
+    },
+    {
+      "id": "comic:smbc:b4f2e1904ea89b1e",
+      "type": "comic",
+      "title": "Rex",
+      "summary": "It is my sincere hope that within my lifetime we at least do this to a Woolly Mammoth.",
+      "image": {
+        "src": "data/images/16e35a7c31b81e6e.webp",
+        "alt": "It is my sincere hope that within my lifetime we at least do this to a Woolly Mammoth.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/rex",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Tue, 22 Dec 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-23T15:39:23.002Z",
+      "hash": "b4f2e1904ea89b1e"
+    },
+    {
+      "id": "comic:xkcd:3145",
+      "type": "comic",
+      "title": "Piercing",
+      "summary": "Some lava around the piercing site is normal, but keep an eye out for spreading earthquakes and eruptive activity that might indicate rifting.",
+      "image": {
+        "src": "data/images/bd02a59830bd335a.png",
+        "alt": "Some lava around the piercing site is normal, but keep an eye out for spreading earthquakes and eruptive activity that might indicate rifting.",
+        "credit": "xkcd #3145 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/3145/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2025-09-22"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-23T15:39:22.862Z",
+      "hash": "49401675b08604e9"
+    },
+    {
+      "id": "comic:xkcd:3341",
+      "type": "comic",
+      "title": "Observatory",
+      "summary": "And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.",
+      "image": {
+        "src": "data/images/4a687c919e396634.png",
+        "alt": "And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.",
+        "credit": "xkcd #3341 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/3341/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2026-12-23"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-23T15:39:22.422Z",
+      "hash": "65102bb762af1131"
+    },
+    {
+      "id": "craft:fd8294f99156e39b",
+      "type": "craft",
+      "title": "Wander Through Zhongwen Hu’s Meditative, Dreamlike Landscape Paintings",
+      "summary": "\"I find natural environments particularly conducive to this process of letting go of thoughts and expectations, or what I think of as self-emptying,\" Hu says.",
+      "body": "\"I find natural environments particularly conducive to this process of letting go of thoughts and expectations, or what I think of as self-emptying,\" Hu says.",
+      "image": {
+        "src": "data/images/f0a1846c56307a29.jpg",
+        "alt": "Wander Through Zhongwen Hu’s Meditative, Dreamlike Landscape Paintings",
+        "credit": "Colossal"
+      },
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/12/zhongwen-hu-walking-meditation-taoist-landscape-paintings/",
+        "trustTier": "publication",
+        "author": "Kate Mothes",
+        "date": "Tue, 22 Dec 2026 19:10:0"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "landscapes",
+        "painting",
+        "spirituality",
+        "zhongwen hu"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:39:22.257Z",
+      "hash": "fd8294f99156e39b"
+    },
+    {
+      "id": "word:357de8f622ff2aae",
+      "type": "word",
+      "title": "labyrinth",
+      "summary": "Noun: A maze-like structure built by Daedalus in Knossos, containing the Minotaur. A complicated irregular network of passages or paths, especially underground or covered, in which it is difficult to find one's way.",
+      "body": "1. A maze-like structure built by Daedalus in Knossos, containing the Minotaur. A complicated irregular network of passages or paths, especially underground or covered, in which it is difficult to find one's way.\n2. A complicated irregular network of passages or paths, especially underground or covered, in which it is difficult to find one's way.\n3. A maze formed by paths separated by high hedges.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/labyrinth",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:39:21.148Z",
+      "hash": "357de8f622ff2aae"
+    },
+    {
+      "id": "quote:e171a5c30237b9b4",
+      "type": "quote",
+      "title": "“To every action there is always opposed an equal reaction.”",
+      "summary": "— Isaac Newton",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Isaac_Newton",
+        "trustTier": "community",
+        "author": "Isaac Newton"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:39:16.170Z",
+      "hash": "e171a5c30237b9b4"
+    },
+    {
+      "id": "quote:eaeef1d50b0cfb2c",
+      "type": "quote",
+      "title": "“Sometimes you put walls up not to keep people out, but to see who cares enough to break them down.”",
+      "summary": "— Socrates",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Socrates",
+        "trustTier": "community",
+        "author": "Socrates"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:39:16.170Z",
+      "hash": "eaeef1d50b0cfb2c"
+    },
+    {
+      "id": "quote:74d67984301a1174",
+      "type": "quote",
+      "title": "“Natural talent only determines the limits of your athletic potential. It's dedication and a willingness to discipline your life that makes you great.”",
+      "summary": "— Billie Jean King",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Billie_Jean_King",
+        "trustTier": "community",
+        "author": "Billie Jean King"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:39:16.170Z",
+      "hash": "74d67984301a1174"
+    },
+    {
+      "id": "article:88b377e4dcbaaeb0",
+      "type": "article",
+      "title": "Learning Paradox: Faster Learning Feels Slower",
+      "summary": "There’s a paradox deep within the science of learning: Often, the strategies that make us feel like we’re learning the most actually leave us learning less. In this essay, I want to explain the science behind desirable difficulties and why students typically misjudge which approach leads to the…",
+      "body": "There’s a paradox deep within the science of learning: Often, the strategies that make us feel like we’re learning the most actually leave us learning less. In this essay, I want to explain the science behind desirable difficulties and why students typically misjudge which approach leads to the most learning. I’ll explain what desirable difficulties […] The post Learning Paradox: Faster Learning Feels Slower appeared first on Scott H Young.",
+      "image": {
+        "src": "data/images/55acbdd7ffc7fc58.jpg",
+        "alt": "Learning Paradox: Faster Learning Feels Slower",
+        "credit": "Scott H. Young"
+      },
+      "source": {
+        "name": "Scott H. Young",
+        "url": "https://www.scotthyoung.com/blog/2026/12/17/why-faster-learning-feels-slower/",
+        "trustTier": "community",
+        "author": "Maria Bengtson",
+        "date": "Thu, 17 Dec 2026 19:19:3"
+      },
+      "tags": [
+        "learning",
+        "productivity",
+        "ideas",
+        "general"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:38:56.203Z",
+      "hash": "88b377e4dcbaaeb0"
+    },
+    {
+      "id": "article:f67a1da66e367f6c",
+      "type": "article",
+      "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
+      "summary": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality. But some of the things most worth having — creativity, presence, love — slip…",
+      "body": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality. But some of the things most worth having — creativity, presence, love — slip further and further away the more purposefully you reach for them. They are not things achieved by striving, not things achieved at all, but things that fall into the open palm once the fist of effort is finally released. A century ago, the German philosopher Eugen Herrigel (March 20, 1884–April 18,……",
+      "image": {
+        "src": "data/images/2bc1125788298161.jpg",
+        "alt": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
+        "credit": "The Marginalian"
+      },
+      "source": {
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/12/22/zen-archery/",
+        "trustTier": "publication",
+        "author": "Maria Popova",
+        "date": "Tue, 22 Dec 2026 18:29:2"
+      },
+      "tags": [
+        "ideas",
+        "literature",
+        "art",
+        "philosophy",
+        "culture",
+        "psychology",
+        "books",
+        "eugen herrigel",
+        "zen"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:38:55.560Z",
+      "hash": "f67a1da66e367f6c"
+    },
+    {
+      "id": "article:5e98a8f50bbe6e63",
+      "type": "article",
+      "title": "Inside Gadi Eisenkot’s Visit to Mar-a-Lago",
+      "summary": "Israel’s new prime minister met President Donald Trump face-to-face for the first time on Tuesday. Here’s what he told The Free Press about what happened behind closed doors, as reported by Neria Kraus.",
+      "body": "Israel’s new prime minister met President Donald Trump face-to-face for the first time on Tuesday. Here’s what he told The Free Press about what happened behind closed doors, as reported by Neria Kraus.",
+      "source": {
+        "name": "The Free Press",
+        "url": "https://www.thefp.com/p/inside-gadi-eisenkots-visit-to-mar",
+        "trustTier": "publication",
+        "author": "Neria Kraus",
+        "date": "Wed, 23 Dec 2026 05:32:4"
+      },
+      "tags": [
+        "news",
+        "culture",
+        "opinion"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:38:55.398Z",
+      "hash": "5e98a8f50bbe6e63",
+      "expires": "2027-01-22T15:38:55.398Z"
+    },
+    {
+      "id": "article:41a7a4f258fd93aa",
+      "type": "article",
+      "title": "After a devastating earthquake, an Italian village was transformed into a concrete wonderland. Today, it’s a cemetery for the avant garde",
+      "summary": "After a devastating earthquake, an Italian village was transformed into a concrete wonderland. Today, it’s a cemetery for the avant garde",
+      "body": "After a devastating earthquake, an Italian village was transformed into a concrete wonderland. Today, it’s a cemetery for the avant garde",
+      "source": {
+        "name": "Arts & Letters Daily",
+        "url": "https://harpers.org/archive/2027/01/the-great-crack-jordan-kisner-utopian-experiments-italy/",
+        "trustTier": "publication"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "criticism"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:38:54.363Z",
+      "hash": "41a7a4f258fd93aa"
+    },
+    {
+      "id": "article:0e0b440b76d6dd2b",
+      "type": "article",
+      "title": "Bronislaw Malinowski the scholar was cool, empathetic, methodical. Malinowski the diarist was all daydreams and drugs",
+      "summary": "Bronislaw Malinowski the scholar was cool, empathetic, methodical. Malinowski the diarist was all daydreams and drugs",
+      "body": "Bronislaw Malinowski the scholar was cool, empathetic, methodical. Malinowski the diarist was all daydreams and drugs",
+      "source": {
+        "name": "Arts & Letters Daily",
+        "url": "https://thereader.mitpress.mit.edu/the-anthropologist-who-unraveled-in-melanesia/",
+        "trustTier": "publication"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "criticism"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:38:54.362Z",
+      "hash": "0e0b440b76d6dd2b"
+    },
+    {
+      "id": "article:2cc0b2bcda338642",
+      "type": "article",
+      "title": "Matt Clifford on where the food is good and why",
+      "summary": "Borrowing an approach from the economist Joel Waldfogel, I ran this for 87 cuisines, using ~280,000 restaurant listings in 25 countries and adjusting for migration and distance. Then I added three opinion-based measures: YouGov asked 25,000 people in 24 countries whether they liked the cuisines…",
+      "body": "Borrowing an approach from the economist Joel Waldfogel, I ran this for 87 cuisines, using ~280,000 restaurant listings in 25 countries and adjusting for migration and distance. Then I added three opinion-based measures: YouGov asked 25,000 people in 24 countries whether they liked the cuisines they’d tried. I dropped everyone’s verdict on their own. TasteAtlas […] The post Matt Clifford on where the food is good and why appeared first on Marginal REVOLUTION.",
+      "source": {
+        "name": "Marginal Revolution",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/matt-clifford-on-where-the-food-is-good-and-why.html?utm_source=rss&utm_medium=rss&utm_campaign=matt-clifford-on-where-the-food-is-good-and-why",
+        "trustTier": "community",
+        "author": "Tyler Cowen",
+        "date": "Wed, 23 Dec 2026 05:43:1"
+      },
+      "tags": [
+        "economics",
+        "ideas",
+        "blog",
+        "data source",
+        "food and drink"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:38:53.324Z",
+      "hash": "2cc0b2bcda338642"
+    },
+    {
+      "id": "greek:28eef9c8344550c7",
+      "type": "greek",
+      "title": "κόσμος",
+      "summary": "κόσμος — “world” · noun",
+      "body": "Note: ὁ κόσμος; also \"universe, order\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%CE%BA%CF%8C%CF%83%CE%BC%CE%BF%CF%82#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "noun",
+        "noun_masc_2nd"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:38:52.495Z",
+      "hash": "28eef9c8344550c7"
+    },
+    {
+      "id": "poetry:81bca9cd7120f9eb",
+      "type": "poem",
+      "title": "Starting from Paumanok",
+      "summary": "1\nSTARTING from fish-shape Paumanok, where I was born,\nWell-begotten, and rais’d by a perfect mother;\nAfter roaming many lands—lover of populous pavements;",
+      "body": "1\nSTARTING from fish-shape Paumanok, where I was born,\nWell-begotten, and rais’d by a perfect mother;\nAfter roaming many lands—lover of populous pavements;\nDweller in Mannahatta, my city—or on southern savannas;\nOr a soldier camp’d, or carrying my knapsack and gun—or a miner in\n  California;\nOr rude in my home in Dakota’s woods, my diet meat, my drink from the\n  spring;\nOr withdrawn to muse and meditate in some deep recess,\nFar from the clank of crowds, intervals passing, rapt and happy;\nAware of the fresh free giver, the flowing Missouri—aware of mighty\n  Niagara;\nAware of the buffalo herds, grazing the plains—the hirsute and\n  strong-breasted bull;\nOf earth, rocks, Fifth-month flowers, experienced—stars, rain, snow, my\n  amaze;\nHaving studied the mocking-bird’s tones, and the mountainhawk’s,\nAnd heard at dusk the unrival’d one, the hermit thrush from the\n  swamp-cedars,\nSolitary, singing in the West, I strike up for a New World.\n\n2Victory, union, faith, identity, time,\nThe indissoluble compacts, riches, mystery,\nEternal progress, the kosmos, and the modern reports.\n\nThis, then, is life;\nHere is what has come to the surface after so many throes and convulsions.\n\nHow curious! how real!\nUnderfoot the divine soil—overhead the sun.\n\nSee, revolving, the globe;\nThe ancestor-continents, away, group’d together;\nThe present and future continents, north and south, with the isthmus between.\n\nSee, vast, trackless spaces;\nAs in a dream, they change, they swiftly fill;\nCountless masses debouch upon them;\nThey are now cover’d with the foremost people, arts, institutions, known.\n\nSee, projected, through time,\nFor me, an audience interminable.\n\nWith firm and regular step they wend—they never stop,\nSuccessions of men, Americanos, a hundred millions;\nOne generation playing its part, and passing on;\nAnother generation playing its part, and passing on in its turn,\nWith faces turn’d sideways or backward towards me, to listen,\nWith eyes retrospective towards me,\n\n3Americanos! conquerors! marches humanitarian;\nForemost! century marches! Libertad! masses!\nFor you a programme of chants.\n\nChants of the prairies;\nChants of the long-running Mississippi, and down to the Mexican sea;\nChants of Ohio, Indiana, Illinois, Iowa, Wisconsin and Minnesota;\nChants going forth from the centre, from Kansas, and thence, equi-distant,\nShooting in pulses of fire, ceaseless, to vivify all.\n\n4In the Year 80 of The States,\nMy tongue, every atom of my blood, form’d from this soil, this air,\nBorn here of parents born here, from parents the same, and their parents the\n  same,\nI, now thirty-six years old, in perfect health, begin,\nHoping to cease not till death.\n\nCreeds and schools in abeyance,\n(Retiring back a while, sufficed at what they are, but never forgotten,)\nI harbor, for good or bad—I permit to speak, at every hazard,\nNature now without check, with original energy.\n\n5Take my leaves, America! take them, South, and take them, North!\nMake welcome for them everywhere, for they are your own offspring;\nSurround them, East and West! for they would surround you;\nAnd you precedents! connect lovingly with them, for they connect lovingly with\n  you.\n\nI conn’d old times;\nI sat studying at the feet of the great masters:\nNow, if eligible, O that the great masters might return and study me!\n\nIn the name of These States, shall I scorn the antique?\nWhy These are the children of the antique, to justify it.\n\n6Dead poets, philosophs, priests,\nMartyrs, artists, inventors, governments long since,\nLanguage-shapers, on other shores,\nNations once powerful, now reduced, withdrawn, or desolate,\nI dare not proceed till I respectfully credit what you have left, wafted hither:\n\nI have perused it—own it is admirable, (moving awhile among it;)\nThink nothing can ever be greater—nothing can ever deserve more than it\n  deserves;\nRegarding it all intently a long while—then dismissing it,\nI stand in my place, with my own day, here.\n\nHere lands female and male;\nHere the heir-ship and heiress-ship of the world—here the flame of\n  materials;\nHere Spirituality, the translatress, the openly-avow’d,\nThe ever-tending, the finale of visible forms;\nThe satisfier, after due long-waiting, now advancing,\nYes, here comes my mistress, the Soul.\n\n7The SOUL:\nForever and forever—longer than soil is brown and solid—longer than\n  water ebbs and flows.\n\nI will make the poems of materials, for I think they are to be the most\n  spiritual poems;\nAnd I will make the poems of my body and of mortality,\nFor I think I shall then supply myself with the poems of my Soul, and of\n  immortality.\n\nI will make a song for These States, that no-one State may under any\n  circumstances be subjected to another State;\nAnd I will make a song that there shall be comity by day and by night between\n  all The States, and between any two of them:\nAnd I will make a song for the ears of the President, full of weapons with\n  menacing points,\nAnd behind the weapons countless dissatisfied faces:\n—And a song make I, of the One form’d out of all;\nThe fang’d and glittering One whose head is over all;\nResolute, warlike One, including and over all;\n(However high the head of any else, that head is over all.)\n\nI will acknowledge contemporary lands;\nI will trail the whole geography of the globe, and salute courteously every city\n  large and small;\nAnd employments! I will put in my poems, that with you is heroism, upon land and\n  sea;\nAnd I will report all heroism from an American point of view.\n\nI will sing the song of companionship;\nI will show what alone must finally compact These;\nI believe These are to found their own ideal of manly love, indicating it in me;\n\nI will therefore let flame from me the burning fires that were threatening to\n  consume me;\nI will lift what has too long kept down those smouldering fires;\nI will give them complete abandonment;\nI will write the evangel-poem of comrades, and of love;\n(For who but I should understand love, with all its sorrow and joy?\nAnd who but I should be the poet of comrades?)\n\n8I am the credulous man of qualities, ages, races;\nI advance from the people in their own spirit;\nHere is what sings unrestricted faith.\n\nOmnes! Omnes! let others ignore what they may;\nI make the poem of evil also—I commemorate that part also;\nI am myself just as much evil as good, and my nation is—And I say there is\n  in fact no evil;\n(Or if there is, I say it is just as important to you, to the land, or to me, as\n  anything else.)\n\nI too, following many, and follow’d by many, inaugurate a Religion—I\n  descend into the arena;\n(It may be I am destin’d to utter the loudest cries there, the\n  winner’s pealing shouts;\nWho knows? they may rise from me yet, and soar above every thing.)\n\nEach is not for its own sake;\nI say the whole earth, and all the stars in the sky, are for Religion’s\n  sake.\n\nI say no man has ever yet been half devout enough;\nNone has ever yet adored or worship’d half enough;\nNone has begun to think how divine he himself is, and how certain the future is.\n\n\nI say that the real and permanent grandeur of These States must be their\n  Religion;\nOtherwise there is no real and permanent grandeur:\n(Nor character, nor life worthy the name, without Religion;\nNor land, nor man or woman, without Religion.)\n\n9What are you doing, young man?\nAre you so earnest—so given up to literature, science, art, amours?\nThese ostensible realities, politics, points?\nYour ambition or business, whatever it may be?\n\nIt is well—Against such I say not a word—I am their poet also;\nBut behold! such swiftly subside—burnt up for Religion’s sake;\nFor not all matter is fuel to heat, impalpable flame, the essential life of the\n  earth,\nAny more than such are to Religion.\n\n10What do you seek, so pensive and silent?\nWhat do you need, Camerado?\nDear son! do you think it is love?\n\nListen, dear son—listen, America, daughter or son!\nIt is a painful thing to love a man or woman to excess—and yet it\n  satisfies—it is great;\nBut there is something else very great—it makes the whole coincide;\nIt, magnificent, beyond materials, with continuous hands, sweeps and provides\n  for all.\n\n11Know you! solely to drop in the earth the germs of a greater Religion,\nThe following chants, each for its kind, I sing.\n\nMy comrade!\nFor you, to share with me, two greatnesses—and a third one, rising\n  inclusive and more resplendent,\nThe greatness of Love and Democracy—and the greatness of Religion.\n\nMelange mine own! the unseen and the seen;\nMysterious ocean where the streams empty;\nProphetic spirit of materials shifting and flickering around me;\nLiving beings, identities, now doubtless near us, in the air, that we know not\n  of;\nContact daily and hourly that will not release me;\nThese selecting—these, in hints, demanded of me.\n\nNot he, with a daily kiss, onward from childhood kissing me,\nHas winded and twisted around me that which holds me to him,\nAny more than I am held to the heavens, to the spiritual world,\nAnd to the identities of the Gods, my lovers, faithful and true,\nAfter what they have done to me, suggesting themes.\n\nO such themes! Equalities!\nO amazement of things! O divine average!\nO warblings under the sun—usher’d, as now, or at noon, or setting!\nO strain, musical, flowing through ages—now reaching hither!\nI take to your reckless and composite chords—I add to them, and cheerfully\n  pass them forward.\n\n12As I have walk’d in Alabama my morning walk,\nI have seen where the she-bird, the mocking-bird, sat on her nest in the briers,\n  hatching her brood.\n\nI have seen the he-bird also;\nI have paused to hear him, near at hand, inflating his throat, and joyfully\n  singing.\n\nAnd while I paused, it came to me that what he really sang for was not there\n  only,\nNor for his mate, nor himself only, nor all sent back by the echoes;\nBut subtle, clandestine, away beyond,\nA charge transmitted, and gift occult, for those being born.\n\n13Democracy!\nNear at hand to you a throat is now inflating itself and joyfully singing.\n\nMa femme!\nFor the brood beyond us and of us,\nFor those who belong here, and those to come,\nI, exultant, to be ready for them, will now shake out carols stronger and\n  haughtier than have ever yet been heard upon earth.\n\nI will make the songs of passion, to give them their way,\nAnd your songs, outlaw’d offenders—for I scan you with kindred eyes,\n  and carry you with me the same as any.\n\nI will make the true poem of riches,\nTo earn for the body and the mind whatever adheres, and goes forward, and is not\n  dropt by death.\n\nI will effuse egotism, and show it underlying all—and I will be the bard of\n  personality;\nAnd I will show of male and female that either is but the equal of the other;\nAnd sexual organs and acts! do you concentrate in me—for I am\n  determin’d to tell you with courageous clear voice, to prove you\n  illustrious;\nAnd I will show that there is no imperfection in the present—and can be\n  none in the future;\nAnd I will show that whatever happens to anybody, it may be turn’d to\n  beautiful results—and I will show that nothing can happen more beautiful\n  than death;\nAnd I will thread a thread through my poems that time and events are compact,\nAnd that all the things of the universe are perfect miracles, each as profound\n  as any.\n\nI will not make poems with reference to parts;\nBut I will make leaves, poems, poemets, songs, says, thoughts with reference to\n  ensemble:\nAnd I will not sing with reference to a day, but with reference to all days;\nAnd I will not make a poem, nor the least part of a poem, but has reference to\n  the Soul;\n(Because, having look’d at the objects of the universe, I find there is no\n  one, nor any particle of one, but has reference to the Soul.)\n\n14Was somebody asking to see the Soul?\nSee! your own shape and countenance—persons, substances, beasts, the trees,\n  the running rivers, the rocks and sands.\n\nAll hold spiritual joys, and afterwards loosen them:\nHow can the real body ever die, and be buried?\n\nOf your real body, and any man’s or woman’s real body,\nItem for item, it will elude the hands of the corpse-cleaners, and pass to\n  fitting spheres,\nCarrying what has accrued to it from the moment of birth to the moment of death.\n\nNot the types set up by the printer return their impression, the meaning, the\n  main concern,\nAny more than a man’s substance and life, or a woman’s substance and\n  life, return in the body and the Soul,\nIndifferently before death and after death.\n\nBehold! the body includes and is the meaning, the main concern—and includes\n  and is the Soul;\nWhoever you are! how superb and how divine is your body, or any part of it.\n\n15Whoever you are! to you endless announcements.\n\nDaughter of the lands, did you wait for your poet?\nDid you wait for one with a flowing mouth and indicative hand?\n\nToward the male of The States, and toward the female of The States,\nLive words—words to the lands.\n\nO the lands! interlink’d, food-yielding lands!\nLand of coal and iron! Land of gold! Lands of cotton, sugar, rice!\nLand of wheat, beef, pork! Land of wool and hemp! Land of the apple and grape!\nLand of the pastoral plains, the grass-fields of the world! Land of those\n  sweet-air’d interminable plateaus!\nLand of the herd, the garden, the healthy house of adobie!\nLands where the northwest Columbia winds, and where the southwest Colorado\n  winds!\nLand of the eastern Chesapeake! Land of the Delaware!\nLand of Ontario, Erie, Huron, Michigan!\nLand of the Old Thirteen! Massachusetts land! Land of Vermont and Connecticut!\nLand of the ocean shores! Land of sierras and peaks!\nLand of boatmen and sailors! Fishermen’s land!\nInextricable lands! the clutch’d together! the passionate ones!\nThe side by side! the elder and younger brothers! the bony-limb’d!\nThe great women’s land! the feminine! the experienced sisters and the\n  inexperienced sisters!\nFar breath’d land! Arctic braced! Mexican breez’d! the diverse! the\n  compact!\nThe Pennsylvanian! the Virginian! the double Carolinian!\nO all and each well-loved by me! my intrepid nations! O I at any rate include\n  you all with perfect love!\nI cannot be discharged from you! not from one, any sooner than another!\nO Death! O for all that, I am yet of you, unseen, this hour, with irrepressible\n  love,\nWalking New England, a friend, a traveler,\nSplashing my bare feet in the edge of the summer ripples, on Paumanok’s\n  sands,\nCrossing the prairies—dwelling again in Chicago—dwelling in every\n  town,\nObserving shows, births, improvements, structures, arts,\nListening to the orators and the oratresses in public halls,\nOf and through The States, as during life—each man and woman my neighbor,\nThe Louisianian, the Georgian, as near to me, and I as near to him and her,\nThe Mississippian and Arkansian yet with me—and I yet with any of them;\nYet upon the plains west of the spinal river—yet in my house of adobie,\nYet returning eastward—yet in the Sea-Side State, or in Maryland,\nYet Kanadian, cheerily braving the winter—the snow and ice welcome to me,\nYet a true son either of Maine, or of the Granite State, or of the Narragansett\n  Bay State, or of the Empire State;\nYet sailing to other shores to annex the same—yet welcoming every new\n  brother;\nHereby applying these leaves to the new ones, from the hour they unite with the\n  old ones;\nComing among the new ones myself, to be their companion and equal—coming\n  personally to you now;\nEnjoining you to acts, characters, spectacles, with me.\n\n16With me, with firm holding—yet haste, haste on.\n\nFor your life, adhere to me!\nOf all the men of the earth, I only can unloose you and toughen you;\nI may have to be persuaded many times before I consent to give myself really to\n  you—but what of that?\nMust not Nature be persuaded many times?\n\nNo dainty dolce affettuoso I;\nBearded, sun-burnt, gray-neck’d, forbidding, I have arrived,\nTo be wrestled with as I pass, for the solid prizes of the universe;\nFor such I afford whoever can persevere to win them.\n\n17On my way a moment I pause;\nHere for you! and here for America!\nStill the Present I raise aloft—Still the Future of The States I harbinge,\n  glad and sublime;\nAnd for the Past, I pronounce what the air holds of the red aborigines.\n\nThe red aborigines!\nLeaving natural breaths, sounds of rain and winds, calls as of birds and animals\n  in the woods, syllabled to us for names;\nOkonee, Koosa, Ottawa, Monongahela, Sauk, Natchez, Chattahoochee, Kaqueta,\n  Oronoco,\nWabash, Miami, Saginaw, Chippewa, Oshkosh, Walla-Walla;\nLeaving such to The States, they melt, they depart, charging the water and the\n  land with names.\n\n18O expanding and swift! O henceforth,\nElements, breeds, adjustments, turbulent, quick, and audacious;\nA world primal again—Vistas of glory, incessant and branching;\nA new race, dominating previous ones, and grander far—with new contests,\nNew politics, new literatures and religions, new inventions and arts.\n\nThese! my voice announcing—I will sleep no more, but arise;\nYou oceans that have been calm within me! how I feel you, fathomless, stirring,\n  preparing unprecedented waves and storms.\n\n19See! steamers steaming through my poems!\nSee, in my poems immigrants continually coming and landing;\nSee, in arriere, the wigwam, the trail, the hunter’s hut, the flatboat, the\n  maize-leaf, the claim, the rude fence, and the backwoods village;\nSee, on the one side the Western Sea, and on the other the Eastern Sea, how they\n  advance and retreat upon my poems, as upon their own shores.\n\nSee, pastures and forests in my poems—See, animals, wild and tame—See,\n  beyond the Kanzas, countless herds of buffalo, feeding on short curly grass;\nSee, in my poems, cities, solid, vast, inland, with paved streets, with iron and\n  stone edifices, ceaseless vehicles, and commerce;\nSee, the many-cylinder’d steam printing-press—See, the electric\n  telegraph, stretching across the Continent, from the Western Sea to Manhattan;\nSee, through Atlantica’s depths, pulses American, Europe\n  reaching—pulses of Europe, duly return’d;\nSee, the strong and quick locomotive, as it departs, panting, blowing the\n  steam-whistle;\nSee, ploughmen, ploughing farms—See, miners, digging mines—See, the\n  numberless factories;\nSee, mechanics, busy at their benches, with tools—See from among them,\n  superior judges, philosophs, Presidents, emerge, drest in working dresses;\nSee, lounging through the shops and fields of The States, me, well-belov’d,\n  close-held by day and night;\nHear the loud echoes of my songs there! Read the hints come at last.\n\n20O Camerado close!\nO you and me at last—and us two only.\n\nO a word to clear one’s path ahead endlessly!\nO something extatic and undemonstrable! O music wild!\n\nO now I triumph—and you shall also;\nO hand in hand—O wholesome pleasure—O one more desirer and lover!\nO to haste, firm holding—to haste, haste on with me.",
+      "source": {
+        "name": "Walt Whitman · PoetryDB",
+        "url": "https://poetrydb.org/title/Starting%20from%20Paumanok",
+        "trustTier": "community",
+        "author": "Walt Whitman"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:38:52.494Z",
+      "hash": "81bca9cd7120f9eb"
+    },
+    {
+      "id": "poetry:437272fe53860b98",
+      "type": "poem",
+      "title": "The Canterbury Tales: The Pardoner's Tale",
+      "summary": "THE PROLOGUE.\nOUR Hoste gan to swear as he were wood;\n\"Harow!\" quoth he, \"by nailes and by blood,\nThis was a cursed thief, a false justice.",
+      "body": "THE PROLOGUE.\n\nOUR Hoste gan to swear as he were wood;\n\"Harow!\" quoth he, \"by nailes and by blood,\nThis was a cursed thief, a false justice.\nAs shameful death as hearte can devise\nCome to these judges and their advoca's.\nAlgate this sely maid is slain, alas!\nAlas! too deare bought she her beauty.\nWherefore I say, that all day man may see\nThat giftes of fortune and of nature\nBe cause of death to many a creature.\nHer beauty was her death, I dare well sayn;\nAlas! so piteously as she was slain.\n[Of bothe giftes, that I speak of now\nMen have full often more harm than prow,]\nBut truely, mine owen master dear,\nThis was a piteous tale for to hear;\nBut natheless, pass over; 'tis no force.\nI pray to God to save thy gentle corse,\nAnd eke thine urinals, and thy jordans,\nThine Hippocras, and eke thy Galliens,\nAnd every boist full of thy lectuary,\nGod bless them, and our lady Sainte Mary.\nSo may I the', thou art a proper man,\nAnd like a prelate, by Saint Ronian;\nSaid I not well? Can I not speak in term?\nBut well I wot thou dost mine heart to erme,\nThat I have almost caught a cardiacle:\nBy corpus Domini , but I have triacle,\nOr else a draught of moist and corny  ale,\nOr but I hear anon a merry tale,\nMine heart is brost for pity of this maid.\nThou bel ami, thou Pardoner,\" he said,\n\"Tell us some mirth of japes right anon.\"\n\"It shall be done,\" quoth he, \"by Saint Ronion.\nBut first,\" quoth he, \"here at this ale-stake\nI will both drink, and biten on a cake.\"\nBut right anon the gentles gan to cry,\n\"Nay, let him tell us of no ribaldry.\nTell us some moral thing, that we may lear\nSome wit, and thenne will we gladly hear.\"\n\"I grant y-wis,\" quoth he; \"but I must think\nUpon some honest thing while that I drink.\"\n\nTHE TALE\n\nLordings (quoth he), in churche when I preach,\nI paine me to have an hautein speech,\nAnd ring it out, as round as doth a bell,\nFor I know all by rote that I tell.\nMy theme is always one, and ever was;\nRadix malorum est cupiditas.\nFirst I pronounce whence that I come,\nAnd then my bulles shew I all and some;\nOur liege lorde's seal on my patent,\nThat shew I first, my body to warrent,\nThat no man be so hardy, priest nor clerk,\nMe to disturb of Christe's holy werk.\nAnd after that then tell I forth my tales.\nBulles of popes, and of cardinales,\nOf patriarchs, and of bishops I shew,\nAnd in Latin I speak a wordes few,\nTo savour with my predication,\nAnd for to stir men to devotion\nThen show I forth my longe crystal stones,\nY-crammed fall of cloutes and of bones;\nRelics they be, as weene they each one.\nThen have I in latoun a shoulder-bone\nWhich that was of a holy Jewe's sheep.\n\"Good men,\" say I, \"take of my wordes keep;\nIf that this bone be wash'd in any well,\nIf cow, or calf, or sheep, or oxe swell,\nThat any worm hath eat, or worm y-stung,\nTake water of that well, and wash his tongue,\nAnd it is whole anon; and farthermore\nOf pockes, and of scab, and every sore\nShall every sheep be whole, that of this well\nDrinketh a draught; take keep of that I tell.\n\n\"If that the goodman, that the beastes oweth,\nWill every week, ere that the cock him croweth,\nFasting, y-drinken of this well a draught,\nAs thilke holy Jew our elders taught,\nHis beastes and his store shall multiply.\nAnd, Sirs, also it healeth jealousy;\nFor though a man be fall'n in jealous rage,\nLet make with this water his pottage,\nAnd never shall he more his wife mistrist,\nThough he the sooth of her defaulte wist;\nAll had she taken priestes two or three.\nHere is a mittain eke, that ye may see;\nHe that his hand will put in this mittain,\nHe shall have multiplying of his grain,\nWhen he hath sowen, be it wheat or oats,\nSo that he offer pence, or elles groats.\nAnd, men and women, one thing warn I you;\nIf any wight be in this churche now\nThat hath done sin horrible, so that he\nDare not for shame of it y-shriven be;\nOr any woman, be she young or old,\nThat hath y-made her husband cokewold,\nSuch folk shall have no power nor no grace\nTo offer to my relics in this place.\nAnd whoso findeth him out of such blame,\nHe will come up and offer in God's name;\nAnd I assoil him by the authority\nWhich that by bull y-granted was to me.\"\n\nBy this gaud have I wonne year by year\nA hundred marks, since I was pardonere.\nI stande like a clerk in my pulpit,\nAnd when the lewed people down is set,\nI preache so as ye have heard before,\nAnd telle them a hundred japes more.\nThen pain I me to stretche forth my neck,\nAnd east and west upon the people I beck,\nAs doth a dove, sitting on a bern;\nMy handes and my tongue go so yern,\nThat it is joy to see my business.\nOf avarice and of such cursedness\nIs all my preaching, for to make them free\nTo give their pence, and namely unto me.\nFor mine intent is not but for to win,\nAnd nothing for correction of sin.\nI recke never, when that they be buried,\nThough that their soules go a blackburied.\nFor certes many a predication\nCometh oft-time of evil intention;\nSome for pleasance of folk, and flattery,\nTo be advanced by hypocrisy;\nAnd some for vainglory, and some for hate.\nFor, when I dare not otherwise debate,\nThen will I sting him with my tongue smart\nIn preaching, so that he shall not astart\nTo be defamed falsely, if that he\nHath trespass'd to my brethren or to me.\nFor, though I telle not his proper name,\nMen shall well knowe that it is the same\nBy signes, and by other circumstances.\nThus quite I folk that do us displeasances:\nThus spit I out my venom, under hue\nOf holiness, to seem holy and true.\nBut, shortly mine intent I will devise,\nI preach of nothing but of covetise.\nTherefore my theme is yet, and ever was, --\nRadix malorum est cupiditas.\nThus can I preach against the same vice\nWhich that I use, and that is avarice.\nBut though myself be guilty in that sin,\nYet can I maken other folk to twin\nFrom avarice, and sore them repent.\nBut that is not my principal intent;\nI preache nothing but for covetise.\nOf this mattere it ought enough suffice.\nThen tell I them examples many a one,\nOf olde stories longe time gone;\nFor lewed people love tales old;\nSuch thinges can they well report and hold.\nWhat? trowe ye, that whiles I may preach\nAnd winne gold and silver for I teach,\nThat I will live in povert' wilfully?\nNay, nay, I thought it never truely.\nFor I will preach and beg in sundry lands;\nI will not do no labour with mine hands,\nNor make baskets for to live thereby,\nBecause I will not beggen idlely.\nI will none of the apostles counterfeit;\nI will have money, wool, and cheese, and wheat,\nAll were it given of the poorest page,\nOr of the pooreste widow in a village:\nAll should her children sterve for famine.\nNay, I will drink the liquor of the vine,\nAnd have a jolly wench in every town.\nBut hearken, lordings, in conclusioun;\nYour liking is, that I shall tell a tale\nNow I have drunk a draught of corny ale,\nBy God, I hope I shall you tell a thing\nThat shall by reason be to your liking;\nFor though myself be a full vicious man,\nA moral tale yet I you telle can,\nWhich I am wont to preache, for to win.\nNow hold your peace, my tale I will begin.\n\nIn Flanders whilom was a company\nOf younge folkes, that haunted folly,\nAs riot, hazard, stewes, and taverns;\nWhere as with lutes, harpes, and giterns,\nThey dance and play at dice both day and night,\nAnd eat also, and drink over their might;\nThrough which they do the devil sacrifice\nWithin the devil's temple, in cursed wise,\nBy superfluity abominable.\nTheir oathes be so great and so damnable,\nThat it is grisly for to hear them swear.\nOur blissful Lorde's body they to-tear;\nThem thought the Jewes rent him not enough,\nAnd each of them at other's sinne lough.\nAnd right anon in come tombesteres\nFetis and small, and younge fruitesteres.\nSingers with harpes, baudes, waferers,\nWhich be the very devil's officers,\nTo kindle and blow the fire of lechery,\nThat is annexed unto gluttony.\nThe Holy Writ take I to my witness,\nThat luxury is in wine and drunkenness.\nLo, how that drunken Lot unkindely\nLay by his daughters two unwittingly,\nSo drunk he was he knew not what he wrought.\nHerodes, who so well the stories sought,\nWhen he of wine replete was at his feast,\nRight at his owen table gave his hest\nTo slay the Baptist John full guilteless.\nSeneca saith a good word, doubteless:\nHe saith he can no difference find\nBetwixt a man that is out of his mind,\nAnd a man whiche that is drunkelew:\nBut that woodness, y-fallen in a shrew,\nPersevereth longer than drunkenness.\n\nO gluttony, full of all cursedness;\nO cause first of our confusion,\nOriginal of our damnation,\nTill Christ had bought us with his blood again!\nLooke, how deare, shortly for to sayn,\nAbought was first this cursed villainy:\nCorrupt was all this world for gluttony.\nAdam our father, and his wife also,\nFrom Paradise, to labour and to woe,\nWere driven for that vice, it is no dread.\nFor while that Adam fasted, as I read,\nHe was in Paradise; and when that he\nAte of the fruit defended of the tree,\nAnon he was cast out to woe and pain.\nO gluttony! well ought us on thee plain.\nOh! wist a man how many maladies\nFollow of excess and of gluttonies,\nHe woulde be the more measurable\nOf his diete, sitting at his table.\nAlas! the shorte throat, the tender mouth,\nMaketh that east and west, and north and south,\nIn earth, in air, in water, men do swink\nTo get a glutton dainty meat and drink.\nOf this mattere, O Paul! well canst thou treat\nMeat unto womb, and womb eke unto meat,\nShall God destroye both, as Paulus saith.\nAlas! a foul thing is it, by my faith,\nTo say this word, and fouler is the deed,\nWhen man so drinketh of the white and red,\nThat of his throat he maketh his privy\nThrough thilke cursed superfluity\nThe apostle saith,  weeping full piteously,\nThere walk many, of which you told have I, --\nI say it now weeping with piteous voice, --\nThat they be enemies of Christe's crois;\nOf which the end is death; womb is their God.\nO womb, O belly, stinking is thy cod,\nFull fill'd of dung and of corruptioun;\nAt either end of thee foul is the soun.\nHow great labour and cost is thee to find!\nThese cookes how they stamp, and strain, and grind,\nAnd turne substance into accident,\nTo fulfill all thy likerous talent!\nOut of the harde bones knocke they\nThe marrow, for they caste naught away\nThat may go through the gullet soft and swoot\nOf spicery and leaves, of bark and root,\nShall be his sauce y-maked by delight,\nTo make him have a newer appetite.\nBut, certes, he that haunteth such delices\nIs dead while that he liveth in those vices.\n\nA lecherous thing is wine, and drunkenness\nIs full of striving and of wretchedness.\nO drunken man! disfgur'd is thy face,\nSour is thy breath, foul art thou to embrace:\nAnd through thy drunken nose sowneth the soun',\nAs though thous saidest aye, Samsoun! Samsoun!\nAnd yet, God wot, Samson drank never wine.\nThou fallest as it were a sticked swine;\nThy tongue is lost, and all thine honest cure;\nFor drunkenness is very sepulture\nOf manne's wit and his discretion.\nIn whom that drink hath domination,\nHe can no counsel keep, it is no dread.\nNow keep you from the white and from the red,\nAnd namely from the white wine of Lepe,\nThat is to sell in Fish Street  and in Cheap.\nThis wine of Spaine creepeth subtilly  --\nIn other wines growing faste by,\nOf which there riseth such fumosity,\nThat when a man hath drunken draughtes three,\nAnd weeneth that he be at home in Cheap,\nHe is in Spain, right at the town of Lepe,\nNot at the Rochelle, nor at Bourdeaux town;\nAnd thenne will he say, Samsoun! Samsoun!\nBut hearken, lordings, one word, I you pray,\nThat all the sovreign actes, dare I say,\nOf victories in the Old Testament,\nThrough very God that is omnipotent,\nWere done in abstinence and in prayere:\nLook in the Bible, and there ye may it lear.\nLook, Attila, the greate conqueror,\nDied in his sleep,  with shame and dishonour,\nBleeding aye at his nose in drunkenness:\nA captain should aye live in soberness\nAnd o'er all this, advise you right well\nWhat was commanded unto Lemuel;\nNot Samuel, but Lemuel, say I.\nReade the Bible, and find it expressly\nOf wine giving to them that have justice.\nNo more of this, for it may well suffice.\n\nAnd, now that I have spoke of gluttony,\nNow will I you defende hazardry.\nHazard is very mother of leasings,\nAnd of deceit, and cursed forswearings:\nBlasphem' of Christ, manslaughter, and waste also\nOf chattel and of time; and furthermo'\nIt is repreve, and contrar' of honour,\nFor to be held a common hazardour.\nAnd ever the higher he is of estate,\nThe more he is holden desolate.\nIf that a prince use hazardry,\nIn alle governance and policy\nHe is, as by common opinion,\nY-hold the less in reputation.\n\nChilon, that was a wise ambassador,\nWas sent to Corinth with full great honor\nFrom Lacedemon,  to make alliance;\nAnd when he came, it happen'd him, by chance,\nThat all the greatest that were of that land,\nY-playing atte hazard he them fand.\nFor which, as soon as that it mighte be,\nHe stole him home again to his country\nAnd saide there, \"I will not lose my name,\nNor will I take on me so great diffame,\nYou to ally unto no hazardors.\nSende some other wise ambassadors,\nFor, by my troth, me were lever die,\nThan I should you to hazardors ally.\nFor ye, that be so glorious in honours,\nShall not ally you to no hazardours,\nAs by my will, nor as by my treaty.\"\nThis wise philosopher thus said he.\nLook eke how to the King Demetrius\nThe King of Parthes, as the book saith us,\nSent him a pair of dice of gold in scorn,\nFor he had used hazard therebeforn:\nFor which he held his glory and renown\nAt no value or reputatioun.\nLordes may finden other manner play\nHonest enough to drive the day away.\n\nNow will I speak of oathes false and great\nA word or two, as olde bookes treat.\nGreat swearing is a thing abominable,\nAnd false swearing is more reprovable.\nThe highe God forbade swearing at all;\nWitness on Matthew:  but in special\nOf swearing saith the holy Jeremie,\nThou thalt swear sooth thine oathes, and not lie:\nAnd swear in doom and eke in righteousness;\nBut idle swearing is a cursedness.\nBehold and see, there in the firste table\nOf highe Godde's hestes honourable,\nHow that the second best of him is this,\nTake not my name in idle or amiss.\nLo, rather he forbiddeth such swearing,\nThan homicide, or many a cursed thing;\nI say that as by order thus it standeth;\nThis knoweth he that his hests understandeth,\nHow that the second hest of God is that.\nAnd farthermore, I will thee tell all plat,\nThat vengeance shall not parte from his house,\nThat of his oathes is outrageous.\n\"By Godde's precious heart, and by his nails,\nAnd by the blood of Christ, that is in Hailes,\nSeven is my chance, and thine is cinque and trey:\nBy Godde's armes, if thou falsely play,\nThis dagger shall throughout thine hearte go.\"\nThis fruit comes of the bicched bones two,\nForswearing, ire, falseness, and homicide.\nNow, for the love of Christ that for us died,\nLeave your oathes, bothe great and smale.\nBut, Sirs, now will I ell you forth my tale.\n\nThese riotoures three, of which I tell,\nLong erst than prime rang of any bell,\nWere set them in a tavern for to drink;\nAnd as they sat, they heard a belle clink\nBefore a corpse, was carried to the grave.\nThat one of them gan calle to his knave,\n\"Go bet,\"  quoth he, \"and aske readily\nWhat corpse is this, that passeth here forth by;\nAnd look that thou report his name well.\"\n\"Sir,\" quoth the boy, \"it needeth never a deal;\nIt was me told ere ye came here two hours;\nHe was, pardie, an old fellow of yours,\nAnd suddenly he was y-slain to-night;\nFordrunk as he sat on his bench upright,\nThere came a privy thief, men clepe Death,\nThat in this country all the people slay'th,\nAnd with his spear he smote his heart in two,\nAnd went his way withoute wordes mo'.\nHe hath a thousand slain this pestilence;\nAnd, master, ere you come in his presence,\nMe thinketh that it were full necessary\nFor to beware of such an adversary;\nBe ready for to meet him evermore.\nThus taughte me my dame; I say no more.\"\n\"By Sainte Mary,\" said the tavernere,\n\"The child saith sooth, for he hath slain this year,\nHence ov'r a mile, within a great village,\nBoth man and woman, child, and hind, and page;\nI trow his habitation be there;\nTo be advised great wisdom it were,\nEre that he did a man a dishonour.\"\n\n\"Yea, Godde's armes,\" quoth this riotour,\n\"Is it such peril with him for to meet?\nI shall him seek, by stile and eke by street.\nI make a vow, by Godde's digne bones.\"\nHearken, fellows, we three be alle ones:\nLet each of us hold up his hand to other,\nAnd each of us become the other's brother,\nAnd we will slay this false traitor Death;\nHe shall be slain, he that so many slay'th,\nBy Godde's dignity, ere it be night.\"\nTogether have these three their trothe plight\nTo live and die each one of them for other\nAs though he were his owen sworen brother.\nAnd up they start, all drunken, in this rage,\nAnd forth they go towardes that village\nOf which the taverner had spoke beforn,\nAnd many a grisly oathe have they sworn,\nAnd Christe's blessed body they to-rent;\n\"Death shall be dead, if that we may him hent.\"\nWhen they had gone not fully half a mile,\nRight as they would have trodden o'er a stile,\nAn old man and a poore with them met.\nThis olde man full meekely them gret,\nAnd saide thus; \"Now, lordes, God you see!\"\nThe proudest of these riotoures three\nAnswer'd again; \"What? churl, with sorry grace,\nWhy art thou all forwrapped save thy face?\nWhy livest thou so long in so great age?\"\nThis olde man gan look on his visage,\nAnd saide thus; \"For that I cannot find\nA man, though that I walked unto Ind,\nNeither in city, nor in no village go,\nThat woulde change his youthe for mine age;\nAnd therefore must I have mine age still\nAs longe time as it is Godde's will.\nAnd Death, alas! he will not have my life.\nThus walk I like a resteless caitife,\nAnd on the ground, which is my mother's gate,\nI knocke with my staff, early and late,\nAnd say to her, 'Leve mother, let me in.\nLo, how I wane, flesh, and blood, and skin;\nAlas! when shall my bones be at rest?\nMother, with you I woulde change my chest,\nThat in my chamber longe time hath be,\nYea, for an hairy clout to wrap in me.'\nBut yet to me she will not do that grace,\nFor which fall pale and welked is my face.\nBut, Sirs, to you it is no courtesy\nTo speak unto an old man villainy,\nBut he trespass in word or else in deed.\nIn Holy Writ ye may yourselves read;\n'Against an old man, hoar upon his head,\nYe should arise:' therefore I you rede,\nNe do unto an old man no harm now,\nNo more than ye would a man did you\nIn age, if that ye may so long abide.\nAnd God be with you, whether ye go or ride\nI must go thither as I have to go.\"\n\n\"Nay, olde churl, by God thou shalt not so,\"\nSaide this other hazardor anon;\n\"Thou partest not so lightly, by Saint John.\nThou spakest right now of that traitor Death,\nThat in this country all our friendes slay'th;\nHave here my troth, as thou art his espy;\nTell where he is, or thou shalt it abie,\nBy God and by the holy sacrament;\nFor soothly thou art one of his assent\nTo slay us younge folk, thou false thief.\"\n\"Now, Sirs,\" quoth he, \"if it be you so lief\nTo finde Death, turn up this crooked way,\nFor in that grove I left him, by my fay,\nUnder a tree, and there he will abide;\nNor for your boast he will him nothing hide.\nSee ye that oak? right there ye shall him find.\nGod save you, that bought again mankind,\nAnd you amend!\" Thus said this olde man;\nAnd evereach of these riotoures ran,\nTill they came to the tree, and there they found\nOf florins fine, of gold y-coined round,\nWell nigh a seven bushels, as them thought.\nNo longer as then after Death they sought;\nBut each of them so glad was of the sight,\nFor that the florins were so fair and bright,\nThat down they sat them by the precious hoard.\nThe youngest of them spake the firste word:\n\"Brethren,\" quoth he, \"take keep what I shall say;\nMy wit is great, though that I bourde and play\nThis treasure hath Fortune unto us given\nIn mirth and jollity our life to liven;\nAnd lightly as it comes, so will we spend.\nHey! Godde's precious dignity! who wend\nToday that we should have so fair a grace?\nBut might this gold he carried from this place\nHome to my house, or elles unto yours\n(For well I wot that all this gold is ours),\nThen were we in high felicity.\nBut truely by day it may not be;\nMen woulde say that we were thieves strong,\nAnd for our owen treasure do us hong.\nThis treasure muste carried be by night,\nAs wisely and as slily as it might.\nWherefore I rede, that cut among us all\nWe draw, and let see where the cut will fall:\nAnd he that hath the cut, with hearte blithe\nShall run unto the town, and that full swithe,\nAnd bring us bread and wine full privily:\nAnd two of us shall keepe subtilly\nThis treasure well: and if he will not tarry,\nWhen it is night, we will this treasure carry,\nBy one assent, where as us thinketh best.\"\nThen one of them the cut brought in his fist,\nAnd bade them draw, and look where it would fall;\nAnd it fell on the youngest of them all;\nAnd forth toward the town he went anon.\nAnd all so soon as  that he was y-gone,\nThe one of them spake thus unto the other;\n\"Thou knowest well that thou art my sworn brother,\nThy profit will I tell thee right anon.\nThou knowest well that our fellow is gone,\nAnd here is gold, and that full great plenty,\nThat shall departed he among us three.\nBut natheless, if I could shape it so\nThat it departed were among us two,\nHad I not done a friende's turn to thee?\"\nTh' other answer'd, \"I n'ot how that may be;\nHe knows well that the gold is with us tway.\nWhat shall we do? what shall we to him say?\"\n\"Shall it be counsel?\" said the firste shrew;\n\"And I shall tell to thee in wordes few\nWhat we shall do, and bring it well about.\"\n\"I grante,\" quoth the other, \"out of doubt,\nThat by my truth I will thee not bewray.\"\n\"Now,\" quoth the first, \"thou know'st well we be tway,\nAnd two of us shall stronger be than one.\nLook; when that he is set, thou right anon\nArise, as though thou wouldest with him play;\nAnd I shall rive him through the sides tway,\nWhile that thou strugglest with him as in game;\nAnd with thy dagger look thou do the same.\nAnd then shall all this gold departed be,\nMy deare friend, betwixte thee and me:\nThen may we both our lustes all fulfil,\nAnd play at dice right at our owen will.\"\nAnd thus accorded be these shrewes tway\nTo slay the third, as ye have heard me say.\n\nThe youngest, which that wente to the town,\nFull oft in heart he rolled up and down\nThe beauty of these florins new and bright.\n\"O Lord!\" quoth he, \"if so were that I might\nHave all this treasure to myself alone,\nThere is no man that lives under the throne\nOf God, that shoulde have so merry as I.\"\nAnd at the last the fiend our enemy\nPut in his thought, that he should poison buy,\nWith which he mighte slay his fellows twy.\nFor why, the fiend found him in such living,\nThat he had leave to sorrow him to bring.\nFor this was utterly his full intent\nTo slay them both, and never to repent.\nAnd forth he went, no longer would he tarry,\nInto the town to an apothecary,\nAnd prayed him that he him woulde sell\nSome poison, that he might his rattes quell,\nAnd eke there was a polecat in his haw,\nThat, as he said, his eapons had y-slaw:\nAnd fain he would him wreak, if that he might,\nOf vermin that destroyed him by night.\nTh'apothecary answer'd, \"Thou shalt have\nA thing, as wisly God my soule save,\nIn all this world there is no creature\nThat eat or drank hath of this confecture,\nNot but the mountance of a corn of wheat,\nThat he shall not his life anon forlete;\nYea, sterve he shall, and that in lesse while\nThan thou wilt go apace nought but a mile:\nThis poison is so strong and violent.\"\nThis cursed man hath in his hand y-hent\nThis poison in a box, and swift he ran\nInto the nexte street, unto a man,\nAnd borrow'd of him large bottles three;\nAnd in the two the poison poured he;\nThe third he kepte clean for his own drink,\nFor all the night he shope him for to swink\nIn carrying off the gold out of that place.\nAnd when this riotour, with sorry grace,\nHad fill'd with wine his greate bottles three,\n\nTo his fellows again repaired he.\nWhat needeth it thereof to sermon more?\nFor, right as they had cast his death before,\nRight so they have him slain, and that anon.\nAnd when that this was done, thus spake the one;\n\"Now let us sit and drink, and make us merry,\nAnd afterward we will his body bury.\"\nAnd with that word it happen'd him par cas\nTo take the bottle where the poison was,\nAnd drank, and gave his fellow drink also,\nFor which anon they sterved both the two.\nBut certes I suppose that Avicen\nWrote never in no canon, nor no fen,\nMore wondrous signes of empoisoning,\nThan had these wretches two ere their ending.\nThus ended be these homicides two,\nAnd eke the false empoisoner also.\n\nO cursed sin, full of all cursedness!\nO trait'rous homicide! O wickedness!\nO glutt'ny, luxury, and hazardry!\nThou blasphemer of Christ with villany,\nAnd oathes great, of usage and of pride!\nAlas! mankinde, how may it betide,\nThat to thy Creator, which that thee wrought,\nAnd with his precious hearte-blood thee bought,\nThou art so false and so unkind, alas!\nNow, good men, God forgive you your trespass,\nAnd ware you from the sin of avarice.\nMine holy pardon may you all warice,\nSo that ye offer nobles or sterlings,\nOr elles silver brooches, spoons, or rings.\nBowe your head under this holy bull.\nCome up, ye wives, and offer of your will;\nYour names I enter in my roll anon;\nInto the bliss of heaven shall ye gon;\nI you assoil by mine high powere,\nYou that will offer, as clean and eke as clear\nAs ye were born. Lo, Sires, thus I preach;\nAnd Jesus Christ, that is our soules' leech,\nSo grante you his pardon to receive;\nFor that is best, I will not deceive.\n\nBut, Sirs, one word forgot I in my tale;\nI have relics and pardon in my mail,\nAs fair as any man in Engleland,\nWhich were me given by the Pope's hand.\nIf any of you will of devotion\nOffer, and have mine absolution,\nCome forth anon, and kneele here adown\nAnd meekely receive my pardoun.\nOr elles take pardon, as ye wend,\nAll new and fresh at every towne's end,\nSo that ye offer, always new and new,\nNobles or pence which that be good and true.\n'Tis an honour to evereach that is here,\nThat ye have a suffisant pardonere\nT'assoile you in country as ye ride,\nFor aventures which that may betide.\nParaventure there may fall one or two\nDown of his horse, and break his neck in two.\nLook, what a surety is it to you all,\nThat I am in your fellowship y-fall,\nThat may assoil you bothe more and lass,\nWhen that the soul shall from the body pass.\nI rede that our Hoste shall begin,\nFor he is most enveloped in sin.\nCome forth, Sir Host, and offer first anon,\nAnd thou shalt kiss; the relics every one,\nYea, for a groat; unbuckle anon thy purse.\n\n\"Nay, nay,\" quoth he, \"then have I Christe's curse!\nLet be,\" quoth he, \"it shall not be, so the'ch.\nThou wouldest make me kiss thine olde breech,\nAnd swear it were a relic of a saint,\nThough it were with thy fundament depaint'.\nBut, by the cross which that Saint Helen fand,\nI would I had thy coilons in mine hand,\nInstead of relics, or of sanctuary.\nLet cut them off, I will thee help them carry;\nThey shall be shrined in a hogge's turd.\"\nThe Pardoner answered not one word;\nSo wroth he was, no worde would he say.\n\n\"Now,\" quoth our Host, \"I will no longer play\nWith thee, nor with none other angry man.\"\nBut right anon the worthy Knight began\n(When that he saw that all the people lough),\n\"No more of this, for it is right enough.\nSir Pardoner, be merry and glad of cheer;\nAnd ye, Sir Host, that be to me so dear,\nI pray you that ye kiss the Pardoner;\nAnd, Pardoner, I pray thee draw thee ner,\nAnd as we didde, let us laugh and play.\"\nAnon they kiss'd, and rode forth their way.",
+      "source": {
+        "name": "Geoffrey Chaucer · PoetryDB",
+        "url": "https://poetrydb.org/title/The%20Canterbury%20Tales%3A%20The%20Pardoner's%20Tale",
+        "trustTier": "community",
+        "author": "Geoffrey Chaucer"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-23T15:38:52.494Z",
+      "hash": "437272fe53860b98"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399918909-0",
+      "type": "art",
+      "title": "Horsemen in a Landscape",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1740s · Drawings",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1740s · Drawings",
+      "image": {
+        "src": "data/images/eae33c4274b056ab.jpg",
+        "alt": "Horsemen in a Landscape",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/97377",
+        "trustTier": "encyclopedic",
+        "date": "1740s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "landscape",
+        "drawings"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-23T15:38:51.146Z",
+      "hash": "3186a0ac43cbc19a"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399893883-1",
+      "type": "art",
+      "title": "Rain in the Mountains",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1880s · Drawings",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1880s · Drawings",
+      "image": {
+        "src": "data/images/d956d4e6f9d71ece.jpg",
+        "alt": "Rain in the Mountains",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22168",
+        "trustTier": "encyclopedic",
+        "date": "1880s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "landscape",
+        "drawings"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-23T15:38:51.146Z",
+      "hash": "153481d1e02928e6"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399941520-1",
+      "type": "art",
+      "title": "Study of landscape",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1850s · Drawings",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1850s · Drawings",
+      "image": {
+        "src": "data/images/c9a8cdd0154fcd9e.jpg",
+        "alt": "Study of landscape",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/144759",
+        "trustTier": "encyclopedic",
+        "date": "1850s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "landscape",
+        "drawings"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-23T15:38:51.146Z",
+      "hash": "1bd610b99db3f25a"
+    },
+    {
+      "id": "onthisday:12-23:1957:c89c34f2575b8c1e",
+      "type": "history",
+      "title": "1957: Australia national cricket team",
+      "summary": "Leading the Australia national cricket team, Ian Craig became the youngest-ever Test cricket captain at the time.",
+      "body": "Leading the Australia national cricket team, Ian Craig became the youngest-ever Test cricket captain at the time.",
+      "image": {
+        "src": "data/images/31d28e28b997765a.png",
+        "alt": "Australia national cricket team",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Australia_national_cricket_team",
+        "trustTier": "encyclopedic",
+        "date": "12-23"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:38:04.288Z",
+      "hash": "eb7d05ddad64e808",
+      "expires": "2026-12-26T15:38:04.288Z"
+    },
+    {
+      "id": "onthisday:12-23:1954:784b0238a50212fe",
+      "type": "history",
+      "title": "1954: Joseph E. Murray",
+      "summary": "Drs. Joseph E. Murray, J. Hartwell Harrison and others at the Peter Bent Brigham Hospital in Boston performed the first successful case of kidney transplantation.",
+      "body": "Drs. Joseph E. Murray, J. Hartwell Harrison and others at the Peter Bent Brigham Hospital in Boston performed the first successful case of kidney transplantation.",
+      "image": {
+        "src": "data/images/caa248a76d8a1017.jpg",
+        "alt": "Joseph E. Murray",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Joseph_E._Murray",
+        "trustTier": "encyclopedic",
+        "date": "12-23"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:38:04.288Z",
+      "hash": "62fdde8f0688f320",
+      "expires": "2026-12-26T15:38:04.288Z"
+    },
+    {
+      "id": "onthisday:12-23:1997:93296e9bca03474f",
+      "type": "history",
+      "title": "1997: Pioneer Helmet",
+      "summary": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
+      "body": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
+      "image": {
+        "src": "data/images/3e1cccb0e2626e41.jpg",
+        "alt": "Pioneer Helmet",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Pioneer_Helmet",
+        "trustTier": "encyclopedic",
+        "date": "12-23"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:38:04.288Z",
+      "hash": "446dfe5c2a4213b0",
+      "expires": "2026-12-26T15:38:04.288Z"
+    },
+    {
+      "id": "wikipedia:902883",
+      "type": "wiki",
+      "title": "Erzurum Province",
+      "summary": "Erzurum Province is a province and metropolitan municipality in the Eastern Anatolia Region of Turkey. Its area is 25,006 km2, and its population is 749,754 (2022). The capital of the province is the city of Erzurum. It is the fourth largest province in all of Turkey. It is bordered by the provinces of Kars and Ağrı…",
+      "body": "Erzurum Province is a province and metropolitan municipality in the Eastern Anatolia Region of Turkey. Its area is 25,006 km2, and its population is 749,754 (2022). The capital of the province is the city of Erzurum. It is the fourth largest province in all of Turkey. It is bordered by the provinces of Kars and Ağrı to the east, Muş and Bingöl to the south, Erzincan and Bayburt to the west, Rize and Artvin to the north and Ardahan to the northeast. The current governor of the province is Aydın Baruş, appointed in February 2026. The province has a Turkish majority.",
+      "image": {
+        "src": "data/images/b4dd5ba4f9a70c8e.jpg",
+        "alt": "Erzurum Province",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Erzurum_Province",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:38:04.253Z",
+      "hash": "1a1e9ffa68f49b2f"
+    },
+    {
+      "id": "wikipedia:43618594",
+      "type": "wiki",
+      "title": "Doujiang",
+      "summary": "Doujiang is fresh soy milk in Chinese cuisine. It can be served hot or cool, sweet or savoury. Sometimes, it is lightly curdled with vinegar. It is a common breakfast item served with youtiao.",
+      "body": "Doujiang is fresh soy milk in Chinese cuisine. It can be served hot or cool, sweet or savoury. Sometimes, it is lightly curdled with vinegar. It is a common breakfast item served with youtiao.",
+      "image": {
+        "src": "data/images/a527235968a443c8.jpg",
+        "alt": "Doujiang",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Doujiang",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:38:04.015Z",
+      "hash": "c4653fb4ecb08d0b"
+    },
+    {
+      "id": "wikipedia:22816061",
+      "type": "wiki",
+      "title": "Bullpen catcher",
+      "summary": "The bullpen catcher is a member of a baseball team's staff, often a former professional or college player, who catches the ball for relief pitchers warming up before entering a game and starting pitchers before games. A bullpen catcher differentiates from a typical catcher as they are considered a coach and not a…",
+      "body": "The bullpen catcher is a member of a baseball team's staff, often a former professional or college player, who catches the ball for relief pitchers warming up before entering a game and starting pitchers before games. A bullpen catcher differentiates from a typical catcher as they are considered a coach and not a player, thus they cannot be behind home plate in an official game.",
+      "image": {
+        "src": "data/images/3e9a757f12a28455.jpg",
+        "alt": "Bullpen catcher",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bullpen_catcher",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:38:03.830Z",
+      "hash": "9bdce93aea13ebb9"
+    },
+    {
+      "id": "wikipedia:62230087",
+      "type": "wiki",
+      "title": "Lamentation over the Dead Christ (Signorelli)",
+      "summary": "Lamentation over the Dead Christ is a painting of 1502 in oils on panel by Luca Signorelli, painted for the church of Santa Margherita and now in the Diocesan Museum in Cortona. In the left background is the Crucifixion and in the right background the Resurrection.",
+      "body": "Lamentation over the Dead Christ is a painting of 1502 in oils on panel by Luca Signorelli, painted for the church of Santa Margherita and now in the Diocesan Museum in Cortona. In the left background is the Crucifixion and in the right background the Resurrection.",
+      "image": {
+        "src": "data/images/a777ee2470751fe2.jpg",
+        "alt": "Lamentation over the Dead Christ (Signorelli)",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lamentation_over_the_Dead_Christ_(Signorelli)",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-23T15:38:03.628Z",
+      "hash": "ca4744037d7c0920"
+    },
     {
       "id": "chess:zEkxA",
       "type": "chess",
@@ -11566,916 +12461,6 @@
       "difficulty": 2,
       "fetchedAt": "2026-12-11T01:17:22.932Z",
       "hash": "43cf843c69c11116"
-    },
-    {
-      "id": "wikipedia:42954814",
-      "type": "wiki",
-      "title": "John Clevland (1734–1817)",
-      "summary": "John II Clevland of Tapeley in the parish of Westleigh, Devon, was seven times Member of Parliament for Barnstaple from 1766 to 1802.",
-      "body": "John II Clevland of Tapeley in the parish of Westleigh, Devon, was seven times Member of Parliament for Barnstaple from 1766 to 1802.",
-      "image": {
-        "src": "data/images/9642b186893fde59.png",
-        "alt": "John Clevland (1734–1817)",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/John_Clevland_(1734%E2%80%931817)",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-11T01:17:22.823Z",
-      "hash": "b40e7c4a7c74f88b"
-    },
-    {
-      "id": "wikipedia:32786575",
-      "type": "wiki",
-      "title": "Domino (Jessie J song)",
-      "summary": "\"Domino\" is a song by British singer and songwriter Jessie J from her debut studio album, Who You Are (2011). The song was released on 29 August 2011 as the fifth single from the album. \"Domino\" is an electropop and dance-pop song. Jessie J co-wrote \"Domino\" with its producers, Dr. Luke and Cirkut, with extra writing…",
-      "body": "\"Domino\" is a song by British singer and songwriter Jessie J from her debut studio album, Who You Are (2011). The song was released on 29 August 2011 as the fifth single from the album. \"Domino\" is an electropop and dance-pop song. Jessie J co-wrote \"Domino\" with its producers, Dr. Luke and Cirkut, with extra writing from Claude Kelly and Max Martin.",
-      "image": {
-        "src": "data/images/8c5323069bb841f9.png",
-        "alt": "Domino (Jessie J song)",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Domino_(Jessie_J_song)",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-11T01:17:22.264Z",
-      "hash": "4b9fe09dd30adb4d"
-    },
-    {
-      "id": "chess:DNaRN",
-      "type": "chess",
-      "title": "Black to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 2142. Find the best line for black.",
-      "body": "Solution, from → to: g2→g1, f1→g1, d3→d1, g1→h2, d1→h1. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "5k2/R2B4/1R1p4/3Pp3/4bp2/3r4/P4Pr1/5K2 b - - 0 1",
-        "lastMove": "b2b6"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/DNaRN",
-        "trustTier": "community",
-        "date": "Wed, 09 Dec 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "endgame",
-        "operamate",
-        "attraction",
-        "long"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-12-09T23:15:11.695Z",
-      "hash": "6aa58928adb049c3"
-    },
-    {
-      "id": "game:a50233ff026bdb57",
-      "type": "game",
-      "title": "Report: Saudi Private Investment Fund seeks to merge Electronic Arts with Savvy Games Group",
-      "summary": "The new deal would reportedly merge both companies under one banner under familiar leadership.",
-      "body": "The new deal would reportedly merge both companies under one banner under familiar leadership.",
-      "image": {
-        "src": "data/images/01a47835750a0d87.png",
-        "alt": "Report: Saudi Private Investment Fund seeks to merge Electronic Arts with Savvy Games Group",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Wed, 09 Dec 2026 18:41:1"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:15:11.380Z",
-      "hash": "a50233ff026bdb57",
-      "expires": "2027-03-09T23:15:11.380Z"
-    },
-    {
-      "id": "game:6ad03bcf2c91b5c1",
-      "type": "game",
-      "title": "Obituary: LucasArts veteran Hal Barwood has passed away at 86",
-      "summary": "A legendary filmmaker that took his wealth of knowledge to make enduring video game classics at LucasArts and as a consultant, Barwood has passed away.",
-      "body": "A legendary filmmaker that took his wealth of knowledge to make enduring video game classics at LucasArts and as a consultant, Barwood has passed away.",
-      "image": {
-        "src": "data/images/d416811d77d9acd3.jpg",
-        "alt": "Obituary: LucasArts veteran Hal Barwood has passed away at 86",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Wed, 09 Dec 2026 15:29:3"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:15:11.380Z",
-      "hash": "6ad03bcf2c91b5c1",
-      "expires": "2027-03-09T23:15:11.380Z"
-    },
-    {
-      "id": "game:9116ebed6d1ef83c",
-      "type": "game",
-      "title": "Biddy Blas rides high in Grand Theft Auto VI-heavy BAFTA nominations",
-      "summary": "\"Skrib doon,\" indeed.",
-      "body": "\"Skrib doon,\" indeed.",
-      "image": {
-        "src": "data/images/9287de0118c8de9a.jpg",
-        "alt": "Biddy Blas rides high in Grand Theft Auto VI-heavy BAFTA nominations",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/biddy-blas-rides-high-in-grand-theft-auto-vi-heavy-bafta-nominations",
-        "trustTier": "publication",
-        "author": "Bryant Francis",
-        "date": "Tue, 08 Dec 2026 21:42:3"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:15:11.380Z",
-      "hash": "9116ebed6d1ef83c",
-      "expires": "2027-03-09T23:15:11.380Z"
-    },
-    {
-      "id": "trivia:26d24e6fa1507dce",
-      "type": "trivia",
-      "title": "What do the letters in the GMT time zone stand for?",
-      "summary": "Is it: Global Meridian Time · Greenwich Mean Time · General Median Time · Glasgow Man Time?",
-      "body": "Answer: Greenwich Mean Time.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "general knowledge"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:15:08.638Z",
-      "hash": "26d24e6fa1507dce"
-    },
-    {
-      "id": "trivia:91283d62f59c90e2",
-      "type": "trivia",
-      "title": "What state is the largest state of the United States of America?",
-      "summary": "Is it: Washington · Texas · Alaska · California?",
-      "body": "Answer: Alaska.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "geography"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:15:08.637Z",
-      "hash": "91283d62f59c90e2"
-    },
-    {
-      "id": "trivia:7e93ebfce05388b0",
-      "type": "trivia",
-      "title": "The shotgun appears in every numbered Resident Evil game.",
-      "summary": "True — or false?",
-      "body": "Answer: True.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "video games"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:15:08.637Z",
-      "hash": "7e93ebfce05388b0"
-    },
-    {
-      "id": "trivia:58c7ca9506498881",
-      "type": "trivia",
-      "title": "What is the name of the currency used in Ethiopia?",
-      "summary": "Is it: U.S. Dollar · Rand · Birr · Dirham?",
-      "body": "Answer: Birr.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "general knowledge"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-12-09T23:15:08.637Z",
-      "hash": "58c7ca9506498881"
-    },
-    {
-      "id": "passage:gutenberg:1661",
-      "type": "passage",
-      "title": "The Adventures of Sherlock Holmes",
-      "summary": "To Sherlock Holmes she is always _the_ woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler. All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind. He was, I take it,…",
-      "body": "To Sherlock Holmes she is always _the_ woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler. All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind. He was, I take it, the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position. He never spoke of the softer passions, save with a gibe and a sneer. They were admirable things for the observer—excellent for drawing the veil from men’s motives and actions. But for the trained…",
-      "source": {
-        "name": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/1661",
-        "trustTier": "publication",
-        "author": "Arthur Conan Doyle",
-        "date": "1892"
-      },
-      "tags": [
-        "classic",
-        "literature",
-        "mystery",
-        "detective",
-        "short-stories"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:15:07.550Z",
-      "hash": "a0f5107d6d420b1e"
-    },
-    {
-      "id": "comic:smbc:07a47dddeb50a12e",
-      "type": "comic",
-      "title": "Ray",
-      "summary": "My wife didn't think this was funny so I fired gamma rays in every direction.",
-      "image": {
-        "src": "data/images/f88022acc946e42d.webp",
-        "alt": "My wife didn't think this was funny so I fired gamma rays in every direction.",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/ray",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Wed, 09 Dec 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-09T23:15:06.635Z",
-      "hash": "07a47dddeb50a12e"
-    },
-    {
-      "id": "comic:xkcd:3049",
-      "type": "comic",
-      "title": "Incoming Asteroid",
-      "summary": "The bottom ones are also potentially bad news for any other planets in our solar system that have been counting on Earth having a stable orbit.",
-      "image": {
-        "src": "data/images/b05c884a3b385c5f.png",
-        "alt": "The bottom ones are also potentially bad news for any other planets in our solar system that have been counting on Earth having a stable orbit.",
-        "credit": "xkcd #3049 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/3049/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2025-02-10"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-09T23:15:06.388Z",
-      "hash": "f7504bb96a80dfe9"
-    },
-    {
-      "id": "comic:xkcd:3335",
-      "type": "comic",
-      "title": "Restrictions",
-      "summary": "Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember.",
-      "image": {
-        "src": "data/images/ef01114eb00e8198.png",
-        "alt": "Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember.",
-        "credit": "xkcd #3335 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/3335/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2026-12-09"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-09T23:15:06.092Z",
-      "hash": "6eda9f35b8adf6a4"
-    },
-    {
-      "id": "craft:767ff3cf70babcec",
-      "type": "craft",
-      "title": "Sangmin Oh’s Monumental Textile Installation Highlights Hidden Labor in Luxembourg",
-      "summary": "The artist brings a hidden history to light in the courtyard of a 17th-century Luxembourg abbey.",
-      "body": "The artist brings a hidden history to light in the courtyard of a 17th-century Luxembourg abbey.",
-      "image": {
-        "src": "data/images/5a845e930416637b.jpg",
-        "alt": "Sangmin Oh’s Monumental Textile Installation Highlights Hidden Labor in Luxembourg",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/",
-        "trustTier": "publication",
-        "author": "Kate Mothes",
-        "date": "Wed, 09 Dec 2026 19:34:4"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "history",
-        "architecture",
-        "installation",
-        "luxembourg",
-        "memory",
-        "public art",
-        "sangmin oh"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:15:05.871Z",
-      "hash": "767ff3cf70babcec"
-    },
-    {
-      "id": "craft:9dcf14c3f697fc16",
-      "type": "craft",
-      "title": "Niche and Notable: Colossal’s Must-Read Books of 2026",
-      "summary": "Nine titles that have captured and sustained our attention this year. They're new, notable, and undeniably niche.",
-      "body": "Nine titles that have captured and sustained our attention this year. They're new, notable, and undeniably niche.",
-      "image": {
-        "src": "data/images/0015bc5aee850673.png",
-        "alt": "Niche and Notable: Colossal’s Must-Read Books of 2026",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/12/colossals-best-books-of-2026/",
-        "trustTier": "publication",
-        "author": "Grace Ebert",
-        "date": "Wed, 09 Dec 2026 23:01:2"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "books",
-        "film",
-        "history",
-        "photography",
-        "social issues",
-        "art environments",
-        "cats"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:15:05.870Z",
-      "hash": "9dcf14c3f697fc16"
-    },
-    {
-      "id": "word:1a5813dc6043406b",
-      "type": "word",
-      "title": "sublime",
-      "summary": "Verb: Synonym of sublimate. To heat (a substance) in a container so as to convert it into a gas which then condenses in solid form on cooler parts of the container; to change (a solid substance) into a gas without breaking down or passing through the liquid state by heating it gently. To obtain or…",
-      "body": "1. Synonym of sublimate. To heat (a substance) in a container so as to convert it into a gas which then condenses in solid form on cooler parts of the container; to change (a solid substance) into a gas without breaking down or passing through the liquid state by heating it gently. To obtain or purify (a substance) in this manner. To raise (someone or an intangible thing) to a state of (especially moral or spiritual) excellence; to exalt.\n2. Synonym of sublimate. To heat (a substance) in a container so as to convert it into a gas which then condenses in solid form on cooler parts of the container; to change (a solid substance) into a gas without breaking down or passing through the liquid state by heating it gently. To obtain or purify (a substance) in this manner.\n3. To heat (a substance) in a container so as to convert it into a gas which then condenses in solid form on cooler parts of the container; to change (a solid substance) into a gas without breaking down or passing through the liquid state by heating it gently.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/sublime",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Verb"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:15:03.425Z",
-      "hash": "1a5813dc6043406b"
-    },
-    {
-      "id": "word:877559c5a4f1ea79",
-      "type": "word",
-      "title": "ethereal",
-      "summary": "Adjective: Pertaining to the presupposition of an invisible air-like element permeating all of space, or to the higher regions beyond the earth or beyond the atmosphere.",
-      "body": "1. Pertaining to the presupposition of an invisible air-like element permeating all of space, or to the higher regions beyond the earth or beyond the atmosphere.\n2. Pertaining to the immaterial realm, as symbolically represented by, or (in earlier epochs) conflated with, such atmospheric and extra-atmospheric concepts.\n3. Consisting of ether; hence, exceedingly light or airy; tenuous; spiritlike; characterized by extreme delicacy, as form, manner, thought, etc.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/ethereal",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Adjective"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:15:02.843Z",
-      "hash": "877559c5a4f1ea79"
-    },
-    {
-      "id": "quote:50566193feb7c47d",
-      "type": "quote",
-      "title": "“Turn your wounds into wisdom.”",
-      "summary": "— Oprah Winfrey",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Oprah_Winfrey",
-        "trustTier": "community",
-        "author": "Oprah Winfrey"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:15:02.628Z",
-      "hash": "50566193feb7c47d"
-    },
-    {
-      "id": "quote:13473621aa6b1561",
-      "type": "quote",
-      "title": "“The harder you work for something, the greater you'll feel when you achieve it.”",
-      "summary": "— Colin R. Davis",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Colin_R._Davis",
-        "trustTier": "community",
-        "author": "Colin R. Davis"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:15:02.628Z",
-      "hash": "13473621aa6b1561"
-    },
-    {
-      "id": "quote:3f61b456d0ce9c59",
-      "type": "quote",
-      "title": "“You will never do anything in this world without courage. It is the greatest quality of the mind next to honor.”",
-      "summary": "— James Allen",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/James_Allen",
-        "trustTier": "community",
-        "author": "James Allen"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:15:02.628Z",
-      "hash": "3f61b456d0ce9c59"
-    },
-    {
-      "id": "book-review:afb9dd183130354f",
-      "type": "book-review",
-      "title": "Can We Stop Saying “Post-9/11” Now?",
-      "summary": "“There is a difference between the horrific terror attacks of September 11, 2001 and what we refer to here as the language and rhetoric of ‘9/11.’” The post Can We Stop Saying “Post-9/11” Now? appeared first on Public Books.",
-      "body": "“There is a difference between the horrific terror attacks of September 11, 2001 and what we refer to here as the language and rhetoric of ‘9/11.’” The post Can We Stop Saying “Post-9/11” Now? appeared first on Public Books.",
-      "source": {
-        "name": "Public Books",
-        "url": "https://www.publicbooks.org/can-we-stop-saying-post-9-11-now/",
-        "trustTier": "publication",
-        "author": "Imani Radney",
-        "date": "Wed, 09 Dec 2026 16:00:0"
-      },
-      "tags": [
-        "books",
-        "review",
-        "ideas",
-        "essays",
-        "american imperialism",
-        "neoliberalism",
-        "september 11",
-        "violence",
-        "war on terror",
-        "warfare"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:14:37.203Z",
-      "hash": "afb9dd183130354f"
-    },
-    {
-      "id": "article:69ec2d72695f04cc",
-      "type": "article",
-      "title": "Tiny Desk Concert by Erykah Badu & The Alchemist....",
-      "summary": "Tiny Desk Concert by Erykah Badu & The Alchemist. “Recently, Erykah Badu compared her older music to Tupperware: Those songs are so well made and long-lasting that the audience doesn’t want or need anything else.”",
-      "body": "Tiny Desk Concert by Erykah Badu & The Alchemist. “Recently, Erykah Badu compared her older music to Tupperware: Those songs are so well made and long-lasting that the audience doesn’t want or need anything else.”",
-      "source": {
-        "name": "Kottke",
-        "url": "https://kottke.org/26/12/0050132-tiny-desk-concert-by-eryk",
-        "trustTier": "community",
-        "author": "Jason Kottke",
-        "date": "2026-12-09T21:03:00Z"
-      },
-      "tags": [
-        "curiosities",
-        "culture",
-        "design"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:14:28.556Z",
-      "hash": "69ec2d72695f04cc"
-    },
-    {
-      "id": "article:24deaad207a068ca",
-      "type": "article",
-      "title": "We’re Back, Barbarian! Mussolini’s Latin Warning",
-      "summary": "MIKE FONTAINE A Twisted Message to South Tyrol Continue reading We’re Back, Barbarian! Mussolini’s Latin Warning",
-      "body": "MIKE FONTAINE A Twisted Message to South Tyrol Continue reading We’re Back, Barbarian! Mussolini’s Latin Warning",
-      "image": {
-        "src": "data/images/3c55d5475d5f71aa.png",
-        "alt": "We’re Back, Barbarian! Mussolini’s Latin Warning",
-        "credit": "Antigone Journal"
-      },
-      "source": {
-        "name": "Antigone Journal",
-        "url": "https://antigonejournal.com/2026/12/mussolini-latin-bolzano/",
-        "trustTier": "publication",
-        "author": "Antigone",
-        "date": "Sat, 05 Dec 2026 22:57:2"
-      },
-      "tags": [
-        "classics",
-        "greek",
-        "antiquity",
-        "history",
-        "latin literature",
-        "the classical tradition"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:14:27.459Z",
-      "hash": "24deaad207a068ca"
-    },
-    {
-      "id": "article:41cff1022c7d16a1",
-      "type": "article",
-      "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
-      "summary": "\"We only need to be as true to others as we are to ourselves that there may be ground enough for friendship.\"",
-      "body": "\"We only need to be as true to others as we are to ourselves that there may be ground enough for friendship.\"",
-      "image": {
-        "src": "data/images/ac91a170fd06612f.jpg",
-        "alt": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
-        "credit": "The Marginalian"
-      },
-      "source": {
-        "name": "The Marginalian",
-        "url": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
-        "trustTier": "publication",
-        "author": "Maria Popova",
-        "date": "Tue, 08 Dec 2026 03:43:1"
-      },
-      "tags": [
-        "ideas",
-        "literature",
-        "art",
-        "philosophy",
-        "culture",
-        "psychology",
-        "books",
-        "diaries",
-        "henry david thoreau"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:14:27.276Z",
-      "hash": "41cff1022c7d16a1"
-    },
-    {
-      "id": "article:03e8a19055fc52f9",
-      "type": "article",
-      "title": "Stone Knoll Henge in Chapel Hill, North Carolina",
-      "summary": "Tucked back along Old Hwy 86 lies the Stone Knoll subdivision and the stone henge the architect John Hartley created for the neighborhood. Harley created several subdivisions and independent homes in the Triangle area, and many of them included elements of community engagement and meditation. The…",
-      "body": "Tucked back along Old Hwy 86 lies the Stone Knoll subdivision and the stone henge the architect John Hartley created for the neighborhood. Harley created several subdivisions and independent homes in the Triangle area, and many of them included elements of community engagement and meditation. The henge is one of the better known structures that he built because of the visibility it has from the main road. The spiral henge itself is constructed from limestone off-cuts. The largest slabs are set at the cardinal directions, and are adorned with poems musing on spirituality and our place in the…",
-      "image": {
-        "src": "data/images/82bdabcae74ec9a1.jpg",
-        "alt": "Stone Knoll Henge in Chapel Hill, North Carolina",
-        "credit": "Atlas Obscura"
-      },
-      "source": {
-        "name": "Atlas Obscura",
-        "url": "https://www.atlasobscura.com/places/stone-knoll-henge",
-        "trustTier": "publication",
-        "date": "Wed, 09 Dec 2026 12:00:0"
-      },
-      "tags": [
-        "curiosities",
-        "places",
-        "history",
-        "standing stones"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:14:26.154Z",
-      "hash": "03e8a19055fc52f9"
-    },
-    {
-      "id": "article:0afd3a4b663f5ff2",
-      "type": "article",
-      "title": "What should I ask Karl Ove Knausgaard?",
-      "summary": "Yes I will be doing another Conversation with him. I very much like his most recent novel Arendal, and consider his Morning Star series to be both excellent and underrated, especially volumes 3-5 (includes Arendal at #5). Here is my 2019 Conversation with Karl Ove. So what should I ask him? The…",
-      "body": "Yes I will be doing another Conversation with him. I very much like his most recent novel Arendal, and consider his Morning Star series to be both excellent and underrated, especially volumes 3-5 (includes Arendal at #5). Here is my 2019 Conversation with Karl Ove. So what should I ask him? The post What should I ask Karl Ove Knausgaard? appeared first on Marginal REVOLUTION.",
-      "source": {
-        "name": "Marginal Revolution",
-        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-karl-ove-knausgaard-2",
-        "trustTier": "community",
-        "author": "Tyler Cowen",
-        "date": "Wed, 09 Dec 2026 19:35:2"
-      },
-      "tags": [
-        "economics",
-        "ideas",
-        "blog",
-        "books",
-        "philosophy",
-        "religion",
-        "science",
-        "the arts"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:14:25.015Z",
-      "hash": "0afd3a4b663f5ff2"
-    },
-    {
-      "id": "article:9e3e05c57ffe1a6e",
-      "type": "article",
-      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-      "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
-      "body": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
-      "image": {
-        "src": "data/images/d69defbdbd19ecc1.webp",
-        "alt": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-        "credit": "Quanta Magazine"
-      },
-      "source": {
-        "name": "Quanta Magazine",
-        "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-        "trustTier": "publication",
-        "author": "Charlie Wood",
-        "date": "Wed, 09 Dec 2026 17:05:2"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "mathematics",
-        "physics"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:14:24.264Z",
-      "hash": "9e3e05c57ffe1a6e"
-    },
-    {
-      "id": "article:89d4ec53a88a2aac",
-      "type": "article",
-      "title": "The mystery of ‘Green Arabia’",
-      "summary": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate- by Aeon VideoWatch on Aeon",
-      "body": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate- by Aeon VideoWatch on Aeon",
-      "image": {
-        "src": "data/images/31f5d73f792ab2ef.jpg",
-        "alt": "The mystery of ‘Green Arabia’",
-        "credit": "Aeon"
-      },
-      "source": {
-        "name": "Aeon",
-        "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
-        "trustTier": "publication",
-        "author": "Aeon Video",
-        "date": "Wed, 09 Dec 2026 11:01:0"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "philosophy"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:14:23.984Z",
-      "hash": "89d4ec53a88a2aac"
-    },
-    {
-      "id": "greek:866a3ec74fb23eb0",
-      "type": "greek",
-      "title": "θεός",
-      "summary": "θεός — “God” · noun",
-      "body": "Note: ὁ θεός; can mean \"a god\" without article\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%B8%CE%B5%CF%8C%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_masc_2nd"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:14:23.766Z",
-      "hash": "866a3ec74fb23eb0"
-    },
-    {
-      "id": "greek:df0658eeb68d3dc4",
-      "type": "greek",
-      "title": "πιστεύω",
-      "summary": "πιστεύω — “I believe, trust” · verb",
-      "body": "Note: often with εἰς + acc. (\"believe in\")\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CF%80%CE%B9%CF%83%CF%84%CE%B5%CF%8D%CF%89#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "verb"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-09T23:14:23.766Z",
-      "hash": "df0658eeb68d3dc4"
-    },
-    {
-      "id": "greek:514725f5fd86f09f",
-      "type": "greek",
-      "title": "ἐγώ",
-      "summary": "ἐγώ — “I” · pronoun",
-      "body": "Note: 1st person singular nominative\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%E1%BC%90%CE%B3%CF%8E#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "pronoun",
-        "function_word"
-      ],
-      "lang": "grc",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-09T23:14:23.766Z",
-      "hash": "514725f5fd86f09f"
-    },
-    {
-      "id": "poetry:73c3734869693846",
-      "type": "poem",
-      "title": "Fragment: To the Moon",
-      "summary": "Bright wanderer, fair coquette of Heaven,\nTo whom alone it has been given\nTo change and be adored for ever,\nEnvy not this dim world, for never",
-      "body": "Bright wanderer, fair coquette of Heaven,\nTo whom alone it has been given\nTo change and be adored for ever,\nEnvy not this dim world, for never\nBut once within its shadow grew\nOne fair as--",
-      "source": {
-        "name": "Percy Bysshe Shelley · PoetryDB",
-        "url": "https://poetrydb.org/title/Fragment%3A%20To%20the%20Moon",
-        "trustTier": "community",
-        "author": "Percy Bysshe Shelley"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:14:23.765Z",
-      "hash": "73c3734869693846"
-    },
-    {
-      "id": "poetry:f4cda3df91e1ee60",
-      "type": "poem",
-      "title": "The Rape of the Lock: An Heroi-Comical Poem",
-      "summary": "'Nolueram, Belinda, tuos violare capillos;\n  Sed juvat, hoc precibus me tribuisse tuis.'\nMART.\nTO MRS ARABELLA FERMOR.",
-      "body": "'Nolueram, Belinda, tuos violare capillos;\n  Sed juvat, hoc precibus me tribuisse tuis.'\n\nMART.\n\nTO MRS ARABELLA FERMOR.\n\nCANTO I.\n\nWhat dire offence from amorous causes springs,\nWhat mighty contests rise from trivial things,\nI sing--This verse to Caryll, Muse! is due:\nThis, even Belinda may vouchsafe to view:\nSlight is the subject, but not so the praise,\nIf she inspire, and he approve my lays.\n\nSay what strange motive, Goddess! could compel\nA well-bred lord t'assault a gentle belle?\nOh, say what stranger cause, yet unexplored,\nCould make a gentle belle reject a lord?\nIn tasks so bold, can little men engage,\nAnd in soft bosoms dwells such mighty rage?\n\nSol through white curtains shot a timorous ray,\nAnd oped those eyes that must eclipse the day:\nNow lap-dogs give themselves the rousing shake,\nAnd sleepless lovers, just at twelve, awake:\nThrice rung the bell, the slipper knock'd the ground,\nAnd the press'd watch return'd a silver sound.\nBelinda still her downy pillow press'd,\nHer guardian Sylph prolong'd the balmy rest:\n'Twas he had summon'd to her silent bed\nThe morning-dream that hover'd o'er her head,\nA youth more glittering than a birth-night beau,\n(That even in slumber caused her cheek to glow),\nSeem'd to her ear his willing lips to lay,\nAnd thus in whispers said, or seem'd to say:\n\n'Fairest of mortals, thou distinguish'd care\nOf thousand bright inhabitants of air!\nIf e'er one vision touch thy infant thought,\nOf all the nurse and all the priest have taught;\nOf airy elves by moonlight shadows seen,\nThe silver token, and the circled green,\nOr virgins visited by angel-powers,\nWith golden crowns and wreaths of heavenly flowers;\nHear and believe! thy own importance know,\nNor bound thy narrow views to things below.\nSome secret truths, from learned pride conceal'd,\nTo maids alone and children are reveal'd:\nWhat though no credit doubting wits may give?\nThe fair and innocent shall still believe.\nKnow then, unnumber'd spirits round thee fly,\nThe light militia of the lower sky:\nThese, though unseen, are ever on the wing,\nHang o'er the box, and hover round the ring.\nThink what an equipage thou hast in air,\nAnd view with scorn two pages and a chair.\nAs now your own, our beings were of old,\nAnd once enclosed in woman's beauteous mould;\nThence, by a soft transition, we repair\nFrom earthly vehicles to these of air.\nThink not, when woman's transient breath is fled,\nThat all her vanities at once are dead;\nSucceeding vanities she still regards,\nAnd though she plays no more, o'erlooks the cards.\nHer joy in gilded chariots, when alive,\nAnd love of ombre, after death survive.\nFor when the fair in all their pride expire,\nTo their first elements their souls retire:\nThe sprites of fiery termagants in flame\nMount up, and take a Salamander's name.\nSoft yielding minds to water glide away,\nAnd sip, with Nymphs, their elemental tea.\nThe graver prude sinks downward to a Gnome,\nIn search of mischief still on earth to roam.\nThe light coquettes in Sylphs aloft repair,\nAnd sport and flutter in the fields of air.\n\n'Know further yet; whoever fair and chaste\nRejects mankind, is by some Sylph embraced:\nFor spirits, freed from mortal laws, with ease\nAssume what sexes and what shapes they please.\nWhat guards the purity of melting maids,\nIn courtly balls, and midnight masquerades,\nSafe from the treacherous friend, the daring spark,\nThe glance by day, the whisper in the dark,\nWhen kind occasion prompts their warm desires,\nWhen music softens, and when dancing fires?\n'Tis but their Sylph, the wise celestials know,\nThough honour is the word with men below.\n\n'Some nymphs there are, too conscious of their face,\nFor life predestined to the Gnomes' embrace.\nThese swell their prospects, and exalt their pride,\nWhen offers are disdain'd, and love denied;\nThen gay ideas crowd the vacant brain,\nWhile peers, and dukes, and all their sweeping train,\nAnd garters, stars, and coronets appear,\nAnd in soft sounds, 'Your Grace' salutes their ear.\n'Tis these that early taint the female soul,\nInstruct the eyes of young coquettes to roll,\nTeach infant cheeks a bidden blush to know,\nAnd little hearts to flutter at a beau.\n\n'Oft, when the world imagine women stray,\nThe Sylphs through mystic mazes guide their way,\nThrough all the giddy circle they pursue,\nAnd old impertinence expel by new.\nWhat tender maid but must a victim fall\nTo one man's treat, but for another's ball?\nWhen Florio speaks, what virgin could withstand,\nIf gentle Damon did not squeeze her hand?\nWith varying vanities, from every part,\nThey shift the moving toyshop of their heart,\nWhere wigs with wigs, with sword-knots sword-knots strive,\nBeaux banish beaux, and coaches coaches drive.\nThis erring mortals levity may call,\nOh, blind to truth! the Sylphs contrive it all.\n\n'Of these am I, who thy protection claim,\nA watchful sprite, and Ariel is my name.\nLate, as I ranged the crystal wilds of air,\nIn the clear mirror of thy ruling star\nI saw, alas! some dread event impend,\nEre to the main this morning sun descend,\nBut heaven reveals not what, or how, or where:\nWarn'd by the Sylph, oh, pious maid, beware!\nThis to disclose is all thy guardian can:\nBeware of all, but most beware of man!'\n\nHe said; when Shock, who thought she slept too long,\nLeap'd up, and waked his mistress with his tongue.\n'Twas then, Belinda, if report say true,\nThy eyes first open'd on a billet-doux;\nWounds, charms, and ardours, were no sooner read,\nBut all the vision vanish'd from thy head.\n\nAnd now, unveil'd, the toilet stands display'd,\nEach silver vase in mystic order laid.\nFirst, robed in white, the nymph intent adores,\nWith head uncover'd, the cosmetic powers.\nA heavenly image in the glass appears,\nTo that she bends, to that her eyes she rears;\nThe inferior priestess, at her altar's side,\nTrembling, begins the sacred rites of pride.\nUnnumber'd treasures ope at once, and here\nThe various offerings of the world appear;\nFrom each she nicely culls with curious toil,\nAnd decks the goddess with the glittering spoil.\nThis casket India's glowing gems unlocks,\nAnd all Arabia breathes from yonder box.\nThe tortoise here, and elephant unite,\nTransform'd to combs, the speckled and the white.\nHere files of pins extend their shining rows,\nPuffs, powders, patches, Bibles, billet-doux.\nNow awful beauty puts on all its arms;\nThe fair each moment rises in her charms,\nRepairs her smiles, awakens every grace,\nAnd calls forth all the wonders of her face;\nSees by degrees a purer blush arise,\nAnd keener lightnings quicken in her eyes.\nThe busy Sylphs surround their darling care,\nThese set the head, and those divide the hair,\nSome fold the sleeve, whilst others plait the gown:\nAnd Betty's praised for labours not her own.\n\nCANTO II.\n\nNot with more glories, in the ethereal plain,\nThe sun first rises o'er the purpled main,\nThan, issuing forth, the rival of his beams\nLaunched on the bosom of the silver Thames.\nFair nymphs and well-dress'd youths around her shone,\nBut every eye was fix'd on her alone.\nOn her white breast a sparkling cross she wore,\nWhich Jews might kiss, and infidels adore.\nHer lively looks a sprightly mind disclose,\nQuick as her eyes, and as unfix'd as those:\nFavours to none, to all she smiles extends;\nOft she rejects, but never once offends.\nBright as the sun, her eyes the gazers strike,\nAnd, like the sun, they shine on all alike.\nYet graceful ease, and sweetness void of pride\nMight hide her faults, if belles had faults to hide:\nIf to her share some female errors fall,\nLook on her face, and you'll forget 'em all.\n\nThis nymph, to the destruction of mankind,\nNourish'd two locks, which graceful hung behind\nIn equal curls, and well conspired to deck\nWith shining ringlets the smooth ivory neck.\nLove in these labyrinths his slaves detains,\nAnd mighty hearts are held in slender chains.\nWith hairy springes we the birds betray,\nSlight lines of hair surprise the finny prey,\nFair tresses man's imperial race ensnare,\nAnd beauty draws us with a single hair.\n\nThe adventurous Baron the bright locks admired;\nHe saw, he wished, and to the prize aspired.\nResolved to win, he meditates the way,\nBy force to ravish, or by fraud betray;\nFor when success a lover's toil attends,\nFew ask if fraud or force attain'd his ends.\n\nFor this, ere Phoebus rose, he had implored\nPropitious Heaven, and every power adored,\nBut chiefly Love--to Love an altar built,\nOf twelve vast French romances, neatly gilt.\nThere lay three garters, half a pair of gloves;\nAnd all the trophies of his former loves;\nWith tender billet-doux he lights the pyre,\nAnd breathes three amorous sighs to raise the fire.\nThen prostrate falls, and begs with ardent eyes\nSoon to obtain, and long possess the prize:\nThe powers gave ear, and granted half his prayer,\nThe rest, the winds dispersed in empty air.\n\nBut now secure the painted vessel glides,\nThe sunbeams trembling on the floating tides:\nWhile melting music steals upon the sky,\nAnd soften'd sounds along the waters die;\nSmooth flow the waves, the zephyrs gently play,\nBelinda smiled, and all the world was gay.\nAll but the Sylph--with careful thoughts oppress'd,\nThe impending woe sat heavy on his breast.\nHe summons straight his denizens of air;\nThe lucid squadrons round the sails repair;\nSoft o'er the shrouds aërial whispers breathe,\nThat seem'd but zephyrs to the train beneath.\nSome to the sun their insect-wings unfold,\nWaft on the breeze, or sink in clouds of gold;\nTransparent forms, too fine for mortal sight,\nTheir fluid bodies half dissolved in light.\nLoose to the wind their airy garments flew,\nThin glittering textures of the filmy dew,\nDipp'd in the richest tincture of the skies,\nWhere light disports in ever-mingling dyes;\nWhile every beam new transient colours flings,\nColours that change whene'er they wave their wings.\nAmid the circle, on the gilded mast,\nSuperior by the head, was Ariel placed;\nHis purple pinions opening to the sun,\nHe raised his azure wand, and thus begun:\n\n'Ye Sylphs and Sylphids, to your chief give ear,\nFays, fairies, genii, elves, and demons hear!\nYe know the spheres, and various tasks assign'd\nBy laws eternal to the aërial kind.\nSome in the fields of purest ether play,\nAnd bask and whiten in the blaze of day:\nSome guide the course of wandering orbs on high,\nOr roll the planets through the boundless sky:\nSome, less refined, beneath the moon's pale light\nPursue the stars that shoot athwart the night,\nOr suck the mists in grosser air below,\nOr dip their pinions in the painted bow,\nOr brew fierce tempests on the wintry main,\nOr o'er the glebe distil the kindly rain.\nOthers on earth o'er human race preside,\nWatch all their ways, and all their actions guide:\nOf these the chief the care of nations own,\nAnd guard with arms divine the British throne.\n\n'Our humbler province is to tend the fair,\nNot a less pleasing, though less glorious care;\nTo save the powder from too rude a gale,\nNor let the imprison'd essences exhale;\nTo draw fresh colours from the vernal flowers;\nTo steal from rainbows, ere they drop in showers,\nA brighter wash; to curl their waving hairs,\nAssist their blushes, and inspire their airs;\nNay, oft, in dreams, invention we bestow,\nTo change a flounce, or add a furbelow.\n\n'This day, black omens threat the brightest fair\nThat e'er deserved a watchful spirit's care;\nSome dire disaster, or by force, or flight;\nBut what, or where, the Fates have wrapt in night.\nWhether the nymph shall break Diana's law,\nOr some frail China jar receive a flaw;\nOr stain her honour, or her new brocade;\nForget her prayers, or miss a masquerade;\nOr lose her heart, or necklace, at a ball;\nOr whether Heaven has doom'd that Shock must fall,\nHaste then, ye spirits! to your charge repair:\nThe fluttering fan be Zephyretta's care;\nThe drops to thee, Brillante, we consign;\nAnd, Momentilla, let the watch be thine;\nDo thou, Crispissa, tend her favourite lock;\nAriel himself shall be the guard of Shock.\n\n'To fifty chosen Sylphs, of special note,\nWe trust the important charge, the petticoat:\nOft have we known that sevenfold fence to fail,\nThough stiff with hoops, and arm'd with ribs of whale;  120\nForm a strong line about the silver bound,\nAnd guard the wide circumference around.\n\n'Whatever spirit, careless of his charge,\nHis post neglects, or leaves the fair at large,\nShall feel sharp vengeance soon o'ertake his sins,\nBe stopp'd in vials, or transfix'd with pins;\nOr plunged in lakes of bitter washes lie,\nOr wedged whole ages in a bodkin's eye:\nGums and pomatums shall his flight restrain,\nWhile, clogg'd, he beats his silken wings in vain;\nOr alum styptics with contracting power\nShrink his thin essence like a rivell'd flower:\nOr, as Ixion fix'd, the wretch shall feel\nThe giddy motion of the whirling mill,\nIn fumes of burning chocolate shall glow,\nAnd tremble at the sea that froths below!'\n\nHe spoke; the spirits from the sails descend;\nSome, orb in orb, around the nymph extend;\nSome thread the mazy ringlets of her hair;\nSome hang upon the pendants of her ear;\nWith beating hearts the dire event they wait,\nAnxious, and trembling for the birth of Fate.\n\nCANTO III.\n\nClose by those meads, for ever crown'd with flowers,\nWhere Thames with pride surveys his rising towers,\nThere stands a structure of majestic frame,\nWhich from the neighb'ring Hampton takes its name.\nHere Britain's statesmen oft the fall foredoom\nOf foreign tyrants, and of nymphs at home;\nHere thou, great Anna! whom three realms obey,\nDost sometimes counsel take--and sometimes tea.\n\nHither the heroes and the nymphs resort,\nTo taste awhile the pleasures of a court;\nIn various talk the instructive hours they pass'd,\nWho gave the ball, or paid the visit last;\nOne speaks the glory of the British Queen,\nAnd one describes a charming Indian screen;\nA third interprets motions, looks, and eyes;\nAt every word a reputation dies.\nSnuff, or the fan, supply each pause of chat,\nWith singing, laughing, ogling, and all that.\n\nMeanwhile, declining from the noon of day,\nThe sun obliquely shoots his burning ray;\nThe hungry judges soon the sentence sign,\nAnd wretches hang that jurymen may dine;\nThe merchant from the Exchange returns in peace,\nAnd the long labours of the toilet cease.\nBelinda now, whom thirst of fame invites,\nBurns to encounter two adventurous knights,\nAt ombre singly to decide their doom,\nAnd swells her breast with conquests yet to come.\nStraight the three bands prepare in arras to join,\nEach band the number of the sacred Nine.\nSoon as she spreads her hand, the aërial guard\nDescend, and sit on each important card:\nFirst Ariel perch'd upon a Matadore,\nThen each, according to the rank they bore;\nFor Sylphs, yet mindful of their ancient race,\nAre, as when women, wondrous fond of place.\n\nBehold, four Kings in majesty revered,\nWith hoary whiskers and a forky beard;\nAnd four fair Queens, whose hands sustain a flower,\nTh' expressive emblem of their softer power;\nFour Knaves in garbs succinct, a trusty band,\nCaps on their heads, and halberts in their hand;\nAnd particolour'd troops, a shining train,\nDraw forth to combat on the velvet plain.\n\nThe skilful nymph reviews her force with care:\n'Let Spades be Trumps!' she said, and Trumps they were.\n\nNow move to war her sable Matadores,\nIn show like leaders of the swarthy Moors.\nSpadillio first, unconquerable lord!\nLed off two captive Trumps, and swept the board.\nAs many more Manillio forced to yield,\nAnd march'd a victor from the verdant field.\nHim Basto follow'd, but his fate more hard\nGain'd but one Trump and one plebeian card.\nWith his broad sabre next, a chief in years,\nThe hoary Majesty of Spades appears,\nPuts forth one manly leg, to sight reveal'd,\nThe rest, his many-colour'd robe conceal'd.\nThe rebel Knave, who dares his prince engage,\nProves the just victim of his royal rage.\nEven mighty Pam, that Kings and Queens o'erthrew\nAnd mow'd down armies in the fights of Loo,\nSad chance of war! now destitute of aid,\nFalls undistinguish'd by the victor Spade!\n\nThus far both armies to Belinda yield;\nNow to the Baron fate inclines the field.\nHis warlike Amazon her host invades,\nThe imperial consort of the crown of Spades.\nThe Club's black tyrant first her victim died,\nSpite of his haughty mien, and barbarous pride:\nWhat boots the regal circle on his head,\nHis giant limbs in state unwieldy spread;\nThat long behind he trails his pompous robe,\nAnd, of all monarchs, only grasps the globe?\n\nThe Baron now his Diamonds pours apace;\nThe embroider'd King who shows but half his face,\nAnd his refulgent Queen, with powers combined,\nOf broken troops an easy conquest find.\nClubs, Diamonds, Hearts, in wild disorder seen,\nWith throngs promiscuous strew the level green.\nThus when dispersed a routed army runs,\nOf Asia's troops, and Afric's sable sons,\nWith like confusion different nations fly,\nOf various habit and of various dye;\nThe pierced battalions disunited fall\nIn heaps on heaps; one fate o'erwhelms them all.\n\nThe Knave of Diamonds tries his wily arts,\nAnd wins (oh shameful chance!) the Queen of Hearts.\nAt this, the blood the virgin's cheek forsook,\nA livid paleness spreads o'er all her look;\nShe sees, and trembles at the approaching ill,\nJust in the jaws of ruin, and Codille.\nAnd now, (as oft in some distemper'd state)\nOn one nice trick depends the general fate,\nAn Ace of Hearts steps forth: the King unseen\nLurk'd in her hand, and mourn'd his captive Queen:\nHe springs to vengeance with an eager pace,\nAnd falls like thunder on the prostrate Ace.\nThe nymph, exulting, fills with shouts the sky;\nThe walls, the woods, and long canals reply.\n\nO thoughtless mortals! ever blind to fate,\nToo soon dejected, and too soon elate.\nSudden these honours shall be snatch'd away,\nAnd cursed for ever this victorious day.\n\nFor lo! the board with cups and spoons is crown'd,\nThe berries crackle, and the mill turns round;\nOn shining altars of Japan they raise\nThe silver lamp; the fiery spirits blaze:\nFrom silver spouts the grateful liquors glide,\nWhile China's earth receives the smoking tide:\nAt once they gratify their scent and taste,\nAnd frequent cups prolong the rich repast.\nStraight hover round the fair her airy band;\nSome, as she sipp'd, the fuming liquor fann'd,\nSome o'er her lap their careful plumes display'd,\nTrembling, and conscious of the rich brocade.\nCoffee (which makes the politician wise,\nAnd see through all things with his half-shut eyes)\nSent up in vapours to the Baron's brain\nNew stratagems, the radiant lock to gain.\nAh, cease, rash youth! desist ere 'tis too late,\nFear the just gods, and think of Scylla's fate!\nChanged to a bird, and sent to flit in air,\nShe dearly pays for Nisus' injured hair!\n\nBut when to mischief mortals bend their will,\nHow soon they find fit instruments of ill!\nJust then, Clarissa drew with tempting grace\nA two-edged weapon from her shining case:\nSo ladies in romance assist their knight,\nPresent the spear, and arm him for the fight,\nHe takes the gift with reverence, and extends\nThe little engine on his fingers' ends:\nThis just behind Belinda's neck he spread,\nAs o'er the fragrant steams she bends her head.\nSwift to the lock a thousand sprites repair,\nA thousand wings, by turns, blow back the hair;\nAnd thrice they twitch'd the diamond in her ear;\nThrice she look'd back, and thrice the foe drew near.\nJust in that instant, anxious Ariel sought\nThe close recesses of the virgin's thought;\nAs on the nosegay in her breast reclined,\nHe watch'd the ideas rising in her mind,\nSudden he view'd, in spite of all her art,\nAn earthly lover lurking at her heart.\nAmazed, confused, he found his power expired,\nResign'd to fate, and with a sigh retired.\n\nThe Peer now spreads the glittering forfex wide,\nTo inclose the lock; now joins it to divide.\nEven then, before the fatal engine closed,\nA wretched Sylph too fondly interposed;\nFate urged the shears, and cut the Sylph in twain,\n(But airy substance soon unites again)\nThe meeting points the sacred hair dissever\nFrom the fair head, for ever, and for ever!\n\nThen flash'd the living lightning from her eyes,\nAnd screams of horror rend the affrighted skies.\nNot louder shrieks to pitying heaven are cast,\nWhen husbands, or when lapdogs breathe their last;\nOr when rich China vessels, fallen from high,\nIn glittering dust and painted fragments lie!\n\n'Let wreaths of triumph now my temples twine,\n(The victor cried) the glorious prize is mine!\nWhile fish in streams, or birds delight in air,\nOr in a coach-and-six the British fair,\nAs long as Atalantis shall be read,\nOr the small pillow grace a lady's bed,\nWhile visits shall be paid on solemn days,\nWhen numerous wax-lights in bright order blaze,\nWhile nymphs take treats, or assignations give,\nSo long my honour, name, and praise shall live!'\n\nWhat Time would spare, from steel receives its date,\nAnd monuments, like men, submit to fate!\nSteel could the labour of the gods destroy,\nAnd strike to dust the imperial towers of Troy;\nSteel could the works of mortal pride confound,\nAnd hew triumphal arches to the ground.\nWhat wonder then, fair nymph! thy hairs should feel,\nThe conquering force of unresisted steel?\n\nCANTO IV.\n\nBut anxious cares the pensive nymph oppress'd,\nAnd secret passions labour'd in her breast.\nNot youthful kings in battle seized alive,\nNot scornful virgins who their charms survive,\nNot ardent lovers robb'd of all their bliss,\nNot ancient ladies when refused a kiss,\nNot tyrants fierce that unrepenting die,\nNot Cynthia when her manteau's pinn'd awry,\nE'er felt such rage, resentment, and despair,\nAs thou, sad virgin! for thy ravish'd hair.\n\nFor, that sad moment, when the Sylphs withdrew,\nAnd Ariel weeping from Belinda flew,\nUmbriel, a dusky, melancholy sprite,\nAs ever sullied the fair face of light,\nDown to the central earth, his proper scene,\nRepair'd, to search the gloomy cave of Spleen.\n\nSwift on his sooty pinions flits the Gnome,\nAnd in a vapour reach'd the dismal dome.\nNo cheerful breeze this sullen region knows,\nThe dreaded east is all the wind that blows;\nHere in a grotto, shelter'd close from air,\nAnd screened in shades from day's detested glare,\nShe sighs for ever on her pensive bed,\nPain at her side, and Megrim at her head.\n\nTwo handmaids wait the throne: alike in place,\nBut differing far in figure and in face.\nHere stood Ill-nature like an ancient maid,\nHer wrinkled form in black and white array'd;\nWith store of prayers for mornings, nights, and noons\nHer hand is fill'd; her bosom with lampoons.\n\nThere Affectation, with a sickly mien,\nShows in her cheek the roses of eighteen;\nPractised to lisp, and hang the head aside,\nFaints into airs, and languishes with pride;\nOn the rich quilt sinks with becoming woe,\nWrapp'd in a gown, for sickness, and for show.\nThe fair ones feel such maladies as these,\nWhen each new night-dress gives a new disease.\n\nA constant vapour o'er the palace flies,\nStrange phantoms rising as the mists arise;\nDreadful, as hermits' dreams in haunted shades,\nOr bright, as visions of expiring maids.\nNow glaring fiends, and snakes on rolling spires,\nPale spectres, gaping tombs, and purple fires:\nNow lakes of liquid gold, Elysian scenes,\nAnd crystal domes, and angels in machines.\nUnnumber'd throngs on every side are seen\nOf bodies changed to various forms by Spleen.\nHere living teapots stand, one arm held out,\nOne bent; the handle this, and that the spout:\nA pipkin there, like Homer's tripod walks;\nHere sighs a jar, and there a goose-pie talks;\nMen prove with child, as powerful fancy works,\nAnd maids turn'd bottles, call aloud for corks.\n\nSafe pass'd the Gnome through this fantastic band,\nA branch of healing spleenwort in his hand.\nThen thus address'd the power--'Hail, wayward Queen!\nWho rule the sex to fifty from fifteen:\nParent of vapours and of female wit,\nWho give the hysteric, or poetic fit,\nOn various tempers act by various ways,\nMake some take physic, others scribble plays;\nWho cause the proud their visits to delay,\nAnd send the godly in a pet to pray;\nA nymph there is, that all thy power disdains,\nAnd thousands more in equal mirth maintains.\nBut oh! if e'er thy Gnome could spoil a grace,\nOr raise a pimple on a beauteous face,\nLike citron-waters matrons' cheeks inflame,\nOr change complexions at a losing game;\nIf e'er with airy horns I planted heads,\nOr rumpled petticoats, or tumbled beds,\nOr caused suspicion when no soul was rude,\nOr discomposed the head-dress of a prude,\nOr e'er to costive lapdog gave disease,\nWhich not the tears of brightest eyes could ease:\nHear me, and touch Belinda with chagrin,\nThat single act gives half the world the spleen.'\n\nThe goddess with a discontented air\nSeems to reject him, though she grants his prayer.\nA wondrous bag with both her hands she binds,\nLike that where once Ulysses held the winds;\nThere she collects the force of female lungs,\nSighs, sobs, and passions, and the war of tongues.\nA vial next she fills with fainting fears,\nSoft sorrows, melting griefs, and flowing tears.\nThe Gnome rejoicing bears her gifts away,\nSpreads his black wings, and slowly mounts to day.\n\nSunk in Thalestris' arms the nymph he found,\nHer eyes dejected and her hair unbound.\nFull o'er their heads the swelling bag he rent,\nAnd all the furies issued at the vent.\nBelinda burns with more than mortal ire,\nAnd fierce Thalestris fans the rising fire.\n'O wretched maid!' she spread her hands, and cried,\n(While Hampton's echoes 'wretched maid!' replied)\n'Was it for this you took such constant care\nThe bodkin, comb, and essence to prepare?\nFor this your locks in paper durance bound,\nFor this with torturing irons wreath'd around?\nFor this with fillets strain'd your tender head,\nAnd bravely bore the double loads of lead?\nGods! shall the ravisher display your hair,\nWhile the fops envy, and the ladies stare?\nHonour forbid! at whose unrivall'd shrine\nEase, pleasure, virtue, all our sex resign.\nMethinks already I your tears survey,\nAlready hear the horrid things they say,\nAlready see you a degraded toast,\nAnd all your honour in a whisper lost!\nHow shall I, then, your helpless fame defend?\n'Twill then be infamy to seem your friend!\nAnd shall this prize, the inestimable prize,\nExposed through crystal to the gazing eyes,\nAnd heighten'd by the diamond's circling rays,\nOn that rapacious hand for ever blaze?\nSooner shall grass in Hyde-park Circus grow,\nAnd wits take lodgings in the sound of Bow;\nSooner let earth, air, sea to chaos fall,\nMen, monkeys, lapdogs, parrots, perish all!'\n\nShe said; then raging to Sir Plume repairs,\nAnd bids her beau demand the precious hairs:\n(Sir Plume of amber snuff-box justly vain,\nAnd the nice conduct of a clouded cane.)\nWith earnest eyes, and round, unthinking face,\nHe first the snuff-box open'd, then the case,\nAnd thus broke out--'My Lord, why, what the devil?\nZ--ds! damn the lock! 'fore Gad, you must be civil!\nPlague on't! 'tis past a jest--nay, prithee, pox!\nGive her the hair'--he spoke, and rapp'd his box.\n\n'It grieves me much' (replied the Peer again)\nWho speaks so well should ever speak in vain;\n'But by this lock, this sacred lock I swear,\n(Which never more shall join its parted hair;\nWhich never more its honours shall renew,\nClipp'd from the lovely head where late it grew)\nThat while my nostrils draw the vital air,\nThis hand, which won it, shall for ever wear.'\nHe spoke, and, speaking, in proud triumph spread\nThe long-contended honours of her head.\n\nBut Umbriel, hateful Gnome! forbears not so;\nHe breaks the vial whence the sorrows flow.\nThen see! the nymph in beauteous grief appears,\nHer eyes half-languishing, half-drown'd in tears;\nOn her heaved bosom hung her drooping head,\nWhich, with a sigh, she raised; and thus she said:\n\n'For ever cursed be this detested day,\nWhich snatch'd my best, my favourite curl away!\nHappy! ah, ten times happy had I been,\nIf Hampton Court these eyes had never seen!\nYet am not I the first mistaken maid,\nBy love of courts to numerous ills betray'd.\nOh, had I rather unadmired remain'd\nIn some lone isle, or distant northern land;\nWhere the gilt chariot never marks the way,\nWhere none learn ombre, none e'er taste bohea!\nThere kept my charms conceal'd from mortal eye,\nLike roses that in deserts bloom and die.\nWhat moved my mind with youthful lords to roam?\nOh, had I stay'd, and said my prayers at home!\n'Twas this the morning omens seem'd to tell:\nThrice from my trembling hand the patch-box fell;\nThe tottering china shook without a wind,\nNay, Poll sat mute, and Shock was most unkind!\nA Sylph too warn'd me of the threats of Fate,\nIn mystic visions, now believed too late.\nSee the poor remnants of these slighted hairs!\nMy hands shall rend what ev'n thy rapine spares:\nThese in two sable ringlets taught to break,\nOnce gave new beauties to the snowy neck;\nThe sister-lock now sits uncouth, alone,\nAnd in its fellow's fate foresees its own;\nUncurl'd it hangs, the fatal shears demands,\nAnd tempts, once more, thy sacrilegious hands.\nOh hadst thou, cruel! been content to seize\nHairs less in sight, or any hairs but these!'\n\nCANTO V.\n\nShe said: the pitying audience melt in tears;\nBut Fate and Jove had stopp'd the Baron's ears.\nIn vain Thalestris with reproach assails,\nFor who can move when fair Belinda fails?\nNot half so fix'd the Trojan could remain,\nWhile Anna begg'd and Dido raged in vain.\nThen grave Clarissa graceful waved her fan;\nSilence ensued, and thus the nymph began:\n\n'Say, why are beauties praised and honour'd most,\nThe wise man's passion, and the vain man's toast?\nWhy deck'd with all that land and sea afford?\nWhy angels call'd, and angel-like adored?\nWhy round our coaches crowd the white-gloved beaux?\nWhy bows the side-box from its inmost rows?\nHow vain are all these glories, all our pains,\nUnless good sense preserve what beauty gains:\nThat men may say, when we the front-box grace,\nBehold the first in virtue as in face!\nOh! if to dance all night, and dress all day,\nCharm'd the small-pox, or chased old-age away;\nWho would not scorn what housewife's cares produce,\nOr who would learn one earthly thing of use?\nTo patch, nay ogle, might become a saint,\nNor could it, sure, be such a sin to paint.\nBut since, alas! frail beauty must decay,\nCurl'd or uncurl'd, since locks will turn to gray;\nSince painted, or not painted, all shall fade,\nAnd she who scorns a man, must die a maid;\nWhat then remains, but well our power to use,\nAnd keep good-humour still, whate'er we lose?\nAnd trust me, dear! good-humour can prevail,\nWhen airs, and flights, and screams, and scolding fail.\nBeauties in vain their pretty eyes may roll;\nCharms strike the sight, but merit wins the soul.'\n\nSo spoke the dame, but no applause ensued;\nBelinda frown'd, Thalestris call'd her prude.\n'To arms, to arms!' the fierce virago cries,\nAnd swift as lightning to the combat flies.\nAll side in parties, and begin the attack;\nFans clap, silks rustle, and tough whalebones crack;\nHeroes' and heroines' shouts confusedly rise,\nAnd bass and treble voices strike the skies.\nNo common weapons in their hands are found,\nLike gods they fight, nor dread a mortal wound.\n\nSo when bold Homer makes the gods engage,\nAnd heavenly breasts with human passions rage;\n'Gainst Pallas, Mars; Latona, Hermes arms,\nAnd all Olympus rings with loud alarms:\nJove's thunder roars, heaven trembles all around,\nBlue Neptune storms, the bellowing deeps resound:\nEarth shakes her nodding towers, the ground gives way,\nAnd the pale ghosts start at the flash of day!\n\nTriumphant Umbriel on a sconce's height\nClapp'd his glad wings, and sat to view the fight;\nPropp'd on their bodkin spears, the sprites survey\nThe growing combat, or assist the fray.\n\nWhile through the press enraged Thalestris flies,\nAnd scatters death around from both her eyes,\nA beau and witling perish'd in the throng,\nOne died in metaphor, and one in song.\n'O cruel nymph! a living death I bear,'\nCried Dapperwit, and sunk beside his chair.\nA mournful glance Sir Fopling upwards cast,\n'Those eyes are made so killing!'--was his last.\nThus on Maeander's flowery margin lies\nThe expiring swan, and as he sings he dies.\n\nWhen bold Sir Plume had drawn Clarissa down,\nChloe stepped in, and kill'd him with a frown;\nShe smiled to see the doughty hero slain,\nBut, at her smile, the beau revived again.\n\nNow Jove suspends his golden scales in air,\nWeighs the men's wits against the lady's hair;\nThe doubtful beam long nods from side to side;\nAt length the wits mount up, the hairs subside.\n\nSee fierce Belinda on the Baron flies,\nWith more than usual lightning in her eyes:\nNor fear'd the chief th' unequal fight to try,\nWho sought no more than on his foe to die.\nBut this bold lord, with manly strength endued,\nShe with one finger and a thumb subdued:\nJust where the breath of life his nostrils drew,\nA charge of snuff the wily virgin threw;\nThe Gnomes direct, to every atom just,\nThe pungent grains of titillating dust.\nSudden, with starting tears each eye o'erflows,\nAnd the high dome re-echoes to his nose.\n'Now meet thy fate!' incensed Belinda cried,\nAnd drew a deadly bodkin from her side,\n(The same, his ancient personage to deck,\nHer great-great-grandsire wore about his neck,\nIn three seal-rings; which after, melted down,\nForm'd a vast buckle for his widow's gown:\nHer infant grandame's whistle next it grew,\nThe bells she jingled, and the whistle blew;\nThen in a bodkin graced her mother's hairs,\nWhich long she wore, and now Belinda wears.)\n'Boast not my fall,' (he cried) 'insulting foe!\nThou by some other shalt be laid as low.\nNor think, to die dejects my lofty mind:\nAll that I dread is leaving you behind!\nRather than so, ah! let me still survive,\nAnd burn in Cupid's flames,--but burn alive.'\n\n'Restore the lock!' she cries; and all around\n'Restore the lock!' the vaulted roofs rebound.\nNot fierce Othello in so loud a strain\nRoar'd for the handkerchief that caused his pain.\nBut see how oft ambitious aims are cross'd,\nAnd chiefs contend till all the prize is lost!\nThe lock, obtain'd with guilt, and kept with pain,\nIn every place is sought, but sought in vain:\nWith such a prize no mortal must be blest,\nSo Heaven decrees! with Heaven who can contest?\n\nSome thought it mounted to the lunar sphere,\nSince all things lost on earth are treasured there.\nThere heroes' wits are kept in ponderous vases,\nAnd beaux' in snuff-boxes and tweezer-cases.\nThere broken vows, and death-bed alms are found,\nAnd lovers' hearts with ends of ribbon bound,\nThe courtier's promises, and sick man's prayers,\nThe smiles of harlots, and the tears of heirs,\nCages for gnats, and chains to yoke a flea,\nDried butterflies, and tomes of casuistry.\n\nBut trust the Muse--she saw it upward rise,\nThough mark'd by none but quick, poetic eyes:\n(So Rome's great founder to the heavens withdrew,\nTo Proculus alone confess'd in view)\nA sudden star, it shot through liquid air,\nAnd drew behind a radiant trail of hair.\nNot Berenice's locks first rose so bright,\nThe heaven's bespangling with dishevell'd light.\nThe Sylphs behold it kindling as it flies,\nAnd, pleased, pursue its progress through the skies.\n\nThis the beau-monde shall from the Mall survey,\nAnd hail with music its propitious ray.\nThis the bless'd lover shall for Venus take,\nAnd send up vows from Rosamonda's lake.\nThis Partridge soon shall view in cloudless skies,\nWhen next he looks through Galileo's eyes;\nAnd hence th' egregious wizard shall foredoom\nThe fate of Louis, and the fall of Rome.\n\nThen cease, bright nymph! to mourn thy ravish'd hair,\nWhich adds new glory to the shining sphere!\nNot all the tresses that fair head can boast,\nShall draw such envy as the lock you lost.\nFor, after all the murders of your eye,\nWhen, after millions slain, yourself shall die;\nWhen those fair suns shall set, as set they must,\nAnd all those tresses shall be laid in dust,\nThis lock the Muse shall consecrate to fame,\nAnd 'midst the stars inscribe Belinda's name.",
-      "source": {
-        "name": "Alexander Pope · PoetryDB",
-        "url": "https://poetrydb.org/title/The%20Rape%20of%20the%20Lock%3A%20An%20Heroi-Comical%20Poem",
-        "trustTier": "community",
-        "author": "Alexander Pope"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-09T23:14:23.765Z",
-      "hash": "f4cda3df91e1ee60"
-    },
-    {
-      "id": "art:si:ld1-1643409295870-1643409362194-0",
-      "type": "art",
-      "title": "Phalaenopsis orchid (Botanical illustration)",
-      "summary": "NMNH - Botany Dept.",
-      "body": "NMNH - Botany Dept.",
-      "image": {
-        "src": "data/images/4dfb1e3c7c10921b.jpg",
-        "alt": "Phalaenopsis orchid (Botanical illustration)",
-        "credit": "NMNH - Botany Dept. · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "http://n2t.net/ark:/65665/349b84258-2205-4356-9717-e3c3ada45b2e",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "botanical"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-09T23:14:23.176Z",
-      "hash": "71ec4a5ccc4930f1"
     },
     {
       "id": "curated:handwriting-beats-typing",

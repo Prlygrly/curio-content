@@ -1,7 +1,803 @@
 {
-  "generatedAt": "2026-12-28T18:47:36.571Z",
+  "generatedAt": "2026-12-29T16:21:11.890Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:b22h6",
+      "type": "chess",
+      "title": "White to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 1857. Find the best line for white.",
+      "body": "Solution, from → to: d3→h7, f6→h7, h5→f7, g8→h8, e5→g6. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "r1bqr1k1/ppp2ppp/3b1n2/4N2Q/3n1P2/3B4/PPPB2PP/R4RK1 w - - 1 1",
+        "lastMove": "d5f6"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/b22h6",
+        "trustTier": "community",
+        "date": "Tue, 29 Dec 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "middlegame",
+        "long",
+        "matein3",
+        "kingsideattack"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-29T16:21:06.012Z",
+      "hash": "12858ee9e2b7ee16"
+    },
+    {
+      "id": "game:2702627bcab3c9fc",
+      "type": "game",
+      "title": "Paradox Interactive reportedly mandates generative AI usage in game development",
+      "summary": "Paradox Interactive, the developer behind games like Crusader Kings, reportedly told staff that they have to use AI in development or face consequences for refusing.",
+      "body": "Paradox Interactive, the developer behind games like Crusader Kings, reportedly told staff that they have to use AI in development or face consequences for refusing.",
+      "image": {
+        "src": "data/images/a594883041983565.png",
+        "alt": "Paradox Interactive reportedly mandates generative AI usage in game development",
+        "credit": "Game Developer"
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+        "trustTier": "publication",
+        "author": "Imran Khan",
+        "date": "Tue, 29 Dec 2026 16:17:2"
+      },
+      "tags": [
+        "game design",
+        "games",
+        "industry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-29T16:21:05.740Z",
+      "hash": "2702627bcab3c9fc",
+      "expires": "2027-03-29T16:21:05.740Z"
+    },
+    {
+      "id": "trivia:0bff653970935bf2",
+      "type": "trivia",
+      "title": "Band Aid's 'Do They Know It's Christmas' was recorded to raise awareness of which issue in Ethiopia?",
+      "summary": "Is it: Famine · Pollution · Terrorism · Human rights violations?",
+      "body": "Answer: Famine.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "music"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-29T16:21:03.263Z",
+      "hash": "0bff653970935bf2"
+    },
+    {
+      "id": "trivia:3e67facc15336d91",
+      "type": "trivia",
+      "title": "What American actor directed and co-starred alongside Emily Blunt in 2018's horror film \"A Quiet Place\"?",
+      "summary": "Is it: John Krasinski · Willem Dafoe · Josh Brolin · Keanu Reeves?",
+      "body": "Answer: John Krasinski.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "film"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-29T16:21:03.263Z",
+      "hash": "3e67facc15336d91"
+    },
+    {
+      "id": "trivia:01b0fd4545e5cc76",
+      "type": "trivia",
+      "title": "What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?",
+      "summary": "Is it: Jones · Friday · Billy · Wilson?",
+      "body": "Answer: Wilson.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "film"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:21:03.263Z",
+      "hash": "01b0fd4545e5cc76"
+    },
+    {
+      "id": "trivia:8f56f90da44419bf",
+      "type": "trivia",
+      "title": "In computing, what does MIDI stand for?",
+      "summary": "Is it: Musical Interface of Digital Instruments · Modular Interface of Digital Instruments · Musical Instrument Data Interface · Musical Instrument Digital Interface?",
+      "body": "Answer: Musical Instrument Digital Interface.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "computers"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:21:03.263Z",
+      "hash": "8f56f90da44419bf"
+    },
+    {
+      "id": "passage:gutenberg:11",
+      "type": "passage",
+      "title": "Alice's Adventures in Wonderland",
+      "summary": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?” So she was considering in her own mind (as well as she…",
+      "body": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?” So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her. There was nothing so _very_ remarkable in that; nor did Alice think it so _very_ much out of the way to…",
+      "source": {
+        "name": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/11",
+        "trustTier": "publication",
+        "author": "Lewis Carroll",
+        "date": "1865"
+      },
+      "tags": [
+        "classic",
+        "literature",
+        "fantasy",
+        "childrens"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:21:02.369Z",
+      "hash": "5161ccae1cb7bb47"
+    },
+    {
+      "id": "comic:smbc:e0d1d4db7a90c1b8",
+      "type": "comic",
+      "title": "Words Words Words",
+      "summary": "I like to read Beyond The Headline.",
+      "image": {
+        "src": "data/images/62d29faa28fae437.webp",
+        "alt": "I like to read Beyond The Headline.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/words-words-words",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Tue, 29 Dec 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-29T16:21:01.298Z",
+      "hash": "e0d1d4db7a90c1b8"
+    },
+    {
+      "id": "comic:xkcd:1086",
+      "type": "comic",
+      "title": "Eyelash Wish Log",
+      "summary": "Ooh, another one. Uh ... the ability to alter any coefficients of friction at will during sporting events.",
+      "body": "((The panel appears to be the log from a 'wish bureau'.)) Eyelash Wish Log Wish Bureau ID #: 21118378 Date range: Jan-Apr 2012 [[The 'Wisher' is black hat guy.]] Wisher Date Wish Jan 09 That wishing on eyelashes worked Jan 12 A pony Jan 15 Unlimited wishes Jan 19 Revocation of rules prohibiting unlimited wishes Jan 20 A finite but arbitrarily large number of wishes Jan 28 The power to dictate the rules governing wishes Feb 05 Unlimited eyelashes Feb 06 That wish-granting entities be required to interpret wishes in accordance with the intent of the wisher Feb 08 That wish-granting entities be incapable of impatience Feb 12 Unlimited breadsticks Feb 12 Veto power over others' wishes Feb 19…",
+      "image": {
+        "src": "data/images/0cb1283371f78d05.png",
+        "alt": "Ooh, another one. Uh ... the ability to alter any coefficients of friction at will during sporting events.",
+        "credit": "xkcd #1086 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/1086/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2012-07-25"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-29T16:21:01.121Z",
+      "hash": "e99e6b712a1d4ea7"
+    },
+    {
+      "id": "comic:xkcd:3343",
+      "type": "comic",
+      "title": "Leap Seconds",
+      "summary": "Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.",
+      "image": {
+        "src": "data/images/7d3ecc8857e89419.png",
+        "alt": "Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.",
+        "credit": "xkcd #3343 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/3343/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2026-12-28"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-29T16:21:00.920Z",
+      "hash": "e5753be8622db7f4"
+    },
+    {
+      "id": "food:39fcd85255918f3d",
+      "type": "food",
+      "title": "70+ High-Fiber Recipes",
+      "summary": "A collection of 70+ great everyday high-fiber recipes built around ingredients like lentils, beans, whole grains, berries, and vegetables. You’ll find ideas spanning soups and stews, grain bowls, breakfasts, and salads. They’re the kind of fill-you-up recipes that are big on flavor and just happen…",
+      "body": "A collection of 70+ great everyday high-fiber recipes built around ingredients like lentils, beans, whole grains, berries, and vegetables. You’ll find ideas spanning soups and stews, grain bowls, breakfasts, and salads. They’re the kind of fill-you-up recipes that are big on flavor and just happen to be naturally rich in fiber. Continue reading 70+ High-Fiber Recipes on 101 Cookbooks",
+      "image": {
+        "src": "data/images/2a7fbfda9354cc12.jpg",
+        "alt": "70+ High-Fiber Recipes",
+        "credit": "101 Cookbooks"
+      },
+      "source": {
+        "name": "101 Cookbooks",
+        "url": "https://www.101cookbooks.com/high-fiber-recipes/",
+        "trustTier": "community",
+        "author": "Heidi Swanson",
+        "date": "Sat, 26 Dec 2026 16:53:1"
+      },
+      "tags": [
+        "cooking",
+        "recipe",
+        "food",
+        "100+ vegetarian recipes"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-29T16:21:00.793Z",
+      "hash": "39fcd85255918f3d"
+    },
+    {
+      "id": "word:9cba55b6449cccb2",
+      "type": "word",
+      "title": "kairos",
+      "summary": "Noun: A time when conditions are right for the accomplishment of a crucial action; the opportune and decisive moment.",
+      "body": "1. A time when conditions are right for the accomplishment of a crucial action; the opportune and decisive moment.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/kairos",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:21:00.261Z",
+      "hash": "9cba55b6449cccb2"
+    },
+    {
+      "id": "word:a8d5cc9fcb55605e",
+      "type": "word",
+      "title": "reverie",
+      "summary": "Noun: A state of dreaming while awake; a loose or irregular train of thought; musing or meditation; daydream. .mw-parser-output .defdate{font-size:smaller}",
+      "body": "1. A state of dreaming while awake; a loose or irregular train of thought; musing or meditation; daydream. .mw-parser-output .defdate{font-size:smaller}\n2. An extravagant conceit of the imagination; a vision.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/reverie",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:20:58.048Z",
+      "hash": "a8d5cc9fcb55605e"
+    },
+    {
+      "id": "quote:5eb7f1730f598bf7",
+      "type": "quote",
+      "title": "“The hardest arithmetic to master is that which enables us to count our blessings.”",
+      "summary": "— Eric Hoffer",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Eric_Hoffer",
+        "trustTier": "community",
+        "author": "Eric Hoffer"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:20:57.766Z",
+      "hash": "5eb7f1730f598bf7"
+    },
+    {
+      "id": "quote:010fee4c6524f372",
+      "type": "quote",
+      "title": "“Judge your success by what you had to give up in order to get it.”",
+      "summary": "— Dalai Lama",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Dalai_Lama",
+        "trustTier": "community",
+        "author": "Dalai Lama"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:20:57.766Z",
+      "hash": "010fee4c6524f372"
+    },
+    {
+      "id": "quote:4403452451ab993a",
+      "type": "quote",
+      "title": "“Imagination is everything. It is the preview of life's coming attractions.”",
+      "summary": "— Albert Einstein",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Albert_Einstein",
+        "trustTier": "community",
+        "author": "Albert Einstein"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:20:57.766Z",
+      "hash": "4403452451ab993a"
+    },
+    {
+      "id": "article:b802e34b4942e231",
+      "type": "article",
+      "title": "The Snowball Fight that Mother Nature Won",
+      "summary": "There's no business like snow business.",
+      "body": "There's no business like snow business.",
+      "image": {
+        "src": "data/images/b353887065679e30.jpg",
+        "alt": "The Snowball Fight that Mother Nature Won",
+        "credit": "Now I Know"
+      },
+      "source": {
+        "name": "Now I Know",
+        "url": "https://www.nowiknow.com/p/the-snowball-fight-that-mother-nature-won-rerun",
+        "trustTier": "community",
+        "author": "Dan Lewis",
+        "date": "Mon, 28 Dec 2026 14:30:0"
+      },
+      "tags": [
+        "trivia",
+        "curiosities",
+        "weather & nature",
+        "business & brands"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-29T16:20:51.851Z",
+      "hash": "b802e34b4942e231"
+    },
+    {
+      "id": "article:90daf4b5b523193d",
+      "type": "article",
+      "title": "“Shellvetica is a modern, portable, Unix-like operating...",
+      "summary": "“Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping.”",
+      "body": "“Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping.”",
+      "source": {
+        "name": "Kottke",
+        "url": "https://kottke.org/26/12/0050230-shellvetica",
+        "trustTier": "community",
+        "author": "Jason Kottke",
+        "date": "2026-12-28T20:07:00Z"
+      },
+      "tags": [
+        "curiosities",
+        "culture",
+        "design"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-29T16:20:50.403Z",
+      "hash": "90daf4b5b523193d"
+    },
+    {
+      "id": "article:e615d325c6d23b09",
+      "type": "article",
+      "title": "College-aged Stephen Hawking fell asleep to a looped recording of his own voice endlessly repeating the phrase “you are a genius”",
+      "summary": "College-aged Stephen Hawking fell asleep to a looped recording of his own voice endlessly repeating the phrase “you are a genius”",
+      "body": "College-aged Stephen Hawking fell asleep to a looped recording of his own voice endlessly repeating the phrase “you are a genius”",
+      "source": {
+        "name": "Arts & Letters Daily",
+        "url": "https://www.wsj.com/arts-culture/books/hawking-review-a-partial-history-of-a-physicist-426afae0?st=uTQg2F&reflink=desktopwebshare_permalink",
+        "trustTier": "publication"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "criticism"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-29T16:20:46.722Z",
+      "hash": "e615d325c6d23b09"
+    },
+    {
+      "id": "article:9250b403ffe976f3",
+      "type": "article",
+      "title": "AI and the Pipeline of Experts",
+      "summary": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young…",
+      "body": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, […] The post AI and the Pipeline of Experts appeared first on Marginal REVOLUTION.",
+      "source": {
+        "name": "Marginal Revolution",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts",
+        "trustTier": "community",
+        "author": "Tyler Cowen",
+        "date": "Tue, 29 Dec 2026 07:49:2"
+      },
+      "tags": [
+        "economics",
+        "ideas",
+        "blog",
+        "education",
+        "web/tech"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-29T16:20:45.820Z",
+      "hash": "9250b403ffe976f3"
+    },
+    {
+      "id": "greek:866a3ec74fb23eb0",
+      "type": "greek",
+      "title": "θεός",
+      "summary": "θεός — “God” · noun",
+      "body": "Note: ὁ θεός; can mean \"a god\" without article\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%CE%B8%CE%B5%CF%8C%CF%82#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "noun",
+        "noun_masc_2nd"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:20:44.411Z",
+      "hash": "866a3ec74fb23eb0"
+    },
+    {
+      "id": "poetry:f13d8df0f39a8dd8",
+      "type": "poem",
+      "title": "Elegiac Stanzas on the Death of Sir Peter Parker, Bart",
+      "summary": "There is a tear for all that die,\n  A mourner o'er the humblest grave;\nBut nations swell the funeral cry,\n  And Triumph weeps above the brave.",
+      "body": "There is a tear for all that die,\n  A mourner o'er the humblest grave;\nBut nations swell the funeral cry,\n  And Triumph weeps above the brave.\n\nFor them is Sorrow's purest sigh\n  O'er Ocean's heaving bosom sent:\nIn vain their bones unburied lie,\n  All earth becomes their monument!\n\nA tomb is theirs on every page,\n  An epitaph on every tongue:\nThe present hours, the future age,\n  For them bewail, to them belong.\n\nFor them the voice of festal mirth\n  Grows hushed, _their name_ the only sound;\nWhile deep Remembrance pours to Worth\n  The goblet's tributary round.\n\nA theme to crowds that knew them not,\n  Lamented by admiring foes,\nWho would not share their glorious lot?\n  Who would not die the death they chose?\n\nAnd, gallant Parker! thus enshrined\n  Thy life, thy fall, thy fame shall be;\nAnd early valour, glowing, find\n  A model in thy memory.\n\nBut there are breasts that bleed with thee\n  In woe, that glory cannot quell;\nAnd shuddering hear of victory,\n  Where one so dear, so dauntless, fell.\n\nWhere shall they turn to mourn thee less?\n  When cease to hear thy cherished name?\nTime cannot teach forgetfulness,\n  While Grief's full heart is fed by Fame.\n\nAlas! for them, though not for thee,\n  They cannot choose but weep the more;\nDeep for the dead the grief must be,\n  Who ne'er gave cause to mourn before.",
+      "source": {
+        "name": "George Gordon, Lord Byron · PoetryDB",
+        "url": "https://poetrydb.org/title/Elegiac%20Stanzas%20on%20the%20Death%20of%20Sir%20Peter%20Parker%2C%20Bart",
+        "trustTier": "community",
+        "author": "George Gordon, Lord Byron"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-29T16:20:44.409Z",
+      "hash": "f13d8df0f39a8dd8"
+    },
+    {
+      "id": "poetry:9c1014e521641339",
+      "type": "poem",
+      "title": "Gertrude of Wyoming",
+      "summary": "PART I\nOn Susquehanna's side, fair Wyoming!\nAlthough the wild-flower on thy ruin'd wall,\nAnd roofless homes, a sad remembrance bring,",
+      "body": "PART I\n\nOn Susquehanna's side, fair Wyoming!\nAlthough the wild-flower on thy ruin'd wall,\nAnd roofless homes, a sad remembrance bring,\nOf what thy gentle people did befall;\nYet thou wert once the loveliest land of all\nThat see the Atlantic wave their morn restore.\nSweet land! may I thy lost delights recall,\nAnd paint thy Gertrude in her bowers of yore,\nWhose beauty was the love of Pennsylvania's shore!\n\nDelightful Wyoming! beneath thy skies,\nThe happy shepherd swains had nought to do\nBut feed their flocks on green declivities,\nOr skim perchance thy lake with light canoe,\nFrom morn till evening's sweeter pastimes grew,\nWith timbrel, when beneath the forests brown,\nThy lovely maidens would the dance renew;\nAnd aye those sunny mountains half-way down\nWould echo flageolet from some romantic town.\n\nThen, where of Indian hills the daylight takes\nHis leave, how might you the flamingo see\nDisporting like a meteor on the lakes--\nAnd playful squirrel on his nut-grown tree:\nAnd every sound of life was full of glee,\nFrom merry mock-bird's song, or hum of men;\nWhile hearkening, fearing naught their revelry,\nThe wild deer arch'd his neck from glades, and then,\nUnhunted, sought his woods and wilderness again.\n\nAnd scarce had Wyoming of war or crime\nHeard, but in transatlantic story rung,\nFor here the exile met from every clime,\nAnd spoke in friendship every distant tongue:\nMen from the blood of warring Europe sprung\nWere but divided by the running brook;\nAnd happy where no Rhenish trumpet sung,\nOn plains no sieging mine's volcano shook,\nThe blue-eyed German changed his sword to pruning-hook.\n\nNor far some Andalusian saraband\nWould sound to many a native roundelay--\nBut who is he that yet a dearer land\nRemembers, over hills and far away?\nGreen Albin! what though he no more survey\nThy ships at anchor on the quiet shore,\nThy pelloch's rolling from the mountain bay,\nThy lone sepulchral cairn upon the moor,\nAnd distant isles that hear the loud Corbrechtan roar!\n\nAlas! poor Caledonia's mountaineer,\nThat wants stern edict e'er, and feudal grief,\nHad forced him from a home he loved so dear!\nYet found he here a home and glad relief,\nAnd plied the beverage from his own fair sheaf,\nThat fired his Highland blood with mickle glee:\nAnd England sent her men, of men the chief,\nWho taught those sires of empire yet to be,\nTo plant the tree of life,--to plant fair Freedom's tree!\n\nHere was not mingled in the city's pomp\nOf life's extremes the grandeur and the gloom\nJudgment awoke not here her dismal tromp,\nNor seal'd in blood a fellow-creature's doom,\nNor mourn'd the captive in a living tomb.\nOne venerable man, beloved of all,\nSufficed, where innocence was yet in bloom,\nTo sway the strife, that seldom might befall:\nAnd Albert was their judge, in patriarchal hall.\n\nHow reverend was the look, serenely aged,\nHe bore, this gentle Pennsylvanian sire,\nWhere all but kindly fervors were assuaged,\nUndimm'd by weakness' shade, or turbid ire!\nAnd though, amidst the calm of thought entire,\nSome high and haughty features might betray\nA soul impetuous once, 'twas earthly fire\nThat fled composure's intellectual ray,\nAs AEtna's fires grow dim before the rising day.\n\nI boast no song in magic wonders rife,\nBut yet, oh Nature! is there naught to prize,\nFamiliar in thy bosom scenes of life?\nAnd dwells in day-light truth's salubrious skies\nNo form with which the soul may sympathise?--\nYoung, innocent, on whose sweet forehead mild\nThe parted ringlet shone in simplest guise,\nAn inmate in the home of Albert smiled,\nOr blest his noonday walk--she was his only child.\n\nThe rose of England bloom'd on Gertrude's cheek--\nWhat though these shades had seen her birth, her sire\nA Briton's independence taught to seek\nFar western worlds; and there his household fire\nThe light of social love did long inspire,\nAnd many a halcyon day he lived to see\nUnbroken but by one misfortune dire,\nWhen fate had reft his mutual heart--but she\nWas gone--and Gertrude climb'd a widow'd father's knee.\n\nA loved bequest,--and I may half impart--\nTo them that feel the strong paternal tie,\nHow like a new existence to his heart\nThat living flower uprose beneath his eye\nDear as she was from cherub infancy,\nFrom hours when she would round his garden play,\nTo time when as the ripening years went by,\nHer lovely mind could culture well repay,\nAnd more engaging grew, from pleasing day to day.\n\nI may not paint those thousand infant charms;\n(Unconscious fascination, undesign'd!)\nThe orison repeated in his arms,\nFor God to bless her sire and all mankind;\nThe book, the bosom on his knee reclined,\nOr how sweet fairy-lore he heard her con,\n(The playmate ere the teacher of her mind:)\nAll uncompanion'd else her heart had gone\nTill now, in Gertrude's eyes, their ninth blue summer shone.\n\nAnd summer was the tide, and sweet the hour,\nWhen sire and daughter saw, with fleet descent,\nAn Indian from his bark approach their bower,\nOf buskin limb, and swarthy lineament;\nThe red wild feathers on his brow were blent,\nAnd bracelets bound the arm that help'd to light\nA boy, who seem'd, as he beside him went,\nOf Christian vesture, and complexion bright,\nLed by his dusky guide, like morning brought by night.\n\nYet pensive seem'd the boy for one so young--\nThe dimple from his polish'd cheek had fled;\nWhen, leaning on his forest-bow unstrung,\nTh' Oneyda warrior to the planter said,\nAnd laid his hand upon the stripling's head,\n\"Peace be to thee! my words this belt approve;\nThe paths of peace my steps have hither led:\nThis little nursling, take him to thy love,\nAnd shield the bird unfledged, since gone the parent dove.\n\nChristian! I am the foeman of thy foe;\nOur wampum league thy brethren did embrace:\nUpon the Michigan, three moons ago,\nWe launch'd our pirogues for the bison chase,\nAnd with the Hurons planted for a space,\nWith true and faithful hands, the olive-stalk;\nBut snakes are in the bosoms of their race,\nAnd though they held with us a friendly talk,\nThe hollow peace-tree fell beneath their tomahawk!\n\nIt was encamping on the lake's far port,\nA cry of Areouski broke our sleep,\nWhere storm'd an ambush'd foe thy nation's fort\nAnd rapid, rapid whoops came o'er the deep;\nBut long thy country's war-sign on the steep\nAppear'd through ghastly intervals of light,\nAnd deathfully their thunders seem'd to sweep,\nTill utter darkness swallow'd up the sight,\nAs if a shower of blood had quench'd the fiery fight!\n\n\nIt slept--it rose again--on high their tower\nSprung upwards like a torch to light the skies,\nThen down again it rain'd an ember shower,\nAnd louder lamentations heard we rise;\nAs when the evil Manitou that dries\nTh' Ohio woods, consumes them in his ire,\nIn vain the desolated panther flies,\nAnd howls amidst his wilderness of fire:\nAlas! too late, we reach'd and smote those Hurons dire!\n\nBut as the fox beneath the nobler hound,\nSo died their warriors by our battle brand;\nAnd from the tree we, with her child, unbound\nA lonely mother of the Christian land:--\nHer lord--the captain of the British band--\nAmidst the slaughter of his soldiers lay.\nScarce knew the widow our delivering hand;\nUpon her child she sobb'd and soon'd away,\nOr shriek'd unto the God to whom the Christians pray.\n\nOur virgins fed her with their kindly bowls\nOf fever-balm and sweet sagamite:\nBut she was journeying to the land of souls,\nAnd lifted up her dying head to pray\nThat we should bid an ancient friend convey\nHer orphan to his home of England's shore;\nAnd take, she said, this token far away,\nTo one that will remember us of yore,\nWhen he beholds the ring that Waldegrave's Julia wore.\n\nAnd I, the eagle of my tribe, have rush'd\nWith this lorn dove.\"--A sage's self-command\nHad quell'd the tears from Albert's heart that gush'd;\nBut yet his cheek--his agitated hand--\nThat shower'd upon the stranger of the land\nNo common boon, in grief but ill beguiled\nA soul that was not wont to be unmann'd;\n\"And stay,\" he cried, \"dear pilgrim of the wild,\nPreserver of my old, my boon companion's child!--\n\nChild of a race whose name my bosom warms,\nOn earth's remotest bounds how welcome here!\nWhose mother oft, a child, has fill'd these arms,\nYoung as thyself, and innocently dear,\nWhose grandsire was my early life's compeer.\nAh, happiest home of England's happy clime!\nHow beautiful even' now thy scenes appear,\nAs in the noon and sunshine of my prime!\nHow gone like yesterday these thrice ten years of time!\n\nAnd Julia! when thou wert like Gertrude now\nCan I forget thee, favorite child of yore?\nOr thought I, in thy father's house, when thou\nWert lightest-hearted on his festive floor,\nAnd first of all his hospitable door\nTo meet and kiss me at my journey's end?\nBut where was I when Waldegrave was no more?\nAnd thou didst pale thy gentle head extend\nIn woes, that ev'n the tribe of deserts was thy friend!\"\n\nHe said--and strain'd unto his heart the boy;--\nFar differently, the mute Oneyda took\nHis calumet of peace, and cup of joy;\nAs monumental bronze unchanged his look;\nA soul that pity touch'd but never shook;\nTrain'd from his tree-rock'd cradle to his bier\nThe fierce extreme of good and ill to brook\nImpassive--fearing but the shame of fear--\nA stoic of the woods--a man without a tear.\n\nYet deem not goodness on the savage stock\nOf Outalissi's heart disdain'd to grow;\nAs lives the oak unwither'd on the rock\nBy storms above, and barrenness below;\nHe scorn'd his own, who felt another's wo:\nAnd ere the wolf-skin on his back he flung,\nOr laced his mocassins, in act to go,\nA song of parting to the boy he sung,\nWho slept on Albert's couch, nor heard his friendly tongue.\n\n\"Sleep, wearied one! and in the dreaming land\nShouldst thou to-morrow with thy mother meet,\nOh! tell her spirit, that the white man's hand\nHath pluck'd the thorns of sorrow from thy feet;\nWhile I in lonely wilderness shall greet\nThey little foot-prints--or by traces know\nThe fountain, where at noon I thought it sweet\nTo feed thee with the quarry of my bow,\nAnd pour'd the lotus-horn, or slew the mountain roe.\n\nAdieu! sweet scion of the rising sun!\nBut should affliction's storms thy blossom mock,\nThen come again--my own adopted one!\nAnd I will graft thee on a noble stock:\nThe crocodile, the condor of the rock,\nShall be the pastime of thy sylvan wars;\nAnd I will teach thee in the battle' shock\nTo pay with Huron blood thy father's scars,\nAnd gratulate his soul rejoicing in the stars!\"\n\nSo finish'd he the rhyme (howe'er uncouth)\nThat true to nature's fervid feelings ran;\n(And song is but the eloquence of truth:)\nThen forth uprose that lone wayfaring man;\nBut dauntless he, nor chart, nor journey's plan\nIn woods required, whose trained eye was keen,\nAs eagle of the wilderness, to scan\nHis path by mountain, swamp, or deep ravine,\nOr ken far friendly huts on good savannas green.\n\nOld Albert saw him from the valley's side--\nHis pirogue launch'd--his pilgrimage begun--\nFar, like the red-bird's wing he seem'd to glide;\nThen dived, and vanish'd in the woodlands dun.\nOft, to that spot by tender memory won,\nWould Albert climb the promontory's height,\nIf but a dim sail glimmer'd in the sun;\nBut never more to bless his longing sight,\nWas Outalissi hail'd, with bark and plumage bright.\n\n\nPART II.\n\nA valley from the river shower withdrawn\nWas Albert's home, two quiet woods between,\nWhose lofty verdure overlook'd his lawn\nAnd waters to their resting-place serene\nCame freshening, and reflecting all the scene:\n(A mirror in the depth of flowery shelves;)\nSo sweet a spot of earth, you might (I ween,)\nHave guess'd some congregation of the elves,\nTo sport by summer moons, had shaped it for themselves.\n\nYet wanted not the eye far scope to muse,\nNor vistas open'd by the wandering stream;\nBoth where at evening Alleghany views\nThrough ridges burning in her western beam\nLake after lake interminably gleam:\nAnd past those settlers' haunts the eye might roam\nWhere earth's unliving silence all would seem;\nSave where on rocks the beaver built his dome,\nOr buffalo remote low'd far from human home.\n\nBut silent not that adverse eastern path,\nWhich saw Aurora's hills th' horizon crown;\nThere was the river heard, in bed of wrath,\n(A precipice of foam from mountains brown,)\nLike tumults heard from some far distant town;\nBut softening in approach he left his gloom,\nAnd murmur'd pleasantly, and laid him down\nTo kiss those easy curving banks of bloom,\nThat lent the windward air an exquisite perfume.\n\nIt seem'd as if those scenes sweet influence had\nOn Gertrude's soul, and kindness like their own\nInspired those eyes affectionate and glad,\nThat seem'd to love whate'er they look'd upon;\nWhether with Hebe's mirth her features shone,\nOr if a shade more pleasing them o'ercast,\n(As if for heavenly musing meant alone;)\nYet so becomingly th' expression past,\nThat each succeeding look was lovelier than the last.\n\nNor guess I, was that Pennsylvanian home,\nWith all its picturesque and balmy grace,\nAnd fields that were a luxury to roam,\nLost on the soul that look'd from such a face!\nEnthusiast of the woods! when years apace\nHad bound thy lovely waist with woman's zone,\nThe sunrise path, at morn, I see thee trace\nTo hills with high magnolia overgrown,\nAnd joy to breathe the groves, romantic and alone.\n\nThe sunrise drew her thoughts to Europe forth,\nThat thus apostrophised its viewless scene:\n\"Land of my father's love, my mother's birth!\nThe home of kindred I have never seen!\nWe know not other--oceans are between:\nYet say, far friendly hearts! from whence we came,\nOf us does oft remembrance intervene?\nMy mother sure--my sire a thought may claim;--\nBut Gertrude is to you an unregarded name.\n\nAnd yet, loved England! when thy name I trace\nIn many a pilgrim's tale and poet's song,\nHow can I choose but wish for one embrace\nOf them, the dear unknown, to whom belong\nMy mother's looks; perhaps her likeness strong?\nOh, parent! with what reverential awe,\nFrom features of thine own related throng,\nAn image of thy face my soul could draw!\nAnd see thee once again whom I too shortly saw!\"\n\nYet deem not Gertrude sighed for foreign joy;\nTo soothe a father's couch her only care,\nAnd keep his reverend head from all annoy:\nFor this, methinks, her homeward steps repair,\nSoon as the morning wreath had bound her hair;\nWhile yet the wild deer trod in spangling dew,\nWhile boatmen carol'd to the fresh-blown air,\nAnd woods a horizontal shadow threw,\nAnd early fox appear'd in momentary view.\n\nApart there was a deep untrodden grot,\nWhere oft the reading hours sweet Gertrude wore,\nTradition had not named its lonely spot;\nBut here (methinks) might India's sons explore\nTheir fathers' dust, or lift, perchance of yore,\nTheir voice to the great Spirit:--rocks sublime\nTo human art a sportive semblance bore,\nAnd yellow lichens color'd all the clime,\nLike moonlight battlements, and towers decay'd by time.\n\nBut high in amphitheatre above,\nGay tinted woods their massy foliage threw:\nBreathed but an air of heaven, and all the grove\nAs if instinct with living spirit grew,\nRolling its verdant gulfs of every hue;\nAnd now suspended was the pleasing din,\nNow from a murmur faint it swell'd anew,\nLike the first note of organ heard within\nCathedral aisles,--ere yet its symphony begin.\n\nIt was in this lonely valley she would charm\nThe lingering noon, where flowers a couch had strown;\nHer cheek reclining, and her snowy arm\nOn hillock by the pine-tree half o'ergrown:\nAnd aye that volume on her lap is thrown,\nWhich every heart of human mould endears;\nWith Shakspear's self she speaks and smiles alone,\nAnd no intruding visitation fears,\nTo shame the unconscious laugh, or stop her sweetest tears.\n\nAnd naught within the grove was heard or seen\nBut stock-doves plaining through its gloom profound,\nOr winglet of the fairy humming-bird,\nLike atoms of the rainbow fluttering round;\nWhen, lo! there enter'd to its inmost ground\nA youth, the stranger of a distant land;\nHe was, to weet, for eastern mountains bound;\nBut late th' equator suns his cheek had tann'd,\nAnd California's gales his roving bosom fann'd.\n\nA steed, whose rein hung loosely o'er his arm,\nHe led dismounted; here his leisure pace,\nAmid the brown leaves, could her ear alarm,\nClose he had come, and worshipp'd for a space\nThose downcast features:--she her lovely face\nUplift on one, whose lineaments and frame\nWore youth and manhood's intermingled grace:\nIberian seem'd his booth--his robe the same,\nAnd well the Spanish plume his lofty looks became.\n\nFor Albert's home he sought--her finger fair\nHas pointed where the father's mansion stood.\nReturning from the copse he soon was there;\nAnd soon has Gertrude hied from dark greenwood:\nNor joyless, by the converse, understood\nBetween the man of age and pilgrim young,\nThat gay congeneality of mood,\nAnd early liking from acquaintance sprung;\nFull fluently conversed their guest in England's tongue.\n\nAnd well could he his pilgrimage of taste\nUnfold,--and much they loved his fervid strain,\nWhile he each fair variety retraced\nOf climes, and manners, o'er the eastern main.\nNow happy Switzer's hills,--romantic Spain,--\nGay lilied fields of France,--or, more refined,\nThe soft Ausonia's monumental reign;\nNor less each rural image he design'd\nThan all the city's pomp and home of humankind.\n\nAnon some wilder portraiture he draws;\nOf Nature's savage glories he would spea,--\nThe loneliness of earth at overawes,--\nWhere, resting by some tomb of old Cacique,\nThe lama-driver on Peruvia's peak\nNor living voice nor motion marks around;\nBut storks that to the boundless forest shriek,\nOr wild-cane arch high flung o'er gulf profound,\nThat fluctuates when the storms of El Dorado sound.\n\nPleased with his guest, the good man still would ply\nEach earnest question, and his converse court;\nBut Gertrude, as she eyed him, knew not why\nA strange and troubling wonder stopt her short.\n\"In England thou hast been,--and, by report,\nAn orphan's name (quoth Albert) may'st have known.\nSad tale!--when latest fell our frontier fort,--\nOne innocent--one soldier's child--alone\nWas spared, and brought to me, who loved him as my own.\n\nYoung Henry Waldegrave! three delightful years\nThese very walls his infants sports did see,\nBut most I loved him when his parting tears\nAlternately bedew'd my child and me:\nHis sorest parting, Gertrude, was from thee;\nNor half its grief his little heart could hold;\nBy kindred he was sent for o'er the sea,\nThey tore him from us when but twelve years old,\nAnd scarcely for his loss have I been yet consoled!\"\n\nHis face the wanderer hid--but could not hide\nA tear, a smile, upon his cheek that dwell;\n\"And speak! mysterious strange!\" (Gertrude cried)\n\"It is!--it is!--I knew--I knew him well;\n'Tis Waldegrave's self, of Waldegrave come to tell!\"\nA burst of joy the father's lips declare!\nBut Gertrude speechless on his bosom fell;\nAt once his open arms embraced the pair,\nWas never group more blest in this wide world of care.\n\n\"And will ye pardon then (replied the youth)\nYour Waldegrave's feign'd name, and false attire?\nI durst not in the neighborhood, in truth,\nThe very fortunes of your house inquire;\nLest one that knew me might some tidings dire\nImpart, and I my weakness all betray,\nFor had I lost my Gertrude and my sire\nI meant but o'er your tombs to weep a day,\nUnknown I meant to weep, unknown to pass away.\n\nBut here ye life, ye bloom,--in each dear face,\nThe changing hand of time I may not blame;\nFor there, it hath but shed more reverend grace,\nAnd here, of beauty perfected the frame:\nAnd well I know your hearts are still the same--\nThey could not change--ye look the very way,\nAs when an orphan first to you I came.\nAnd have ye heard of my poor guide, I pray?\nNay, wherefore weep ye, friends, on such a joyous day!\"\n\n\"And art thou here? or is it but a dream?\nAnd wilt thou, Waldegrave, wilt thou, leave us more!\"\n\"No, never! thou that yet dost lovelier seem\nThan aught on earth--than even thyself of yore--\nI will not part thee from thy father's shore;\nBut we shall cherish him with mutual arms,\nAnd hand in hand again the path explore\nWhich every ray of young remembrance warms,\nWhile thou shalt be my own, with all thy truth and charms!\"\n\nAt morn, as if beneath a galaxy\nOf over-arching groves in blossoms white,\nWhere all was odorous scent and harmony,\nAnd gladness to the heart, nerve, ear, and sight:\nThere, if, O gentle Love! I read aright\nThe utterance that seal'd thy sacred bond,\n'Twas listening to these accents of delight,\nShe hid upon his breast those eyes, beyond\nExpression's power to paint, all languishingly fond--\n\n\"Flower of my life, so lovely, and so lone!\nWhom I would rather in this desert meet,\nScorning, and scorn'd by fortune's power, than own\nHer pomp and splendors lavish'd at my feet!\nTurn not from me thy breath, move exquisite\nThan odors cast on heaven's own shrine--to please--\nGive me thy love, than luxury more sweet,\nAnd more than all the wealth that loads the breeze,\nWhen Coromandel's ships return from Indian seas.\"\n\nThen would that home admit them--happier far\nThan grandeur's most magnificent saloon,\nWhile, here and there, a solitary star\nFlush'd in the darkening firmament of June;\nAnd silence brought the soul-felt hour, full soon\nIneffable, which I may not portray;\nFor never did the hymenean moon\nA paradise of hearts more sacred sway,\nIn all that slept beneath her soft voluptuous ray.\n\n\nPART III.\n\nO Love! in such a wilderness as this,\nWhere transport and security entwine,\nHere is the empire of thy perfect bliss,\nAnd here thou art a god indeed divine.\nHere shall no forms abridge, no hours confine\nThe views, the walks, that boundless joy inspire!\nNor, blind with ecstacy's celestial fire,\nShall love behold the spark of earth-born time expire.\n\nThree little moons, how short! amidst the grove\nAnd pastoral savannas they consume!\nWhile she, beside her buskin'd youth to rove,\nDelights, in fancifully wild costume,\nHer lovely brow to shade with Indian plume;\nAnd forth in hunter-seeming vest they fare;\nBut not to chase the deer in forest gloom,\n'Tis but the breath of heaven--the blessed air--\nAnd interchange of hearts unknown, unseen to share.\n\nWhat though the sportive dog oft round them note,\nOr fawn, or wild bird bursting on the wing;\nYet who, in Love's own presence, would devote\nTo death those gentle throats that wake the spring,\nOr writhing from the brook its victim bring?\nNo!--nor let fear one little warbler rouse;\nBut, fed by Gertrude's hand, still let them sing,\nAcquaintance of her path, amidst the boughs,\nThat shade ev'n now her love, and witness'd first her vows.\n\nNow labyrinths, which but themselves can pierce,\nMethinks, conduct them to some pleasant ground,\nWhere welcome hills shut out the universe,\nAnd pines their lawny walk encompass round;\nThere, if a pause delicious converse found,\n'Twas but when o'er each heart th' idea stole,\n(Perchance a while in joy's oblivion drown'd)\nThat come what may, while life's glad pulses roll,\nIndissolubly thus should soul be knit to soul.\n\nAnd in the visions of romantic youth,\nWhat years of endless bliss are yet to flow!\nBut mortal pleasure, what art thou in truth?\nThe torrent's smoothness, ere it dash below!\nAnd must I change my song? and must I show,\nSweet Wyoming! the day when thou art doom'd,\nGuiltless, to mourn thy loveliest bowers laid low!\nWhen were of yesterday a garden bloom'd,\nDeath overspread his pall, and blackening ashes gloom'd!\n\nSad was the year, by proud oppression driven,\nWhen Transatlantic Liberty arose,\nNot in the sunshine and the smile of heaven,\nBut wrapt in whirlwinds, and begirt with woes,\nAmidst the strife of fratricidal foes;\nHer birth star was the light of burning plains;\nHer baptism is the weight of blood that flows\nFrom kindred hearts--the blood of British veins--\nAnd famine tracks her steps, and pestilential pains.\n\n\nYet, here the storm of death had raged remote,\nOr seige unseen in heaven reflects its beams,\nWho now each dreadful circumstance shall note,\nThat fills pale Gertrude's thoughts, and nightly dreams!\nDismal to her the forge of battle gleams\nPortentous light! and music's voice is dumb;\nSave where the fife its shrill reveille screams,\nOr midnight streets re-echo to the drum,\nThat speaks of maddening strife, and blood-stained fields to come.\n\nIt was in truth a momentary pang;\nYet how comprising myriad shapes of wo!\nFirst when in Gertrude's ear the summons rang,\nA husband to the battle doom'd to go!\n\"Nay meet not thou( she cried) thy kindred foe!\nBut peaceful let us seek fair England's strand!\"\n\"Ah, Gertrude, thy beloved heart, I know,\nWould feel like mine the stigmatising brand!\nCould I forsake the cause of Freedom's holy band!\n\nBut shame--but flight--a recreant's name to prove,\nTo hide in exile ignominous fears;\nSay, ev'n if this I brook'd, the public love\nThy father's bosom to his home endears:\nAnd how could I his few remaining years,\nMy Gertrude, sever from so dear a child?\"\nSo, day by day, her boding heart he cheers:\nAt last that heart to hope is half beguiled,\nAnd, pale, through tears suppress'd, the mournful beauty smiled.\n\nNight came,--and in their lighted bower, full late,\nThe joy of converse had endured--when, hark!\nAbrupt and loud, a summons shook their gate;\nAnd heedless of the dog's obstrep'rous bark,\nA form had rush'ed amidst them from the dark,\nAnd spread his arms,--and fell upon the floor:\nOf aged strength his limbs retained the mark;\nBut desolate he look's and famish'd, poor,\nAs ever shipwreck'd wretch lone left on desert shore.\n\nUprisen, each wond'ring brow is knit and arch'd:\nA spirit form the dead they deem him first:\nTo speak he tries; but quivering, pale, and parch'd,\nFrom lips, as by some powerless dream accursed\nEmotions unintelligible burst;\nAnd long his filmed eye is red and dim;\nAt length the pity-proffer'd cup his thirst\nHad half assuaged, and nerved his shuddering limb\nWhen Albert's hand he grasp'd;--but Albert knew not him--\n\n\"And hast thou then forgot,\" (he cried forlorn,\nAnd eyed the group with half indignant air,)\n\"Oh! hast thou, Christian chief, forgot the morn\nWhen I with thee the cup of peace did share?\nThen stately was this head, and dark this hair,\nThat now is white as Appalachia's snow;\nBut, if the weight of fifteen years' despair,\nAnd age hath bow'd me, and the torturing foe,\nBring me my boy--and he will his deliverer know!\"--\n\nIt was not long, with eyes and heart of flame,\nEre Henry to his loved Oneyda flew:\n\"Bless thee, my guide!\"--but backward as he came,\nThe chief his old bewilder'd head withdrew,\nAnd grasp'd his arm, and look'd and look'd him through.\n'Twas strange--nor could the group a smile control--\nThe long, the doubtful scrutiny to view:\nAt last delight o'er all his features stole,\n\"It is--my own,\" he cried, and clasp'd him to his soul.\n\n\"Yes! thou recallest my pride of years, for then\nThe bowstring of my spirit was not slack,\nWhen, spite of woods and floods, and ambush'd men,\nI bore thee like the quiver on my back,\nFleet as the whirlwind hurries on the rack;\nNor foreman then, nor cougar's crouch I fear'd,\nFor I was strong as mountain cataract:\nAnd dost thou not remember how we cheer'd,\nUpon the last hill-top, when white men's huts appear'd?\n\n\nThen welcome be my death-song, and my death\nSince I have seen thee, and again embrac'd.\"\nAnd longer had he spent his toil-worn breath;\nBut with affectionate and eager haste,\nWas every arm outstretch'd around their guest,\nTo welcome and to bless his aged head.\nSoon was the hospitable banquet placed;\nAnd Gertrude's lovely hands a balsam shed\nOn wounds with fever'd joy that more profusely bled.\n\n\"But this is not a time,\"--he started up,\nAnd smote his breast with wo-denouncing hand--\n\"This is no time to fill the joyous cup,\nThe Mammoth comes,--the foe,--the Monster Brandt,--\nWith all his howling desolating band;\nThese eyes have seen their blade and burning pine\nAwake at once, and silence half your land.\nRed is the cup they drink; but not with wine:\nAwake, and watch to-night, or see no morning shine!\n\nScorning to wield the hatchet for his bribe,\n'Gainst Brandt himself I went to battle forth:\nAccursed Brandt! he left of all my tribe\nNor man, nor child, nor thing of living birth:\nNo! not the dog that watch'd my household hearth,\nEscaped that night of blood, upon our plains!\nAll perish'd!--I alone am left on earth!\nTo whom nor relative nor blood remains.\nNo! not a kindred drop that runs in human veins!\n\nBut go!--and rouse your warriors, for, if right\nThese old bewilder'd eyes could guess, by signs\nOf striped, and starred banners, on yon height\nOf eastern cedars, o'er the creek of pines--\nSome fort embattled by your country shines:\nDeep roars th' innavigable gulf below\nIts squared rock, and palisaded lines.\nGo! seek the light its warlike beacons show;\nWhilst I in ambush wait, for vengeance, and the foe!\"\n\nScarce had he utter'd--when Heaven's virge extreme\nReverberates the bomb's descending star,\nAnd sounds that mingled laugh,--and shout,--and scream,--\nTo freeze the blood in once discordant jar\nRung to the pealing thunderbolts of war.\nWhoop after whoop with rack the ear assail'd;\nAs if unearthly fiends had burst their bar;\nWhile rapidly the marksman's shot prevail'd:--\nAnd aye, as if for death, some lonely trumpet wail'd.\n\nThen look'd they to the hills, where fire o'erhung\nThe bandit groups, in one Vesuvian glare;\nOr swept, far seen, the tower, whose clock unrung\nTold legible that midnight of despair.\nShe faints,--she falters not,--th' heroic fair,\nAs he the sword and plume in haste array'd.\nOne short embrace--he clasp'd his dearest care--\nBut hark! what nearer war-drum shakes the glade?\nJoy, joy! Columbia's friends are trampling through the shade!\n\nThen came of every race the mingled swarm,\nFar rung the groves and gleam'd the midnight grass,\nWith Flambeau, javelin, and naked arm;\nAs warriors wheel'd their culverins of brass,\nSprung from the woods, a bold athletic mass,\nWhom virtue fires, and liberty combines:\nAnd first the wild Moravian yagers pass,\nHis plumed host the dark Iberian joins--\nAnd Scotia's sword beneath the Highland thistle shines.\n\nAnd in, the buskin'd hunters of the deer,\nTo Albert's home, with shout and cymbal throng--\nRoused by their warlike pomp, and mirth, and cheer,\nOld Outalissi woke his battle song,\nAnd, beating with his war-club cadence strong,\nTells how his deep-stung indignation smarts,\nOf them that wrapt his house in flames, ere long,\nTo whet a dagger on their stony hearts,\nAnd smile avenged ere yet his eagle spirit parts.\n\nCalm, opposite the Christian father rose,\nPale on his venerable brow its rays\nOf martyr light the conflagration throws;\nOne hand upon his lovely child he lays,\nAnd one th' uncover'd crowd to silence sways;\nWhile, though the battle flash is faster driven,--\nUnaw'd, with eye unstartled by the blaze,\nHe for his bleeding country prays to Heaven,--\nPrays that the men of blood themselves may be forgiven.\n\nShort time is now for gratulating speech:\nAnd yet, beloved Gertrude, ere began\nThy country's flight, yon distant towers to reach,\nLooks not on thee the rudest partisan\nWith brow relax'd to love? And murmurs ran,\nAs round and round their willing ranks they drew,\nFrom beauty's sight to shield the hostile van.\nGrateful on them a placid look she threw,\nNor wept, but as she bade her mother's grave adieu!\n\nPast was the flight, and welcome seem'd the tower,\nThat like a giant standard-bearer frown'd\nDefiance on the roving Indian power,\nBeneath, each bold and promontory mound\nWith embrasure emboss'd, and armor crown'd.\nAnd arrowy frise, and wedg'd ravelin,\nWove like a diadem its tracery round\nThe loft summit of that mountain green;\nHere stood secure the group, and eyed a distant scene--\n\nA scene of death! where fires beneath the sun,\nAnd blended arms, and white pavilions glow;\nAnd for the business of destruction done,\nIts requiem the war-horn seem'd to blow:\nThere, sad spectatress of her country's wo!\nThe lovely Gertrude, safe from present harm,\nHad laid her cheek, and clasp'd her hands of snow\nOn Waldegrave's shoulder, half within his arm\nEnclosed, that felt her heart, and hush'd its wild alarm!\n\nBut short that contemplation--sad and short\nThe pause to bid each much-loved scene adieu!\nBeneath the very shadow of the fort,\nWhere friendly swords were drawn, and banners flew;\nAh! who could deem that root of Indian crew\nWas near?--yet there, with lust of murd'rous deeds,\nGleam'd like a basilisk, form woods in view,\nThe ambush'd foeman's eye, his volley speeds,\nAnd Albert--Albert falls! the dear old father bleeds!\n\nAnd tranced in giddy horror Gertrude swoon'd;\nYet, while she clasps him lifeless to her zone,\nSay, burst they, borrow'd from her father's wound,\nThese drops?--Oh, God! the life-blood is her own!\nAnd faltering on her Waldegrave's bosom thrown;\n\"Weep not, O Love!\"--she cries, \"to see me bleed;\nThee, Gertrude's sad survivor, thee alone\nHeaven's peace commiserate; for scarce I heed\nThese wounds;--yet thee to leave is death, is death indeed!\n\nClasp me a little longer on the brink\nOf fate! while I can feel thy dear caress;\nAnd when this heart hath ceased to beat--oh! think,\nAnd let it mitigate thy wo's excess,\nThat thou hast been to me all tenderness,\nAnd friend no more than human friendship just.\nOh! by that retrospect of happiness,\nAnd by the hopes of an immortal trust,\nGod shall assuage thy pangs--when I am laid in dust!\n\nGo, Henry, go not back, when I depart,\nThe scene thy bursting tears too deep will move,\nWhere my dear father took thee to his heart,\nAnd Gertrude thought it ecstacy to rove\nWith thee, as with an angel, through the grove\nOf peace, imagining her lot was cast\nIn heaven; for ours was not like earthly love.\nAnd must this parting be our very last!\nNo! I shall love thee still, when death itself is past.--\n\nHalf could I bear, methinks, to leave this earth,--\nAnd thee, more loved than aught beneath the sun,\nIf I had lived to smile but on the birth\nOf one dear pledge;--but shall there then be none\nIn future times--no gentle little one,\nTo clasp thy neck, and look, resembling me?\nYet seems it, even while life's last pulses run,\nA sweetness in the cup of death to be,\nLord of my bosom's love! to die beholding thee!\"\n\nHush'd were his Gertrude's lips! but still their bland\nAnd beautiful expression seem'd to melt\nWith love that could not die! and still his hand\nShe presses to the heart no more that felt.\nAh, heart! where once each fond affection dwelt,\nAnd features yet that spoke a soul more fair.\nMute, gazing, agonizing as he knelt,--\nOf them that stood encircling his despair,\nHe heard some friendly words;--but knew not what they were.\n\nFor now, to mourn their judge and child, arrives\nA faithful band. With solemn rites between\n'Twas sung, how they were lovely in their lives,\nAnd in their deaths had not divided been.\nTouch'd by the music, and the melting scene,\nWas scarce one tearless eye amidst the crowd:--\nStern warriors, resting on their swords, were seen\nTo veil their eyes, as pass'd each much-loved shroud,\nWhile woman's softer soul in wo, dissolved aloud.\n\nThen mournfully the parting bugle bid\nIts farewell, o'er the grave of worth and truth;\nProne to the dust, afflicted Waldegrave hid\nHis face on earth; him watch'd, in gloomy ruth,\nHis woodland guide; but words had none to soothe\nThe grief that knew not consolation's name;\nCasting his Indian mantle o'er the youth,\nHe watch'd, beneath its folds, each burst that came\nConvulsive, ague-like, across his shuddering frame!\n\n\"And I could weep;\"--th' Oneyda chief\nHis descant wildly thus begun:\n\"But that I may not stain with grief\nThe death-song of my father's son,\nOr bow this head in wo!\nFor by my wrongs, and by my wrath!\nTo-morrow Areouski's breath,\n(That fires yon heaven with storms of death,)\nShall light us to the foe:\nAnd we shall share, my Christian boy!\nThe foeman's blood, the avenger's joy!\n\nBut thee, my flower whose breath was given\nBy milder genii o'er the deep,\nThe spirits of the white man's heaven\nForbid not thee to weep:--\nNor will the Christian host,\nNor will thy father's spirit grieve,\nTo see thee, on the battle's eve,\nLamenting take a mournful leave\nOf her who loved thee most:\nShe was the rainbow to thy sight!\nThy sun--thy heaven--of lost delight!\n\nTo-morrow let us do or die!\nBut when the bolt of death is hurl'd,\nAh! whither then with thee to fly,\nShall Outalissi roam the world?\nSeek we thy once-loved home?\nThe hand is gone that cropt its flowers;\nUnheard their clock repeats its hours!\nCold is the hearth within their bowers!\nAnd should we thither roam,\nIts echoes, and its empty tread,\nWould sound like voices from the dead!\n\nOr shall we cross yon mountains blue,\nWhose streams my kindred nation quaff'd\nAnd by my side, in battle true,\nA thousand warriors drew the shaft?\nAh! there, in desolation cold,\nThe desert serpent dwells alone,\nWhere grass o'ergrows each mouldering bone\nAnd stones themselves to ruin grown\nLike me are death-like old.\nThen seek we not their camp,--for there--\nThe silence dwells of my despair!\n\nBut hark, the trump!--to-morrow thou\nIn glory's fires shalt dry thy tears:\nEv'n from the land of shadows now\nMy father's awful ghost appears,\nAmidst the clouds that round us roll;\nHe bids my soul for battle thirst--\nHe bids me dry the last--the first--\nThe only tears that ever burst\nFrom Outalissi's soul;\nBecause I may not stain with grief\nThe death-song of an Indian chief!\"",
+      "source": {
+        "name": "Thomas Campbell · PoetryDB",
+        "url": "https://poetrydb.org/title/Gertrude%20of%20Wyoming",
+        "trustTier": "community",
+        "author": "Thomas Campbell"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-29T16:20:44.409Z",
+      "hash": "9c1014e521641339"
+    },
+    {
+      "id": "art:si:ld1-1643406126934-1643406151548-2",
+      "type": "art",
+      "title": "Analcime",
+      "summary": "NMNH - Mineral Sciences Dept.",
+      "body": "NMNH - Mineral Sciences Dept.",
+      "image": {
+        "src": "data/images/91d5e1ea92d3be3f.jpg",
+        "alt": "Analcime",
+        "credit": "NMNH - Mineral Sciences Dept. · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "http://n2t.net/ark:/65665/3d2283203-1601-4558-a062-668f7fc57b11",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "mineral"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-29T16:20:43.835Z",
+      "hash": "a50431440963c75d"
+    },
+    {
+      "id": "art:si:ld1-1643406210907-1643406237183-0",
+      "type": "art",
+      "title": "Analcime",
+      "summary": "NMNH - Mineral Sciences Dept.",
+      "body": "NMNH - Mineral Sciences Dept.",
+      "image": {
+        "src": "data/images/0504f536d49a8da1.jpg",
+        "alt": "Analcime",
+        "credit": "NMNH - Mineral Sciences Dept. · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "http://n2t.net/ark:/65665/357789302-e4ab-4480-92da-519e37acc024",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "mineral"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-29T16:20:43.835Z",
+      "hash": "a769c623ec636142"
+    },
+    {
+      "id": "onthisday:12-29:1959:fc10098b29f2f2d8",
+      "type": "history",
+      "title": "1959: Richard Feynman",
+      "summary": "American physicist Richard Feynman gave a speech entitled \"There's Plenty of Room at the Bottom\" at Caltech, anticipating the field of nanotechnology.",
+      "body": "American physicist Richard Feynman gave a speech entitled \"There's Plenty of Room at the Bottom\" at Caltech, anticipating the field of nanotechnology.",
+      "image": {
+        "src": "data/images/a4b888a3a47ab6fc.jpg",
+        "alt": "Richard Feynman",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Richard_Feynman",
+        "trustTier": "encyclopedic",
+        "date": "12-29"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:19:16.556Z",
+      "hash": "ad10c626db678e37",
+      "expires": "2027-01-01T16:19:16.556Z"
+    },
+    {
+      "id": "onthisday:12-29:1975:55a0c7f471cc2ca9",
+      "type": "history",
+      "title": "1975: 1975 LaGuardia Airport bombing",
+      "summary": "Planted by unknown perpetrators, a bomb exploded (aftermath pictured) at LaGuardia Airport in New York City, killing 11 people and seriously injuring 74 others.",
+      "body": "Planted by unknown perpetrators, a bomb exploded (aftermath pictured) at LaGuardia Airport in New York City, killing 11 people and seriously injuring 74 others.",
+      "image": {
+        "src": "data/images/da0648abf29e2613.jpg",
+        "alt": "1975 LaGuardia Airport bombing",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/1975_LaGuardia_Airport_bombing",
+        "trustTier": "encyclopedic",
+        "date": "12-29"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:19:16.556Z",
+      "hash": "fc42accb89801466",
+      "expires": "2027-01-01T16:19:16.556Z"
+    },
+    {
+      "id": "onthisday:12-29:1876:84b9f200370bd024",
+      "type": "history",
+      "title": "1876: Ashtabula River railroad disaster",
+      "summary": "A railway bridge collapsed over the Ashtabula River in Ohio, killing 92 people and injuring 64 others on a Lake Shore and Michigan Southern Railway train.",
+      "body": "A railway bridge collapsed over the Ashtabula River in Ohio, killing 92 people and injuring 64 others on a Lake Shore and Michigan Southern Railway train.",
+      "image": {
+        "src": "data/images/9265298a96bec3d9.jpg",
+        "alt": "Ashtabula River railroad disaster",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Ashtabula_River_railroad_disaster",
+        "trustTier": "encyclopedic",
+        "date": "12-29"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:19:16.556Z",
+      "hash": "f18a5597f18edd01",
+      "expires": "2027-01-01T16:19:16.556Z"
+    },
+    {
+      "id": "wikipedia:34617180",
+      "type": "wiki",
+      "title": "Harrogate–Church Fenton line",
+      "summary": "The Harrogate–Church Fenton line was a railway line in North Yorkshire, opened by the York and North Midland Railway between 1847 and 1848, linking Harrogate and Church Fenton.",
+      "body": "The Harrogate–Church Fenton line was a railway line in North Yorkshire, opened by the York and North Midland Railway between 1847 and 1848, linking Harrogate and Church Fenton.",
+      "image": {
+        "src": "data/images/67a69e6da773e153.jpg",
+        "alt": "Harrogate–Church Fenton line",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harrogate%E2%80%93Church_Fenton_line",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:19:16.516Z",
+      "hash": "eee0ddc11a99529e"
+    },
+    {
+      "id": "wikipedia:1290482",
+      "type": "wiki",
+      "title": "Gutes",
+      "summary": "The Gutes were a North Germanic tribe inhabiting the island of Gotland. The ethnonym is related to that of the Goths (Gutans), and both names were originally Proto-Germanic *Gutaniz. Their language is called Gutnish (gutniska). They are one of the progenitor groups of modern Swedes, along with historical Swedes and…",
+      "body": "The Gutes were a North Germanic tribe inhabiting the island of Gotland. The ethnonym is related to that of the Goths (Gutans), and both names were originally Proto-Germanic *Gutaniz. Their language is called Gutnish (gutniska). They are one of the progenitor groups of modern Swedes, along with historical Swedes and Geats.",
+      "image": {
+        "src": "data/images/7428850a152fc851.png",
+        "alt": "Gutes",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gutes",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:19:16.321Z",
+      "hash": "e501673b4b694cf4"
+    },
+    {
+      "id": "wikipedia:12277086",
+      "type": "wiki",
+      "title": "Stauchitz",
+      "summary": "Stauchitz is a municipality in the district of Meißen, in Saxony, Germany.",
+      "body": "Stauchitz is a municipality in the district of Meißen, in Saxony, Germany.",
+      "image": {
+        "src": "data/images/cc149d84e06a9625.jpg",
+        "alt": "Stauchitz",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stauchitz",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:19:16.101Z",
+      "hash": "d7c91a45c65152df"
+    },
+    {
+      "id": "wikipedia:128547",
+      "type": "wiki",
+      "title": "Emerado, North Dakota",
+      "summary": "Emerado is a city in Grand Forks County, North Dakota, United States located near Grand Forks Air Force Base. It is part of the \"Grand Forks, ND-MN Metropolitan Statistical Area\" or \"Greater Grand Forks\". The population was 443 as of the 2020 census, and was estimated at 452 in 2025. Grand Forks Air Force Base is…",
+      "body": "Emerado is a city in Grand Forks County, North Dakota, United States located near Grand Forks Air Force Base. It is part of the \"Grand Forks, ND-MN Metropolitan Statistical Area\" or \"Greater Grand Forks\". The population was 443 as of the 2020 census, and was estimated at 452 in 2025. Grand Forks Air Force Base is located near Emerado.",
+      "image": {
+        "src": "data/images/390a46ceb7070c51.jpg",
+        "alt": "Emerado, North Dakota",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emerado%2C_North_Dakota",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-29T16:19:15.547Z",
+      "hash": "3550f70d6a7f3d3b"
+    },
     {
       "id": "chess:XyM3i",
       "type": "chess",
@@ -11625,823 +12421,6 @@
       "difficulty": 2,
       "fetchedAt": "2026-12-16T18:45:12.479Z",
       "hash": "e3674a99c06810e2"
-    },
-    {
-      "id": "wikipedia:28762784",
-      "type": "wiki",
-      "title": "Wolves (1930 film)",
-      "summary": "Wolves is a 1930 British crime film directed by Albert de Courville and starring Charles Laughton, Dorothy Gish and Malcolm Keen. It was written by Reginald Berkeley based on the play Parmi Les Loups by Georges Toudouze It was Gish's first sound film and was Laughton's second talkie, having completed a film of a…",
-      "body": "Wolves is a 1930 British crime film directed by Albert de Courville and starring Charles Laughton, Dorothy Gish and Malcolm Keen. It was written by Reginald Berkeley based on the play Parmi Les Loups by Georges Toudouze It was Gish's first sound film and was Laughton's second talkie, having completed a film of a musical variety performance earlier the same year.",
-      "image": {
-        "src": "data/images/000042ce363c7e6a.jpg",
-        "alt": "Wolves (1930 film)",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Wolves_(1930_film)",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:11.765Z",
-      "hash": "f7240057f37a128e"
-    },
-    {
-      "id": "wikipedia:81625116",
-      "type": "wiki",
-      "title": "The Real Housewives of South Netherlands",
-      "summary": "The Real Housewives of South Netherlands, often abbreviated as RHVHZ, is a Dutch reality television series that premiered on Videoland on 18 April 2025. Created as an international installment of the Real Housewives franchise, it documents the personal and professional lives of eight different 'high society'…",
-      "body": "The Real Housewives of South Netherlands, often abbreviated as RHVHZ, is a Dutch reality television series that premiered on Videoland on 18 April 2025. Created as an international installment of the Real Housewives franchise, it documents the personal and professional lives of eight different 'high society' housewives from the south of the country, in the Dutch Provinces of North Brabant and Limburg in the South of the Netherlands. This is the second Dutch version of The Real Housewives, after The Real Housewives of Amsterdam. This series is the 28th international installment of the American series The Real Housewives.",
-      "image": {
-        "src": "data/images/574afa251f0e5069.jpg",
-        "alt": "The Real Housewives of South Netherlands",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/The_Real_Housewives_of_South_Netherlands",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:11.551Z",
-      "hash": "7bdd07983d4aec8b"
-    },
-    {
-      "id": "wikipedia:39499678",
-      "type": "wiki",
-      "title": "Ministry of Regional Development (Czech Republic)",
-      "summary": "The Ministry of Regional Development of the Czech Republic is a government ministry, which was established in 1996 and is a central government authority in the following areas: Regional policy, Housing policy, Development of housing stock, Letting of flats and non-residential premises, Spatial planning, Building…",
-      "body": "The Ministry of Regional Development of the Czech Republic is a government ministry, which was established in 1996 and is a central government authority in the following areas: Regional policy, Housing policy, Development of housing stock, Letting of flats and non-residential premises, Spatial planning, Building rules, Expropriation, Investment policy, Tourism and Funeral services.",
-      "image": {
-        "src": "data/images/89e5ca940e75edc1.jpg",
-        "alt": "Ministry of Regional Development (Czech Republic)",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Ministry_of_Regional_Development_(Czech_Republic)",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:11.349Z",
-      "hash": "0155f04b9a859c35"
-    },
-    {
-      "id": "chess:ibEyB",
-      "type": "chess",
-      "title": "Black to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 2092. Find the best line for black.",
-      "body": "Solution, from → to: f6→g4, f2→f3, h8→h1, g1→h1, g3→h2. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "rnb1k2r/1p3pp1/p4n2/3p4/3NP3/1P4q1/PB1NPRB1/R2Q2K1 b kq - 1 1",
-        "lastMove": "f1f2"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/ibEyB",
-        "trustTier": "community",
-        "date": "Wed, 16 Dec 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "exposedking",
-        "middlegame",
-        "attraction",
-        "long"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-12-16T03:35:05.547Z",
-      "hash": "b90fb005e6fbe809"
-    },
-    {
-      "id": "game:95bcd72f0489d755",
-      "type": "game",
-      "title": "Obituary: Game accessibility advocate Thomas Westin passes away",
-      "summary": "Westin, a co-founder of the IGDA's Game Accessibility Special Interest Group, was a notable champion for accessibility in the game industry.",
-      "body": "Westin, a co-founder of the IGDA's Game Accessibility Special Interest Group, was a notable champion for accessibility in the game industry.",
-      "image": {
-        "src": "data/images/2be958d348e842c6.jpg",
-        "alt": "Obituary: Game accessibility advocate Thomas Westin passes away",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Tue, 15 Dec 2026 18:28:4"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:35:05.008Z",
-      "hash": "95bcd72f0489d755",
-      "expires": "2027-03-16T03:35:05.008Z"
-    },
-    {
-      "id": "game:0addbe9118e7a31c",
-      "type": "game",
-      "title": "007 First Light reaches over 5 million copies sold",
-      "summary": "IO Interactive's James Bond title hits a major milestone before the end of the year.",
-      "body": "IO Interactive's James Bond title hits a major milestone before the end of the year.",
-      "image": {
-        "src": "data/images/faa3d1790277cc4f.png",
-        "alt": "007 First Light reaches over 5 million copies sold",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Tue, 15 Dec 2026 16:31:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:35:05.008Z",
-      "hash": "0addbe9118e7a31c",
-      "expires": "2027-03-16T03:35:05.008Z"
-    },
-    {
-      "id": "game:beeff10fde1939d6",
-      "type": "game",
-      "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
-      "summary": "Actor Rahul Kohli states that the community response to his casting in Housemarque's latest title has made him reconsider acting in video games.",
-      "body": "Actor Rahul Kohli states that the community response to his casting in Housemarque's latest title has made him reconsider acting in video games.",
-      "image": {
-        "src": "data/images/2b7cb96c02fff75e.jpg",
-        "alt": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Tue, 15 Dec 2026 19:10:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:35:05.008Z",
-      "hash": "beeff10fde1939d6",
-      "expires": "2027-03-16T03:35:05.008Z"
-    },
-    {
-      "id": "trivia:d1a80ec5c5aee684",
-      "type": "trivia",
-      "title": "TF2: Sentry rocket damage falloff is calculated based on the distance between the sentry and the enemy, not the engineer and the enemy",
-      "summary": "True — or false?",
-      "body": "Answer: False.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "video games"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-12-16T03:35:02.615Z",
-      "hash": "d1a80ec5c5aee684"
-    },
-    {
-      "id": "trivia:5ed64da6c2a82e56",
-      "type": "trivia",
-      "title": "From what show is the character \"James Doakes\"?",
-      "summary": "Is it: Marvel's Daredevil · Boardwalk Empire · Dexter · The Walking Dead?",
-      "body": "Answer: Dexter.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "television"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:35:02.615Z",
-      "hash": "5ed64da6c2a82e56"
-    },
-    {
-      "id": "trivia:4ac3a00ab3a08758",
-      "type": "trivia",
-      "title": "Which of the following was not one of \"The Magnificent Seven\"?",
-      "summary": "Is it: Steve McQueen · Charles Bronson · Robert Vaughn · Clint Eastwood?",
-      "body": "Answer: Clint Eastwood.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "film"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T03:35:02.615Z",
-      "hash": "4ac3a00ab3a08758"
-    },
-    {
-      "id": "trivia:ec7421ef0974b359",
-      "type": "trivia",
-      "title": "What year was hockey legend Wayne Gretzky born?",
-      "summary": "Is it: 1963 · 1965 · 1961 · 1959?",
-      "body": "Answer: 1961.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "sports"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:35:02.615Z",
-      "hash": "ec7421ef0974b359"
-    },
-    {
-      "id": "comic:smbc:670e6b945617c653",
-      "type": "comic",
-      "title": "AAA",
-      "summary": "He also starts yelling about how he's flying whenever he gets on a plane.",
-      "image": {
-        "src": "data/images/ce0e474158ef066e.webp",
-        "alt": "He also starts yelling about how he's flying whenever he gets on a plane.",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/aaa-2",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Tue, 15 Dec 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-16T03:35:00.358Z",
-      "hash": "670e6b945617c653"
-    },
-    {
-      "id": "comic:xkcd:825",
-      "type": "comic",
-      "title": "Guest Week: Jeffrey Rowland (Overcompensating)",
-      "summary": "Guest comic by Jeffrey Rowland of Overcompensating/Wigu. Jeffrey is famous as the picture on the Wikipedia article on 'Necrosis'.",
-      "body": "[[Jeffrey Rowland and Randall are sitting together, with a globe between them. Mr. Rowland has a drink with a small umbrella over it.]] Jeffrey Rowland: But enough of my theories about Thanksgiving. The real reason we're here is to discuss my hypothesis that dark matter itself is what consciousness is made of... [[The frame focuses on Jeffrey Rowland.]] Jeffrey Rowland: Unobservable to anything that is itself conscious in much the same way the mail-man won't deliver your mail if you are watching the mail-box [[Mr. Rowland raises his drink.]] Jeffrey Rowland: Which brings us to my theory about ghosts -- Randall Munroe: Wait did you just say Thanksgiving was invented by the Turkey Voluntary…",
-      "image": {
-        "src": "data/images/c1c238c38f0f983a.png",
-        "alt": "Guest comic by Jeffrey Rowland of Overcompensating/Wigu.  Jeffrey is famous as the picture on the Wikipedia article on 'Necrosis'.",
-        "credit": "xkcd #825 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/825/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2010-11-25"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-16T03:35:00.097Z",
-      "hash": "c430511bce2b37d0"
-    },
-    {
-      "id": "word:3d01476289dfe66b",
-      "type": "word",
-      "title": "ephemeral",
-      "summary": "Adjective: Lasting for a short period of time.",
-      "body": "1. Lasting for a short period of time.\n2. Existing for only one day, as with some flowers, insects, and diseases.\n3. Usually dry, but filling with water for brief periods during and after precipitation.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/ephemeral",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Adjective"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T03:34:51.600Z",
-      "hash": "3d01476289dfe66b"
-    },
-    {
-      "id": "word:8813890b2475eb1c",
-      "type": "word",
-      "title": "ineffable",
-      "summary": "Adjective: Beyond expression in words; unspeakable. .mw-parser-output .defdate{font-size:smaller}",
-      "body": "1. Beyond expression in words; unspeakable. .mw-parser-output .defdate{font-size:smaller}\n2. Forbidden to be uttered; taboo.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/ineffable",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Adjective"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T03:34:48.922Z",
-      "hash": "8813890b2475eb1c"
-    },
-    {
-      "id": "quote:15640b148fd3136b",
-      "type": "quote",
-      "title": "“Too many of us are not living our dreams because we are living our fears.”",
-      "summary": "— Les Brown",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Les_Brown",
-        "trustTier": "community",
-        "author": "Les Brown"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T03:34:48.595Z",
-      "hash": "15640b148fd3136b"
-    },
-    {
-      "id": "quote:9c70828fde861c0d",
-      "type": "quote",
-      "title": "“Respect is earned by effort not age, all things age without effort.”",
-      "summary": "— C. Sean McGee",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/C._Sean_McGee",
-        "trustTier": "community",
-        "author": "C. Sean McGee"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T03:34:48.595Z",
-      "hash": "9c70828fde861c0d"
-    },
-    {
-      "id": "quote:83d4afcea4eeacff",
-      "type": "quote",
-      "title": "“Anger exceeding limits causes fear and excessive kindness eliminates respect.”",
-      "summary": "— Euripides",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Euripides",
-        "trustTier": "community",
-        "author": "Euripides"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T03:34:48.595Z",
-      "hash": "83d4afcea4eeacff"
-    },
-    {
-      "id": "book-review:4927a5618abfee55",
-      "type": "book-review",
-      "title": "“One of the real heroes of the affair”: Maurice Samuels on Jewish Assimilation, Integration, and the Dreyfus Affair",
-      "summary": "“This is what the Dreyfus affair ultimately is about. Who has a right to be part of the modern nation state? Is it based on just wanting to be that and being a good loyal citizen, or is it based on blood and ancestry?” The post “One of the real heroes of the affair”: Maurice Samuels on Jewish…",
-      "body": "“This is what the Dreyfus affair ultimately is about. Who has a right to be part of the modern nation state? Is it based on just wanting to be that and being a good loyal citizen, or is it based on blood and ancestry?” The post “One of the real heroes of the affair”: Maurice Samuels on Jewish Assimilation, Integration, and the Dreyfus Affair appeared first on Public Books.",
-      "source": {
-        "name": "Public Books",
-        "url": "https://www.publicbooks.org/maurice-samuels-jewish-assimilation-integration-dreyfus-affair/",
-        "trustTier": "publication",
-        "author": "Imani Radney",
-        "date": "Tue, 15 Dec 2026 16:00:0"
-      },
-      "tags": [
-        "books",
-        "review",
-        "ideas",
-        "interviews",
-        "assimilation",
-        "france",
-        "interview",
-        "jewish history",
-        "racism",
-        "recall this book"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:34:48.381Z",
-      "hash": "4927a5618abfee55"
-    },
-    {
-      "id": "article:2d16fc08e45381e0",
-      "type": "article",
-      "title": "Middle school teacher Jay Wamsted solved the problem of...",
-      "summary": "Middle school teacher Jay Wamsted solved the problem of cell phones in the classroom. “‘Our brains work best when our phones are away from our bodies!’ I say, loudly, and then I drop my phone into the hotel. ‘I invite you to take advantage of this opportunity.’”",
-      "body": "Middle school teacher Jay Wamsted solved the problem of cell phones in the classroom. “‘Our brains work best when our phones are away from our bodies!’ I say, loudly, and then I drop my phone into the hotel. ‘I invite you to take advantage of this opportunity.’”",
-      "source": {
-        "name": "Kottke",
-        "url": "https://kottke.org/26/12/0050173-solved-the-problem-of-cel",
-        "trustTier": "community",
-        "author": "Jason Kottke",
-        "date": "2026-12-15T21:48:00Z"
-      },
-      "tags": [
-        "curiosities",
-        "culture",
-        "design"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:34:40.142Z",
-      "hash": "2d16fc08e45381e0"
-    },
-    {
-      "id": "article:49b24b2ffd7f4047",
-      "type": "article",
-      "title": "John Milton’s Ancient Greek Epigram and the Art of Mockery",
-      "summary": "KAROL WAPNIARKSI Uncovers Milton's displeasure Continue reading John Milton’s Ancient Greek Epigram and the Art of Mockery",
-      "body": "KAROL WAPNIARKSI Uncovers Milton's displeasure Continue reading John Milton’s Ancient Greek Epigram and the Art of Mockery",
-      "image": {
-        "src": "data/images/c67b2ccecb8c4555.png",
-        "alt": "John Milton’s Ancient Greek Epigram and the Art of Mockery",
-        "credit": "Antigone Journal"
-      },
-      "source": {
-        "name": "Antigone Journal",
-        "url": "https://antigonejournal.com/2026/12/milton-greek-epigram/",
-        "trustTier": "publication",
-        "author": "Antigone",
-        "date": "Tue, 15 Dec 2026 17:56:3"
-      },
-      "tags": [
-        "classics",
-        "greek",
-        "antiquity",
-        "history",
-        "greek literature",
-        "the classical tradition"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:34:39.030Z",
-      "hash": "49b24b2ffd7f4047"
-    },
-    {
-      "id": "article:20f980036db9c128",
-      "type": "article",
-      "title": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
-      "summary": "The post This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet appeared first on ProPublica.",
-      "body": "The post This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet appeared first on ProPublica.",
-      "image": {
-        "src": "data/images/dff48d1482393685.jpg",
-        "alt": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
-        "credit": "ProPublica"
-      },
-      "source": {
-        "name": "ProPublica",
-        "url": "https://www.propublica.org/article/alaska-schools-internet-gci",
-        "trustTier": "publication",
-        "author": "Kyle Hopkins",
-        "date": "Tue, 15 Dec 2026 10:00:0"
-      },
-      "tags": [
-        "investigative",
-        "news",
-        "accountability",
-        "regulation"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:34:38.442Z",
-      "hash": "20f980036db9c128",
-      "expires": "2027-03-16T03:34:38.442Z"
-    },
-    {
-      "id": "article:90d9cf51eb7d69e8",
-      "type": "article",
-      "title": "Historic Redstone Test Stand in Huntsville, Alabama",
-      "summary": "At the conclusion of WWII, the United States captured Wernher von Braun and his rocket team as part of Operation Paperclip, relocating them first to Ft. Bliss, Texas and then to Redstone Arsenal, Alabama. Their assignment was to advance rocket technology for missile systems and then crewed space…",
-      "body": "At the conclusion of WWII, the United States captured Wernher von Braun and his rocket team as part of Operation Paperclip, relocating them first to Ft. Bliss, Texas and then to Redstone Arsenal, Alabama. Their assignment was to advance rocket technology for missile systems and then crewed space missions as part of the Space Race. They needed a test stand for static testing of the vehicles, but any construction expenditure over $25k required Congressional appropriation and the team did not want to wait. Fritz A. Vandersee designed an interim test stand for that budget, spending the bulk of…",
-      "image": {
-        "src": "data/images/373bf2021758c5b9.jpg",
-        "alt": "Historic Redstone Test Stand in Huntsville, Alabama",
-        "credit": "Atlas Obscura"
-      },
-      "source": {
-        "name": "Atlas Obscura",
-        "url": "https://www.atlasobscura.com/places/historic-redstone-test-stand",
-        "trustTier": "publication",
-        "date": "Tue, 15 Dec 2026 16:00:0"
-      },
-      "tags": [
-        "curiosities",
-        "places",
-        "history",
-        "space",
-        "space exploration"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:34:38.130Z",
-      "hash": "90d9cf51eb7d69e8"
-    },
-    {
-      "id": "article:75da164b8cb6ca81",
-      "type": "article",
-      "title": "Libraries close and young people stop reading books… and yet America’s Shakespeare obsession rages on. How come?",
-      "summary": "Libraries close and young people stop reading books… and yet America’s Shakespeare obsession rages on. How come?",
-      "body": "Libraries close and young people stop reading books… and yet America’s Shakespeare obsession rages on. How come?",
-      "source": {
-        "name": "Arts & Letters Daily",
-        "url": "https://www.thebeliever.net/what-it-means-to-be-shakespearean-american/",
-        "trustTier": "publication"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "criticism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:34:37.798Z",
-      "hash": "75da164b8cb6ca81"
-    },
-    {
-      "id": "article:b471200f58a81f45",
-      "type": "article",
-      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
-      "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine",
-      "body": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine",
-      "image": {
-        "src": "data/images/a693f2ac1c4774a8.webp",
-        "alt": "A Protein-Folding Expert Would Like a Word With Mathematicians",
-        "credit": "Quanta Magazine"
-      },
-      "source": {
-        "name": "Quanta Magazine",
-        "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-        "trustTier": "publication",
-        "author": "Claire L. Evans",
-        "date": "Mon, 14 Dec 2026 14:50:1"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "mathematics",
-        "biology",
-        "q&a"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:34:36.011Z",
-      "hash": "b471200f58a81f45"
-    },
-    {
-      "id": "greek:e9262ad7739dc565",
-      "type": "greek",
-      "title": "ἀπόστολος",
-      "summary": "ἀπόστολος — “apostle” · noun",
-      "body": "Note: ὁ ἀπόστολος; literally \"one sent out\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CF%80%CF%8C%CF%83%CF%84%CE%BF%CE%BB%CE%BF%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_masc_2nd"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T03:34:35.440Z",
-      "hash": "e9262ad7739dc565"
-    },
-    {
-      "id": "poetry:220211e6e77d42a1",
-      "type": "poem",
-      "title": "An Hymn: Of Heavenly Beauty",
-      "summary": "Rapt with the rage of mine own ravish'd thought,\nThrough contemplation of those goodly sights,\nAnd glorious images in heaven wrought,\nWhose wondrous beauty, breathing sweet delights",
-      "body": "Rapt with the rage of mine own ravish'd thought,\nThrough contemplation of those goodly sights,\nAnd glorious images in heaven wrought,\nWhose wondrous beauty, breathing sweet delights\nDo kindle love in high-conceited sprights;\nI fain to tell the things that I behold,\nBut feel my wits to fail, and tongue to fold.\n\nVouchsafe then, O thou most Almighty Spright,\nFrom whom all gifts of wit and knowledge flow,\nTo shed into my breast some sparkling light\nOf thine eternal truth, that I may show\nSome little beams to mortal eyes below\nOf that immortal beauty, there with thee,\nWhich in my weak distraughted mind I see;\n\nThat with the glory of so goodly sight\nThe hearts of men, which fondly here admire\nFair seeming shews, and feed on vain delight,\nTransported with celestial desire\nOf those fair forms, may lift themselves up higher,\nAnd learn to love, with zealous humble duty,\nTh' eternal fountain of that heavenly beauty.\n\nBeginning then below, with th' easy view\nOf this base world, subject to fleshly eye,\nFrom thence to mount aloft, by order due,\nTo contemplation of th' immortal sky;\nOf the soare falcon so I learn to fly,\nThat flags awhile her fluttering wings beneath,\nTill she herself for stronger flight can breathe.\n\nThen look, who list thy gazeful eyes to feed\nWith sight of that is fair, look on the frame\nOf this wide universe, and therein reed\nThe endless kinds of creatures which by name\nThou canst not count, much less their natures aim;\nAll which are made with wondrous wise respect,\nAnd all with admirable beauty deckt.\n\nFirst th' earth, on adamantine pillars founded,\nAmid the sea engirt with brazen bands;\nThen th' air still flitting, but yet firmly bounded\nOn every side, with piles of flaming brands,\nNever consum'd, nor quench'd with mortal hands;\nAnd last, that mighty shining crystal wall,\nWherewith he hath encompassed this All.\n\nBy view whereof it plainly may appear,\nThat still as every thing doth upward tend,\nAnd further is from earth, so still more clear\nAnd fair it grows, till to his perfect end\nOf purest beauty it at last ascend;\nAir more than water, fire much more than air,\nAnd heaven than fire, appears more pure and fair.\n\nLook thou no further, but affix thine eye\nOn that bright, shiny, round, still moving mass,\nThe house of blessed gods, which men call sky,\nAll sow'd with glist'ring stars more thick than grass,\nWhereof each other doth in brightness pass,\nBut those two most, which ruling night and day,\nAs king and queen, the heavens' empire sway;\n\nAnd tell me then, what hast thou ever seen\nThat to their beauty may compared be,\nOr can the sight that is most sharp and keen\nEndure their captain's flaming head to see?\nHow much less those, much higher in degree,\nAnd so much fairer, and much more than these,\nAs these are fairer than the land and seas?\n\nFor far above these heavens, which here we see,\nBe others far exceeding these in light,\nNot bounded, not corrupt, as these same be,\nBut infinite in largeness and in height,\nUnmoving, uncorrupt, and spotless bright,\nThat need no sun t' illuminate their spheres,\nBut their own native light far passing theirs.\n\nAnd as these heavens still by degrees arise,\nUntil they come to their first Mover's bound,\nThat in his mighty compass doth comprise,\nAnd carry all the rest with him around;\nSo those likewise do by degrees redound,\nAnd rise more fair; till they at last arrive\nTo the most fair, whereto they all do strive.\n\nFair is the heaven where happy souls have place,\nIn full enjoyment of felicity,\nWhence they do still behold the glorious face\nOf the divine eternal Majesty;\nMore fair is that, where those Ideas on high\nEnranged be, which Plato so admired,\nAnd pure Intelligences from God inspired.\n\nYet fairer is that heaven, in which do reign\nThe sovereign Powers and mighty Potentates,\nWhich in their high protections do contain\nAll mortal princes and imperial states;\nAnd fairer yet, whereas the royal Seats\nAnd heavenly Dominations are set,\nFrom whom all earthly governance is fet.\n\nYet far more fair be those bright Cherubins,\nWhich all with golden wings are overdight,\nAnd those eternal burning Seraphins,\nWhich from their faces dart out fiery light;\nYet fairer than they both, and much more bright,\nBe th' Angels and Archangels, which attend\nOn God's own person, without rest or end.\n\nThese thus in fair each other far excelling,\nAs to the highest they approach more near,\nYet is that highest far beyond all telling,\nFairer than all the rest which there appear,\nThough all their beauties join'd together were;\nHow then can mortal tongue hope to express\nThe image of such endless perfectness?\n\nCease then, my tongue, and lend unto my mind\nLeave to bethink how great that beauty is,\nWhose utmost parts so beautiful I find;\nHow much more those essential parts of his,\nHis truth, his love, his wisdom, and his bliss,\nHis grace, his doom, his mercy, and his might,\nBy which he lends us of himself a sight.\n\nThose unto all he daily doth display,\nAnd shew himself in th' image of his grace,\nAs in a looking-glass, through which he may\nBe seen of all his creatures vile and base,\nThat are unable else to see his face,\nHis glorious face which glistereth else so bright,\nThat th' Angels selves cannot endure his sight.\n\nBut we, frail wights, whose sight cannot sustain\nThe sun's bright beams when he on us doth shine,\nBut that their points rebutted back again\nAre dull'd, how can we see with feeble eyne\nThe glory of that Majesty Divine,\nIn sight of whom both sun and moon are dark,\nCompared to his least resplendent spark?\n\nThe means, therefore, which unto us is lent\nHim to behold, is on his works to look,\nWhich he hath made in beauty excellent,\nAnd in the same, as in a brazen book,\nTo read enregister'd in every nook\nHis goodness, which his beauty doth declare;\nFor all that's good is beautiful and fair.\n\nThence gathering plumes of perfect speculation,\nTo imp the wings of thy high-flying mind,\nMount up aloft through heavenly contemplation,\nFrom this dark world, whose damps the soul so blind,\nAnd, like the native brood of eagles' kind,\nOn that bright Sun of Glory fix thine eyes,\nClear'd from gross mists of frail infirmities.\n\nHumbled with fear and awful reverence,\nBefore the footstool of his majesty\nThrow thyself down, with trembling innocence,\nNe dare look up with corruptible eye\nOn the dread face of that great Deity,\nFor fear, lest if he chance to look on thee,\nThou turn to nought, and quite confounded be.\n\nBut lowly fall before his mercy seat,\nClose covered with the Lamb's integrity\nFrom the just wrath of his avengeful threat\nThat sits upon the righteous throne on high;\nHis throne is built upon eternity,\nMore firm and durable than steel or brass,\nOr the hard diamond, which them both doth pass.\n\nHis sceptre is the rod of righteousness,\nWith which he bruiseth all his foes to dust,\nAnd the great Dragon strongly doth repress,\nUnder the rigour of his judgement just;\nHis seat is truth, to which the faithful trust,\nFrom whence proceed her beams so pure and bright\nThat all about him sheddeth glorious light:\n\nLight far exceeding that bright blazing spark\nWhich darted is from Titan's flaming head,\nThat with his beams enlumineth the dark\nAnd dampish air, whereby all things are read;\nWhose nature yet so much is marvelled\nOf mortal wits, that it doth much amaze\nThe greatest wizards which thereon do gaze.\n\nBut that immortal light, which there doth shine,\nIs many thousand times more bright, more clear,\nMore excellent, more glorious, more divine,\nThrough which to God all mortal actions here,\nAnd even the thoughts of men, do plain appear;\nFor from th' eternal truth it doth proceed,\nThrough heavenly virtue which her beams do breed.\n\nWith the great glory of that wondrous light\nHis throne is all encompassed around,\nAnd hid in his own brightness from the sight\nOf all that look thereon with eyes unsound;\nAnd underneath his feet are to be found\nThunder and lightning and tempestuous fire,\nThe instruments of his avenging ire.\n\nThere in his bosom Sapience doth sit,\nThe sovereign darling of the Deity,\nClad like a queen in royal robes, most fit\nFor so great power and peerless majesty,\nAnd all with gems and jewels gorgeously\nAdorn'd, that brighter than the stars appear,\nAnd make her native brightness seem more clear.\n\nAnd on her head a crown of purest gold\nIs set, in sign of highest sovereignty;\nAnd in her hand a sceptre she doth hold,\nWith which she rules the house of God on high,\nAnd manageth the ever-moving sky,\nAnd in the same these lower creatures all\nSubjected to her power imperial.\n\nBoth heaven and earth obey unto her will,\nAnd all the creatures which they both contain;\nFor of her fullness which the world doth fill\nThey all partake, and do in state remain\nAs their great Maker did at first ordain,\nThrough observation of her high behest,\nBy which they first were made, and still increast.\n\nThe fairness of her face no tongue can tell;\nFor she the daughters of all women's race,\nAnd angels eke, in beauty doth excel,\nSparkled on her from God's own glorious face,\nAnd more increas'd by her own goodly grace,\nThat it doth far exceed all human thought,\nNe can on earth compared be to aught.\n\nNe could that painter (had he lived yet)\nWhich pictured Venus with so curious quill,\nThat all posterity admired it,\nHave portray'd this, for all his mast'ring skill;\nNe she herself, had she remained still,\nAnd were as fair as fabling wits do feign,\nCould once come near this beauty sovereign.\n\nBut had those wits, the wonders of their days,\nOr that sweet Teian poet, which did spend\nHis plenteous vein in setting forth her praise,\nSeen but a glimpse of this which I pretend,\nHow wondrously would he her face commend,\nAbove that idol of his feigning thought,\nThat all the world should with his rhymes be fraught.\n\nHow then dare I, the novice of his art,\nPresume to picture so divine a wight,\nOr hope t' express her least perfection's part,\nWhose beauty fills the heavens with her light,\nAnd darks the earth with shadow of her sight?\nAh, gentle Muse, thou art too weak and faint\nThe portrait of so heavenly hue to paint.\n\nLet angels, which her goodly face behold\nAnd see at will, her sovereign praises sing,\nAnd those most sacred mysteries unfold\nOf that fair love of mighty heaven's King;\nEnough is me t' admire so heavenly thing,\nAnd being thus with her huge love possest,\nIn th' only wonder of herself to rest.\n\nBut whoso may, thrice happy man him hold,\nOf all on earth whom God so much doth grace\nAnd lets his own beloved to behold;\nFor in the view of her celestial face\nAll joy, all bliss, all happiness, have place;\nNe aught on earth can want unto the wight\nWho of herself can win the wishful sight.\n\nFor she, out of her secret treasury,\nPlenty of riches forth on him will pour,\nEven heavenly riches, which there hidden lie\nWithin the closet of her chastest bower,\nTh' eternal portion of her precious dower,\nWhich mighty God hath given to her free,\nAnd to all those which thereof worthy be.\n\nNone thereof worthy be, but those whom she\nVouchsafeth to her presence to receive,\nAnd letteth them her lovely face to see,\nWhereof such wondrous pleasures they conceive,\nAnd sweet contentment, that it doth bereave\nTheir soul of sense, through infinite delight,\nAnd them transport from flesh into the spright.\n\nIn which they see such admirable things,\nAs carries them into an ecstasy,\nAnd hear such heavenly notes, and carollings\nOf God's high praise, that fills the brazen sky;\nAnd feel such joy and pleasure inwardly,\nThat maketh them all worldly cares forget,\nAnd only think on that before them set.\n\nNe from thenceforth doth any fleshly sense,\nOr idle thought of earthly things, remain;\nBut all that erst seem'd sweet seems now offence,\nAnd all that pleased erst now seems to pain;\nTheir joy, their comfort, their desire, their gain,\nIs fixed all on that which now they see;\nAll other sights but feigned shadows be.\n\nAnd that fair lamp, which useth to inflame\nThe hearts of men with self-consuming fire\nThenceforth seems foul, and full of sinful blame;\nAnd all that pomp to which proud minds aspire\nBy name of honour, and so much desire,\nSeems to them baseness, and all riches dross,\nAnd all mirth sadness, and all lucre loss.\n\nSo full their eyes are of that glorious sight,\nAnd senses fraught with such satiety,\nThat in nought else on earth they can delight,\nBut in th' aspect of that felicity,\nWhich they have written in their inward eye;\nOn which they feed, and in their fastened mind\nAll happy joy and full contentment find.\n\nAh, then, my hungry soul, which long hast fed\nOn idle fancies of thy foolish thought,\nAnd, with false beauty's flatt'ring bait misled,\nHast after vain deceitful shadows sought,\nWhich all are fled, and now have left thee nought\nBut late repentance through thy follies prief;\nAh cease to gaze on matter of thy grief:\n\nAnd look at last up to that sovereign light,\nFrom whose pure beams all perfect beauty springs,\nThat kindleth love in every godly sprite,\nEven the love of God, which loathing brings\nOf this vile world and these gay-seeming things;\nWith whose sweet pleasures being so possest,\nThy straying thoughts henceforth for ever rest.",
-      "source": {
-        "name": "Edmund Spenser · PoetryDB",
-        "url": "https://poetrydb.org/title/An%20Hymn%3A%20Of%20Heavenly%20Beauty",
-        "trustTier": "community",
-        "author": "Edmund Spenser"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:34:35.438Z",
-      "hash": "220211e6e77d42a1"
-    },
-    {
-      "id": "poetry:3150507b954bf855",
-      "type": "poem",
-      "title": "Ode to Autumn",
-      "summary": "Season of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;\nConspiring with him how to load and bless\nWith fruit the vines that round the thatch-eaves run;",
-      "body": "Season of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;\nConspiring with him how to load and bless\nWith fruit the vines that round the thatch-eaves run;\nTo bend with apples the mossed cottage-trees,\nAnd fill all fruit with ripeness to the core;\nTo swell the gourd, and plump the hazel shells\nWith a sweet kernel; to set budding more,\nAnd still more, later flowers for the bees,\nUntil they think warm days will never cease,\nFor Summer has o'er-brimmed their clammy cell.\n\nWho hath not seen thee oft amid thy store?\nSometimes whoever seeks abroad may find\nThee sitting careless on a granary floor,\nThy hair soft-lifted by the winnowing wind;\nOr on a half-reaped furrow sound asleep,\nDrowsed with the fume of poppies, while thy hook\nSpares the next swath and all its twined flowers;\nAnd sometimes like a gleaner thou dost keep\nSteady thy laden head across a brook;\nOr by a cider-press, with patient look,\nThou watchest the last oozings, hours by hours.\n\nWhere are the songs of Spring? Ay, where are they?\nThink not of them, thou hast thy music too,---\nWhile barred clouds bloom the soft-dying day,\nAnd touch the stubble-plains with rosy hue;\nThen in a wailful choir, the small gnats mourn\nAmong the river sallows, borne aloft\nOr sinking as the light wind lives or dies;\nAnd full-grown lambs loud bleat from hilly bourn;\nHedge-crickets sing; and now with treble soft\nThe redbreast whistles from a garden-croft,\nAnd gathering swallows twitter in the skies.",
-      "source": {
-        "name": "John Keats · PoetryDB",
-        "url": "https://poetrydb.org/title/Ode%20to%20Autumn",
-        "trustTier": "community",
-        "author": "John Keats"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T03:34:35.438Z",
-      "hash": "3150507b954bf855"
-    },
-    {
-      "id": "art:si:ld1-1643409295870-1643409362198-0",
-      "type": "art",
-      "title": "Dendrobium orchid (Botanical illustration)",
-      "summary": "NMNH - Botany Dept.",
-      "body": "NMNH - Botany Dept.",
-      "image": {
-        "src": "data/images/f6811e5366b82df5.jpg",
-        "alt": "Dendrobium orchid (Botanical illustration)",
-        "credit": "NMNH - Botany Dept. · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "http://n2t.net/ark:/65665/3618931f7-d954-466d-9c3b-db7568b97bda",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "botanical"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-16T03:34:34.987Z",
-      "hash": "d9d941dc568f2ef3"
-    },
-    {
-      "id": "onthisday:12-16:1811:41381a8e196a43c7",
-      "type": "history",
-      "title": "1811: 1811–1812 New Madrid earthquakes",
-      "summary": "The first two in a series of four severe earthquakes struck the Midwestern United States and made the Mississippi River appear to run backward.",
-      "body": "The first two in a series of four severe earthquakes struck the Midwestern United States and made the Mississippi River appear to run backward.",
-      "image": {
-        "src": "data/images/bac554b1146dfa39.jpg",
-        "alt": "1811–1812 New Madrid earthquakes",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/1811%E2%80%931812_New_Madrid_earthquakes",
-        "trustTier": "encyclopedic",
-        "date": "12-16"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T03:34:09.746Z",
-      "hash": "198541ba4adc68de",
-      "expires": "2026-12-19T03:34:09.746Z"
-    },
-    {
-      "id": "onthisday:12-16:2014:522430a105386175",
-      "type": "history",
-      "title": "2014: Lindt Cafe siege",
-      "summary": "A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.",
-      "body": "A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.",
-      "image": {
-        "src": "data/images/ffec9c1d49956d93.jpg",
-        "alt": "Lindt Cafe siege",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Lindt_Cafe_siege",
-        "trustTier": "encyclopedic",
-        "date": "12-16"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T03:34:09.746Z",
-      "hash": "a9b377d0fca03f28",
-      "expires": "2026-12-19T03:34:09.746Z"
-    },
-    {
-      "id": "onthisday:12-16:1893:c4096a93840e31d6",
-      "type": "history",
-      "title": "1893: Antonín Dvořák",
-      "summary": "Czech composer Antonín Dvořák's New World Symphony (audio featured) premiered at Carnegie Hall in New York City.",
-      "body": "Czech composer Antonín Dvořák's New World Symphony (audio featured) premiered at Carnegie Hall in New York City.",
-      "image": {
-        "src": "data/images/d55797235930431f.jpg",
-        "alt": "Antonín Dvořák",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k",
-        "trustTier": "encyclopedic",
-        "date": "12-16"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T03:34:09.746Z",
-      "hash": "f45565dc5577b636",
-      "expires": "2026-12-19T03:34:09.746Z"
     },
     {
       "id": "curated:handwriting-beats-typing",

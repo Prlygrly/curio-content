@@ -1,7 +1,788 @@
 {
-  "generatedAt": "2026-12-29T16:21:11.890Z",
+  "generatedAt": "2026-12-30T16:09:18.775Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:0Goww",
+      "type": "chess",
+      "title": "Black to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 2220. Find the best line for black.",
+      "body": "Solution, from → to: f2→f4, e1→g3, g4→f2, g3→f2, f4→f2. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "5r1k/p5p1/1p5p/2p5/1P4n1/2P5/P4qPP/R3Q1RK b - - 1 1",
+        "lastMove": "e5e1"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/0Goww",
+        "trustTier": "community",
+        "date": "Wed, 30 Dec 2026"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "endgame",
+        "advantage",
+        "long"
+      ],
+      "lang": "en",
+      "difficulty": 5,
+      "fetchedAt": "2026-12-30T16:09:15.819Z",
+      "hash": "6986c8ad30bf5fc7"
+    },
+    {
+      "id": "game:c214a610977d97ba",
+      "type": "game",
+      "title": "The five major events that shaped the game industry in 2026",
+      "summary": "2026 is at a close and will be remembered as a complicated year for the game industry, shaped by the prevalence of AI, an ongoing surge of layoffs, and a stellar season for video game releases.",
+      "body": "2026 is at a close and will be remembered as a complicated year for the game industry, shaped by the prevalence of AI, an ongoing surge of layoffs, and a stellar season for video game releases.",
+      "image": {
+        "src": "data/images/fe036f4d96f56981.png",
+        "alt": "The five major events that shaped the game industry in 2026",
+        "credit": "Game Developer"
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+        "trustTier": "publication",
+        "author": "Bryant Francis",
+        "date": "Tue, 29 Dec 2026 20:51:2"
+      },
+      "tags": [
+        "game design",
+        "games",
+        "industry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:09:15.669Z",
+      "hash": "c214a610977d97ba",
+      "expires": "2027-03-30T16:09:15.669Z"
+    },
+    {
+      "id": "trivia:9835e24d1369fb37",
+      "type": "trivia",
+      "title": "Which episode of the Phantasy Star Online series is exclusive to the Nintendo Gamecube?",
+      "summary": "Is it: Episode II · Episode IV · Episode I · Episode III?",
+      "body": "Answer: Episode III.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "video games"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:09:13.405Z",
+      "hash": "9835e24d1369fb37"
+    },
+    {
+      "id": "trivia:78ccc98d0bb70a81",
+      "type": "trivia",
+      "title": "111,111,111 x 111,111,111 = 12,345,678,987,654,321",
+      "summary": "True — or false?",
+      "body": "Answer: True.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "mathematics"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:09:13.405Z",
+      "hash": "78ccc98d0bb70a81"
+    },
+    {
+      "id": "trivia:61a72e93fc8911fc",
+      "type": "trivia",
+      "title": "What causes the sound of a heartbeat?",
+      "summary": "Is it: Contraction of the heart chambers · Relaxation of the heart chambers · Closure of the heart valves · Blood exiting the heart?",
+      "body": "Answer: Closure of the heart valves.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "science & nature"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2026-12-30T16:09:13.405Z",
+      "hash": "61a72e93fc8911fc"
+    },
+    {
+      "id": "trivia:d66052542303a9cd",
+      "type": "trivia",
+      "title": "Who was the first president born in the independent United States?",
+      "summary": "Is it: James Monroe  · Martin Van Buren · George Washington · John Adams?",
+      "body": "Answer: Martin Van Buren.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:09:13.405Z",
+      "hash": "d66052542303a9cd"
+    },
+    {
+      "id": "comic:xkcd:1801",
+      "type": "comic",
+      "title": "Decision Paralysis",
+      "summary": "Good point--making no decision is itself a decision. So that's a THIRD option I have to research!",
+      "image": {
+        "src": "data/images/af660cc7788ba5c5.png",
+        "alt": "Good point--making no decision is itself a decision. So that's a THIRD option I have to research!",
+        "credit": "xkcd #1801 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/1801/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2017-02-20"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-30T16:09:12.055Z",
+      "hash": "0a08878ebcacbb56"
+    },
+    {
+      "id": "craft:7d9e5223e18c16c7",
+      "type": "craft",
+      "title": "January 2027 Opportunities: Open Calls, Residencies, and Grants for Artists",
+      "summary": "New year, new opportunities!",
+      "body": "New year, new opportunities!",
+      "image": {
+        "src": "data/images/503923c704a9861f.jpg",
+        "alt": "January 2027 Opportunities: Open Calls, Residencies, and Grants for Artists",
+        "credit": "Colossal"
+      },
+      "source": {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/2026/12/january-2027-opportunities-open-calls-residencies-grants-for-artists/",
+        "trustTier": "publication",
+        "author": "Colossal",
+        "date": "Wed, 30 Dec 2026 15:49:0"
+      },
+      "tags": [
+        "art",
+        "design",
+        "craft",
+        "opportunities"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:09:11.580Z",
+      "hash": "7d9e5223e18c16c7"
+    },
+    {
+      "id": "craft:a7cef3af63e12bb3",
+      "type": "craft",
+      "title": "Tiny Toy Gets Mighty Makeover",
+      "summary": "Polly Pocket's iconic miniature world gets a cyberdeck makeover. The post Tiny Toy Gets Mighty Makeover appeared first on Make: DIY Projects and Ideas for Makers.",
+      "body": "Polly Pocket's iconic miniature world gets a cyberdeck makeover. The post Tiny Toy Gets Mighty Makeover appeared first on Make: DIY Projects and Ideas for Makers.",
+      "image": {
+        "src": "data/images/97c717c82a9a9912.jpg",
+        "alt": "Tiny Toy Gets Mighty Makeover",
+        "credit": "Make:"
+      },
+      "source": {
+        "name": "Make:",
+        "url": "https://makezine.com/article/technology/tiny-toy-gets-mighty-makeover/",
+        "trustTier": "publication",
+        "author": "Sam Freeman",
+        "date": "Wed, 30 Dec 2026 16:00:2"
+      },
+      "tags": [
+        "making",
+        "diy",
+        "craft",
+        "computers & mobile",
+        "technology",
+        "cyberpunk",
+        "raspberry pi",
+        "toys and games"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:09:11.234Z",
+      "hash": "a7cef3af63e12bb3"
+    },
+    {
+      "id": "word:0e8e6560b14acc0b",
+      "type": "word",
+      "title": "hubris",
+      "summary": "Noun: Excessive arrogance or pride, or presumption; originally toward the gods; a feeling of overwhelming and all-encompassing pride.",
+      "body": "1. Excessive arrogance or pride, or presumption; originally toward the gods; a feeling of overwhelming and all-encompassing pride.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/hubris",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-30T16:09:10.719Z",
+      "hash": "0e8e6560b14acc0b"
+    },
+    {
+      "id": "quote:c9cda926df434ea1",
+      "type": "quote",
+      "title": "“Anything worth doing is worth doing slowly.”",
+      "summary": "— Mae West",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Mae_West",
+        "trustTier": "community",
+        "author": "Mae West"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-30T16:09:09.799Z",
+      "hash": "c9cda926df434ea1"
+    },
+    {
+      "id": "quote:eec7d1ac0c737c35",
+      "type": "quote",
+      "title": "“If light is in your heart, you will find your way home.”",
+      "summary": "— Rumi",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Rumi",
+        "trustTier": "community",
+        "author": "Rumi"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-30T16:09:09.799Z",
+      "hash": "eec7d1ac0c737c35"
+    },
+    {
+      "id": "quote:f4d2b8070b0512c6",
+      "type": "quote",
+      "title": "“Changing minds is harder than finding people who already agree.”",
+      "summary": "— Jack Butcher",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Jack_Butcher",
+        "trustTier": "community",
+        "author": "Jack Butcher"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-30T16:09:09.799Z",
+      "hash": "f4d2b8070b0512c6"
+    },
+    {
+      "id": "article:6def8fe8f34bd66a",
+      "type": "article",
+      "title": "Some more things about Django I've been enjoying",
+      "summary": "Hello! I&rsquo;m on a funny journey right now where I&rsquo;m trying to learn how to make websites in a sort of 2010 style, where I have an SQL database and render some HTML on the backend. It&rsquo;s kind of an interesting journey because it doesn&rsquo;t necessarily feel &ldquo;easy&rdquo; to me…",
+      "body": "Hello! I&rsquo;m on a funny journey right now where I&rsquo;m trying to learn how to make websites in a sort of 2010 style, where I have an SQL database and render some HTML on the backend. It&rsquo;s kind of an interesting journey because it doesn&rsquo;t necessarily feel &ldquo;easy&rdquo; to me to make websites in this way: I never learned how to do it in the 2000s or 2010s, and there&rsquo;s a lot I need to learn. So here are some Django features that make building this kind of site feel more achievable than when I was trying and failing to use Go&rsquo;s standard library or Flask. And…",
+      "source": {
+        "name": "Julia Evans",
+        "url": "https://jvns.ca/blog/2026/07/21/more-nice-django-things/",
+        "trustTier": "community",
+        "date": "2026-07-21T00:00:00+00:0"
+      },
+      "tags": [
+        "programming",
+        "computers",
+        "technology"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:08:59.880Z",
+      "hash": "6def8fe8f34bd66a"
+    },
+    {
+      "id": "article:91e4ba97f4d34e9f",
+      "type": "article",
+      "title": "My Best Essays of 2026",
+      "summary": "I hope you’re having a relaxing holiday season. In case you missed any, I thought I’d share some of the essays I wrote this year that I’m most proud of. How Stress Impacts Your Energy Levels. A detailed look at the biology of stress, why it energizes us in the short-term—but drains us in the […]…",
+      "body": "I hope you’re having a relaxing holiday season. In case you missed any, I thought I’d share some of the essays I wrote this year that I’m most proud of. How Stress Impacts Your Energy Levels. A detailed look at the biology of stress, why it energizes us in the short-term—but drains us in the […] The post My Best Essays of 2026 appeared first on Scott H Young.",
+      "source": {
+        "name": "Scott H. Young",
+        "url": "https://www.scotthyoung.com/blog/2026/12/29/my-best-essays-of-2026/",
+        "trustTier": "community",
+        "author": "Scott Young",
+        "date": "Tue, 29 Dec 2026 17:56:0"
+      },
+      "tags": [
+        "learning",
+        "productivity",
+        "ideas",
+        "general"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:08:59.602Z",
+      "hash": "91e4ba97f4d34e9f"
+    },
+    {
+      "id": "article:f3f95bf71636b320",
+      "type": "article",
+      "title": "Mammals May Have More Blueprints for Limb Regeneration Than Previously Thought",
+      "summary": "A boost for regenerative medicine research The post Mammals May Have More Blueprints for Limb Regeneration Than Previously Thought appeared first on Nautilus.",
+      "body": "A boost for regenerative medicine research The post Mammals May Have More Blueprints for Limb Regeneration Than Previously Thought appeared first on Nautilus.",
+      "image": {
+        "src": "data/images/c72a7566c339e6a7.jpg",
+        "alt": "Mammals May Have More Blueprints for Limb Regeneration Than Previously Thought",
+        "credit": "Nautilus"
+      },
+      "source": {
+        "name": "Nautilus",
+        "url": "https://nautil.us/mammals-may-have-more-blueprints-for-limb-regeneration-than-previously-thought-1288088/",
+        "trustTier": "publication",
+        "author": "David Nield",
+        "date": "Wed, 30 Dec 2026 15:00:0"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "nature",
+        "biology"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:08:58.849Z",
+      "hash": "f3f95bf71636b320"
+    },
+    {
+      "id": "article:9784e4d8db0ff80d",
+      "type": "article",
+      "title": "The Free Press Heroes of the Year. Niall Ferguson Grades His Predictions. Plus. . .",
+      "summary": "In today’s Front Page, meet the Free Press heroes of 2026. Plus: Martin Gurri on the year when nothing changed. Kat Rosenfield on why AI writing feels like betrayal. Niall Ferguson grades his predictions. And more.",
+      "body": "In today’s Front Page, meet the Free Press heroes of 2026. Plus: Martin Gurri on the year when nothing changed. Kat Rosenfield on why AI writing feels like betrayal. Niall Ferguson grades his predictions. And more.",
+      "image": {
+        "src": "data/images/e75521b010c07fdb.jpg",
+        "alt": "The Free Press Heroes of the Year. Niall Ferguson Grades His Predictions. Plus. . .",
+        "credit": "The Free Press"
+      },
+      "source": {
+        "name": "The Free Press",
+        "url": "https://www.thefp.com/p/the-free-press-heroes-of-the-year",
+        "trustTier": "publication",
+        "author": "The Free Press",
+        "date": "Wed, 30 Dec 2026 11:00:5"
+      },
+      "tags": [
+        "news",
+        "culture",
+        "opinion"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:08:58.216Z",
+      "hash": "9784e4d8db0ff80d",
+      "expires": "2027-01-29T16:08:58.216Z"
+    },
+    {
+      "id": "article:93e4c19de948bfc5",
+      "type": "article",
+      "title": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
+      "summary": "Aniket Panjwani, an economist, software engineer, and AI expert, has a very good video on how AI is changing the practice and future of economics research. The video uses an interview with me as a starting point. There is a lot to think about. >For example, when I first used AI for research, I had…",
+      "body": "Aniket Panjwani, an economist, software engineer, and AI expert, has a very good video on how AI is changing the practice and future of economics research. The video uses an interview with me as a starting point. There is a lot to think about. >For example, when I first used AI for research, I had […] The post AI is Coming for Economics in 2027 (feat Alex Tabarrok) appeared first on Marginal REVOLUTION.",
+      "source": {
+        "name": "Marginal Revolution",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-coming-for-economics-in-2027-feat-alex-tabarrok.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-coming-for-economics-in-2027-feat-alex-tabarrok",
+        "trustTier": "community",
+        "author": "Alex Tabarrok",
+        "date": "Wed, 30 Dec 2026 12:20:2"
+      },
+      "tags": [
+        "economics",
+        "ideas",
+        "blog",
+        "current affairs",
+        "education"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:08:57.189Z",
+      "hash": "93e4c19de948bfc5"
+    },
+    {
+      "id": "greek:df0658eeb68d3dc4",
+      "type": "greek",
+      "title": "πιστεύω",
+      "summary": "πιστεύω — “I believe, trust” · verb",
+      "body": "Note: often with εἰς + acc. (\"believe in\")\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%CF%80%CE%B9%CF%83%CF%84%CE%B5%CF%8D%CF%89#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "verb"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-30T16:08:56.145Z",
+      "hash": "df0658eeb68d3dc4"
+    },
+    {
+      "id": "poetry:1a92465e30ecb756",
+      "type": "poem",
+      "title": "The Daemon of the World",
+      "summary": "A FRAGMENT.\nPART 1.\nNec tantum prodere vati,\nQuantum scire licet. Venit aetas omnis in unam",
+      "body": "A FRAGMENT.\n\nPART 1.\n\nNec tantum prodere vati,\nQuantum scire licet. Venit aetas omnis in unam\nCongeriem, miserumque premunt tot saecula pectus.\nLUCAN, Phars. v. 176.\n\nHow wonderful is Death,\nDeath and his brother Sleep!\nOne pale as yonder wan and horned moon,\nWith lips of lurid blue,\nThe other glowing like the vital morn,\nWhen throned on ocean's wave\nIt breathes over the world:\nYet both so passing strange and wonderful!\n\nHath then the iron-sceptred Skeleton,\nWhose reign is in the tainted sepulchres,\nTo the hell dogs that couch beneath his throne\nCast that fair prey? Must that divinest form,\nWhich love and admiration cannot view\nWithout a beating heart, whose azure veins\nSteal like dark streams along a field of snow,\nWhose outline is as fair as marble clothed\nIn light of some sublimest mind, decay?\nNor putrefaction's breath\nLeave aught of this pure spectacle\nBut loathsomeness and ruin?--\nSpare aught but a dark theme,\nOn which the lightest heart might moralize?\nOr is it but that downy-winged slumbers\nHave charmed their nurse coy Silence near her lids\nTo watch their own repose?\nWill they, when morning's beam\nFlows through those wells of light,\nSeek far from noise and day some western cave,\nWhere woods and streams with soft and pausing winds\nA lulling murmur weave?--\nIanthe doth not sleep\nThe dreamless sleep of death:\nNor in her moonlight chamber silently\nDoth Henry hear her regular pulses throb,\nOr mark her delicate cheek\nWith interchange of hues mock the broad moon,\nOutwatching weary night,\nWithout assured reward.\nHer dewy eyes are closed;\nOn their translucent lids, whose texture fine\nScarce hides the dark blue orbs that burn below\nWith unapparent fire,\nThe baby Sleep is pillowed:\nHer golden tresses shade\nThe bosom's stainless pride,\nTwining like tendrils of the parasite\nAround a marble column.\n\nHark! whence that rushing sound?\n'Tis like a wondrous strain that sweeps\nAround a lonely ruin\nWhen west winds sigh and evening waves respond\nIn whispers from the shore:\n'Tis wilder than the unmeasured notes\nWhich from the unseen lyres of dells and groves\nThe genii of the breezes sweep.\nFloating on waves of music and of light,\nThe chariot of the Daemon of the World\nDescends in silent power:\nIts shape reposed within: slight as some cloud\nThat catches but the palest tinge of day\nWhen evening yields to night,\nBright as that fibrous woof when stars indue\nIts transitory robe.\nFour shapeless shadows bright and beautiful\nDraw that strange car of glory, reins of light\nCheck their unearthly speed; they stop and fold\nTheir wings of braided air:\nThe Daemon leaning from the ethereal car\nGazed on the slumbering maid.\nHuman eye hath ne'er beheld\nA shape so wild, so bright, so beautiful,\nAs that which o'er the maiden's charmed sleep\nWaving a starry wand,\nHung like a mist of light.\nSuch sounds as breathed around like odorous winds\nOf wakening spring arose,\nFilling the chamber and the moonlight sky.\nMaiden, the world's supremest spirit\nBeneath the shadow of her wings\nFolds all thy memory doth inherit\nFrom ruin of divinest things,\nFeelings that lure thee to betray,\nAnd light of thoughts that pass away.\nFor thou hast earned a mighty boon,\nThe truths which wisest poets see\nDimly, thy mind may make its own,\nRewarding its own majesty,\nEntranced in some diviner mood\nOf self-oblivious solitude.\n\nCustom, and Faith, and Power thou spurnest;\nFrom hate and awe thy heart is free;\nArdent and pure as day thou burnest,\nFor dark and cold mortality\nA living light, to cheer it long,\nThe watch-fires of the world among.\n\nTherefore from nature's inner shrine,\nWhere gods and fiends in worship bend,\nMajestic spirit, be it thine\nThe flame to seize, the veil to rend,\nWhere the vast snake Eternity\nIn charmed sleep doth ever lie.\n\nAll that inspires thy voice of love,\nOr speaks in thy unclosing eyes,\nOr through thy frame doth burn or move,\nOr think or feel, awake, arise!\nSpirit, leave for mine and me\nEarth's unsubstantial mimicry!\n\nIt ceased, and from the mute and moveless frame\nA radiant spirit arose,\nAll beautiful in naked purity.\nRobed in its human hues it did ascend,\nDisparting as it went the silver clouds,\nIt moved towards the car, and took its seat\nBeside the Daemon shape.\n\nObedient to the sweep of aery song,\nThe mighty ministers\nUnfurled their prismy wings.\nThe magic car moved on;\nThe night was fair, innumerable stars\nStudded heaven's dark blue vault;\nThe eastern wave grew pale\nWith the first smile of morn.\nThe magic car moved on.\nFrom the swift sweep of wings\nThe atmosphere in flaming sparkles flew;\nAnd where the burning wheels\nEddied above the mountain's loftiest peak\nWas traced a line of lightning.\nNow far above a rock the utmost verge\nOf the wide earth it flew,\nThe rival of the Andes, whose dark brow\nFrowned o'er the silver sea.\nFar, far below the chariot's stormy path,\nCalm as a slumbering babe,\nTremendous ocean lay.\nIts broad and silent mirror gave to view\nThe pale and waning stars,\nThe chariot's fiery track,\nAnd the grey light of morn\nTingeing those fleecy clouds\nThat cradled in their folds the infant dawn.\nThe chariot seemed to fly\nThrough the abyss of an immense concave,\nRadiant with million constellations, tinged\nWith shades of infinite colour,\nAnd semicircled with a belt\nFlashing incessant meteors.\n\nAs they approached their goal,\nThe winged shadows seemed to gather speed.\nThe sea no longer was distinguished; earth\nAppeared a vast and shadowy sphere, suspended\nIn the black concave of heaven\nWith the sun's cloudless orb,\nWhose rays of rapid light\nParted around the chariot's swifter course,\nAnd fell like ocean's feathery spray\nDashed from the boiling surge\nBefore a vessel's prow.\n\nThe magic car moved on.\nEarth's distant orb appeared\nThe smallest light that twinkles in the heavens,\nWhilst round the chariot's way\nInnumerable systems widely rolled,\nAnd countless spheres diffused\nAn ever varying glory.\nIt was a sight of wonder! Some were horned,\nAnd like the moon's argentine crescent hung\nIn the dark dome of heaven; some did shed\nA clear mild beam like Hesperus, while the sea\nYet glows with fading sunlight; others dashed\nAthwart the night with trains of bickering fire,\nLike sphered worlds to death and ruin driven;\nSome shone like stars, and as the chariot passed\nBedimmed all other light.\n\nSpirit of Nature! here\nIn this interminable wilderness\nOf worlds, at whose involved immensity\nEven soaring fancy staggers,\nHere is thy fitting temple.\nYet not the lightest leaf\nThat quivers to the passing breeze\nIs less instinct with thee,--\nYet not the meanest worm.\nThat lurks in graves and fattens on the dead,\nLess shares thy eternal breath.\nSpirit of Nature! thou\nImperishable as this glorious scene,\nHere is thy fitting temple.\n\nIf solitude hath ever led thy steps\nTo the shore of the immeasurable sea,\nAnd thou hast lingered there\nUntil the sun's broad orb\nSeemed resting on the fiery line of ocean,\nThou must have marked the braided webs of gold\nThat without motion hang\nOver the sinking sphere:\nThou must have marked the billowy mountain clouds,\nEdged with intolerable radiancy,\nTowering like rocks of jet\nAbove the burning deep:\nAnd yet there is a moment\nWhen the sun's highest point\nPeers like a star o'er ocean's western edge,\nWhen those far clouds of feathery purple gleam\nLike fairy lands girt by some heavenly sea:\nThen has thy rapt imagination soared\nWhere in the midst of all existing things\nThe temple of the mightiest Daemon stands.\n\nYet not the golden islands\nThat gleam amid yon flood of purple light,\nNor the feathery curtains\nThat canopy the sun's resplendent couch,\nNor the burnished ocean waves\nPaving that gorgeous dome,\nSo fair, so wonderful a sight\nAs the eternal temple could afford.\nThe elements of all that human thought\nCan frame of lovely or sublime, did join\nTo rear the fabric of the fane, nor aught\nOf earth may image forth its majesty.\nYet likest evening's vault that faery hall,\nAs heaven low resting on the wave it spread\nIts floors of flashing light,\nIts vast and azure dome;\nAnd on the verge of that obscure abyss\nWhere crystal battlements o'erhang the gulf\nOf the dark world, ten thousand spheres diffuse\nTheir lustre through its adamantine gates.\n\nThe magic car no longer moved;\nThe Daemon and the Spirit\nEntered the eternal gates.\nThose clouds of aery gold\nThat slept in glittering billows\nBeneath the azure canopy,\nWith the ethereal footsteps trembled not;\nWhile slight and odorous mists\nFloated to strains of thrilling melody\nThrough the vast columns and the pearly shrines.\n\nThe Daemon and the Spirit\nApproached the overhanging battlement,\nBelow lay stretched the boundless universe!\nThere, far as the remotest line\nThat limits swift imagination's flight.\nUnending orbs mingled in mazy motion,\nImmutably fulfilling\nEternal Nature's law.\nAbove, below, around,\nThe circling systems formed\nA wilderness of harmony.\nEach with undeviating aim\nIn eloquent silence through the depths of space\nPursued its wondrous way.--\n\nAwhile the Spirit paused in ecstasy.\nYet soon she saw, as the vast spheres swept by,\nStrange things within their belted orbs appear.\nLike animated frenzies, dimly moved\nShadows, and skeletons, and fiendly shapes,\nThronging round human graves, and o'er the dead\nSculpturing records for each memory\nIn verse, such as malignant gods pronounce,\nBlasting the hopes of men, when heaven and hell\nConfounded burst in ruin o'er the world:\nAnd they did build vast trophies, instruments\nOf murder, human bones, barbaric gold,\nSkins torn from living men, and towers of skulls\nWith sightless holes gazing on blinder heaven,\nMitres, and crowns, and brazen chariots stained\nWith blood, and scrolls of mystic wickedness,\nThe sanguine codes of venerable crime.\nThe likeness of a throned king came by.\nWhen these had passed, bearing upon his brow\nA threefold crown; his countenance was calm.\nHis eye severe and cold; but his right hand\nWas charged with bloody coin, and he did gnaw\nBy fits, with secret smiles, a human heart\nConcealed beneath his robe; and motley shapes,\nA multitudinous throng, around him knelt.\nWith bosoms bare, and bowed heads, and false looks\nOf true submission, as the sphere rolled by.\nBrooking no eye to witness their foul shame,\nWhich human hearts must feel, while human tongues\nTremble to speak, they did rage horribly,\nBreathing in self-contempt fierce blasphemies\nAgainst the Daemon of the World, and high\nHurling their armed hands where the pure Spirit,\nSerene and inaccessibly secure,\nStood on an isolated pinnacle.\nThe flood of ages combating below,\nThe depth of the unbounded universe\nAbove, and all around\nNecessity's unchanging harmony.\n\nPART 2.\n\nO happy Earth! reality of Heaven!\nTo which those restless powers that ceaselessly\nThrong through the human universe aspire;\nThou consummation of all mortal hope!\nThou glorious prize of blindly-working will!\nWhose rays, diffused throughout all space and time,\nVerge to one point and blend for ever there:\nOf purest spirits thou pure dwelling-place!\nWhere care and sorrow, impotence and crime,\nLanguor, disease, and ignorance dare not come:\nO happy Earth, reality of Heaven!\n\nGenius has seen thee in her passionate dreams,\nAnd dim forebodings of thy loveliness,\nHaunting the human heart, have there entwined\nThose rooted hopes, that the proud Power of Evil\nShall not for ever on this fairest world\nShake pestilence and war, or that his slaves\nWith blasphemy for prayer, and human blood\nFor sacrifice, before his shrine for ever\nIn adoration bend, or Erebus\nWith all its banded fiends shall not uprise\nTo overwhelm in envy and revenge\nThe dauntless and the good, who dare to hurl\nDefiance at his throne, girt tho' it be\nWith Death's omnipotence. Thou hast beheld\nHis empire, o'er the present and the past;\nIt was a desolate sight--now gaze on mine,\nFuturity. Thou hoary giant Time,\nRender thou up thy half-devoured babes,--\nAnd from the cradles of eternity,\nWhere millions lie lulled to their portioned sleep\nBy the deep murmuring stream of passing things,\nTear thou that gloomy shroud.--Spirit, behold\nThy glorious destiny!\n\nThe Spirit saw\nThe vast frame of the renovated world\nSmile in the lap of Chaos, and the sense\nOf hope thro' her fine texture did suffuse\nSuch varying glow, as summer evening casts\nOn undulating clouds and deepening lakes.\nLike the vague sighings of a wind at even,\nThat wakes the wavelets of the slumbering sea\nAnd dies on the creation of its breath,\nAnd sinks and rises, fails and swells by fits,\nWas the sweet stream of thought that with wild motion\nFlowed o'er the Spirit's human sympathies.\nThe mighty tide of thought had paused awhile,\nWhich from the Daemon now like Ocean's stream\nAgain began to pour.--\n\nTo me is given\nThe wonders of the human world to keep-\nSpace, matter, time and mind--let the sight\nRenew and strengthen all thy failing hope.\nAll things are recreated, and the flame\nOf consentaneous love inspires all life:\nThe fertile bosom of the earth gives suck\nTo myriads, who still grow beneath her care,\nRewarding her with their pure perfectness:\nThe balmy breathings of the wind inhale\nHer virtues, and diffuse them all abroad:\nHealth floats amid the gentle atmosphere,\nGlows in the fruits, and mantles on the stream;\nNo storms deform the beaming brow of heaven,\nNor scatter in the freshness of its pride\nThe foliage of the undecaying trees;\nBut fruits are ever ripe, flowers ever fair,\nAnd Autumn proudly bears her matron grace,\nKindling a flush on the fair cheek of Spring,\nWhose virgin bloom beneath the ruddy fruit\nReflects its tint and blushes into love.\n\nThe habitable earth is full of bliss;\nThose wastes of frozen billows that were hurled\nBy everlasting snow-storms round the poles,\nWhere matter dared not vegetate nor live,\nBut ceaseless frost round the vast solitude\nBound its broad zone of stillness, are unloosed;\nAnd fragrant zephyrs there from spicy isles\nRuffle the placid ocean-deep, that rolls\nIts broad, bright surges to the sloping sand,\nWhose roar is wakened into echoings sweet\nTo murmur through the heaven-breathing groves\nAnd melodise with man's blest nature there.\n\nThe vast tract of the parched and sandy waste\nNow teems with countless rills and shady woods,\nCorn-fields and pastures and white cottages;\nAnd where the startled wilderness did hear\nA savage conqueror stained in kindred blood,\nHymmng his victory, or the milder snake\nCrushing the bones of some frail antelope\nWithin his brazen folds--the dewy lawn,\nOffering sweet incense to the sunrise, smiles\nTo see a babe before his mother's door,\nShare with the green and golden basilisk\nThat comes to lick his feet, his morning's meal.\n\nThose trackless deeps, where many a weary sail\nHas seen, above the illimitable plain,\nMorning on night and night on morning rise,\nWhilst still no land to greet the wanderer spread\nIts shadowy mountains on the sunbright sea,\nWhere the loud roarings of the tempest-waves\nSo long have mingled with the gusty wind\nIn melancholy loneliness, and swept\nThe desert of those ocean solitudes,\nBut vocal to the sea-bird's harrowing shriek,\nThe bellowing monster, and the rushing storm,\nNow to the sweet and many-mingling sounds\nOf kindliest human impulses respond:\nThose lonely realms bright garden-isles begem,\nWith lightsome clouds and shining seas between,\nAnd fertile valleys resonant with bliss,\nWhilst green woods overcanopy the wave,\nWhich like a toil-worn labourer leaps to shore,\nTo meet the kisses of the flowerets there.\n\nMan chief perceives the change, his being notes\nThe gradual renovation, and defines\nEach movement of its progress on his mind.\nMan, where the gloom of the long polar night\nLowered o'er the snow-clad rocks and frozen soil,\nWhere scarce the hardiest herb that braves the frost\nBasked in the moonlight's ineffectual glow,\nShrank with the plants, and darkened with the night;\nNor where the tropics bound the realms of day\nWith a broad belt of mingling cloud and flame,\nWhere blue mists through the unmoving atmosphere\nScattered the seeds of pestilence, and fed\nUnnatural vegetation, where the land\nTeemed with all earthquake, tempest and disease,\nWas man a nobler being; slavery\nHad crushed him to his country's blood-stained dust.\n\nEven where the milder zone afforded man\nA seeming shelter, yet contagion there,\nBlighting his being with unnumbered ills,\nSpread like a quenchless fire; nor truth availed\nTill late to arrest its progress, or create\nThat peace which first in bloodless victory waved\nHer snowy standard o'er this favoured clime:\nThere man was long the train-bearer of slaves,\nThe mimic of surrounding misery,\nThe jackal of ambition's lion-rage,\nThe bloodhound of religion's hungry zeal.\n\nHere now the human being stands adorning\nThis loveliest earth with taintless body and mind;\nBlest from his birth with all bland impulses,\nWhich gently in his noble bosom wake\nAll kindly passions and all pure desires.\nHim, still from hope to hope the bliss pursuing,\nWhich from the exhaustless lore of human weal\nDawns on the virtuous mind, the thoughts that rise\nIn time-destroying infiniteness gift\nWith self-enshrined eternity, that mocks\nThe unprevailing hoariness of age,\nAnd man, once fleeting o'er the transient scene\nSwift as an unremembered vision, stands\nImmortal upon earth: no longer now\nHe slays the beast that sports around his dwelling\nAnd horribly devours its mangled flesh,\nOr drinks its vital blood, which like a stream\nOf poison thro' his fevered veins did flow\nFeeding a plague that secretly consumed\nHis feeble frame, and kindling in his mind\nHatred, despair, and fear and vain belief,\nThe germs of misery, death, disease and crime.\nNo longer now the winged habitants,\nThat in the woods their sweet lives sing away,\nFlee from the form of man; but gather round,\nAnd prune their sunny feathers on the hands\nWhich little children stretch in friendly sport\nTowards these dreadless partners of their play.\nAll things are void of terror: man has lost\nHis desolating privilege, and stands\nAn equal amidst equals: happiness\nAnd science dawn though late upon the earth;\nPeace cheers the mind, health renovates the frame;\nDisease and pleasure cease to mingle here,\nReason and passion cease to combat there;\nWhilst mind unfettered o'er the earth extends\nIts all-subduing energies, and wields\nThe sceptre of a vast dominion there.\n\nMild is the slow necessity of death:\nThe tranquil spirit fails beneath its grasp,\nWithout a groan, almost without a fear,\nResigned in peace to the necessity,\nCalm as a voyager to some distant land,\nAnd full of wonder, full of hope as he.\nThe deadly germs of languor and disease\nWaste in the human frame, and Nature gifts\nWith choicest boons her human worshippers.\nHow vigorous now the athletic form of age!\nHow clear its open and unwrinkled brow!\nWhere neither avarice, cunning, pride, or care,\nHad stamped the seal of grey deformity\nOn all the mingling lineaments of time.\nHow lovely the intrepid front of youth!\nHow sweet the smiles of taintless infancy.\n\nWithin the massy prison's mouldering courts,\nFearless and free the ruddy children play,\nWeaving gay chaplets for their innocent brows\nWith the green ivy and the red wall-flower,\nThat mock the dungeon's unavailing gloom;\nThe ponderous chains, and gratings of strong iron,\nThere rust amid the accumulated ruins\nNow mingling slowly with their native earth:\nThere the broad beam of day, which feebly once\nLighted the cheek of lean captivity\nWith a pale and sickly glare, now freely shines\nOn the pure smiles of infant playfulness:\nNo more the shuddering voice of hoarse despair\nPeals through the echoing vaults, but soothing notes\nOf ivy-fingered winds and gladsome birds\nAnd merriment are resonant around.\n\nThe fanes of Fear and Falsehood hear no more\nThe voice that once waked multitudes to war\nThundering thro' all their aisles: but now respond\nTo the death dirge of the melancholy wind:\nIt were a sight of awfulness to see\nThe works of faith and slavery, so vast,\nSo sumptuous, yet withal so perishing!\nEven as the corpse that rests beneath their wall.\nA thousand mourners deck the pomp of death\nTo-day, the breathing marble glows above\nTo decorate its memory, and tongues\nAre busy of its life: to-morrow, worms\nIn silence and in darkness seize their prey.\nThese ruins soon leave not a wreck behind:\nTheir elements, wide-scattered o'er the globe,\nTo happier shapes are moulded, and become\nMinistrant to all blissful impulses:\nThus human things are perfected, and earth,\nEven as a child beneath its mother's love,\nIs strengthened in all excellence, and grows\nFairer and nobler with each passing year.\n\nNow Time his dusky pennons o'er the scene\nCloses in steadfast darkness, and the past\nFades from our charmed sight. My task is done:\nThy lore is learned. Earth's wonders are thine own,\nWith all the fear and all the hope they bring.\nMy spells are past: the present now recurs.\nAh me! a pathless wilderness remains\nYet unsubdued by man's reclaiming hand.\n\nYet, human Spirit, bravely hold thy course,\nLet virtue teach thee firmly to pursue\nThe gradual paths of an aspiring change:\nFor birth and life and death, and that strange state\nBefore the naked powers that thro' the world\nWander like winds have found a human home,\nAll tend to perfect happiness, and urge\nThe restless wheels of being on their way,\nWhose flashing spokes, instinct with infinite life,\nBicker and burn to gain their destined goal:\nFor birth but wakes the universal mind\nWhose mighty streams might else in silence flow\nThro' the vast world, to individual sense\nOf outward shows, whose unexperienced shape\nNew modes of passion to its frame may lend;\nLife is its state of action, and the store\nOf all events is aggregated there\nThat variegate the eternal universe;\nDeath is a gate of dreariness and gloom,\nThat leads to azure isles and beaming skies\nAnd happy regions of eternal hope.\nTherefore, O Spirit! fearlessly bear on:\nThough storms may break the primrose on its stalk,\nThough frosts may blight the freshness of its bloom,\nYet spring's awakening breath will woo the earth,\nTo feed with kindliest dews its favourite flower,\nThat blooms in mossy banks and darksome glens,\nLighting the green wood with its sunny smile.\n\nFear not then, Spirit, death's disrobing hand,\nSo welcome when the tyrant is awake,\nSo welcome when the bigot's hell-torch flares;\n'Tis but the voyage of a darksome hour,\nThe transient gulf-dream of a startling sleep.\nFor what thou art shall perish utterly,\nBut what is thine may never cease to be;\nDeath is no foe to virtue: earth has seen\nLove's brightest roses on the scaffold bloom,\nMingling with freedom's fadeless laurels there,\nAnd presaging the truth of visioned bliss.\nAre there not hopes within thee, which this scene\nOf linked and gradual being has confirmed?\nHopes that not vainly thou, and living fires\nOf mind as radiant and as pure as thou,\nHave shone upon the paths of men--return,\nSurpassing Spirit, to that world, where thou\nArt destined an eternal war to wage\nWith tyranny and falsehood, and uproot\nThe germs of misery from the human heart.\nThine is the hand whose piety would soothe\nThe thorny pillow of unhappy crime,\nWhose impotence an easy pardon gains,\nWatching its wanderings as a friend's disease:\nThine is the brow whose mildness would defy\nIts fiercest rage, and brave its sternest will,\nWhen fenced by power and master of the world.\nThou art sincere and good; of resolute mind,\nFree from heart-withering custom's cold control,\nOf passion lofty, pure and unsubdued.\nEarth's pride and meanness could not vanquish thee,\nAnd therefore art thou worthy of the boon\nWhich thou hast now received: virtue shall keep\nThy footsteps in the path that thou hast trod,\nAnd many days of beaming hope shall bless\nThy spotless life of sweet and sacred love.\nGo, happy one, and give that bosom joy\nWhose sleepless spirit waits to catch\nLight, life and rapture from thy smile.\n\nThe Daemon called its winged ministers.\nSpeechless with bliss the Spirit mounts the car,\nThat rolled beside the crystal battlement,\nBending her beamy eyes in thankfulness.\nThe burning wheels inflame\nThe steep descent of Heaven's untrodden way.\nFast and far the chariot flew:\nThe mighty globes that rolled\nAround the gate of the Eternal Fane\nLessened by slow degrees, and soon appeared\nSuch tiny twinklers as the planet orbs\nThat ministering on the solar power\nWith borrowed light pursued their narrower way.\nEarth floated then below:\nThe chariot paused a moment;\nThe Spirit then descended:\nAnd from the earth departing\nThe shadows with swift wings\nSpeeded like thought upon the light of Heaven.\n\nThe Body and the Soul united then,\nA gentle start convulsed Ianthe's frame:\nHer veiny eyelids quietly unclosed;\nMoveless awhile the dark blue orbs remained:\nShe looked around in wonder and beheld\nHenry, who kneeled in silence by her couch,\nWatching her sleep with looks of speechless love,\nAnd the bright beaming stars\nThat through the casement shone.",
+      "source": {
+        "name": "Percy Bysshe Shelley · PoetryDB",
+        "url": "https://poetrydb.org/title/The%20Daemon%20of%20the%20World",
+        "trustTier": "community",
+        "author": "Percy Bysshe Shelley"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:08:56.144Z",
+      "hash": "1a92465e30ecb756"
+    },
+    {
+      "id": "poetry:2363329710156fd2",
+      "type": "poem",
+      "title": "The Canterbury Tales: The Man of Law's Tale",
+      "summary": "THE PROLOGUE.\nOur Hoste saw well that the brighte sun\nTh' arc of his artificial day had run\nThe fourthe part, and half an houre more;",
+      "body": "THE PROLOGUE.\n\nOur Hoste saw well that the brighte sun\nTh' arc of his artificial day had run\nThe fourthe part, and half an houre more;\nAnd, though he were not deep expert in lore,\nHe wist it was the eight-and-twenty day\nOf April, that is messenger to May;\nAnd saw well that the shadow of every tree\nWas in its length of the same quantity\nThat was the body erect that caused it;\nAnd therefore by the shadow he took his wit,\nThat Phoebus, which that shone so clear and bright,\nDegrees was five-and-forty clomb on height;\nAnd for that day, as in that latitude,\nIt was ten of the clock, he gan conclude;\nAnd suddenly he plight his horse about.\n\n\"Lordings,\" quoth he, \"I warn you all this rout,\nThe fourthe partie of this day is gone.\nNow for the love of God and of Saint John\nLose no time, as farforth as ye may.\nLordings, the time wasteth night and day,\nAnd steals from us, what privily sleeping,\nAnd what through negligence in our waking,\nAs doth the stream, that turneth never again,\nDescending from the mountain to the plain.\nWell might Senec, and many a philosopher,\nBewaile time more than gold in coffer.\nFor loss of chattels may recover'd be,\nBut loss of time shendeth us, quoth he.\n\nIt will not come again, withoute dread,\nNo more than will Malkin's maidenhead,\nWhen she hath lost it in her wantonness.\nLet us not moulde thus in idleness.\n\"Sir Man of Law,\" quoth he, \"so have ye bliss,\nTell us a tale anon, as forword is.\nYe be submitted through your free assent\nTo stand in this case at my judgement.\nAcquit you now, and holde your behest;\nThen have ye done your devoir at the least.\"\n\"Hoste,\" quoth he, \"de par dieux jeo asente;\nTo breake forword is not mine intent.\nBehest is debt, and I would hold it fain,\nAll my behest; I can no better sayn.\nFor such law as a man gives another wight,\nHe should himselfe usen it by right.\nThus will our text: but natheless certain\nI can right now no thrifty tale sayn,\nBut Chaucer (though he can but lewedly\nOn metres and on rhyming craftily)\nHath said them, in such English as he can,\nOf olde time, as knoweth many a man.\nAnd if he have not said them, leve brother,\nIn one book, he hath said them in another\nFor he hath told of lovers up and down,\nMore than Ovide made of mentioun\nIn his Epistolae, that be full old.\nWhy should I telle them, since they he told?\nIn youth he made of Ceyx and Alcyon,\nAnd since then he hath spoke of every one\nThese noble wives, and these lovers eke.\nWhoso that will his large volume seek\nCalled the Saintes' Legend of Cupid:\nThere may he see the large woundes wide\nOf Lucrece, and of Babylon Thisbe;\nThe sword of Dido for the false Enee;\nThe tree of Phillis for her Demophon;\nThe plaint of Diane, and of Hermion,\nOf Ariadne, and Hypsipile;\nThe barren isle standing in the sea;\nThe drown'd Leander for his fair Hero;\nThe teares of Helene, and eke the woe\nOf Briseis, and Laodamia;\nThe cruelty of thee, Queen Medea,\nThy little children hanging by the halse,\nFor thy Jason, that was of love so false.\nHypermnestra, Penelop', Alcest',\nYour wifehood he commendeth with the best.\nBut certainly no worde writeth he\nOf thilke wick' example of Canace,\nThat loved her own brother sinfully;\n(Of all such cursed stories I say, Fy),\nOr else of Tyrius Apollonius,\nHow that the cursed king Antiochus\nBereft his daughter of her maidenhead;\nThat is so horrible a tale to read,\nWhen he her threw upon the pavement.\nAnd therefore he, of full avisement,\nWould never write in none of his sermons\nOf such unkind abominations;\nNor I will none rehearse, if that I may.\nBut of my tale how shall I do this day?\nMe were loth to be liken'd doubteless\nTo Muses, that men call Pierides\n(Metamorphoseos  wot what I mean),\nBut natheless I recke not a bean,\nThough I come after him with hawebake;\nI speak in prose, and let him rhymes make.\"\nAnd with that word, he with a sober cheer\nBegan his tale, and said as ye shall hear.\n\nTHE TALE.\n\nO scatheful harm, condition of poverty,\nWith thirst, with cold, with hunger so confounded;\nTo aske help thee shameth in thine hearte;\nIf thou none ask, so sore art thou y-wounded,\nThat very need unwrappeth all thy wound hid.\nMaugre thine head thou must for indigence\nOr steal, or beg, or borrow thy dispence.\n\nThou blamest Christ, and sayst full bitterly,\nHe misdeparteth riches temporal;\nThy neighebour thou witest sinfully,\nAnd sayst, thou hast too little, and he hath all:\n\"Parfay (sayst thou) sometime he reckon shall,\nWhen that his tail shall brennen in the glede,\nFor he not help'd the needful in their need.\"\n\nHearken what is the sentence of the wise:\nBetter to die than to have indigence.\nThy selve neighebour will thee despise,\nIf thou be poor, farewell thy reverence.\nYet of the wise man take this sentence,\nAlle the days of poore men be wick',\nBeware therefore ere thou come to that prick.\n\nIf thou be poor, thy brother hateth thee,\nAnd all thy friendes flee from thee, alas!\nO riche merchants, full of wealth be ye,\nO noble, prudent folk, as in this case,\nYour bagges be not fill'd with ambes ace,\nBut with six-cinque, that runneth for your chance;\nAt Christenmass well merry may ye dance.\n\nYe seeke land and sea for your winnings,\nAs wise folk ye knowen all th' estate\nOf regnes; ye be fathers of tidings,\nAnd tales, both of peace and of debate:\nI were right now of tales desolate,\nBut that a merchant, gone in many a year,\nMe taught a tale, which ye shall after hear.\n\nIn Syria whilom dwelt a company\nOf chapmen rich, and thereto sad and true,\nClothes of gold, and satins rich of hue.\nThat widewhere sent their spicery,\nTheir chaffare was so thriftly and so new,\nThat every wight had dainty to chaffare\nWith them, and eke to selle them their ware.\n\nNow fell it, that the masters of that sort\nHave shapen them to Rome for to wend,\nWere it for chapmanhood or for disport,\nNone other message would they thither send,\nBut come themselves to Rome, this is the end:\nAnd in such place as thought them a vantage\nFor their intent, they took their herbergage.\n\nSojourned have these merchants in that town\nA certain time as fell to their pleasance:\nAnd so befell, that th' excellent renown\nOf th' emperore's daughter, Dame Constance,\nReported was, with every circumstance,\nUnto these Syrian merchants in such wise,\nFrom day to day, as I shall you devise\n\nThis was the common voice of every man\n\"Our emperor of Rome, God him see,\nA daughter hath, that since the the world began,\nTo reckon as well her goodness and beauty,\nWas never such another as is she:\nI pray to God in honour her sustene,\nAnd would she were of all Europe the queen.\n\n\"In her is highe beauty without pride,\nAnd youth withoute greenhood or folly:\nTo all her workes virtue is her guide;\nHumbless hath slain in her all tyranny:\nShe is the mirror of all courtesy,\nHer heart a very chamber of holiness,\nHer hand minister of freedom for almess.\"\n\nAnd all this voice was sooth, as God is true;\nBut now to purpose let us turn again.\nThese merchants have done freight their shippes new,\nAnd when they have this blissful maiden seen,\nHome to Syria then they went full fain,\nAnd did their needes, as they have done yore,\nAnd liv'd in weal; I can you say no more.\n\nNow fell it, that these merchants stood in grace\nOf him that was the Soudan of Syrie:\nFor when they came from any strange place\nHe would of his benigne courtesy\nMake them good cheer, and busily espy\nTidings of sundry regnes, for to lear\nThe wonders that they mighte see or hear.\n\nAmonges other thinges, specially\nThese merchants have him told of Dame Constance\nSo great nobless, in earnest so royally,\nThat this Soudan hath caught so great pleasance\nTo have her figure in his remembrance,\nThat all his lust, and all his busy cure,\nWas for to love her while his life may dure.\n\nParaventure in thilke large book,\nWhich that men call the heaven, y-written was\nWith starres, when that he his birthe took,\nThat he for love should have his death, alas!\nFor in the starres, clearer than is glass,\nIs written, God wot, whoso could it read,\nThe death of every man withoute dread.\n\nIn starres many a winter therebeforn\nWas writ the death of Hector, Achilles,\nOf Pompey, Julius, ere they were born;\nThe strife of Thebes; and of Hercules,\nOf Samson, Turnus, and of Socrates\nThe death; but mennes wittes be so dull,\nThat no wight can well read it at the full.\n\nThis Soudan for his privy council sent,\nAnd, shortly of this matter for to pace,\nHe hath to them declared his intent,\nAnd told them certain, but he might have grace\nTo have Constance, within a little space,\nHe was but dead; and charged them in hie\nTo shape for his life some remedy.\n\nDiverse men diverse thinges said;\nAnd arguments they casten up and down;\nMany a subtle reason forth they laid;\nThey speak of magic, and abusion;\nBut finally, as in conclusion,\nThey cannot see in that none avantage,\nNor in no other way, save marriage.\n\nThen saw they therein such difficulty\nBy way of reason, for to speak all plain,\nBecause that there was such diversity\nBetween their bothe lawes, that they sayn,\nThey trowe that no Christian prince would fain\nWedden his child under our lawe sweet,\nThat us was given by Mahound our prophete.\n\nAnd he answered: \"Rather than I lose\nConstance, I will be christen'd doubteless\nI must be hers, I may none other choose,\nI pray you hold your arguments in peace,\nSave my life, and be not reckeless\nTo gette her that hath my life in cure,\nFor in this woe I may not long endure.\"\n\nWhat needeth greater dilatation?\nI say, by treaty and ambassadry,\nAnd by the Pope's mediation,\nAnd all the Church, and all the chivalry,\nThat in destruction of Mah'metry,\nAnd in increase of Christe's lawe dear,\nThey be accorded so as ye may hear;\n\nHow that the Soudan, and his baronage,\nAnd all his lieges, shall y-christen'd be,\nAnd he shall have Constance in marriage,\nAnd certain gold, I n'ot what quantity,\nAnd hereto find they suffisant surety.\nThe same accord is sworn on either side;\nNow, fair Constance, Almighty God thee guide!\n\nNow woulde some men waiten, as I guess,\nThat I should tellen all the purveyance,\nThe which the emperor of his noblesse\nHath shapen for his daughter, Dame Constance.\nWell may men know that so great ordinance\nMay no man tellen in a little clause,\nAs was arrayed for so high a cause.\n\nBishops be shapen with her for to wend,\nLordes, ladies, and knightes of renown,\nAnd other folk enough, this is the end.\nAnd notified is throughout all the town,\nThat every wight with great devotioun\nShould pray to Christ, that he this marriage\nReceive in gree, and speede this voyage.\n\nThe day is comen of her departing, --\nI say the woful fatal day is come,\nThat there may be no longer tarrying,\nBut forward they them dressen all and some.\nConstance, that was with sorrow all o'ercome,\nFull pale arose, and dressed her to wend,\nFor well she saw there was no other end.\n\nAlas! what wonder is it though she wept,\nThat shall be sent to a strange nation\nFrom friendes, that so tenderly her kept,\nAnd to be bound under subjection\nof one, she knew not his condition?\nHusbands be all good, and have been of yore,\nThat knowe wives; I dare say no more.\n\n\"Father,\" she said, \"thy wretched child Constance,\nThy younge daughter, foster'd up so soft,\nAnd you, my mother, my sov'reign pleasance\nOver all thing, out-taken Christ on loft,\nConstance your child her recommendeth oft\nUnto your grace; for I shall to Syrie,\nNor shall I ever see you more with eye.\n\n\"Alas! unto the barbarous nation\nI must anon, since that it is your will:\nBut Christ, that starf for our redemption,\nSo give me grace his hestes to fulfil.\nI, wretched woman, no force though I spill!\nWomen are born to thraldom and penance,\nAnd to be under mannes governance.\"\n\nI trow at Troy when Pyrrhus brake the wall,\nOr Ilion burnt, or Thebes the city,\nNor at Rome for the harm through Hannibal,\nThat Romans hath y-vanquish'd times three,\nWas heard such tender weeping for pity,\nAs in the chamber was for her parting;\nBut forth she must, whether she weep or sing.\n\nO firste moving cruel Firmament,\nWith thy diurnal sway that crowdest aye,\nAnd hurtlest all from East till Occident\nThat naturally would hold another way;\nThy crowding set the heav'n in such array\nAt the beginning of this fierce voyage,\nThat cruel Mars hath slain this marriage.\n\nUnfortunate ascendant tortuous,\nOf which the lord is helpless fall'n, alas!\nOut of his angle into the darkest house;\nO Mars, O Atyzar, as in this case;\nO feeble Moon, unhappy is thy pace.\nThou knittest thee where thou art not receiv'd,\nWhere thou wert well, from thennes art thou weiv'd.\n\nImprudent emperor of Rome, alas!\nWas there no philosopher in all thy town?\nIs no time bet than other in such case?\nOf voyage is there none election,\nNamely to folk of high condition,\nNot when a root is of a birth y-know?\nAlas! we be too lewed, or too slow.\n\nTo ship was brought this woeful faire maid\nSolemnely, with every circumstance:\n\"Now Jesus Christ be with you all,\" she said.\nThere is no more,but \"Farewell, fair Constance.\"\nShe pained her to make good countenance.\nAnd forth I let her sail in this manner,\nAnd turn I will again to my matter.\n\nThe mother of the Soudan, well of vices,\nEspied hath her sone's plain intent,\nHow he will leave his olde sacrifices:\nAnd right anon she for her council sent,\nAnd they be come, to knowe what she meant,\nAnd when assembled was this folk in fere,\nShe sat her down, and said as ye shall hear.\n\n\"Lordes,\" she said, \"ye knowen every one,\nHow that my son in point is for to lete\nThe holy lawes of our Alkaron,\nGiven by God's messenger Mahomete:\nBut one avow to greate God I hete,\nLife shall rather out of my body start,\nThan Mahomet's law go out of mine heart.\n\n\"What should us tiden of this newe law,\nBut thraldom to our bodies, and penance,\nAnd afterward in hell to be y-draw,\nFor we renied Mahound our creance?\nBut, lordes, will ye maken assurance,\nAs I shall say, assenting to my lore?\nAnd I shall make us safe for evermore.\"\n\nThey sworen and assented every man\nTo live with her and die, and by her stand:\nAnd every one, in the best wise he can,\nTo strengthen her shall all his friendes fand.\nAnd she hath this emprise taken in hand,\nWhich ye shall heare that I shall devise;\nAnd to them all she spake right in this wise.\n\n\"We shall first feign us Christendom to take;\nCold water shall not grieve us but a lite:\nAnd I shall such a feast and revel make,\nThat, as I trow, I shall the Soudan quite.\nFor though his wife be christen'd ne'er so white,\nShe shall have need to wash away the red,\nThough she a fount of water with her led.\"\n\nO Soudaness, root of iniquity,\nVirago thou, Semiramis the second!\nO serpent under femininity,\nLike to the serpent deep in hell y-bound!\nO feigned woman, all that may confound\nVirtue and innocence, through thy malice,\nIs bred in thee, as nest of every vice!\n\nO Satan envious! since thilke day\nThat thou wert chased from our heritage,\nWell knowest thou to woman th' olde way.\nThou madest Eve to bring us in servage:\nThou wilt fordo this Christian marriage:\nThine instrument so (well-away the while!)\nMak'st thou of women when thou wilt beguile.\n\nThis Soudaness, whom I thus blame and warray,\nLet privily her council go their way:\nWhy should I in this tale longer tarry?\nShe rode unto the Soudan on a day,\nAnd said him, that she would reny her lay,\nAnd Christendom of priestes' handes fong,\nRepenting her she heathen was so long;\n\nBeseeching him to do her that honour,\nThat she might have the Christian folk to feast:\n\"To please them I will do my labour.\"\nThe Soudan said, \"I will do at your hest,\"\nAnd kneeling, thanked her for that request;\nSo glad he was, he wist not what to say.\nShe kiss'd her son, and home she went her way.\n\nArrived be these Christian folk to land\nIn Syria, with a great solemne rout,\nAnd hastily this Soudan sent his sond,\nFirst to his mother, and all the realm about,\nAnd said, his wife was comen out of doubt,\nAnd pray'd them for to ride again the queen,\nThe honour of his regne to sustene.\n\nGreat was the press, and rich was the array\nOf Syrians and Romans met in fere.\nThe mother of the Soudan rich and gay\nReceived her with all so glad a cheer\nAs any mother might her daughter dear\nAnd to the nexte city there beside\nA softe pace solemnely they ride.\n\nNought, trow I, the triumph of Julius\nOf which that Lucan maketh such a boast,\nWas royaller, or more curious,\nThan was th' assembly of this blissful host\nBut O this scorpion, this wicked ghost,\nThe Soudaness, for all her flattering\nCast under this full mortally to sting.\n\nThe Soudan came himself soon after this,\nSo royally, that wonder is to tell,\nAnd welcomed her with all joy and bliss.\nAnd thus in mirth and joy I let them dwell.\nThe fruit of his matter is that I tell;\nWhen the time came, men thought it for the best\nThat revel stint, and men go to their rest.\n\nThe time is come that this old Soudaness\nOrdained hath the feast of which I told,\nAnd to the feast the Christian folk them dress\nIn general, yea, bothe young and old.\nThere may men feast and royalty behold,\nAnd dainties more than I can you devise;\nBut all too dear they bought it ere they rise.\n\nO sudden woe, that ev'r art successour\nTo worldly bliss! sprent is with bitterness\nTh' end of our joy, of our worldly labour;\nWoe occupies the fine of our gladness.\nHearken this counsel, for thy sickerness:\nUpon thy glade days have in thy mind\nThe unware woe of harm, that comes behind.\n\nFor, shortly for to tell it at a word,\nThe Soudan and the Christians every one\nWere all to-hewn and sticked at the board,\nBut it were only Dame Constance alone.\nThis olde Soudaness, this cursed crone,\nHad with her friendes done this cursed deed,\nFor she herself would all the country lead.\n\nNor there was Syrian that was converted,\nThat of the counsel of the Soudan wot,\nThat was not all to-hewn, ere he asterted:\nAnd Constance have they ta'en anon foot-hot,\nAnd in a ship all steereless, God wot,\nThey have her set, and bid her learn to sail\nOut of Syria again-ward to Itale.\n\nA certain treasure that she thither lad,\nAnd, sooth to say, of victual great plenty,\nThey have her giv'n, and clothes eke she had\nAnd forth she sailed in the salte sea:\nO my Constance, full of benignity,\nO emperores younge daughter dear,\nHe that is lord of fortune be thy steer!\n\nShe bless'd herself, and with full piteous voice\nUnto the cross of Christ thus saide she;\n\"O dear, O wealful altar, holy cross,\nRed of the Lambes blood, full of pity,\nThat wash'd the world from old iniquity,\nMe from the fiend and from his clawes keep,\nThat day that I shall drenchen in the deepe.\n\n\"Victorious tree, protection of the true,\nThat only worthy were for to bear\nThe King of Heaven, with his woundes new,\nThe white Lamb, that hurt was with a spear;\nFlemer of fiendes out of him and her\nOn which thy limbes faithfully extend,\nMe keep, and give me might my life to mend.\"\n\nYeares and days floated this creature\nThroughout the sea of Greece, unto the strait\nOf Maroc, as it was her a venture:\nOn many a sorry meal now may she bait,\nAfter her death full often may she wait,\nEre that the wilde waves will her drive\nUnto the place there as she shall arrive.\n\nMen mighten aske, why she was not slain?\nEke at the feast who might her body save?\nAnd I answer to that demand again,\nWho saved Daniel in the horrible cave,\nWhere every wight, save he, master or knave,\nWas with the lion frett, ere he astart?\nNo wight but God, that he bare in his heart.\n\nGod list to shew his wonderful miracle\nIn her, that we should see his mighty workes:\nChrist, which that is to every harm triacle,\nBy certain meanes oft, as knowe clerkes,\nDoth thing for certain ende, that full derk is\nTo manne's wit, that for our, ignorance\nNe cannot know his prudent purveyance.\n\nNow since she was not at the feast y-slaw,\nWho kepte her from drowning in the sea?\nWho kepte Jonas in the fish's maw,\nTill he was spouted up at Nineveh?\nWell may men know, it was no wight but he\nThat kept the Hebrew people from drowning,\nWith drye feet throughout the sea passing.\n\nWho bade the foure spirits of tempest,\nThat power have t' annoye land and sea,\nBoth north and south, and also west and east,\nAnnoye neither sea, nor land, nor tree?\nSoothly the commander of that was he\nThat from the tempest aye this woman kept,\nAs well when she awoke as when she slept.\n\nWhere might this woman meat and drinke have?\nThree year and more how lasted her vitaille?\nWho fed the Egyptian Mary in the cave\nOr in desert? no wight but Christ sans faille.\nFive thousand folk it was as great marvaille\nWith loaves five and fishes two to feed\nGod sent his foison at her greate need.\n\nShe drived forth into our ocean\nThroughout our wilde sea, till at the last\nUnder an hold, that nempnen I not can,\nFar in Northumberland, the wave her cast\nAnd in the sand her ship sticked so fast\nThat thennes would it not in all a tide:\nThe will of Christ was that she should abide.\n\nThe Constable of the castle down did fare\nTo see this wreck, and all the ship he sought,\nAnd found this weary woman full of care;\nHe found also the treasure that she brought:\nIn her language mercy she besought,\nThe life out of her body for to twin,\nHer to deliver of woe that she was in.\n\nA manner Latin corrupt  was her speech,\nBut algate thereby was she understond.\nThe Constable, when him list no longer seech,\nThis woeful woman brought he to the lond.\nShe kneeled down, and thanked Godde's sond;\nBut what she was she would to no man say\nFor foul nor fair, although that she should dey.\n\nShe said, she was so mazed in the sea,\nThat she forgot her minde, by her truth.\nThe Constable had of her so great pity\nAnd eke his wife, that they wept for ruth:\nShe was so diligent withoute slouth\nTo serve and please every one in that place,\nThat all her lov'd, that looked in her face.\n\nThe Constable and Dame Hermegild his wife\nWere Pagans, and that country every where;\nBut Hermegild lov'd Constance as her life;\nAnd Constance had so long sojourned there\nIn orisons, with many a bitter tear,\nTill Jesus had converted through His grace\nDame Hermegild, Constabless of that place.\n\nIn all that land no Christians durste rout;\nAll Christian folk had fled from that country\nThrough Pagans, that conquered all about\nThe plages of the North by land and sea.\nTo Wales had fled the Christianity\nOf olde Britons, dwelling in this isle;\nThere was their refuge for the meanewhile.\n\nBut yet n'ere Christian Britons so exiled,\nThat there n'ere some which in their privity\nHonoured Christ, and heathen folk beguiled;\nAnd nigh the castle such there dwelled three:\nAnd one of them was blind, and might not see,\nBut it were with thilk eyen of his mind,\nWith which men maye see when they be blind.\n\nBright was the sun, as in a summer's day,\nFor which the Constable, and his wife also,\nAnd Constance, have y-take the righte way\nToward the sea a furlong way or two,\nTo playen, and to roame to and fro;\nAnd in their walk this blinde man they met,\nCrooked and old, with eyen fast y-shet.\n\n\"In the name of Christ,\" cried this blind Briton,\n\"Dame Hermegild, give me my sight again!\"\nThis lady wax'd afrayed of that soun',\nLest that her husband, shortly for to sayn,\nWould her for Jesus Christe's love have slain,\nTill Constance made her hold, and bade her wirch\nThe will of Christ, as daughter of holy Church\n\nThe Constable wax'd abashed of that sight,\nAnd saide; \"What amounteth all this fare?\"\nConstance answered; \"Sir, it is Christ's might,\nThat helpeth folk out of the fiendes snare:\"\nAnd so farforth she gan our law declare,\nThat she the Constable, ere that it were eve,\nConverted, and on Christ made him believe.\n\nThis Constable was not lord of the place\nOf which I speak, there as he Constance fand,\nBut kept it strongly many a winter space,\nUnder Alla, king of Northumberland,\nThat was full wise, and worthy of his hand\nAgainst the Scotes, as men may well hear;\nBut turn I will again to my mattere.\n\nSatan, that ever us waiteth to beguile,\nSaw of Constance all her perfectioun,\nAnd cast anon how he might quite her while;\nAnd made a young knight, that dwelt in that town,\nLove her so hot of foul affectioun,\nThat verily him thought that he should spill\nBut he of her might ones have his will.\n\nHe wooed her, but it availed nought;\nShe woulde do no sinne by no way:\nAnd for despite, he compassed his thought\nTo make her a shameful death to dey;\nHe waiteth when the Constable is away,\nAnd privily upon a night he crept\nIn Hermegilda's chamber while she slept.\n\nWeary, forwaked in her orisons,\nSleepeth Constance, and Hermegild also.\nThis knight, through Satanas' temptation;\nAll softetly is to the bed y-go,\nAnd cut the throat of Hermegild in two,\nAnd laid the bloody knife by Dame Constance,\nAnd went his way, there God give him mischance.\n\nSoon after came the Constable home again,\nAnd eke Alla that king was of that land,\nAnd saw his wife dispiteously slain,\nFor which full oft he wept and wrung his hand;\nAnd ill the bed the bloody knife he fand\nBy Dame Constance: Alas! what might she say?\nFor very woe her wit was all away.\n\nTo King Alla was told all this mischance\nAnd eke the time, and where, and in what wise\nThat in a ship was founden this Constance,\nAs here before ye have me heard devise:\nThe kinges heart for pity gan agrise,\nWhen he saw so benign a creature\nFall in disease and in misaventure.\n\nFor as the lamb toward his death is brought,\nSo stood this innocent before the king:\nThis false knight, that had this treason wrought,\nBore her in hand that she had done this thing:\nBut natheless there was great murmuring\nAmong the people, that say they cannot guess\nThat she had done so great a wickedness.\n\nFor they had seen her ever virtuous,\nAnd loving Hermegild right as her life:\nOf this bare witness each one in that house,\nSave he that Hermegild slew with his knife:\nThis gentle king had caught a great motife\nOf this witness, and thought he would inquere\nDeeper into this case, the truth to lear.\n\nAlas! Constance, thou has no champion,\nNor fighte canst thou not, so well-away!\nBut he that starf for our redemption,\nAnd bound Satan, and yet li'th where he lay,\nSo be thy stronge champion this day:\nFor, but Christ upon thee miracle kithe,\nWithoute guilt thou shalt be slain as swithe.\n\nShe set her down on knees, and thus she said;\n\"Immortal God, that savedest Susanne\nFrom false blame; and thou merciful maid,\nMary I mean, the daughter to Saint Anne,\nBefore whose child the angels sing Osanne,\nIf I be guiltless of this felony,\nMy succour be, or elles shall I die.\"\n\nHave ye not seen sometime a pale face\n(Among a press) of him that hath been lad\nToward his death, where he getteth no grace,\nAnd such a colour in his face hath had,\nMen mighte know him that was so bestad\nAmonges all the faces in that rout?\nSo stood Constance, and looked her about.\n\nO queenes living in prosperity,\nDuchesses, and ye ladies every one,\nHave some ruth on her adversity!\nAn emperor's daughter, she stood alone;\nShe had no wight to whom to make her moan.\nO blood royal, that standest in this drede,\nFar be thy friendes in thy greate need!\n\nThis king Alla had such compassioun,\nAs gentle heart is full filled of pity,\nThat from his eyen ran the water down\n\"Now hastily do fetch a book,\" quoth he;\n\"And if this knight will sweare, how that she\nThis woman slew, yet will we us advise\nWhom that we will that shall be our justice.\"\n\nA Briton book, written with Evangiles,\nWas  fetched, and on this book he swore anon\nShe guilty was; and, in the meanewhiles,\nAn hand him smote upon the necke bone,\nThat down he fell at once right as a stone:\nAnd both his eyen burst out of his face\nIn sight of ev'rybody in that place.\n\nA voice was heard, in general audience,\nThat said; \"Thou hast deslander'd guilteless\nThe daughter of holy Church in high presence;\nThus hast thou done, and yet hold I my peace?\"\nOf this marvel aghast was all the press,\nAs mazed folk they stood every one\nFor dread of wreake, save Constance alone.\n\nGreat was the dread and eke the repentance\nOf them that hadde wrong suspicion\nUpon this sely innocent Constance;\nAnd for this miracle, in conclusion,\nAnd by Constance's mediation,\nThe king, and many another in that place,\nConverted was, thanked be Christe's grace!\n\nThis false knight was slain for his untruth\nBy judgement of Alla hastily;\nAnd yet Constance had of his death great ruth;\nAnd after this Jesus of his mercy\nMade Alla wedde full solemnely\nThis holy woman, that is so bright and sheen,\nAnd thus hath Christ y-made Constance a queen.\n\nBut who was woeful, if I shall not lie,\nOf this wedding but Donegild, and no mo',\nThe kinge's mother, full of tyranny?\nHer thought her cursed heart would burst in two;\nShe would not that her son had done so;\nHer thought it a despite that he should take\nSo strange a creature unto his make.\n\nMe list not of the chaff nor of the stre\nMake so long a tale, as of the corn.\nWhat should I tellen of the royalty\nOf this marriage, or which course goes beforn,\nWho bloweth in a trump or in an horn?\nThe fruit of every tale is for to say;\nThey eat and drink, and dance, and sing, and play.\n\nThey go to bed, as it was skill and right;\nFor though that wives be full holy things,\nThey muste take in patience at night\nSuch manner necessaries as be pleasings\nTo folk that have y-wedded them with rings,\nAnd lay a lite their holiness aside\nAs for the time, it may no better betide.\n\nOn her he got a knave child anon,\nAnd to a Bishop and to his Constable eke\nHe took his wife to keep, when he is gone\nTo Scotland-ward, his foemen for to seek.\nNow fair Constance, that is so humble and meek,\nSo long is gone with childe till that still\nShe held her chamb'r, abiding Christe's will\n\nThe time is come, a knave child she bare;\nMauricius at the font-stone they him call.\nThis Constable doth forth come a messenger,\nAnd wrote unto his king that clep'd was All',\nHow that this blissful tiding is befall,\nAnd other tidings speedful for to say\nHe hath the letter, and forth he go'th his way.\n\nThis messenger, to do his avantage,\nUnto the kinge's mother rideth swithe,\nAnd saluteth her full fair in his language.\n\"Madame,\" quoth he, \"ye may be glad and blithe,\nAnd thanke God an hundred thousand sithe;\nMy lady queen hath child, withoute doubt,\nTo joy and bliss of all this realm about.\n\n\"Lo, here the letter sealed of this thing,\nThat I must bear with all the haste I may:\nIf ye will aught unto your son the king,\nI am your servant both by night and day.\"\nDonegild answer'd, \"As now at this time, nay;\nBut here I will all night thou take thy rest,\nTo-morrow will I say thee what me lest.\"\n\nThis messenger drank sadly ale and wine,\nAnd stolen were his letters privily\nOut of his box, while he slept as a swine;\nAnd counterfeited was full subtilly\nAnother letter, wrote full sinfully,\nUnto the king, direct of this mattere\nFrom his Constable, as ye shall after hear.\n\nThis letter said, the queen deliver'd was\nOf so horrible a fiendlike creature,\nThat in the castle none so hardy was\nThat any while he durst therein endure:\nThe mother was an elf by aventure\nBecome, by charmes or by sorcery,\nAnd every man hated her company.\n\nWoe was this king when he this letter had seen,\nBut to no wight he told his sorrows sore,\nBut with his owen hand he wrote again,\n\"Welcome the sond of Christ for evermore\nTo me, that am now learned in this lore:\nLord, welcome be thy lust and thy pleasance,\nMy lust I put all in thine ordinance.\n\n\"Keepe this child, albeit foul or fair,\nAnd eke my wife, unto mine homecoming:\nChrist when him list may send to me an heir\nMore agreeable than this to my liking.\"\nThis letter he sealed, privily weeping.\nWhich to the messenger was taken soon,\nAnd forth he went, there is no more to do'n.\n\nO messenger full fill'd of drunkenness,\nStrong is thy breath, thy limbes falter aye,\nAnd thou betrayest alle secretness;\nThy mind is lorn, thou janglest as a jay;\nThy face is turned in a new array;\nWhere drunkenness reigneth in any rout,\nThere is no counsel hid, withoute doubt.\n\nO Donegild, I have no English dign\nUnto thy malice, and thy tyranny:\nAnd therefore to the fiend I thee resign,\nLet him indite of all thy treachery\n'Fy, mannish, fy! O nay, by God I lie;\nFy, fiendlike spirit! for I dare well tell,\nThough thou here walk, thy spirit is in hell.\n\nThis messenger came from the king again,\nAnd at the kinge's mother's court he light,\nAnd she was of this messenger full fain,\nAnd pleased him in all that e'er she might.\nHe drank, and well his girdle underpight;\nHe slept, and eke he snored in his guise\nAll night, until the sun began to rise.\n\nEft were his letters stolen every one,\nAnd counterfeited letters in this wise:\nThe king commanded his Constable anon,\nOn pain of hanging and of high jewise,\nThat he should suffer in no manner wise\nConstance within his regne for to abide\nThree dayes, and a quarter of a tide;\n\nBut in the same ship as he her fand,\nHer and her younge son, and all her gear,\nHe shoulde put, and crowd her from the land,\nAnd charge her, that she never eft come there.\nO my Constance, well may thy ghost have fear,\nAnd sleeping in thy dream be in penance,\nWhen Donegild cast all this ordinance.\n\nThis messenger, on morrow when he woke,\nUnto the castle held the nexte way,\nAnd to the constable the letter took;\nAnd when he this dispiteous letter sey,\nFull oft he said, \"Alas, and well-away!\nLord Christ,\" quoth he, \"how may this world endure?\nSo full of sin is many a creature.\n\n\"O mighty God, if that it be thy will,\nSince thou art rightful judge, how may it be\nThat thou wilt suffer innocence to spill,\nAnd wicked folk reign in prosperity?\nAh! good Constance, alas! so woe is me,\nThat I must be thy tormentor, or dey\nA shameful death, there is no other way.\n\nWept bothe young and old in all that place,\nWhen that the king this cursed letter sent;\nAnd Constance, with a deadly pale face,\nThe fourthe day toward her ship she went.\nBut natheless she took in good intent\nThe will of Christ, and kneeling on the strond\nShe saide, \"Lord, aye welcome be thy sond\n\n\"He that me kepte from the false blame,\nWhile I was in the land amonges you,\nHe can me keep from harm and eke from shame\nIn the salt sea, although I see not how\nAs strong as ever he was, he is yet now,\nIn him trust I, and in his mother dere,\nThat is to me my sail and eke my stere.\"\n\nHer little child lay weeping in her arm\nAnd, kneeling, piteously to him she said\n\"Peace, little son, I will do thee no harm:\"\nWith that her kerchief off her head she braid,\nAnd over his little eyen she it laid,\nAnd in her arm she lulled it full fast,\nAnd unto heav'n her eyen up she cast.\n\n\"Mother,\" quoth she, \"and maiden bright, Mary,\nSooth is, that through a woman's eggement\nMankind was lorn, and damned aye to die;\nFor which thy child was on a cross y-rent:\nThy blissful eyen saw all his torment,\nThen is there no comparison between\nThy woe, and any woe man may sustene.\n\n\"Thou saw'st thy child y-slain before thine eyen,\nAnd yet now lives my little child, parfay:\nNow, lady bright, to whom the woeful cryen,\nThou glory of womanhood, thou faire may,\nThou haven of refuge, bright star of day,\nRue on my child, that of thy gentleness\nRuest on every rueful in distress.\n\n\"O little child, alas! what is thy guilt,\nThat never wroughtest sin as yet, pardie?\nWhy will thine harde father have thee spilt?\nO mercy, deare Constable,\" quoth she,\n\"And let my little child here dwell with thee:\nAnd if thou dar'st not save him from blame,\nSo kiss him ones in his father's name.\"\n\nTherewith she looked backward to the land,\nAnd saide, \"Farewell, husband rutheless!\"\nAnd up she rose, and walked down the strand\nToward the ship, her following all the press:\nAnd ever she pray'd her child to hold his peace,\nAnd took her leave, and with an holy intent\nShe blessed her, and to the ship she went.\n\nVictualed was the ship, it is no drede,\nAbundantly for her a full long space:\nAnd other necessaries that should need\nShe had enough, heried be Godde's grace:\nFor wind and weather, Almighty God purchase,\nAnd bring her home; I can no better say;\nBut in the sea she drived forth her way.\n\nAlla the king came home soon after this\nUnto the castle, of the which I told,\nAnd asked where his wife and his child is;\nThe Constable gan about his heart feel cold,\nAnd plainly all the matter he him told\nAs ye have heard; I can tell it no better;\nAnd shew'd the king his seal, and eke his letter\n\nAnd saide; \"Lord, as ye commanded me\nOn pain of death, so have I done certain.\"\nThe messenger tormented was, till he\nMuste beknow, and tell it flat and plain,\nFrom night to night in what place he had lain;\nAnd thus, by wit and subtle inquiring,\nImagin'd was by whom this harm gan spring.\n\nThe hand was known that had the letter wrote,\nAnd all the venom of the cursed deed;\nBut in what wise, certainly I know not.\nTh' effect is this, that Alla, out of drede,\nHis mother slew, that may men plainly read,\nFor that she traitor was to her liegeance:\nThus ended olde Donegild with mischance.\n\nThe sorrow that this Alla night and day\nMade for his wife, and for his child also,\nThere is no tongue that it telle may.\nBut now will I again to Constance go,\nThat floated in the sea in pain and woe\nFive year and more, as liked Christe's sond,\nEre that her ship approached to the lond.\n\nUnder an heathen castle, at the last,\nOf which the name in my text I not find,\nConstance and eke her child the sea upcast.\nAlmighty God, that saved all mankind,\nHave on Constance and on her child some mind,\nThat fallen is in heathen hand eftsoon\nIn point to spill, as I shall tell you soon!\n\nDown from the castle came there many a wight\nTo gauren on this ship, and on Constance:\nBut shortly from the castle, on a night,\nThe lorde's steward, -- God give him mischance, --\nA thief that had renied our creance,\nCame to the ship alone, and said he would\nHer leman be, whether she would or n'ould.\n\nWoe was this wretched woman then begone;\nHer child cri'd, and she cried piteously:\nBut blissful Mary help'd her right anon,\nFor, with her struggling well and mightily,\nThe thief fell overboard all suddenly,\nAnd in the sea he drenched for vengeance,\nAnd thus hath Christ unwemmed kept Constance.\n\nO foul lust of luxury! lo thine end!\nNot only that thou faintest manne's mind,\nBut verily thou wilt his body shend.\nTh' end of thy work, or of thy lustes blind,\nIs complaining: how many may men find,\nThat not for work, sometimes, but for th' intent\nTo do this sin, be either slain or shent?\n\nHow may this weake woman have the strength\nHer to defend against this renegate?\nO Goliath, unmeasurable of length,\nHow mighte David make thee so mate?\nSo young, and of armour so desolate,\nHow durst he look upon thy dreadful face?\nWell may men see it was but Godde's grace.\n\nWho gave Judith courage or hardiness\nTo slay him, Holofernes, in his tent,\nAnd to deliver out of wretchedness\nThe people of God? I say for this intent\nThat right as God spirit of vigour sent\nTo them, and saved them out of mischance,\nSo sent he might and vigour to Constance.\n\nForth went her ship throughout the narrow mouth\nOf Jubaltare and Septe, driving alway,\nSometime west, and sometime north and south,\nAnd sometime east, full many a weary day:\nTill Christe's mother (blessed be she aye)\nHad shaped through her endeless goodness\nTo make an end of all her heaviness.\n\nNow let us stint of Constance but a throw,\nAnd speak we of the Roman emperor,\nThat out of Syria had by letters know\nThe slaughter of Christian folk, and dishonor\nDone to his daughter by a false traitor,\nI mean the cursed wicked Soudaness,\nThat at the feast let slay both more and less.\n\nFor which this emperor had sent anon\nHis senator, with royal ordinance,\nAnd other lordes, God wot, many a one,\nOn Syrians to take high vengeance:\nThey burn and slay, and bring them to mischance\nFull many a day: but shortly this is th' end,\nHomeward to Rome they shaped them to wend.\n\nThis senator repaired with victory\nTo Rome-ward, sailing full royally,\nAnd met the ship driving, as saith the story,\nIn which Constance sat full piteously:\nAnd nothing knew he what she was, nor why\nShe was in such array; nor she will say\nOf her estate, although that she should dey.\n\nHe brought her unto Rome, and to his wife\nHe gave her, and her younge son also:\nAnd with the senator she led her life.\nThus can our Lady bringen out of woe\nWoeful Constance, and many another mo':\nAnd longe time she dwelled in that place,\nIn holy works ever, as was her grace.\n\nThe senatores wife her aunte was,\nBut for all that she knew her ne'er the more:\nI will no longer tarry in this case,\nBut to King Alla, whom I spake of yore,\nThat for his wife wept and sighed sore,\nI will return, and leave I will Constance\nUnder the senatores governance.\n\nKing Alla, which that had his mother slain,\nUpon a day fell in such repentance;\nThat, if I shortly tell it shall and plain,\nTo Rome he came to receive his penitance,\nAnd put him in the Pope's ordinance\nIn high and low, and Jesus Christ besought\nForgive his wicked works that he had wrought.\n\nThe fame anon throughout the town is borne,\nHow Alla king shall come on pilgrimage,\nBy harbingers that wente him beforn,\nFor which the senator, as was usage,\nRode him again, and many of his lineage,\nAs well to show his high magnificence,\nAs to do any king a reverence.\n\nGreat cheere did this noble senator\nTo King Alla and he to him also;\nEach of them did the other great honor;\nAnd so befell, that in a day or two\nThis senator did to King Alla go\nTo feast, and shortly, if I shall not lie,\nConstance's son went in his company.\n\nSome men would say, at request of Constance\nThis senator had led this child to feast:\nI may not tellen every circumstance,\nBe as be may, there was he at the least:\nBut sooth is this, that at his mother's hest\nBefore Alla during the meates space,\nThe child stood, looking in the kinges face.\n\nThis Alla king had of this child great wonder,\nAnd to the senator he said anon,\n\"Whose is that faire child that standeth yonder?\"\n\"I n'ot,\" quoth he, \"by God and by Saint John;\nA mother he hath, but father hath he none,\nThat I of wot:\" and shortly in a stound\nHe told to Alla how this child was found.\n\n\"But God wot,\" quoth this senator also,\n\"So virtuous a liver in all my life\nI never saw, as she, nor heard of mo'\nOf worldly woman, maiden, widow or wife:\nI dare well say she hadde lever a knife\nThroughout her breast, than be a woman wick',\nThere is no man could bring her to that prick.\n\nNow was this child as like unto Constance\nAs possible is a creature to be:\nThis Alla had the face in remembrance\nOf Dame Constance, and thereon mused he,\nIf that the childe's mother were aught she\nThat was his wife; and privily he sight,\nAnd sped him from the table that he might.\n\n\"Parfay,\" thought he, \"phantom is in mine head.\nI ought to deem, of skilful judgement,\nThat in the salte sea my wife is dead.\"\nAnd afterward he made his argument,\n\"What wot I, if that Christ have hither sent\nMy wife by sea, as well as he her sent\nTo my country, from thennes that she went?\"\n\nAnd, after noon, home with the senator.\nWent Alla, for to see this wondrous chance.\nThis senator did Alla great honor,\nAnd hastily he sent after Constance:\nBut truste well, her liste not to dance.\nWhen that she wiste wherefore was that sond,\nUnneth upon her feet she mighte stand.\n\nWhen Alla saw his wife, fair he her gret,\nAnd wept, that it was ruthe for to see,\nFor at the firste look he on her set\nHe knew well verily that it was she:\nAnd she, for sorrow, as dumb stood as a tree:\nSo was her hearte shut in her distress,\nWhen she remember'd his unkindeness.\n\nTwice she swooned in his owen sight,\nHe wept and him excused piteously:\n\"Now God,\" quoth he, \"and all his hallows bright\nSo wisly on my soule have mercy,\nThat of your harm as guilteless am I,\nAs is Maurice my son, so like your face,\nElse may the fiend me fetch out of this place.\"\n\nLong was the sobbing and the bitter pain,\nEre that their woeful heartes mighte cease;\nGreat was the pity for to hear them plain,\nThrough whiche plaintes gan their woe increase.\nI pray you all my labour to release,\nI may not tell all their woe till to-morrow,\nI am so weary for to speak of sorrow.\n\nBut finally, when that the sooth is wist,\nThat Alla guiltless was of all her woe,\nI trow an hundred times have they kiss'd,\nAnd such a bliss is there betwixt them two,\nThat, save the joy that lasteth evermo',\nThere is none like, that any creature\nHath seen, or shall see, while the world may dure.\n\nThen prayed she her husband meekely\nIn the relief of her long piteous pine,\nThat he would pray her father specially,\nThat of his majesty he would incline\nTo vouchesafe some day with him to dine:\nShe pray'd him eke, that he should by no way\nUnto her father no word of her say.\n\nSome men would say, how that the child Maurice\nDid this message unto the emperor:\nBut, as I guess, Alla was not so nice,\nTo him that is so sovereign of honor\nAs he that is of Christian folk the flow'r,\nSend any child, but better 'tis to deem\nHe went himself; and so it may well seem.\n\nThis emperor hath granted gentilly\nTo come to dinner, as he him besought:\nAnd well rede I, he looked busily\nUpon this child, and on his daughter thought.\nAlla went to his inn, and as him ought\nArrayed for this feast in every wise,\nAs farforth as his cunning may suffice.\n\nThe morrow came, and Alla gan him dress,\nAnd eke his wife, the emperor to meet:\nAnd forth they rode in joy and in gladness,\nAnd when she saw her father in the street,\nShe lighted down and fell before his feet.\n\"Father,\" quoth she, \"your younge child Constance\nIs now full clean out of your remembrance.\n\n\"I am your daughter, your Constance,\" quoth she,\n\"That whilom ye have sent into Syrie;\nIt am I, father, that in the salt sea\nWas put alone, and damned for to die.\nNow, goode father, I you mercy cry,\nSend me no more into none heatheness,\nBut thank my lord here of his kindeness.\"\n\nWho can the piteous joye tellen all,\nBetwixt them three, since they be thus y-met?\nBut of my tale make an end I shall,\nThe day goes fast, I will no longer let.\nThese gladde folk to dinner be y-set;\nIn joy and bliss at meat I let them dwell,\nA thousand fold well more than I can tell.\n\nThis child Maurice was since then emperor\nMade by the Pope, and lived Christianly,\nTo Christe's Churche did he great honor:\nBut I let all his story passe by,\nOf Constance is my tale especially,\nIn the olde Roman gestes men may find\nMaurice's life, I bear it not in mind.\n\nThis King Alla, when he his time sey,\nWith his Constance, his holy wife so sweet,\nTo England are they come the righte way,\nWhere they did live in joy and in quiet.\nBut little while it lasted, I you hete,\nJoy of this world for time will not abide,\nFrom day to night it changeth as the tide.\n\nWho liv'd ever in such delight one day,\nThat him not moved either conscience,\nOr ire, or talent, or some kind affray,\nEnvy, or pride, or passion, or offence?\nI say but for this ende this sentence,\nThat little while in joy or in pleasance\nLasted the bliss of Alla with Constance.\n\nFor death, that takes of high and low his rent,\nWhen passed was a year, even as I guess,\nOut of this world this King Alla he hent,\nFor whom Constance had full great heaviness.\nNow let us pray that God his soule bless:\nAnd Dame Constance, finally to say,\nToward the town of Rome went her way.\n\nTo Rome is come this holy creature,\nAnd findeth there her friendes whole and sound:\nNow is she scaped all her aventure:\nAnd when that she her father hath y-found,\nDown on her knees falleth she to ground,\nWeeping for tenderness in hearte blithe\nShe herieth God an hundred thousand sithe.\n\nIn virtue and in holy almes-deed\nThey liven all, and ne'er asunder wend;\nTill death departeth them, this life they lead:\nAnd fare now well, my tale is at an end\nNow Jesus Christ, that of his might may send\nJoy after woe, govern us in his grace\nAnd keep us alle that be in this place.",
+      "source": {
+        "name": "Geoffrey Chaucer · PoetryDB",
+        "url": "https://poetrydb.org/title/The%20Canterbury%20Tales%3A%20The%20Man%20of%20Law's%20Tale",
+        "trustTier": "community",
+        "author": "Geoffrey Chaucer"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2026-12-30T16:08:56.144Z",
+      "hash": "2363329710156fd2"
+    },
+    {
+      "id": "art:si:ld1-1721734507487-1721734555824-0",
+      "type": "art",
+      "title": "Trochilidae",
+      "summary": "NMNH - Vertebrate Zoology - Birds Division · 1910s",
+      "body": "NMNH - Vertebrate Zoology - Birds Division\n1910s",
+      "image": {
+        "src": "data/images/764a41f04e49ce76.jpg",
+        "alt": "Trochilidae",
+        "credit": "NMNH - Vertebrate Zoology - Birds Division · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "http://n2t.net/ark:/65665/3d67a866e-b0cd-4ccb-a0cc-4f083f37d74f",
+        "trustTier": "encyclopedic",
+        "date": "1910s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "bird"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-30T16:08:54.835Z",
+      "hash": "925da1fc1538bc6a"
+    },
+    {
+      "id": "art:si:ld1-1643413457031-1643413479593-2",
+      "type": "art",
+      "title": "Lophornis ornata",
+      "summary": "NMNH - Vertebrate Zoology - Birds Division",
+      "body": "NMNH - Vertebrate Zoology - Birds Division",
+      "image": {
+        "src": "data/images/d34fa625323b870b.jpg",
+        "alt": "Lophornis ornata",
+        "credit": "NMNH - Vertebrate Zoology - Birds Division · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "http://n2t.net/ark:/65665/36277d113-3122-474d-ab75-23056631cefd",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "bird"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-30T16:08:54.835Z",
+      "hash": "18a524aebf399de1"
+    },
+    {
+      "id": "art:si:ld1-1643413142180-1643413157214-0",
+      "type": "art",
+      "title": "Amazilia versicolor",
+      "summary": "NMNH - Vertebrate Zoology - Birds Division · 1980s",
+      "body": "NMNH - Vertebrate Zoology - Birds Division\n1980s",
+      "image": {
+        "src": "data/images/f37976d3ec93f7d5.jpg",
+        "alt": "Amazilia versicolor",
+        "credit": "NMNH - Vertebrate Zoology - Birds Division · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "http://n2t.net/ark:/65665/324d416c8-0a12-4f09-b48d-413f3ba1ecb7",
+        "trustTier": "encyclopedic",
+        "date": "1980s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "bird"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2026-12-30T16:08:54.835Z",
+      "hash": "8e16a44590453942"
+    },
+    {
+      "id": "onthisday:12-30:2000:fb529451c116b69c",
+      "type": "history",
+      "title": "2000: Rizal Day bombings",
+      "summary": "A series of bombings around Metro Manila in the Philippines, killed 22 people and injured around 100 others.",
+      "body": "A series of bombings around Metro Manila in the Philippines, killed 22 people and injured around 100 others.",
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Rizal_Day_bombings",
+        "trustTier": "encyclopedic",
+        "date": "12-30"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-30T16:08:00.061Z",
+      "hash": "b84533cb9ecd4907",
+      "expires": "2027-01-02T16:08:00.061Z"
+    },
+    {
+      "id": "onthisday:12-30:2009:d4518d70ce6a6993",
+      "type": "history",
+      "title": "2009: 2009 Iranian pro-government rallies",
+      "summary": "Pro-government counter-demonstrators held rallies (pictured) in several Iranian cities in response to recent anti-government protests on the holy day of Ashura.",
+      "body": "Pro-government counter-demonstrators held rallies (pictured) in several Iranian cities in response to recent anti-government protests on the holy day of Ashura.",
+      "image": {
+        "src": "data/images/54f5a50f80da6390.jpg",
+        "alt": "2009 Iranian pro-government rallies",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/2009_Iranian_pro-government_rallies",
+        "trustTier": "encyclopedic",
+        "date": "12-30"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-30T16:08:00.061Z",
+      "hash": "773ef159b57efcd3",
+      "expires": "2027-01-02T16:08:00.061Z"
+    },
+    {
+      "id": "onthisday:12-30:2006:e71543a0f1aa164a",
+      "type": "history",
+      "title": "2006: MV Senopati Nusantara",
+      "summary": "The Indonesian ferry MV Senopati Nusantara sank in the Java Sea during a storm, killing at least 400 people.",
+      "body": "The Indonesian ferry MV Senopati Nusantara sank in the Java Sea during a storm, killing at least 400 people.",
+      "image": {
+        "src": "data/images/007b7ed2f8a984d0.jpg",
+        "alt": "MV Senopati Nusantara",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/MV_Senopati_Nusantara",
+        "trustTier": "encyclopedic",
+        "date": "12-30"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-30T16:08:00.061Z",
+      "hash": "4bc5228db258f722",
+      "expires": "2027-01-02T16:08:00.061Z"
+    },
+    {
+      "id": "wikipedia:25584321",
+      "type": "wiki",
+      "title": "Feliks Rajmund Podkóliński",
+      "summary": "Feliks Rajmund Podkóliński was a Polish physician and soldier, active in World War I. He was also chief physician of the Evangelical Hospital in Warsaw.",
+      "body": "Feliks Rajmund Podkóliński was a Polish physician and soldier, active in World War I. He was also chief physician of the Evangelical Hospital in Warsaw.",
+      "image": {
+        "src": "data/images/85aa8bd6b3d25d85.jpg",
+        "alt": "Feliks Rajmund Podkóliński",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Feliks_Rajmund_Podk%C3%B3li%C5%84ski",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-30T16:08:00.046Z",
+      "hash": "10b7fa678e72f8c1"
+    },
+    {
+      "id": "wikipedia:7139693",
+      "type": "wiki",
+      "title": "Twelve Apostles of Ireland",
+      "summary": "The Twelve Apostles of Ireland were twelve early Irish monastic saints of the sixth century who studied under St Finnian at his famous monastic school Clonard Abbey at Cluain-Eraird, now Clonard in County Meath.",
+      "body": "The Twelve Apostles of Ireland were twelve early Irish monastic saints of the sixth century who studied under St Finnian at his famous monastic school Clonard Abbey at Cluain-Eraird, now Clonard in County Meath.",
+      "image": {
+        "src": "data/images/c34bd1324513f55c.jpg",
+        "alt": "Twelve Apostles of Ireland",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Twelve_Apostles_of_Ireland",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-30T16:07:59.939Z",
+      "hash": "eb6cface2227e43d"
+    },
+    {
+      "id": "wikipedia:42347568",
+      "type": "wiki",
+      "title": "Robert Gibbes House",
+      "summary": "The Robert Gibbes House in Charleston, South Carolina, was built in the Adamesque style at least by the time Robert Gibbes, Jr. was occupying it in 1819, perhaps earlier.",
+      "body": "The Robert Gibbes House in Charleston, South Carolina, was built in the Adamesque style at least by the time Robert Gibbes, Jr. was occupying it in 1819, perhaps earlier.",
+      "image": {
+        "src": "data/images/939550c750b6cd9d.jpg",
+        "alt": "Robert Gibbes House",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_Gibbes_House",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-30T16:07:59.629Z",
+      "hash": "5d74ee325efebe8b"
+    },
+    {
+      "id": "wikipedia:24053052",
+      "type": "wiki",
+      "title": "Nezdřev",
+      "summary": "Nezdřev is a municipality and village in Plzeň-South District in the Plzeň Region of the Czech Republic. It has about 100 inhabitants.",
+      "body": "Nezdřev is a municipality and village in Plzeň-South District in the Plzeň Region of the Czech Republic. It has about 100 inhabitants.",
+      "image": {
+        "src": "data/images/c5aee8d3ff9002cb.jpg",
+        "alt": "Nezdřev",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nezd%C5%99ev",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2026-12-30T16:07:59.388Z",
+      "hash": "8458f7641d83bf0e"
+    },
     {
       "id": "chess:b22h6",
       "type": "chess",
@@ -11613,814 +12394,6 @@
       "fetchedAt": "2026-12-16T18:46:07.730Z",
       "hash": "e19492132aa231e2",
       "expires": "2027-03-16T18:46:07.730Z"
-    },
-    {
-      "id": "trivia:89157e62eead7ee0",
-      "type": "trivia",
-      "title": "In what year did William the Conqueror take control of England?",
-      "summary": "Is it: 1066 · 1205 · 901 · 1123?",
-      "body": "Answer: 1066.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "history"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:46:05.312Z",
-      "hash": "89157e62eead7ee0"
-    },
-    {
-      "id": "trivia:0a60a0d744c605e2",
-      "type": "trivia",
-      "title": "Which Beatle wrote and sang the song \"Why Don't We Do It in the Road\" after being inspired by seeing two monkeys copulating in the street?",
-      "summary": "Is it: Ringo · George · Paul · John?",
-      "body": "Answer: Paul.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "music"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:46:05.312Z",
-      "hash": "0a60a0d744c605e2"
-    },
-    {
-      "id": "trivia:46d7d73e8e54cf33",
-      "type": "trivia",
-      "title": "What country has had prime ministers named Eden, Major, Peel, Law, Brown and Heath?",
-      "summary": "Is it: United Kingdom · Canada · New Zealand · Australia?",
-      "body": "Answer: United Kingdom.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "general knowledge"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:46:05.312Z",
-      "hash": "46d7d73e8e54cf33"
-    },
-    {
-      "id": "trivia:f8bf4c4dda0b893e",
-      "type": "trivia",
-      "title": "Which country gifted the Statue of Liberty to the United States of America?",
-      "summary": "Is it: England · Spain · Germany · France?",
-      "body": "Answer: France.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "history"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:46:05.312Z",
-      "hash": "f8bf4c4dda0b893e"
-    },
-    {
-      "id": "comic:smbc:bb570a314ae5bfa4",
-      "type": "comic",
-      "title": "Hook",
-      "summary": "The monster is appalled.",
-      "image": {
-        "src": "data/images/6401f8f71a8184e8.webp",
-        "alt": "The monster is appalled.",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/hook-2",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Wed, 16 Dec 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-16T18:46:03.237Z",
-      "hash": "bb570a314ae5bfa4"
-    },
-    {
-      "id": "comic:xkcd:3244",
-      "type": "comic",
-      "title": "Pullback Drive",
-      "summary": "\"How does the spring not run out almost immediately?\" \"We pull it back REALLY far.\"",
-      "image": {
-        "src": "data/images/fe0f9684f8dbad6f.png",
-        "alt": "\"How does the spring not run out almost immediately?\" \"We pull it back REALLY far.\"",
-        "credit": "xkcd #3244 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/3244/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2026-05-11"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-16T18:46:03.033Z",
-      "hash": "a20a23ccad5ddb1d"
-    },
-    {
-      "id": "comic:xkcd:3338",
-      "type": "comic",
-      "title": "Internet Friends",
-      "summary": "Hello, internet friends.",
-      "image": {
-        "src": "data/images/8c326eb1d050447e.png",
-        "alt": "Hello, internet friends.",
-        "credit": "xkcd #3338 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/3338/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2026-12-16"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-16T18:46:02.824Z",
-      "hash": "6a692967406283d1"
-    },
-    {
-      "id": "craft:f0208b0183134b8c",
-      "type": "craft",
-      "title": "Take the Colossal Reader Survey and Enter to Win a $100 Colossal Shop Gift Card",
-      "summary": "It only takes one to two minutes to complete.",
-      "body": "It only takes one to two minutes to complete.",
-      "image": {
-        "src": "data/images/637d04e8aeafd9c5.jpg",
-        "alt": "Take the Colossal Reader Survey and Enter to Win a $100 Colossal Shop Gift Card",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/12/take-the-colossal-reader-survey-and-enter-to-win/",
-        "trustTier": "publication",
-        "author": "Colossal",
-        "date": "Wed, 16 Dec 2026 14:45:3"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "colossal"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:46:02.559Z",
-      "hash": "f0208b0183134b8c"
-    },
-    {
-      "id": "craft:25cb06b313ad43de",
-      "type": "craft",
-      "title": "Open Source Hardware Certifications for November 2026",
-      "summary": "In November, OSHWA added 41 new certifications, from poker chips to wearable health devices and everything in between. The post Open Source Hardware Certifications for November 2026 appeared first on Make: DIY Projects and Ideas for Makers.",
-      "body": "In November, OSHWA added 41 new certifications, from poker chips to wearable health devices and everything in between. The post Open Source Hardware Certifications for November 2026 appeared first on Make: DIY Projects and Ideas for Makers.",
-      "image": {
-        "src": "data/images/59d5f4a8a3403ea8.jpg",
-        "alt": "Open Source Hardware Certifications for November 2026",
-        "credit": "Make:"
-      },
-      "source": {
-        "name": "Make:",
-        "url": "https://makezine.com/article/technology/open-source/open-source-hardware-certifications-for-november-2026/",
-        "trustTier": "publication",
-        "author": "Sid Drmay",
-        "date": "Wed, 16 Dec 2026 18:19:4"
-      },
-      "tags": [
-        "making",
-        "diy",
-        "craft",
-        "maker news",
-        "open source",
-        "technology",
-        "nfc",
-        "open source hardware",
-        "oshwa"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:46:02.282Z",
-      "hash": "25cb06b313ad43de"
-    },
-    {
-      "id": "craft:0cd5ed4f04ee77a1",
-      "type": "craft",
-      "title": "Guide to Boards 2027: Back to Our Maker Roots",
-      "summary": "2027 is the year to pick up a once-loved dev board and send the market a message that the AI bubble won’t put you off building and making. The post Guide to Boards 2027: Back to Our Maker Roots appeared first on Make: DIY Projects and Ideas for Makers.",
-      "body": "2027 is the year to pick up a once-loved dev board and send the market a message that the AI bubble won’t put you off building and making. The post Guide to Boards 2027: Back to Our Maker Roots appeared first on Make: DIY Projects and Ideas for Makers.",
-      "image": {
-        "src": "data/images/407267450fb79969.jpg",
-        "alt": "Guide to Boards 2027: Back to Our Maker Roots",
-        "credit": "Make:"
-      },
-      "source": {
-        "name": "Make:",
-        "url": "https://makezine.com/article/technology/microcontrollers/guide-to-boards-2027-back-to-our-maker-roots/",
-        "trustTier": "publication",
-        "author": "Gareth Halfacree",
-        "date": "Wed, 16 Dec 2026 18:20:0"
-      },
-      "tags": [
-        "making",
-        "diy",
-        "craft",
-        "other boards",
-        "technology",
-        "arduino",
-        "board guide",
-        "bunnie huang",
-        "espressif",
-        "make99"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:46:02.282Z",
-      "hash": "0cd5ed4f04ee77a1"
-    },
-    {
-      "id": "word:d8157b09fd7c5f66",
-      "type": "word",
-      "title": "palimpsest",
-      "summary": "Noun: A manuscript or document that has been erased or scraped clean, for reuse of the paper, parchment, vellum, or other medium on which it was written.",
-      "body": "1. A manuscript or document that has been erased or scraped clean, for reuse of the paper, parchment, vellum, or other medium on which it was written.\n2. Monumental brasses that have been reused by engraving of the blank back side.\n3. Circular features believed to be lunar craters that have been obliterated by later volcanic activity.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/palimpsest",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:46:01.762Z",
-      "hash": "d8157b09fd7c5f66"
-    },
-    {
-      "id": "word:b1e57b21fb46da07",
-      "type": "word",
-      "title": "eudaimonia",
-      "summary": "Noun: Alternative form of Eudaimonia.",
-      "body": "1. Alternative form of Eudaimonia.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/eudaimonia",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:58.938Z",
-      "hash": "b1e57b21fb46da07"
-    },
-    {
-      "id": "quote:32b08f2e9d320af6",
-      "type": "quote",
-      "title": "“If you build the guts to do something, anything, then you better save enough to face the consequences.”",
-      "summary": "— Criss Jami",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Criss_Jami",
-        "trustTier": "community",
-        "author": "Criss Jami"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:58.609Z",
-      "hash": "32b08f2e9d320af6"
-    },
-    {
-      "id": "quote:0ed01a34f401a983",
-      "type": "quote",
-      "title": "“Wrong turns are as important as right turns. More important, sometimes.”",
-      "summary": "— Richard Bach",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Richard_Bach",
-        "trustTier": "community",
-        "author": "Richard Bach"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:58.609Z",
-      "hash": "0ed01a34f401a983"
-    },
-    {
-      "id": "quote:4bbe4560cc6ea375",
-      "type": "quote",
-      "title": "“The more something threatens your identity, the more you will avoid it.”",
-      "summary": "— Mark Manson",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Mark_Manson",
-        "trustTier": "community",
-        "author": "Mark Manson"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:58.609Z",
-      "hash": "4bbe4560cc6ea375"
-    },
-    {
-      "id": "book-review:c1264c2c533002d3",
-      "type": "book-review",
-      "title": "Gulliver in the House of Hermès",
-      "summary": "Could there be a connection between “Gulliver's Travels” and the Birkin bag? The post Gulliver in the House of Hermès appeared first on Public Books.",
-      "body": "Could there be a connection between “Gulliver's Travels” and the Birkin bag? The post Gulliver in the House of Hermès appeared first on Public Books.",
-      "source": {
-        "name": "Public Books",
-        "url": "https://www.publicbooks.org/gulliver-in-the-house-of-hermes/",
-        "trustTier": "publication",
-        "author": "Morgan Barry",
-        "date": "Wed, 16 Dec 2026 16:00:0"
-      },
-      "tags": [
-        "books",
-        "review",
-        "ideas",
-        "essays",
-        "consumerism",
-        "design",
-        "fashion",
-        "imperialism",
-        "literature",
-        "material culture"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:45:55.990Z",
-      "hash": "c1264c2c533002d3"
-    },
-    {
-      "id": "article:afdb6f079a11903c",
-      "type": "article",
-      "title": "AI Comes for Quantum Field Theory, Partially Solving...",
-      "summary": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem. “A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.”",
-      "body": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem. “A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.”",
-      "source": {
-        "name": "Kottke",
-        "url": "https://kottke.org/26/12/0050175-ai-comes-for-quantum-fiel",
-        "trustTier": "community",
-        "author": "Jason Kottke",
-        "date": "2026-12-16T17:44:00Z"
-      },
-      "tags": [
-        "curiosities",
-        "culture",
-        "design"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:45:47.382Z",
-      "hash": "afdb6f079a11903c"
-    },
-    {
-      "id": "article:d6a3b6974907d2bb",
-      "type": "article",
-      "title": "Why Your Holiday Memories Keep Changing",
-      "summary": "And how misremembering together can be a gift The post Why Your Holiday Memories Keep Changing appeared first on Nautilus.",
-      "body": "And how misremembering together can be a gift The post Why Your Holiday Memories Keep Changing appeared first on Nautilus.",
-      "image": {
-        "src": "data/images/a2ca34345c598586.jpg",
-        "alt": "Why Your Holiday Memories Keep Changing",
-        "credit": "Nautilus"
-      },
-      "source": {
-        "name": "Nautilus",
-        "url": "https://nautil.us/why-your-holiday-memories-keep-changing-1287668/",
-        "trustTier": "publication",
-        "author": "Gabrielle Principe",
-        "date": "Wed, 16 Dec 2026 15:00:0"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "nature",
-        "psychology"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:45:46.665Z",
-      "hash": "d6a3b6974907d2bb"
-    },
-    {
-      "id": "article:373f92775158e886",
-      "type": "article",
-      "title": "How to Be a Dragonfly: Notes on Living Through Transformation",
-      "summary": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side. We don’t choose what transforms us. We…",
-      "body": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side. We don’t choose what transforms us. We almost never know we are undergoing a fundamental change, until we see the stranger in the rearview mirror. True transformation is therefore the supreme act of unselfing. It cannot be willed, for the will is the servant of the self. It cannot be forestalled, for it has a will of… read article",
-      "image": {
-        "src": "data/images/e969747a99f532ef.jpg",
-        "alt": "How to Be a Dragonfly: Notes on Living Through Transformation",
-        "credit": "The Marginalian"
-      },
-      "source": {
-        "name": "The Marginalian",
-        "url": "https://www.themarginalian.org/2026/12/15/dragonfly/",
-        "trustTier": "publication",
-        "author": "Maria Popova",
-        "date": "Wed, 16 Dec 2026 00:27:1"
-      },
-      "tags": [
-        "ideas",
-        "literature",
-        "art",
-        "philosophy",
-        "culture",
-        "science",
-        "brooke williams"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:45:46.157Z",
-      "hash": "373f92775158e886"
-    },
-    {
-      "id": "article:89b39154b3a1eb65",
-      "type": "article",
-      "title": "The Trouble with Love (and What to Do About It)",
-      "summary": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of…",
-      "body": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of generations to come with their art and their ideas about life. We call them the Romantics, keep quoting their poems in our vows and keep paging through their textbook for suffering. Pulsating through our culture as unexamined dogma is their idea that there is a hierarchy of the affections and that……",
-      "image": {
-        "src": "data/images/1c94a2e92344544b.jpg",
-        "alt": "The Trouble with Love (and What to Do About It)",
-        "credit": "The Marginalian"
-      },
-      "source": {
-        "name": "The Marginalian",
-        "url": "https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/",
-        "trustTier": "publication",
-        "author": "Maria Popova",
-        "date": "Tue, 15 Dec 2026 15:25:4"
-      },
-      "tags": [
-        "ideas",
-        "literature",
-        "art",
-        "philosophy",
-        "culture",
-        "psychology",
-        "books",
-        "fernando pessoa",
-        "love"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:45:46.157Z",
-      "hash": "89b39154b3a1eb65"
-    },
-    {
-      "id": "article:767451045ada3dd1",
-      "type": "article",
-      "title": "Wednesday assorted links",
-      "summary": "1. Has Tom Whitwell become less interesting? 2. Greatest classical music written during WWII? I’ll say Ludus Tonalis, or Prokofiev sonata #7. For popular music maybe it is Kern-Hammerstein “All the Things You Are,” from October 1939? 3. Which universities are now receiving more federal funding?…",
-      "body": "1. Has Tom Whitwell become less interesting? 2. Greatest classical music written during WWII? I’ll say Ludus Tonalis, or Prokofiev sonata #7. For popular music maybe it is Kern-Hammerstein “All the Things You Are,” from October 1939? 3. Which universities are now receiving more federal funding? (NYT) 4. The dominant research fields in economics are […] The post Wednesday assorted links appeared first on Marginal REVOLUTION.",
-      "source": {
-        "name": "Marginal Revolution",
-        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584",
-        "trustTier": "community",
-        "author": "Tyler Cowen",
-        "date": "Wed, 16 Dec 2026 16:50:4"
-      },
-      "tags": [
-        "economics",
-        "ideas",
-        "blog"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:45:43.781Z",
-      "hash": "767451045ada3dd1"
-    },
-    {
-      "id": "greek:0333963034ce697f",
-      "type": "greek",
-      "title": "ἀγάπη",
-      "summary": "ἀγάπη — “love” · noun",
-      "body": "Note: ἡ ἀγάπη\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CE%B3%CE%AC%CF%80%CE%B7#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_fem_1st"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:42.411Z",
-      "hash": "0333963034ce697f"
-    },
-    {
-      "id": "greek:fd18039c95c245aa",
-      "type": "greek",
-      "title": "λόγος",
-      "summary": "λόγος — “word” · noun",
-      "body": "Note: ὁ λόγος; also \"message, reason, account\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%BB%CF%8C%CE%B3%CE%BF%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_masc_2nd"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:42.411Z",
-      "hash": "fd18039c95c245aa"
-    },
-    {
-      "id": "poetry:20d88a5283851c97",
-      "type": "poem",
-      "title": "The Thrush",
-      "summary": "WHEN Winter's ahead,\nWhat can you read in November\nThat you read in April\nWhen Winter's dead?",
-      "body": "WHEN Winter's ahead,\nWhat can you read in November\nThat you read in April\nWhen Winter's dead?\n\nI hear the thrush, and I see\nHim alone at the end of the lane\nNear the bare poplar's tip,\nSinging continuously.\n\nIs it more that you know\nThan that, even as in April,\nSo in November,\nWinter is gone that must go?\n\nOr is all your lore\nNot to call November November,\nAnd April April,\nAnd Winter Winter--no more?\n\nBut I know the months all,\nAnd their sweet names, April,\nMay and June and October,\nAs you call and call\n\nI must remember\nWhat died into April\nAnd consider what will be born\nOf a fair November;\n\nAnd April I love for what\nIt was born of, and November\nFor what it will die in,\nWhat they are and what they are not,\n\nWhile you love what is kind,\nWhat you can sing in\nAnd love and forget in\nAll that's ahead and behind.",
-      "source": {
-        "name": "Edward Thomas · PoetryDB",
-        "url": "https://poetrydb.org/title/The%20Thrush",
-        "trustTier": "community",
-        "author": "Edward Thomas"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-16T18:45:42.410Z",
-      "hash": "20d88a5283851c97"
-    },
-    {
-      "id": "art:si:ld1-1643399857816-1643399861719-0",
-      "type": "art",
-      "title": "Standing Female Nude",
-      "summary": "Hirshhorn Museum and Sculpture Garden · 1900s · Sculpture",
-      "body": "Hirshhorn Museum and Sculpture Garden\n1900s · Sculpture",
-      "image": {
-        "src": "data/images/ef9c37c74e66b24a.jpg",
-        "alt": "Standing Female Nude",
-        "credit": "Hirshhorn Museum and Sculpture Garden · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_72.210",
-        "trustTier": "encyclopedic",
-        "date": "1900s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "sculpture"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-16T18:45:41.543Z",
-      "hash": "b251edd3134ef9eb"
-    },
-    {
-      "id": "art:si:ld1-1643399857816-1643399862407-0",
-      "type": "art",
-      "title": "Crouching Woman",
-      "summary": "Hirshhorn Museum and Sculpture Garden · 1880s · Sculpture",
-      "body": "Hirshhorn Museum and Sculpture Garden\n1880s · Sculpture",
-      "image": {
-        "src": "data/images/5dacf5a5792625e2.jpg",
-        "alt": "Crouching Woman",
-        "credit": "Hirshhorn Museum and Sculpture Garden · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_66.4342",
-        "trustTier": "encyclopedic",
-        "date": "1880s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "sculpture"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-16T18:45:41.543Z",
-      "hash": "b106fa37b119cfb1"
-    },
-    {
-      "id": "art:si:ld1-1643399857816-1643399861693-1",
-      "type": "art",
-      "title": "Full-Length Figure of Mrs. Thomas Eakins",
-      "summary": "Hirshhorn Museum and Sculpture Garden · 1890s · Sculpture",
-      "body": "Hirshhorn Museum and Sculpture Garden\n1890s · Sculpture",
-      "image": {
-        "src": "data/images/c3c6aa5ca98fff72.jpg",
-        "alt": "Full-Length Figure of Mrs. Thomas Eakins",
-        "credit": "Hirshhorn Museum and Sculpture Garden · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_66.3754",
-        "trustTier": "encyclopedic",
-        "date": "1890s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "sculpture"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-16T18:45:41.543Z",
-      "hash": "b19e0e98ebd34339"
-    },
-    {
-      "id": "onthisday:12-16:1930:b76704c9fe083f1c",
-      "type": "history",
-      "title": "1930: Herman Lamm",
-      "summary": "German-American gangster Herman Lamm killed himself during a botched robbery attempt in Clinton, Indiana, to avoid being captured by police.",
-      "body": "German-American gangster Herman Lamm killed himself during a botched robbery attempt in Clinton, Indiana, to avoid being captured by police.",
-      "image": {
-        "src": "data/images/e807dad70d317cf2.jpg",
-        "alt": "Herman Lamm",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Herman_Lamm",
-        "trustTier": "encyclopedic",
-        "date": "12-16"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:12.531Z",
-      "hash": "c05146e76a786f40",
-      "expires": "2026-12-19T18:45:12.531Z"
-    },
-    {
-      "id": "onthisday:12-16:1914:4e36c8d007882752",
-      "type": "history",
-      "title": "1914: World War I",
-      "summary": "First World War: The Imperial German Navy attacked ports in northern England, resulting in hundreds of civilian casualties.",
-      "body": "First World War: The Imperial German Navy attacked ports in northern England, resulting in hundreds of civilian casualties.",
-      "image": {
-        "src": "data/images/37fd173e52361e38.jpg",
-        "alt": "World War I",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/World_War_I",
-        "trustTier": "encyclopedic",
-        "date": "12-16"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:12.531Z",
-      "hash": "cf2e862031fa753a",
-      "expires": "2026-12-19T18:45:12.531Z"
-    },
-    {
-      "id": "onthisday:12-16:1740:bfa31b9bd30a0a28",
-      "type": "history",
-      "title": "1740: Frederick the Great",
-      "summary": "Prussian forces, led by Frederick the Great, moved into the Habsburg region of Silesia, starting the First Silesian War.",
-      "body": "Prussian forces, led by Frederick the Great, moved into the Habsburg region of Silesia, starting the First Silesian War.",
-      "image": {
-        "src": "data/images/ded0817e43b2c97b.jpg",
-        "alt": "Frederick the Great",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Frederick_the_Great",
-        "trustTier": "encyclopedic",
-        "date": "12-16"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:12.531Z",
-      "hash": "7cebdc8cad7f16b7",
-      "expires": "2026-12-19T18:45:12.531Z"
-    },
-    {
-      "id": "wikipedia:44015127",
-      "type": "wiki",
-      "title": "Evert Huttunen",
-      "summary": "Evert Johan Valdemar Huttunen was a Finnish journalist and politician. He was a member of the Parliament of Finland from 1916 until his death in 1924, representing the Social Democratic Party of Finland (SDP). He did not take part in the Finnish Civil War, maintaining a neutral attitude.",
-      "body": "Evert Johan Valdemar Huttunen was a Finnish journalist and politician. He was a member of the Parliament of Finland from 1916 until his death in 1924, representing the Social Democratic Party of Finland (SDP). He did not take part in the Finnish Civil War, maintaining a neutral attitude.",
-      "image": {
-        "src": "data/images/3a03a56c396a6577.jpg",
-        "alt": "Evert Huttunen",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Evert_Huttunen",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-16T18:45:12.479Z",
-      "hash": "e3674a99c06810e2"
     },
     {
       "id": "curated:handwriting-beats-typing",

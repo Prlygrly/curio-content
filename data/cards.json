@@ -1,7 +1,789 @@
 {
-  "generatedAt": "2026-12-31T16:08:46.549Z",
+  "generatedAt": "2027-01-01T16:30:01.037Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:XNDYY",
+      "type": "chess",
+      "title": "White to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 1915. Find the best line for white.",
+      "body": "Solution, from → to: b2→b3, c4→c5, b3→b4, c5→c4, d7→d3. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "8/p2Q1pp1/1p2p2p/4q3/2k5/P6P/KPP5/8 w - - 1 1",
+        "lastMove": "b5c4"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/XNDYY",
+        "trustTier": "community",
+        "date": "Fri, 01 Jan 2027"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "long",
+        "matein3",
+        "endgame",
+        "queenendgame"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2027-01-01T16:29:57.019Z",
+      "hash": "746c727121374834"
+    },
+    {
+      "id": "game:e999cbac0979b893",
+      "type": "game",
+      "title": "Bryant Francis' top 10 games of 2026",
+      "summary": "Mature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.",
+      "body": "Mature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.",
+      "image": {
+        "src": "data/images/f514caa18066267f.jpg",
+        "alt": "Bryant Francis' top 10 games of 2026",
+        "credit": "Game Developer"
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
+        "trustTier": "publication",
+        "author": "Bryant Francis",
+        "date": "Thu, 31 Dec 2026 23:19:2"
+      },
+      "tags": [
+        "game design",
+        "games",
+        "industry"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-01T16:29:56.610Z",
+      "hash": "e999cbac0979b893",
+      "expires": "2027-04-01T16:29:56.610Z"
+    },
+    {
+      "id": "trivia:62f7140f73d312c6",
+      "type": "trivia",
+      "title": "The US emergency hotline is 911 because of the September 11th terrorist attacks.",
+      "summary": "True — or false?",
+      "body": "Answer: False.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "general knowledge"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-01T16:29:54.312Z",
+      "hash": "62f7140f73d312c6"
+    },
+    {
+      "id": "trivia:dc8fe2487627c8b1",
+      "type": "trivia",
+      "title": "What is largely considered the precursor to the USB format?",
+      "summary": "Is it: PCIe · SVGA · FireWire · PS/2?",
+      "body": "Answer: PS/2.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "computers"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-01T16:29:54.312Z",
+      "hash": "dc8fe2487627c8b1"
+    },
+    {
+      "id": "trivia:7d88ef249cd537a3",
+      "type": "trivia",
+      "title": "Who is the founder and leader of industrial rock band, 'Nine Inch Nails'?",
+      "summary": "Is it: Robin Finck · Josh Homme · Marilyn Manson · Trent Reznor?",
+      "body": "Answer: Trent Reznor.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "music"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-01T16:29:54.312Z",
+      "hash": "7d88ef249cd537a3"
+    },
+    {
+      "id": "trivia:80ded8f5c0a14602",
+      "type": "trivia",
+      "title": "In the game \"The Sims\", how many Simoleons does each family start with?",
+      "summary": "Is it: 15,000 · 20,000 · 25,000 · 10,000?",
+      "body": "Answer: 20,000.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "video games"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2027-01-01T16:29:54.312Z",
+      "hash": "80ded8f5c0a14602"
+    },
+    {
+      "id": "comic:smbc:6744d28951d1c2ee",
+      "type": "comic",
+      "title": "Hero",
+      "summary": "Grant me that it's clever the way he enters by going up then coming right back down.",
+      "image": {
+        "src": "data/images/91e916bcf3c21601.webp",
+        "alt": "Grant me that it's clever the way he enters by going up then coming right back down.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/hero",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Thu, 31 Dec 2026"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2027-01-01T16:29:52.951Z",
+      "hash": "6744d28951d1c2ee"
+    },
+    {
+      "id": "comic:xkcd:2083",
+      "type": "comic",
+      "title": "Laptop Issues",
+      "summary": "Hang on, we got a call from the feds. They say we can do whatever with him, but the EPA doesn't want that laptop in the ocean. They're sending a team.",
+      "image": {
+        "src": "data/images/ebe1a7767d88b6ab.png",
+        "alt": "Hang on, we got a call from the feds. They say we can do whatever with him, but the EPA doesn't want that laptop in the ocean. They're sending a team.",
+        "credit": "xkcd #2083 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/2083/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2018-12-10"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2027-01-01T16:29:52.695Z",
+      "hash": "b66a3d238a1a4a2d"
+    },
+    {
+      "id": "word:b1e57b21fb46da07",
+      "type": "word",
+      "title": "eudaimonia",
+      "summary": "Noun: Alternative form of Eudaimonia.",
+      "body": "1. Alternative form of Eudaimonia.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/eudaimonia",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:29:51.910Z",
+      "hash": "b1e57b21fb46da07"
+    },
+    {
+      "id": "word:877559c5a4f1ea79",
+      "type": "word",
+      "title": "ethereal",
+      "summary": "Adjective: Pertaining to the presupposition of an invisible air-like element permeating all of space, or to the higher regions beyond the earth or beyond the atmosphere.",
+      "body": "1. Pertaining to the presupposition of an invisible air-like element permeating all of space, or to the higher regions beyond the earth or beyond the atmosphere.\n2. Pertaining to the immaterial realm, as symbolically represented by, or (in earlier epochs) conflated with, such atmospheric and extra-atmospheric concepts.\n3. Consisting of ether; hence, exceedingly light or airy; tenuous; spiritlike; characterized by extreme delicacy, as form, manner, thought, etc.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/ethereal",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Adjective"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:29:51.397Z",
+      "hash": "877559c5a4f1ea79"
+    },
+    {
+      "id": "quote:bdb6987b412966df",
+      "type": "quote",
+      "title": "“I've always tried to go a step past wherever people expected me to end up.”",
+      "summary": "— Beverly Sills",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Beverly_Sills",
+        "trustTier": "community",
+        "author": "Beverly Sills"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:29:50.455Z",
+      "hash": "bdb6987b412966df"
+    },
+    {
+      "id": "quote:7fcfd30b143c575d",
+      "type": "quote",
+      "title": "“The secret to success is to know something nobody else knows.”",
+      "summary": "— David Brinkley",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/David_Brinkley",
+        "trustTier": "community",
+        "author": "David Brinkley"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:29:50.455Z",
+      "hash": "7fcfd30b143c575d"
+    },
+    {
+      "id": "quote:74f2c2f80ff7eb79",
+      "type": "quote",
+      "title": "“Courage is found in unlikely places.”",
+      "summary": "— J.R.R. Tolkien",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/J.R.R._Tolkien",
+        "trustTier": "community",
+        "author": "J.R.R. Tolkien"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:29:50.455Z",
+      "hash": "74f2c2f80ff7eb79"
+    },
+    {
+      "id": "article:a1d9fdf7e52958ac",
+      "type": "article",
+      "title": "Out Now: Low-tech Magazine Volume IV",
+      "summary": "Image: Low-tech Magazine Volume IV (2022-2026). Photo: Juliette Demaret. Low-tech Magazine presents the fourth volume in the chronological book series. It contains twenty articles that were published online between 2022 and 2026. Three earlier volumes collect articles written and published online…",
+      "body": "Image: Low-tech Magazine Volume IV (2022-2026). Photo: Juliette Demaret. Low-tech Magazine presents the fourth volume in the chronological book series. It contains twenty articles that were published online between 2022 and 2026. Three earlier volumes collect articles written and published online between 2007 and 2021, which are also bundled in the &ldquo;Compressed Edition&rdquo;. This new volume is a bit different from the earlier books: eight of the articles are DIY guides or manuals, and we have grouped them together in the second part of the book. This volume covers the period that…",
+      "image": {
+        "src": "data/images/136a0ca50b519ad9.png",
+        "alt": "Out Now: Low-tech Magazine Volume IV",
+        "credit": "Low-Tech Magazine"
+      },
+      "source": {
+        "name": "Low-Tech Magazine",
+        "url": "https://solar.lowtechmagazine.com/2026/09/out-now-low-tech-magazine-volume-iv/",
+        "trustTier": "publication",
+        "date": "Thu, 24 Sep 2026 00:00:0"
+      },
+      "tags": [
+        "technology",
+        "sustainability",
+        "history"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-01T16:29:47.030Z",
+      "hash": "a1d9fdf7e52958ac"
+    },
+    {
+      "id": "article:ba9851b2e6b8b70a",
+      "type": "article",
+      "title": "Good AI predictions",
+      "summary": "That's I.J. Good in the early 1960s, with \"Speculations Concerning the First Ultraintelligent Machine\". It starts this way: The survival of man depends on the early construction of an ultraintelligent machine. In order to design an nltraintelligent machine we need to understand more about the…",
+      "body": "That's I.J. Good in the early 1960s, with \"Speculations Concerning the First Ultraintelligent Machine\". It starts this way: The survival of man depends on the early construction of an ultraintelligent machine. In order to design an nltraintelligent machine we need to understand more about the human brain or human thought or both. In the following […]",
+      "source": {
+        "name": "Language Log",
+        "url": "https://languagelog.ldc.upenn.edu/nll/?p=74768&utm_source=rss&utm_medium=rss&utm_campaign=good-ai-predictions",
+        "trustTier": "community",
+        "author": "Mark Liberman",
+        "date": "Wed, 16 Dec 2026 13:08:5"
+      },
+      "tags": [
+        "linguistics",
+        "language",
+        "artificial intelligence"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-01T16:29:46.325Z",
+      "hash": "ba9851b2e6b8b70a"
+    },
+    {
+      "id": "article:396866de2445a874",
+      "type": "article",
+      "title": "Slow Week",
+      "summary": "Hey folks, just a short note to let you know that the site is going to be pretty light this week. I’m spending some time with my family over the holidays. I’ll be back full force the first week of January. In the meantime, did you do anything fun/interesting/weird for the holidays?…",
+      "body": "Hey folks, just a short note to let you know that the site is going to be pretty light this week. I’m spending some time with my family over the holidays. I’ll be back full force the first week of January. In the meantime, did you do anything fun/interesting/weird for the holidays? Read/watch/listen to anything good? Tags: kottke.org",
+      "source": {
+        "name": "Kottke",
+        "url": "https://kottke.org/26/12/slow-week",
+        "trustTier": "community",
+        "author": "Jason Kottke",
+        "date": "2026-12-29T14:30:00Z"
+      },
+      "tags": [
+        "curiosities",
+        "culture",
+        "design"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-01T16:29:44.369Z",
+      "hash": "396866de2445a874"
+    },
+    {
+      "id": "article:781a14a6fe72e2d7",
+      "type": "article",
+      "title": "Five Theories for When Babies First Become Aware",
+      "summary": "Infant zombie, big bang, or rollercoaster? The post Five Theories for When Babies First Become Aware appeared first on Nautilus.",
+      "body": "Infant zombie, big bang, or rollercoaster? The post Five Theories for When Babies First Become Aware appeared first on Nautilus.",
+      "image": {
+        "src": "data/images/ee44840fa1400a9c.jpg",
+        "alt": "Five Theories for When Babies First Become Aware",
+        "credit": "Nautilus"
+      },
+      "source": {
+        "name": "Nautilus",
+        "url": "https://nautil.us/five-theories-for-when-babies-first-become-aware-1288117/",
+        "trustTier": "publication",
+        "author": "Kristen French",
+        "date": "Fri, 01 Jan 2027 15:00:0"
+      },
+      "tags": [
+        "science",
+        "ideas",
+        "nature",
+        "neuroscience"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-01T16:29:43.579Z",
+      "hash": "781a14a6fe72e2d7"
+    },
+    {
+      "id": "article:1b59a26b5e3e2f26",
+      "type": "article",
+      "title": "The Silo House in Berlin, Germany",
+      "summary": "The Moabiter Stadtgarten opened in 2012. Built on parts of the decommissioned Moabit freight yard, the former industrial site was transformed into an urban gem. In this place, the boundaries between public park, contemporary art, community garden—as a reinvention of the traditional allotment…",
+      "body": "The Moabiter Stadtgarten opened in 2012. Built on parts of the decommissioned Moabit freight yard, the former industrial site was transformed into an urban gem. In this place, the boundaries between public park, contemporary art, community garden—as a reinvention of the traditional allotment garden—and local recreation area blur. The Moabiter Stadtgarten is not a classic municipal green space, but a walk-in experimental ground. Its architectural and conceptual heart is the ZK/U – Center for Art and Urbanistics – which resides here in a former freight depot building. For the little ones, the…",
+      "image": {
+        "src": "data/images/cacfb5eb23c2c02c.jpg",
+        "alt": "The Silo House in Berlin, Germany",
+        "credit": "Atlas Obscura"
+      },
+      "source": {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/the-silo-house",
+        "trustTier": "publication",
+        "date": "Thu, 31 Dec 2026 12:00:0"
+      },
+      "tags": [
+        "curiosities",
+        "places",
+        "history",
+        "houses",
+        "parks",
+        "gardens"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-01T16:29:42.506Z",
+      "hash": "1b59a26b5e3e2f26"
+    },
+    {
+      "id": "greek:e41ea3017c23bcd8",
+      "type": "greek",
+      "title": "εἰμί",
+      "summary": "εἰμί — “I am” · verb",
+      "body": "Note: irregular; 3sg ἐστίν; learn paradigm early\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%CE%B5%E1%BC%B0%CE%BC%CE%AF#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "verb"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:29:40.405Z",
+      "hash": "e41ea3017c23bcd8"
+    },
+    {
+      "id": "greek:0333963034ce697f",
+      "type": "greek",
+      "title": "ἀγάπη",
+      "summary": "ἀγάπη — “love” · noun",
+      "body": "Note: ἡ ἀγάπη\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CE%B3%CE%AC%CF%80%CE%B7#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "noun",
+        "noun_fem_1st"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:29:40.405Z",
+      "hash": "0333963034ce697f"
+    },
+    {
+      "id": "poetry:945321a069e03291",
+      "type": "poem",
+      "title": "The Two Spirits: An Allegory",
+      "summary": "FIRST SPIRIT:\nO thou, who plumed with strong desire\nWouldst float above the earth, beware!\nA Shadow tracks thy flight of fire--",
+      "body": "FIRST SPIRIT:\nO thou, who plumed with strong desire\nWouldst float above the earth, beware!\nA Shadow tracks thy flight of fire--\nNight is coming!\nBright are the regions of the air,\nAnd among the winds and beams\nIt were delight to wander there--\nNight is coming!\n\nSECOND SPIRIT:\nThe deathless stars are bright above;\nIf I would cross the shade of night,\nWithin my heart is the lamp of love,\nAnd that is day!\nAnd the moon will smile with gentle light\nOn my golden plumes where'er they move;\nThe meteors will linger round my flight,\nAnd make night day.\n\nFIRST SPIRIT:\nBut if the whirlwinds of darkness waken\nHail, and lightning, and stormy rain;\nSee, the bounds of the air are shaken--\nNight is coming!\nThe red swift clouds of the hurricane\nYon declining sun have overtaken,\nThe clash of the hail sweeps over the plain--\nNight is coming!\n\nSECOND SPIRIT:\nI see the light, and I hear the sound;\nI'll sail on the flood of the tempest dark\nWith the calm within and the light around\nWhich makes night day:\nAnd thou, when the gloom is deep and stark,\nLook from thy dull earth, slumber-bound,\nMy moon-like flight thou then mayst mark\nOn high, far away.\n\n...\n\nSome say there is a precipice\nWhere one vast pine is frozen to ruin\nO'er piles of snow and chasms of ice\nMid Alpine mountains;\nAnd that the languid storm pursuing\nThat winged shape, for ever flies\nRound those hoar branches, aye renewing\nIts aery fountains.\n\nSome say when nights are dry and clear,\nAnd the death-dews sleep on the morass,\nSweet whispers are heard by the traveller,\nWhich make night day:\nAnd a silver shape like his early love doth pass\nUpborne by her wild and glittering hair,\nAnd when he awakes on the fragrant grass,\nHe finds night day.",
+      "source": {
+        "name": "Percy Bysshe Shelley · PoetryDB",
+        "url": "https://poetrydb.org/title/The%20Two%20Spirits%3A%20An%20Allegory",
+        "trustTier": "community",
+        "author": "Percy Bysshe Shelley"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-01T16:29:40.404Z",
+      "hash": "945321a069e03291"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399949071-0",
+      "type": "art",
+      "title": "Frieze",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1910s · Friezes (ornamental areas)",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1910s · Friezes (ornamental areas)",
+      "image": {
+        "src": "data/images/4c06ca9878c21a5d.jpg",
+        "alt": "Frieze",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/161070",
+        "trustTier": "encyclopedic",
+        "date": "1910s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "flower",
+        "friezes (ornamental areas)"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2027-01-01T16:29:39.205Z",
+      "hash": "a3cb07aa01f5dd03"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399940099-0",
+      "type": "art",
+      "title": "Design for Wallpaper and Textiles: Flowers",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1800s · Design drawings",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1800s · Design drawings",
+      "image": {
+        "src": "data/images/5c2542bd7a57033d.jpg",
+        "alt": "Design for Wallpaper and Textiles: Flowers",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/141196",
+        "trustTier": "encyclopedic",
+        "date": "1800s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "flower",
+        "design drawings"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2027-01-01T16:29:39.205Z",
+      "hash": "fadfc212ba54bcc7"
+    },
+    {
+      "id": "art:si:ld1-1643399887910-1643399940095-0",
+      "type": "art",
+      "title": "Design for Wallpaper and Textiles: Flowers",
+      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1800s · Design drawings",
+      "body": "Cooper Hewitt, Smithsonian Design Museum\n1800s · Design drawings",
+      "image": {
+        "src": "data/images/5097e42c281f1bae.jpg",
+        "alt": "Design for Wallpaper and Textiles: Flowers",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
+      },
+      "source": {
+        "name": "Smithsonian Open Access",
+        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/141188",
+        "trustTier": "encyclopedic",
+        "date": "1800s"
+      },
+      "tags": [
+        "art",
+        "museum",
+        "smithsonian",
+        "flower",
+        "design drawings"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2027-01-01T16:29:39.205Z",
+      "hash": "2c766eb32d2eafa2"
+    },
+    {
+      "id": "onthisday:01-01:2019:f6e0bc64af2c1196",
+      "type": "history",
+      "title": "2019: NASA",
+      "summary": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
+      "body": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
+      "image": {
+        "src": "data/images/7ce382406be96a22.png",
+        "alt": "NASA",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/NASA",
+        "trustTier": "encyclopedic",
+        "date": "01-01"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:28:55.834Z",
+      "hash": "a4a94e702481e302",
+      "expires": "2027-01-04T16:28:55.834Z"
+    },
+    {
+      "id": "onthisday:01-01:1945:8ad1ee27d5fcd67a",
+      "type": "history",
+      "title": "1945: World War II",
+      "summary": "Second World War: The Luftwaffe launched Operation Bodenplatte in an attempt to cripple Allied air forces in the Low Countries.",
+      "body": "Second World War: The Luftwaffe launched Operation Bodenplatte in an attempt to cripple Allied air forces in the Low Countries.",
+      "image": {
+        "src": "data/images/70964c7afc601aa9.jpg",
+        "alt": "World War II",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/World_War_II",
+        "trustTier": "encyclopedic",
+        "date": "01-01"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:28:55.834Z",
+      "hash": "002e643755091c7c",
+      "expires": "2027-01-04T16:28:55.834Z"
+    },
+    {
+      "id": "onthisday:01-01:1945:eabbdf5bd0f0adf2",
+      "type": "history",
+      "title": "1945: World War II",
+      "summary": "World War II: In retaliation for the massacre of captured Americans by Waffen SS soldiers, U.S. Army personnel killed an estimated 80 Wehrmacht prisoners near Chenogne, Belgium.",
+      "body": "World War II: In retaliation for the massacre of captured Americans by Waffen SS soldiers, U.S. Army personnel killed an estimated 80 Wehrmacht prisoners near Chenogne, Belgium.",
+      "image": {
+        "src": "data/images/70964c7afc601aa9.jpg",
+        "alt": "World War II",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/World_War_II",
+        "trustTier": "encyclopedic",
+        "date": "01-01"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:28:55.834Z",
+      "hash": "9a3ce8ab878e4265",
+      "expires": "2027-01-04T16:28:55.835Z"
+    },
+    {
+      "id": "wikipedia:64258780",
+      "type": "wiki",
+      "title": "Parker Jackson-Cartwright",
+      "summary": "Parker Ellington Jackson-Cartwright is an American professional basketball player for the New Zealand Breakers of the Australian National Basketball League (NBL). He played college basketball for the Arizona Wildcats.",
+      "body": "Parker Ellington Jackson-Cartwright is an American professional basketball player for the New Zealand Breakers of the Australian National Basketball League (NBL). He played college basketball for the Arizona Wildcats.",
+      "image": {
+        "src": "data/images/fb75be25524772cf.jpg",
+        "alt": "Parker Jackson-Cartwright",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parker_Jackson-Cartwright",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:28:55.790Z",
+      "hash": "c7c7f15aef72c240"
+    },
+    {
+      "id": "wikipedia:60069474",
+      "type": "wiki",
+      "title": "Museum of Menorca",
+      "summary": "Museo de Menorca is a public institution located in the city of Mahón, Balearic Islands, Spain, which is devoted to the research and diffusion of the prehistory and history of Menorca.",
+      "body": "Museo de Menorca is a public institution located in the city of Mahón, Balearic Islands, Spain, which is devoted to the research and diffusion of the prehistory and history of Menorca.",
+      "image": {
+        "src": "data/images/15b2397870822d50.jpg",
+        "alt": "Museum of Menorca",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Museum_of_Menorca",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:28:55.673Z",
+      "hash": "3ce27f4f8fe21637"
+    },
+    {
+      "id": "wikipedia:40691717",
+      "type": "wiki",
+      "title": "George and Martha Hitchcock House",
+      "summary": "The George and Martha Hitchcock House, also known as the Fuller-McGuire House, is a private house located at 205 East Michigan Street in Farwell, Michigan, United States. It was designated a Michigan State Historic Site in 1996 and listed on the National Register of Historic Places in 1985.",
+      "body": "The George and Martha Hitchcock House, also known as the Fuller-McGuire House, is a private house located at 205 East Michigan Street in Farwell, Michigan, United States. It was designated a Michigan State Historic Site in 1996 and listed on the National Register of Historic Places in 1985.",
+      "image": {
+        "src": "data/images/8cb2425946af6f63.jpg",
+        "alt": "George and Martha Hitchcock House",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/George_and_Martha_Hitchcock_House",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:28:55.538Z",
+      "hash": "85139697b2a36e41"
+    },
+    {
+      "id": "wikipedia:57874757",
+      "type": "wiki",
+      "title": "Paoli Mills",
+      "summary": "The Paoli Mills is an early mill complex on the Sugar River in Paoli, Wisconsin, including the remains of a sawmill built in 1849 and a largely intact flour mill begun in the 1860s. In 1979 the complex was added to the National Register of Historic Places.",
+      "body": "The Paoli Mills is an early mill complex on the Sugar River in Paoli, Wisconsin, including the remains of a sawmill built in 1849 and a largely intact flour mill begun in the 1860s. In 1979 the complex was added to the National Register of Historic Places.",
+      "image": {
+        "src": "data/images/049aaf3b4a9a931d.jpg",
+        "alt": "Paoli Mills",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paoli_Mills",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-01T16:28:55.080Z",
+      "hash": "8d958c2bc78c4308"
+    },
     {
       "id": "chess:eHjBk",
       "type": "chess",
@@ -11562,778 +12344,6 @@
       "difficulty": 3,
       "fetchedAt": "2026-12-18T14:49:26.144Z",
       "hash": "f37f738abb1aa5b1"
-    },
-    {
-      "id": "word:1a6a5d9201c71efe",
-      "type": "word",
-      "title": "oblivion",
-      "summary": "Noun: The state of forgetting completely, of being oblivious, unconscious, unaware, as when sleeping, drunk, or dead.",
-      "body": "1. The state of forgetting completely, of being oblivious, unconscious, unaware, as when sleeping, drunk, or dead.\n2. The state of being completely forgotten, of being reduced to a state of non-existence, extinction, or nothingness, including through war and destruction. for an area like hell, a wasteland.\n3. A form of purgatory.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/oblivion",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:49:25.825Z",
-      "hash": "1a6a5d9201c71efe"
-    },
-    {
-      "id": "word:5d40b1bdb1ee1e26",
-      "type": "word",
-      "title": "mellifluous",
-      "summary": "Adjective: Flowing like honey.",
-      "body": "1. Flowing like honey.\n2. Sweet, smooth and musical; pleasant to hear (generally used of a person's voice, tone or writing style).",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/mellifluous",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Adjective"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:49:25.230Z",
-      "hash": "5d40b1bdb1ee1e26"
-    },
-    {
-      "id": "word:fce4bc957b4963e7",
-      "type": "word",
-      "title": "pathos",
-      "summary": "Noun: The quality or property of anything which touches the feelings or excites emotions and passions, especially that which awakens tender emotions, such as pity, sorrow, and the like; contagious warmth of feeling, action, or expression; pathetic quality.",
-      "body": "1. The quality or property of anything which touches the feelings or excites emotions and passions, especially that which awakens tender emotions, such as pity, sorrow, and the like; contagious warmth of feeling, action, or expression; pathetic quality.\n2. A form of rhetoric in which the writer or speaker uses emotional appeals to the audience as the main form of persuasion.\n3. An author's attempt to evoke a feeling of pity or sympathetic sorrow for a character.",
-      "source": {
-        "name": "Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/pathos",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "word",
-        "language",
-        "vocabulary",
-        "Noun"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:49:22.894Z",
-      "hash": "fce4bc957b4963e7"
-    },
-    {
-      "id": "quote:620969e994a29490",
-      "type": "quote",
-      "title": "“Intelligence is the ability to adapt to change.”",
-      "summary": "— Stephen Hawking",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Stephen_Hawking",
-        "trustTier": "community",
-        "author": "Stephen Hawking"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:49:22.495Z",
-      "hash": "620969e994a29490"
-    },
-    {
-      "id": "quote:093bcbf2b1a1c180",
-      "type": "quote",
-      "title": "“The way of success is the way of continuous pursuit of knowledge.”",
-      "summary": "— Napoleon Hill",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Napoleon_Hill",
-        "trustTier": "community",
-        "author": "Napoleon Hill"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:49:22.495Z",
-      "hash": "093bcbf2b1a1c180"
-    },
-    {
-      "id": "quote:9fb043471e1962ea",
-      "type": "quote",
-      "title": "“To plant a garden is to believe in tomorrow.”",
-      "summary": "— Audrey Hepburn",
-      "attribution": {
-        "label": "Quotes provided by ZenQuotes",
-        "url": "https://zenquotes.io"
-      },
-      "source": {
-        "name": "Wikiquote",
-        "url": "https://en.wikiquote.org/wiki/Audrey_Hepburn",
-        "trustTier": "community",
-        "author": "Audrey Hepburn"
-      },
-      "tags": [
-        "quote",
-        "wisdom"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:49:22.495Z",
-      "hash": "9fb043471e1962ea"
-    },
-    {
-      "id": "book-review:6a3a6adf325bb47d",
-      "type": "book-review",
-      "title": "Public Picks 2026",
-      "summary": "What were the books of 2026 that dazzled, challenged, and inspired us? For this, the 14th-annual edition of Public Picks, section editors for Global Black History, Literary Fiction, Sports, Technology, and Culture Industries; the series editors for Public Thinker and B-Sides; and one of our…",
-      "body": "What were the books of 2026 that dazzled, challenged, and inspired us? For this, the 14th-annual edition of Public Picks, section editors for Global Black History, Literary Fiction, Sports, Technology, and Culture Industries; the series editors for Public Thinker and B-Sides; and one of our editors in chief tell us about their favorites. Take a […] The post Public Picks 2026 appeared first on Public Books.",
-      "source": {
-        "name": "Public Books",
-        "url": "https://www.publicbooks.org/public-picks-2026/",
-        "trustTier": "publication",
-        "author": "Megan Cummins",
-        "date": "Thu, 17 Dec 2026 16:13:0"
-      },
-      "tags": [
-        "books",
-        "review",
-        "ideas",
-        "essays",
-        "archipelago",
-        "cara",
-        "columbia university press",
-        "deep vellum",
-        "doubleday",
-        "duke university press"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:22.445Z",
-      "hash": "6a3a6adf325bb47d"
-    },
-    {
-      "id": "article:d5284619a3d2547c",
-      "type": "article",
-      "title": "Great bookshops maintain enormous stock that barely moves. As commerce, they make little sense, which is part of their magic",
-      "summary": "Great bookshops maintain enormous stock that barely moves. As commerce, they make little sense, which is part of their magic",
-      "body": "Great bookshops maintain enormous stock that barely moves. As commerce, they make little sense, which is part of their magic",
-      "source": {
-        "name": "Arts & Letters Daily",
-        "url": "https://freebeacon.com/culture/shelf-life-how-books-became-a-business/",
-        "trustTier": "publication"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "criticism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:12.906Z",
-      "hash": "d5284619a3d2547c"
-    },
-    {
-      "id": "article:c1264c2c533002d3",
-      "type": "article",
-      "title": "It was both inevitable and perverse that the name Gulliver was adopted by a luxury leather goods company",
-      "summary": "It was both inevitable and perverse that the name Gulliver was adopted by a luxury leather goods company",
-      "body": "It was both inevitable and perverse that the name Gulliver was adopted by a luxury leather goods company",
-      "source": {
-        "name": "Arts & Letters Daily",
-        "url": "https://www.publicbooks.org/gulliver-in-the-house-of-hermes/",
-        "trustTier": "publication"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "criticism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:12.906Z",
-      "hash": "c1264c2c533002d3"
-    },
-    {
-      "id": "article:78cdca8ecdb0a8fc",
-      "type": "article",
-      "title": "How does AI change talent spotting?",
-      "summary": "Frequently, I am asked how the advent of very powerful AI systems changes talent spotting as a craft. I see two major issues. First, the very rapid trajectory of AI requires that we retrain ourselves very frequently, to keep up with the latest models and how to use them. This is unprecedented, and…",
-      "body": "Frequently, I am asked how the advent of very powerful AI systems changes talent spotting as a craft. I see two major issues. First, the very rapid trajectory of AI requires that we retrain ourselves very frequently, to keep up with the latest models and how to use them. This is unprecedented, and it means […] The post How does AI change talent spotting? appeared first on Marginal REVOLUTION.",
-      "source": {
-        "name": "Marginal Revolution",
-        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-ai-change-talent-spotting",
-        "trustTier": "community",
-        "author": "Tyler Cowen",
-        "date": "Fri, 18 Dec 2026 07:50:1"
-      },
-      "tags": [
-        "economics",
-        "ideas",
-        "blog",
-        "education",
-        "web/tech"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:12.282Z",
-      "hash": "78cdca8ecdb0a8fc"
-    },
-    {
-      "id": "article:223864660bd3cf31",
-      "type": "article",
-      "title": "Why Does Nature Rhyme?",
-      "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
-      "body": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
-      "image": {
-        "src": "data/images/274e62db23fba4a7.webp",
-        "alt": "Why Does Nature Rhyme?",
-        "credit": "Quanta Magazine"
-      },
-      "source": {
-        "name": "Quanta Magazine",
-        "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
-        "trustTier": "publication",
-        "author": "Natalie Wolchover",
-        "date": "Fri, 18 Dec 2026 14:37:2"
-      },
-      "tags": [
-        "science",
-        "ideas",
-        "mathematics",
-        "physics"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:11.512Z",
-      "hash": "223864660bd3cf31"
-    },
-    {
-      "id": "article:24fb6edf8f780fed",
-      "type": "article",
-      "title": "The search for dark matter",
-      "summary": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is- by Aeon VideoWatch on Aeon",
-      "body": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is- by Aeon VideoWatch on Aeon",
-      "image": {
-        "src": "data/images/96c7be341aff3601.jpg",
-        "alt": "The search for dark matter",
-        "credit": "Aeon"
-      },
-      "source": {
-        "name": "Aeon",
-        "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
-        "trustTier": "publication",
-        "author": "Aeon Video",
-        "date": "Thu, 17 Dec 2026 11:01:0"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "philosophy"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:11.089Z",
-      "hash": "24fb6edf8f780fed"
-    },
-    {
-      "id": "greek:1cbe93511fcb4ae9",
-      "type": "greek",
-      "title": "οὐ",
-      "summary": "οὐ / οὐκ / οὐχ — “not” · adverb",
-      "body": "Note: οὐ before consonants; οὐκ before smooth breathing; οὐχ before rough breathing\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%BF%E1%BD%90#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "adverb",
-        "function_word"
-      ],
-      "lang": "grc",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-18T14:49:11.013Z",
-      "hash": "1cbe93511fcb4ae9"
-    },
-    {
-      "id": "poetry:3a274c8c05e973e1",
-      "type": "poem",
-      "title": "Translation",
-      "summary": "Ah! gentle, fleeting, wav'ring Sprite,\nFriend and associate of this clay!\n  To what unknown region borne,\nWilt thou, now, wing thy distant flight?",
-      "body": "Ah! gentle, fleeting, wav'ring Sprite,\nFriend and associate of this clay!\n  To what unknown region borne,\nWilt thou, now, wing thy distant flight?\nNo more with wonted humour gay,\n  But pallid, cheerless, and forlorn.",
-      "source": {
-        "name": "George Gordon, Lord Byron · PoetryDB",
-        "url": "https://poetrydb.org/title/Translation",
-        "trustTier": "community",
-        "author": "George Gordon, Lord Byron"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:11.011Z",
-      "hash": "3a274c8c05e973e1"
-    },
-    {
-      "id": "poetry:2de01888baaa1af5",
-      "type": "poem",
-      "title": "Wynken, Blynken, and Nod",
-      "summary": "Wynken, Blynken, and Nod one night\nSailed off in a wooden shoe,--\nSailed on a river of crystal light\nInto a sea of dew.",
-      "body": "Wynken, Blynken, and Nod one night\nSailed off in a wooden shoe,--\nSailed on a river of crystal light\nInto a sea of dew.\n\"Where are you going, and what do you wish?\"\nThe old moon asked the three.\n\"We have come to fish for the herring-fish\nThat live in this beautiful sea;\nNets of silver and gold have we,\"\nSaid Wynken,\nBlynken,\nAnd Nod.\n\nThe old moon laughed and sang a song,\nAs they rocked in the wooden shoe;\nAnd the wind that sped them all night long\nRuffled the waves of dew;\nThe little stars were the herring-fish\nThat lived in the beautiful sea.\n\"Now cast your nets wherever you wish,--\nNever afraid are we!\"\nSo cried the stars to the fishermen three,\nWynken,\nBlynken,\nAnd Nod.\n\nAll night long their nets they threw\nTo the stars in the twinkling foam,--\nThen down from the skies came the wooden shoe,\nBringing the fishermen home:\n'Twas all so pretty a sail, it seemed\nAs if it could not be;\nAnd some folk thought 'twas a dream they'd dreamed\nOf sailing that beautiful sea;\nBut I shall name you the fishermen three:\nWynken,\nBlynken,\nAnd Nod.\n\nWynken and Blynken are two little eyes,\nAnd Nod is a little head,\nAnd the wooden shoe that sailed the skies\nIs a wee one's trundle-bed;\nSo shut your eyes while Mother sings\nOf wonderful sights that be,\nAnd you shall see the beautiful things\nAs you rock in the misty sea\nWhere the old shoe rocked the fishermen three:--\nWynken,\nBlynken,\nAnd Nod.",
-      "source": {
-        "name": "Eugene Field · PoetryDB",
-        "url": "https://poetrydb.org/title/Wynken%2C%20Blynken%2C%20and%20Nod",
-        "trustTier": "community",
-        "author": "Eugene Field"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:11.011Z",
-      "hash": "2de01888baaa1af5"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399972036-1",
-      "type": "art",
-      "title": "Bandbox",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1820s · Bandboxes (containers)",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1820s · Bandboxes (containers)",
-      "image": {
-        "src": "data/images/bf049018b4d5a161.jpg",
-        "alt": "Bandbox",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/213704",
-        "trustTier": "encyclopedic",
-        "date": "1820s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "moon",
-        "bandboxes (containers)"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-18T14:49:10.583Z",
-      "hash": "4afbae33a91b02ee"
-    },
-    {
-      "id": "art:si:ld1-1643399887910-1643399893757-0",
-      "type": "art",
-      "title": "Clayton's Ascent",
-      "summary": "Cooper Hewitt, Smithsonian Design Museum · 1830s · Bandboxes (containers)",
-      "body": "Cooper Hewitt, Smithsonian Design Museum\n1830s · Bandboxes (containers)",
-      "image": {
-        "src": "data/images/2fb2783262c22c05.jpg",
-        "alt": "Clayton's Ascent",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access (CC0)"
-      },
-      "source": {
-        "name": "Smithsonian Open Access",
-        "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/21896",
-        "trustTier": "encyclopedic",
-        "date": "1830s"
-      },
-      "tags": [
-        "art",
-        "museum",
-        "smithsonian",
-        "moon",
-        "bandboxes (containers)"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-18T14:49:10.583Z",
-      "hash": "539512d8997b30fb"
-    },
-    {
-      "id": "onthisday:12-18:1969:61db697313fb26a1",
-      "type": "history",
-      "title": "1969: On Her Majesty's Secret Service (film)",
-      "summary": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
-      "body": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
-      "image": {
-        "src": "data/images/d0a21844729582a8.jpg",
-        "alt": "On Her Majesty's Secret Service (film)",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(film)",
-        "trustTier": "encyclopedic",
-        "date": "12-18"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:48:09.388Z",
-      "hash": "a9c60cd8aacb364c",
-      "expires": "2026-12-21T14:48:09.388Z"
-    },
-    {
-      "id": "onthisday:12-18:1979:4b6e7cb2ce23eb18",
-      "type": "history",
-      "title": "1979: Mohammad Mofatteh",
-      "summary": "Mohammad Mofatteh, an Iranian philosopher, was assassinated by the Forqan Group.",
-      "body": "Mohammad Mofatteh, an Iranian philosopher, was assassinated by the Forqan Group.",
-      "image": {
-        "src": "data/images/790bcacf1f941d1c.jpg",
-        "alt": "Mohammad Mofatteh",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Mohammad_Mofatteh",
-        "trustTier": "encyclopedic",
-        "date": "12-18"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:48:09.387Z",
-      "hash": "e23b83b99686316d",
-      "expires": "2026-12-21T14:48:09.387Z"
-    },
-    {
-      "id": "onthisday:12-18:2017:1f68b0dc666c898e",
-      "type": "history",
-      "title": "2017: Amtrak Cascades",
-      "summary": "An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.",
-      "body": "An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.",
-      "image": {
-        "src": "data/images/f30500935c36a345.jpg",
-        "alt": "Amtrak Cascades",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Amtrak_Cascades",
-        "trustTier": "encyclopedic",
-        "date": "12-18"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:48:09.387Z",
-      "hash": "cd4b632c20913880",
-      "expires": "2026-12-21T14:48:09.387Z"
-    },
-    {
-      "id": "wikipedia:39518544",
-      "type": "wiki",
-      "title": "Eois cancellata",
-      "summary": "Eois cancellata is a moth in the family Geometridae. It is found in south-eastern Peru.",
-      "body": "Eois cancellata is a moth in the family Geometridae. It is found in south-eastern Peru.",
-      "image": {
-        "src": "data/images/fad37d26f6abca6e.jpg",
-        "alt": "Eois cancellata",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Eois_cancellata",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:48:09.378Z",
-      "hash": "1b64c00e86e345ed"
-    },
-    {
-      "id": "wikipedia:105496",
-      "type": "wiki",
-      "title": "Ketchikan, Alaska",
-      "summary": "Ketchikan is a city in and the borough seat of the Ketchikan Gateway Borough on Revillagigedo Island of Alaska. It is the state's southeasternmost major settlement. Downtown Ketchikan is a National Historic Landmark District.",
-      "body": "Ketchikan is a city in and the borough seat of the Ketchikan Gateway Borough on Revillagigedo Island of Alaska. It is the state's southeasternmost major settlement. Downtown Ketchikan is a National Historic Landmark District.",
-      "image": {
-        "src": "data/images/12d90c7887cafdad.jpg",
-        "alt": "Ketchikan, Alaska",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Ketchikan%2C_Alaska",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:48:09.272Z",
-      "hash": "64e8fcf1de9cd167"
-    },
-    {
-      "id": "wikipedia:55945908",
-      "type": "wiki",
-      "title": "40 Trips Around the Sun",
-      "summary": "40 Trips Around the Sun is a greatest hits album by American rock band Toto, released on February 9, 2018. The album was released in commemoration of the 40th anniversary of Toto's self-titled debut album (1978).",
-      "body": "40 Trips Around the Sun is a greatest hits album by American rock band Toto, released on February 9, 2018. The album was released in commemoration of the 40th anniversary of Toto's self-titled debut album (1978).",
-      "image": {
-        "src": "data/images/6c9bf50d4693eb9d.jpg",
-        "alt": "40 Trips Around the Sun",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/40_Trips_Around_the_Sun",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:48:09.105Z",
-      "hash": "b17639bd624d3230"
-    },
-    {
-      "id": "wikipedia:18300421",
-      "type": "wiki",
-      "title": "Muhsen Bilal",
-      "summary": "Muhsen Bilal is a Syrian surgeon, ambassador and Ba'athist politician.",
-      "body": "Muhsen Bilal is a Syrian surgeon, ambassador and Ba'athist politician.",
-      "image": {
-        "src": "data/images/c8032df5de6f64e6.jpg",
-        "alt": "Muhsen Bilal",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Muhsen_Bilal",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:48:09.005Z",
-      "hash": "4671de52001f9e43"
-    },
-    {
-      "id": "game:f3ee02754b2820e5",
-      "type": "game",
-      "title": "Panic lowers price of Playdate to $199",
-      "summary": "A video game console getting cheaper in 2026 is a rare sight indeed.",
-      "body": "A video game console getting cheaper in 2026 is a rare sight indeed.",
-      "image": {
-        "src": "data/images/3f46b4476800fb22.png",
-        "alt": "Panic lowers price of Playdate to $199",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199",
-        "trustTier": "publication",
-        "author": "Bryant Francis",
-        "date": "Wed, 16 Dec 2026 21:15:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-17T14:59:53.362Z",
-      "hash": "f3ee02754b2820e5",
-      "expires": "2027-03-17T14:59:53.362Z"
-    },
-    {
-      "id": "game:c52356d3bcb5c6f2",
-      "type": "game",
-      "title": "Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast",
-      "summary": "Star Wars: Knights of the Old Republic was supposed to be first revealed at The Game Awards, but a leak almost bumped it from the show, and the publisher had to argue to put it back.",
-      "body": "Star Wars: Knights of the Old Republic was supposed to be first revealed at The Game Awards, but a leak almost bumped it from the show, and the publisher had to argue to put it back.",
-      "image": {
-        "src": "data/images/015d0d3c19795377.jpg",
-        "alt": "Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Wed, 16 Dec 2026 19:01:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-17T14:59:53.362Z",
-      "hash": "c52356d3bcb5c6f2",
-      "expires": "2027-03-17T14:59:53.362Z"
-    },
-    {
-      "id": "game:7daa146cf41396c8",
-      "type": "game",
-      "title": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV",
-      "summary": "Lost Records: Bloom & Rage is another of Don't Nod's narrative titles getting adapted for television.",
-      "body": "Lost Records: Bloom & Rage is another of Don't Nod's narrative titles getting adapted for television.",
-      "image": {
-        "src": "data/images/84e4f2ef3f67d7b4.jpg",
-        "alt": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Wed, 16 Dec 2026 20:10:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-17T14:59:53.362Z",
-      "hash": "7daa146cf41396c8",
-      "expires": "2027-03-17T14:59:53.362Z"
-    },
-    {
-      "id": "trivia:9e97ad6970e43a4a",
-      "type": "trivia",
-      "title": "In the Fallout: New Vegas add-on Honest Hearts, what is the name of Joshua Graham's personal .45 pistol?",
-      "summary": "Is it: Requiem · Recompense of the Fallen · Maria · A Light Shining in Darkness?",
-      "body": "Answer: A Light Shining in Darkness.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "video games"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-17T14:59:50.924Z",
-      "hash": "9e97ad6970e43a4a"
-    },
-    {
-      "id": "trivia:d9e3ebedf1f46014",
-      "type": "trivia",
-      "title": "In Terraria, which of the following items does the Martian Saucer mini-boss NOT drop?",
-      "summary": "Is it: Drill Containment Unit · Cosmic Car Key · Anti-Gravity Hook · Influx Waver?",
-      "body": "Answer: Drill Containment Unit.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "video games"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-17T14:59:50.924Z",
-      "hash": "d9e3ebedf1f46014"
-    },
-    {
-      "id": "trivia:8f2e68958907468e",
-      "type": "trivia",
-      "title": "What organelle aids in synthesis of DNA in cells?",
-      "summary": "Is it: Lysosomes · Nuclei · Ribosomes · Mitochondria?",
-      "body": "Answer: Ribosomes.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "science & nature"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-17T14:59:50.924Z",
-      "hash": "8f2e68958907468e"
-    },
-    {
-      "id": "trivia:7c12312e53ce1c6e",
-      "type": "trivia",
-      "title": "Which of the following is not one of the Greek Fates?",
-      "summary": "Is it: Clotho · Lachesis · Atropos · Narcissus?",
-      "body": "Answer: Narcissus.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "mythology"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-17T14:59:50.924Z",
-      "hash": "7c12312e53ce1c6e"
     },
     {
       "id": "curated:handwriting-beats-typing",

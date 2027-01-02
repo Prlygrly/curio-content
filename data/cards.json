@@ -1,7 +1,666 @@
 {
-  "generatedAt": "2027-01-01T16:30:01.037Z",
+  "generatedAt": "2027-01-02T15:13:12.938Z",
   "count": 480,
   "cards": [
+    {
+      "id": "chess:7xTqf",
+      "type": "chess",
+      "title": "White to move",
+      "summary": "Today’s puzzle from Lichess — rating ≈ 1896. Find the best line for white.",
+      "body": "Solution, from → to: h6→g7, g8→g7, d4→f5, g7→g8, f5→h6. Play it out move by move at the source link.",
+      "chess": {
+        "fen": "r4rk1/1b3pbp/pq2p1pQ/1p1n4/3N4/PP2P3/RB3PPP/1B1R2K1 w - - 1 1",
+        "lastMove": "f6g7"
+      },
+      "source": {
+        "name": "Lichess",
+        "url": "https://lichess.org/training/7xTqf",
+        "trustTier": "community",
+        "date": "Sat, 02 Jan 2027"
+      },
+      "tags": [
+        "chess",
+        "puzzle",
+        "middlegame",
+        "discoveredcheck",
+        "attraction",
+        "long"
+      ],
+      "lang": "en",
+      "difficulty": 4,
+      "fetchedAt": "2027-01-02T15:13:09.202Z",
+      "hash": "ca21086e5fb09147"
+    },
+    {
+      "id": "trivia:b40ce4d38aeba1b3",
+      "type": "trivia",
+      "title": "Which African American is in part responsible for integrating  Major League baseball?",
+      "summary": "Is it: Roy Campanella · Satchell Paige · Curt Flood · Jackie Robinson?",
+      "body": "Answer: Jackie Robinson.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "sports"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:13:05.417Z",
+      "hash": "b40ce4d38aeba1b3"
+    },
+    {
+      "id": "trivia:3d1c4507536991df",
+      "type": "trivia",
+      "title": "Which Touhou character is a Hell Raven?",
+      "summary": "Is it: Flandre Scarlet · Marisa Kirisame · Aya Shameimaru · Utsuho Reiuji?",
+      "body": "Answer: Utsuho Reiuji.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "video games"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-02T15:13:05.417Z",
+      "hash": "3d1c4507536991df"
+    },
+    {
+      "id": "trivia:2e569da969dc0dbf",
+      "type": "trivia",
+      "title": "In what year did Steaua București win the European Cup, actual UEFA Champions League, against FC Barcelona?",
+      "summary": "Is it: 1982 · 1989 · 1986 · 1990?",
+      "body": "Answer: 1986.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "sports"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-02T15:13:05.417Z",
+      "hash": "2e569da969dc0dbf"
+    },
+    {
+      "id": "trivia:584d3c9b4e68ce81",
+      "type": "trivia",
+      "title": "In Big Hero 6, what fictional city is the Big Hero 6 from?",
+      "summary": "Is it: San Fransokyo · Tokysisco · San Tokyo · Sankyo?",
+      "body": "Answer: San Fransokyo.",
+      "source": {
+        "name": "Open Trivia Database",
+        "url": "https://opentdb.com/",
+        "trustTier": "community"
+      },
+      "tags": [
+        "trivia",
+        "film"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:13:05.417Z",
+      "hash": "584d3c9b4e68ce81"
+    },
+    {
+      "id": "comic:smbc:2f87fe62efc78cd5",
+      "type": "comic",
+      "title": "Poem",
+      "summary": "Someday their grandchildren will enjoy reading the prompts they used for long letters.",
+      "image": {
+        "src": "data/images/d43ae441cdc70f2d.webp",
+        "alt": "Someday their grandchildren will enjoy reading the prompts they used for long letters.",
+        "credit": "SMBC · Zach Weinersmith"
+      },
+      "source": {
+        "name": "Saturday Morning Breakfast Cereal",
+        "url": "https://www.smbc-comics.com/comic/poem",
+        "trustTier": "community",
+        "author": "Zach Weinersmith",
+        "date": "Fri, 01 Jan 2027"
+      },
+      "tags": [
+        "comic",
+        "smbc",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2027-01-02T15:13:03.216Z",
+      "hash": "2f87fe62efc78cd5"
+    },
+    {
+      "id": "comic:xkcd:1183",
+      "type": "comic",
+      "title": "Rose Petals",
+      "summary": "Joke's on you--the Roomba and I had a LOVELY evening.",
+      "body": "[[Person enters house, seeing a trail of rose petals]] [[Person walks along, following the trail]] [[Trail goes around some books and heads out the door]] [[A Roomba with a box of petals and a fan on it is ambling along]] {{Title text: Joke's on you--the Roomba and I had a LOVELY evening.}}",
+      "image": {
+        "src": "data/images/11fef57994e5f2c1.png",
+        "alt": "Joke's on you--the Roomba and I had a LOVELY evening.",
+        "credit": "xkcd #1183 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/1183/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2013-03-08"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2027-01-02T15:13:03.015Z",
+      "hash": "ee42976e22acff67"
+    },
+    {
+      "id": "comic:xkcd:3345",
+      "type": "comic",
+      "title": "Cover",
+      "summary": "You CAN generally judge the amount of Sonic the Hedgehog erotic fanfiction in a book by its cover, although the exceptions to that rule are probably all pretty fun.",
+      "image": {
+        "src": "data/images/6acab65a4afd3756.png",
+        "alt": "You CAN generally judge the amount of Sonic the Hedgehog erotic fanfiction in a book by its cover, although the exceptions to that rule are probably all pretty fun.",
+        "credit": "xkcd #3345 · Randall Munroe (CC BY-NC 2.5)"
+      },
+      "source": {
+        "name": "xkcd",
+        "url": "https://xkcd.com/3345/",
+        "trustTier": "community",
+        "author": "Randall Munroe",
+        "date": "2027-01-01"
+      },
+      "tags": [
+        "comic",
+        "xkcd",
+        "humor"
+      ],
+      "lang": "en",
+      "difficulty": 1,
+      "fetchedAt": "2027-01-02T15:13:02.814Z",
+      "hash": "468f9d9c2a738681"
+    },
+    {
+      "id": "word:9cb9ec4e6a25c900",
+      "type": "word",
+      "title": "petrichor",
+      "summary": "Noun: The distinctive scent, caused by geosmin, which accompanies the first rain after a long, warm, dry spell.",
+      "body": "1. The distinctive scent, caused by geosmin, which accompanies the first rain after a long, warm, dry spell.\n2. The yellow organic oil that yields this scent.",
+      "source": {
+        "name": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/petrichor",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "word",
+        "language",
+        "vocabulary",
+        "Noun"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:13:01.969Z",
+      "hash": "9cb9ec4e6a25c900"
+    },
+    {
+      "id": "quote:47b858ee03426b97",
+      "type": "quote",
+      "title": "“To perceive is to suffer.”",
+      "summary": "— Aristotle",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Aristotle",
+        "trustTier": "community",
+        "author": "Aristotle"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:12:58.280Z",
+      "hash": "47b858ee03426b97"
+    },
+    {
+      "id": "quote:be163a07a0ed1568",
+      "type": "quote",
+      "title": "“Time is a game played beautifully by children.”",
+      "summary": "— Heraclitus",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/Heraclitus",
+        "trustTier": "community",
+        "author": "Heraclitus"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:12:58.280Z",
+      "hash": "be163a07a0ed1568"
+    },
+    {
+      "id": "quote:bbe0757273de823c",
+      "type": "quote",
+      "title": "“There is nothing better than the encouragement of a good friend.”",
+      "summary": "— David Brinkley",
+      "attribution": {
+        "label": "Quotes provided by ZenQuotes",
+        "url": "https://zenquotes.io"
+      },
+      "source": {
+        "name": "Wikiquote",
+        "url": "https://en.wikiquote.org/wiki/David_Brinkley",
+        "trustTier": "community",
+        "author": "David Brinkley"
+      },
+      "tags": [
+        "quote",
+        "wisdom"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:12:58.280Z",
+      "hash": "bbe0757273de823c"
+    },
+    {
+      "id": "book-review:6a3a6adf325bb47d",
+      "type": "book-review",
+      "title": "Public Picks 2026",
+      "summary": "What were the books of 2026 that dazzled, challenged, and inspired us? For this, the 14th-annual edition of Public Picks, section editors for Global Black History, Literary Fiction, Sports, Technology, and Culture Industries; the series editors for Public Thinker and B-Sides; and one of our…",
+      "body": "What were the books of 2026 that dazzled, challenged, and inspired us? For this, the 14th-annual edition of Public Picks, section editors for Global Black History, Literary Fiction, Sports, Technology, and Culture Industries; the series editors for Public Thinker and B-Sides; and one of our editors in chief tell us about their favorites. Take a […] The post Public Picks 2026 appeared first on Public Books.",
+      "source": {
+        "name": "Public Books",
+        "url": "https://www.publicbooks.org/public-picks-2026/",
+        "trustTier": "publication",
+        "author": "Megan Cummins",
+        "date": "Thu, 17 Dec 2026 16:13:0"
+      },
+      "tags": [
+        "books",
+        "review",
+        "ideas",
+        "essays",
+        "archipelago",
+        "cara",
+        "columbia university press",
+        "deep vellum",
+        "doubleday",
+        "duke university press"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-02T15:12:57.934Z",
+      "hash": "6a3a6adf325bb47d"
+    },
+    {
+      "id": "article:1946b6971c4d71bb",
+      "type": "article",
+      "title": "The state protects; the state persecutes. Judith Shklar’s liberalism is marked by startling contrarianism",
+      "summary": "The state protects; the state persecutes. Judith Shklar’s liberalism is marked by startling contrarianism",
+      "body": "The state protects; the state persecutes. Judith Shklar’s liberalism is marked by startling contrarianism",
+      "source": {
+        "name": "Arts & Letters Daily",
+        "url": "https://www.newyorker.com/magazine/2026/12/21/the-liberalism-of-fear-judith-n-shklar-book-review",
+        "trustTier": "publication"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "criticism"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-02T15:12:48.401Z",
+      "hash": "1946b6971c4d71bb"
+    },
+    {
+      "id": "article:baac291191ad15b1",
+      "type": "article",
+      "title": "Professors are putting their faith in AI detection to stop student cheating. But it’s not the solution they think it is",
+      "summary": "Professors are putting their faith in AI detection to stop student cheating. But it’s not the solution they think it is",
+      "body": "Professors are putting their faith in AI detection to stop student cheating. But it’s not the solution they think it is",
+      "source": {
+        "name": "Arts & Letters Daily",
+        "url": "https://www.chronicle.com/article/pangram-wont-save-us",
+        "trustTier": "publication"
+      },
+      "tags": [
+        "essay",
+        "ideas",
+        "criticism"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-02T15:12:48.400Z",
+      "hash": "baac291191ad15b1"
+    },
+    {
+      "id": "article:97f5d8029fb134a3",
+      "type": "article",
+      "title": "John Burn-Murdoch on mental health",
+      "summary": "Last month I wrote about promising signs that youth mental health may be improving after a decade of deterioration. Having pored over hundreds of measures of youth wellbeing in dozens of countries, and spoken to experts on both sides of the Atlantic, it appears increasingly likely that part of the…",
+      "body": "Last month I wrote about promising signs that youth mental health may be improving after a decade of deterioration. Having pored over hundreds of measures of youth wellbeing in dozens of countries, and spoken to experts on both sides of the Atlantic, it appears increasingly likely that part of the 2010s rise and the recent […] The post John Burn-Murdoch on mental health appeared first on Marginal REVOLUTION.",
+      "source": {
+        "name": "Marginal Revolution",
+        "url": "https://marginalrevolution.com/marginalrevolution/2027/01/john-burn-murdoch-on-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-mental-health",
+        "trustTier": "community",
+        "author": "Tyler Cowen",
+        "date": "Sat, 02 Jan 2027 08:12:4"
+      },
+      "tags": [
+        "economics",
+        "ideas",
+        "blog"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-02T15:12:47.402Z",
+      "hash": "97f5d8029fb134a3"
+    },
+    {
+      "id": "article:2465c09f1c12d4db",
+      "type": "article",
+      "title": "Will mathematical economics (“theory”) just die?",
+      "summary": "My impression is yes. With AI, we now have the ability to solve a large number of problems in math, and presumably in “economic theory” as well. But is there any outstanding problem in “theory” that people really care about? What is our theorem comparable to that of looking for a good approach to…",
+      "body": "My impression is yes. With AI, we now have the ability to solve a large number of problems in math, and presumably in “economic theory” as well. But is there any outstanding problem in “theory” that people really care about? What is our theorem comparable to that of looking for a good approach to quantum […] The post Will mathematical economics (“theory”) just die? appeared first on Marginal REVOLUTION.",
+      "source": {
+        "name": "Marginal Revolution",
+        "url": "https://marginalrevolution.com/marginalrevolution/2027/01/will-mathematical-economics-theory-just-die.html?utm_source=rss&utm_medium=rss&utm_campaign=will-mathematical-economics-theory-just-die",
+        "trustTier": "community",
+        "author": "Tyler Cowen",
+        "date": "Sat, 02 Jan 2027 05:32:1"
+      },
+      "tags": [
+        "economics",
+        "ideas",
+        "blog",
+        "science"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-02T15:12:47.402Z",
+      "hash": "2465c09f1c12d4db"
+    },
+    {
+      "id": "greek:e9262ad7739dc565",
+      "type": "greek",
+      "title": "ἀπόστολος",
+      "summary": "ἀπόστολος — “apostle” · noun",
+      "body": "Note: ὁ ἀπόστολος; literally \"one sent out\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
+      "source": {
+        "name": "Logos Ch.1 · Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CF%80%CF%8C%CF%83%CF%84%CE%BF%CE%BB%CE%BF%CF%82#Ancient_Greek",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "ancient greek",
+        "koine",
+        "vocabulary",
+        "noun",
+        "noun_masc_2nd"
+      ],
+      "lang": "grc",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:12:45.966Z",
+      "hash": "e9262ad7739dc565"
+    },
+    {
+      "id": "poetry:023c4717f0eb9b16",
+      "type": "poem",
+      "title": "Paradise Lost: Book II",
+      "summary": "High on a throne of royal state, which far\nOutshone the wealth or Ormus and of Ind,\nOr where the gorgeous East with richest hand\nShowers on her kings barbaric pearl and gold,",
+      "body": "High on a throne of royal state, which far\nOutshone the wealth or Ormus and of Ind,\nOr where the gorgeous East with richest hand\nShowers on her kings barbaric pearl and gold,\nSatan exalted sat, by merit raised\nTo that bad eminence; and, from despair\nThus high uplifted beyond hope, aspires\nBeyond thus high, insatiate to pursue\nVain war with Heaven; and, by success untaught,\nHis proud imaginations thus displayed:--\n  \"Powers and Dominions, Deities of Heaven!--\nFor, since no deep within her gulf can hold\nImmortal vigour, though oppressed and fallen,\nI give not Heaven for lost: from this descent\nCelestial Virtues rising will appear\nMore glorious and more dread than from no fall,\nAnd trust themselves to fear no second fate!--\nMe though just right, and the fixed laws of Heaven,\nDid first create your leader--next, free choice\nWith what besides in council or in fight\nHath been achieved of merit--yet this loss,\nThus far at least recovered, hath much more\nEstablished in a safe, unenvied throne,\nYielded with full consent. The happier state\nIn Heaven, which follows dignity, might draw\nEnvy from each inferior; but who here\nWill envy whom the highest place exposes\nForemost to stand against the Thunderer's aim\nYour bulwark, and condemns to greatest share\nOf endless pain? Where there is, then, no good\nFor which to strive, no strife can grow up there\nFrom faction: for none sure will claim in Hell\nPrecedence; none whose portion is so small\nOf present pain that with ambitious mind\nWill covet more! With this advantage, then,\nTo union, and firm faith, and firm accord,\nMore than can be in Heaven, we now return\nTo claim our just inheritance of old,\nSurer to prosper than prosperity\nCould have assured us; and by what best way,\nWhether of open war or covert guile,\nWe now debate. Who can advise may speak.\"\n  He ceased; and next him Moloch, sceptred king,\nStood up--the strongest and the fiercest Spirit\nThat fought in Heaven, now fiercer by despair.\nHis trust was with th' Eternal to be deemed\nEqual in strength, and rather than be less\nCared not to be at all; with that care lost\nWent all his fear: of God, or Hell, or worse,\nHe recked not, and these words thereafter spake:--\n  \"My sentence is for open war. Of wiles,\nMore unexpert, I boast not: them let those\nContrive who need, or when they need; not now.\nFor, while they sit contriving, shall the rest--\nMillions that stand in arms, and longing wait\nThe signal to ascend--sit lingering here,\nHeaven's fugitives, and for their dwelling-place\nAccept this dark opprobrious den of shame,\nThe prison of his ryranny who reigns\nBy our delay? No! let us rather choose,\nArmed with Hell-flames and fury, all at once\nO'er Heaven's high towers to force resistless way,\nTurning our tortures into horrid arms\nAgainst the Torturer; when, to meet the noise\nOf his almighty engine, he shall hear\nInfernal thunder, and, for lightning, see\nBlack fire and horror shot with equal rage\nAmong his Angels, and his throne itself\nMixed with Tartarean sulphur and strange fire,\nHis own invented torments. But perhaps\nThe way seems difficult, and steep to scale\nWith upright wing against a higher foe!\nLet such bethink them, if the sleepy drench\nOf that forgetful lake benumb not still,\nThat in our porper motion we ascend\nUp to our native seat; descent and fall\nTo us is adverse. Who but felt of late,\nWhen the fierce foe hung on our broken rear\nInsulting, and pursued us through the Deep,\nWith what compulsion and laborious flight\nWe sunk thus low? Th' ascent is easy, then;\nTh' event is feared! Should we again provoke\nOur stronger, some worse way his wrath may find\nTo our destruction, if there be in Hell\nFear to be worse destroyed! What can be worse\nThan to dwell here, driven out from bliss, condemned\nIn this abhorred deep to utter woe!\nWhere pain of unextinguishable fire\nMust exercise us without hope of end\nThe vassals of his anger, when the scourge\nInexorably, and the torturing hour,\nCalls us to penance? More destroyed than thus,\nWe should be quite abolished, and expire.\nWhat fear we then? what doubt we to incense\nHis utmost ire? which, to the height enraged,\nWill either quite consume us, and reduce\nTo nothing this essential--happier far\nThan miserable to have eternal being!--\nOr, if our substance be indeed divine,\nAnd cannot cease to be, we are at worst\nOn this side nothing; and by proof we feel\nOur power sufficient to disturb his Heaven,\nAnd with perpetual inroads to alarm,\nThough inaccessible, his fatal throne:\nWhich, if not victory, is yet revenge.\"\n  He ended frowning, and his look denounced\nDesperate revenge, and battle dangerous\nTo less than gods. On th' other side up rose\nBelial, in act more graceful and humane.\nA fairer person lost not Heaven; he seemed\nFor dignity composed, and high exploit.\nBut all was false and hollow; though his tongue\nDropped manna, and could make the worse appear\nThe better reason, to perplex and dash\nMaturest counsels: for his thoughts were low--\n To vice industrious, but to nobler deeds\nTimorous and slothful. Yet he pleased the ear,\nAnd with persuasive accent thus began:--\n  \"I should be much for open war, O Peers,\nAs not behind in hate, if what was urged\nMain reason to persuade immediate war\nDid not dissuade me most, and seem to cast\nOminous conjecture on the whole success;\nWhen he who most excels in fact of arms,\nIn what he counsels and in what excels\nMistrustful, grounds his courage on despair\nAnd utter dissolution, as the scope\nOf all his aim, after some dire revenge.\nFirst, what revenge? The towers of Heaven are filled\nWith armed watch, that render all access\nImpregnable: oft on the bodering Deep\nEncamp their legions, or with obscure wing\nScout far and wide into the realm of Night,\nScorning surprise. Or, could we break our way\nBy force, and at our heels all Hell should rise\nWith blackest insurrection to confound\nHeaven's purest light, yet our great Enemy,\nAll incorruptible, would on his throne\nSit unpolluted, and th' ethereal mould,\nIncapable of stain, would soon expel\nHer mischief, and purge off the baser fire,\nVictorious. Thus repulsed, our final hope\nIs flat despair: we must exasperate\nTh' Almighty Victor to spend all his rage;\nAnd that must end us; that must be our cure--\nTo be no more. Sad cure! for who would lose,\nThough full of pain, this intellectual being,\nThose thoughts that wander through eternity,\nTo perish rather, swallowed up and lost\nIn the wide womb of uncreated Night,\nDevoid of sense and motion? And who knows,\nLet this be good, whether our angry Foe\nCan give it, or will ever? How he can\nIs doubtful; that he never will is sure.\nWill he, so wise, let loose at once his ire,\nBelike through impotence or unaware,\nTo give his enemies their wish, and end\nThem in his anger whom his anger saves\nTo punish endless? 'Wherefore cease we, then?'\nSay they who counsel war; 'we are decreed,\nReserved, and destined to eternal woe;\nWhatever doing, what can we suffer more,\nWhat can we suffer worse?' Is this, then, worst--\nThus sitting, thus consulting, thus in arms?\nWhat when we fled amain, pursued and struck\nWith Heaven's afflicting thunder, and besought\nThe Deep to shelter us? This Hell then seemed\nA refuge from those wounds. Or when we lay\nChained on the burning lake? That sure was worse.\nWhat if the breath that kindled those grim fires,\nAwaked, should blow them into sevenfold rage,\nAnd plunge us in the flames; or from above\nShould intermitted vengeance arm again\nHis red right hand to plague us? What if all\nHer stores were opened, and this firmament\nOf Hell should spout her cataracts of fire,\nImpendent horrors, threatening hideous fall\nOne day upon our heads; while we perhaps,\nDesigning or exhorting glorious war,\nCaught in a fiery tempest, shall be hurled,\nEach on his rock transfixed, the sport and prey\nOr racking whirlwinds, or for ever sunk\nUnder yon boiling ocean, wrapt in chains,\nThere to converse with everlasting groans,\nUnrespited, unpitied, unreprieved,\nAges of hopeless end? This would be worse.\nWar, therefore, open or concealed, alike\nMy voice dissuades; for what can force or guile\nWith him, or who deceive his mind, whose eye\nViews all things at one view? He from Heaven's height\nAll these our motions vain sees and derides,\nNot more almighty to resist our might\nThan wise to frustrate all our plots and wiles.\nShall we, then, live thus vile--the race of Heaven\nThus trampled, thus expelled, to suffer here\nChains and these torments? Better these than worse,\nBy my advice; since fate inevitable\nSubdues us, and omnipotent decree,\nThe Victor's will. To suffer, as to do,\nOur strength is equal; nor the law unjust\nThat so ordains. This was at first resolved,\nIf we were wise, against so great a foe\nContending, and so doubtful what might fall.\nI laugh when those who at the spear are bold\nAnd venturous, if that fail them, shrink, and fear\nWhat yet they know must follow--to endure\nExile, or igominy, or bonds, or pain,\nThe sentence of their Conqueror. This is now\nOur doom; which if we can sustain and bear,\nOur Supreme Foe in time may much remit\nHis anger, and perhaps, thus far removed,\nNot mind us not offending, satisfied\nWith what is punished; whence these raging fires\nWill slacken, if his breath stir not their flames.\nOur purer essence then will overcome\nTheir noxious vapour; or, inured, not feel;\nOr, changed at length, and to the place conformed\nIn temper and in nature, will receive\nFamiliar the fierce heat; and, void of pain,\nThis horror will grow mild, this darkness light;\nBesides what hope the never-ending flight\nOf future days may bring, what chance, what change\nWorth waiting--since our present lot appears\nFor happy though but ill, for ill not worst,\nIf we procure not to ourselves more woe.\"\n  Thus Belial, with words clothed in reason's garb,\nCounselled ignoble ease and peaceful sloth,\nNot peace; and after him thus Mammon spake:--\n  \"Either to disenthrone the King of Heaven\nWe war, if war be best, or to regain\nOur own right lost. Him to unthrone we then\nMay hope, when everlasting Fate shall yield\nTo fickle Chance, and Chaos judge the strife.\nThe former, vain to hope, argues as vain\nThe latter; for what place can be for us\nWithin Heaven's bound, unless Heaven's Lord supreme\nWe overpower? Suppose he should relent\nAnd publish grace to all, on promise made\nOf new subjection; with what eyes could we\nStand in his presence humble, and receive\nStrict laws imposed, to celebrate his throne\nWith warbled hyms, and to his Godhead sing\nForced hallelujahs, while he lordly sits\nOur envied sovereign, and his altar breathes\nAmbrosial odours and ambrosial flowers,\nOur servile offerings? This must be our task\nIn Heaven, this our delight. How wearisome\nEternity so spent in worship paid\nTo whom we hate! Let us not then pursue,\nBy force impossible, by leave obtained\nUnacceptable, though in Heaven, our state\nOf splendid vassalage; but rather seek\nOur own good from ourselves, and from our own\nLive to ourselves, though in this vast recess,\nFree and to none accountable, preferring\nHard liberty before the easy yoke\nOf servile pomp. Our greatness will appear\nThen most conspicuous when great things of small,\nUseful of hurtful, prosperous of adverse,\nWe can create, and in what place soe'er\nThrive under evil, and work ease out of pain\nThrough labour and endurance. This deep world\nOf darkness do we dread? How oft amidst\nThick clouds and dark doth Heaven's all-ruling Sire\nChoose to reside, his glory unobscured,\nAnd with the majesty of darkness round\nCovers his throne, from whence deep thunders roar.\nMustering their rage, and Heaven resembles Hell!\nAs he our darkness, cannot we his light\nImitate when we please? This desert soil\nWants not her hidden lustre, gems and gold;\nNor want we skill or art from whence to raise\nMagnificence; and what can Heaven show more?\nOur torments also may, in length of time,\nBecome our elements, these piercing fires\nAs soft as now severe, our temper changed\nInto their temper; which must needs remove\nThe sensible of pain. All things invite\nTo peaceful counsels, and the settled state\nOf order, how in safety best we may\nCompose our present evils, with regard\nOf what we are and where, dismissing quite\nAll thoughts of war. Ye have what I advise.\"\n  He scarce had finished, when such murmur filled\nTh' assembly as when hollow rocks retain\nThe sound of blustering winds, which all night long\nHad roused the sea, now with hoarse cadence lull\nSeafaring men o'erwatched, whose bark by chance\nOr pinnace, anchors in a craggy bay\nAfter the tempest. Such applause was heard\nAs Mammon ended, and his sentence pleased,\nAdvising peace: for such another field\nThey dreaded worse than Hell; so much the fear\nOf thunder and the sword of Michael\nWrought still within them; and no less desire\nTo found this nether empire, which might rise,\nBy policy and long process of time,\nIn emulation opposite to Heaven.\nWhich when Beelzebub perceived--than whom,\nSatan except, none higher sat--with grave\nAspect he rose, and in his rising seemed\nA pillar of state. Deep on his front engraven\nDeliberation sat, and public care;\nAnd princely counsel in his face yet shone,\nMajestic, though in ruin. Sage he stood\nWith Atlantean shoulders, fit to bear\nThe weight of mightiest monarchies; his look\nDrew audience and attention still as night\nOr summer's noontide air, while thus he spake:--\n  \"Thrones and Imperial Powers, Offspring of Heaven,\nEthereal Virtues! or these titles now\nMust we renounce, and, changing style, be called\nPrinces of Hell? for so the popular vote\nInclines--here to continue, and build up here\nA growing empire; doubtless! while we dream,\nAnd know not that the King of Heaven hath doomed\nThis place our dungeon, not our safe retreat\nBeyond his potent arm, to live exempt\nFrom Heaven's high jurisdiction, in new league\nBanded against his throne, but to remain\nIn strictest bondage, though thus far removed,\nUnder th' inevitable curb, reserved\nHis captive multitude. For he, to be sure,\nIn height or depth, still first and last will reign\nSole king, and of his kingdom lose no part\nBy our revolt, but over Hell extend\nHis empire, and with iron sceptre rule\nUs here, as with his golden those in Heaven.\nWhat sit we then projecting peace and war?\nWar hath determined us and foiled with loss\nIrreparable; terms of peace yet none\nVouchsafed or sought; for what peace will be given\nTo us enslaved, but custody severe,\nAnd stripes and arbitrary punishment\nInflicted? and what peace can we return,\nBut, to our power, hostility and hate,\nUntamed reluctance, and revenge, though slow,\nYet ever plotting how the Conqueror least\nMay reap his conquest, and may least rejoice\nIn doing what we most in suffering feel?\nNor will occasion want, nor shall we need\nWith dangerous expedition to invade\nHeaven, whose high walls fear no assault or siege,\nOr ambush from the Deep. What if we find\nSome easier enterprise? There is a place\n(If ancient and prophetic fame in Heaven\nErr not)--another World, the happy seat\nOf some new race, called Man, about this time\nTo be created like to us, though less\nIn power and excellence, but favoured more\nOf him who rules above; so was his will\nPronounced among the Gods, and by an oath\nThat shook Heaven's whole circumference confirmed.\nThither let us bend all our thoughts, to learn\nWhat creatures there inhabit, of what mould\nOr substance, how endued, and what their power\nAnd where their weakness: how attempted best,\nBy force of subtlety. Though Heaven be shut,\nAnd Heaven's high Arbitrator sit secure\nIn his own strength, this place may lie exposed,\nThe utmost border of his kingdom, left\nTo their defence who hold it: here, perhaps,\nSome advantageous act may be achieved\nBy sudden onset--either with Hell-fire\nTo waste his whole creation, or possess\nAll as our own, and drive, as we were driven,\nThe puny habitants; or, if not drive,\nSeduce them to our party, that their God\nMay prove their foe, and with repenting hand\nAbolish his own works. This would surpass\nCommon revenge, and interrupt his joy\nIn our confusion, and our joy upraise\nIn his disturbance; when his darling sons,\nHurled headlong to partake with us, shall curse\nTheir frail original, and faded bliss--\nFaded so soon! Advise if this be worth\nAttempting, or to sit in darkness here\nHatching vain empires.\" Thus beelzebub\nPleaded his devilish counsel--first devised\nBy Satan, and in part proposed: for whence,\nBut from the author of all ill, could spring\nSo deep a malice, to confound the race\nOf mankind in one root, and Earth with Hell\nTo mingle and involve, done all to spite\nThe great Creator? But their spite still serves\nHis glory to augment. The bold design\nPleased highly those infernal States, and joy\nSparkled in all their eyes: with full assent\nThey vote: whereat his speech he thus renews:--\n\"Well have ye judged, well ended long debate,\nSynod of Gods, and, like to what ye are,\nGreat things resolved, which from the lowest deep\nWill once more lift us up, in spite of fate,\nNearer our ancient seat--perhaps in view\nOf those bright confines, whence, with neighbouring arms,\nAnd opportune excursion, we may chance\nRe-enter Heaven; or else in some mild zone\nDwell, not unvisited of Heaven's fair light,\nSecure, and at the brightening orient beam\nPurge off this gloom: the soft delicious air,\nTo heal the scar of these corrosive fires,\nShall breathe her balm. But, first, whom shall we send\nIn search of this new World? whom shall we find\nSufficient? who shall tempt with wandering feet\nThe dark, unbottomed, infinite Abyss,\nAnd through the palpable obscure find out\nHis uncouth way, or spread his airy flight,\nUpborne with indefatigable wings\nOver the vast abrupt, ere he arrive\nThe happy Isle? What strength, what art, can then\nSuffice, or what evasion bear him safe,\nThrough the strict senteries and stations thick\nOf Angels watching round? Here he had need\nAll circumspection: and we now no less\nChoice in our suffrage; for on whom we send\nThe weight of all, and our last hope, relies.\"\n  This said, he sat; and expectation held\nHis look suspense, awaiting who appeared\nTo second, or oppose, or undertake\nThe perilous attempt. But all sat mute,\nPondering the danger with deep thoughts; and each\nIn other's countenance read his own dismay,\nAstonished. None among the choice and prime\nOf those Heaven-warring champions could be found\nSo hardy as to proffer or accept,\nAlone, the dreadful voyage; till, at last,\nSatan, whom now transcendent glory raised\nAbove his fellows, with monarchal pride\nConscious of highest worth, unmoved thus spake:--\n  \"O Progeny of Heaven! Empyreal Thrones!\nWith reason hath deep silence and demur\nSeized us, though undismayed. Long is the way\nAnd hard, that out of Hell leads up to light.\nOur prison strong, this huge convex of fire,\nOutrageous to devour, immures us round\nNinefold; and gates of burning adamant,\nBarred over us, prohibit all egress.\nThese passed, if any pass, the void profound\nOf unessential Night receives him next,\nWide-gaping, and with utter loss of being\nThreatens him, plunged in that abortive gulf.\nIf thence he scape, into whatever world,\nOr unknown region, what remains him less\nThan unknown dangers, and as hard escape?\nBut I should ill become this throne, O Peers,\nAnd this imperial sovereignty, adorned\nWith splendour, armed with power, if aught proposed\nAnd judged of public moment in the shape\nOf difficulty or danger, could deter\nMe from attempting. Wherefore do I assume\nThese royalties, and not refuse to reign,\nRefusing to accept as great a share\nOf hazard as of honour, due alike\nTo him who reigns, and so much to him due\nOf hazard more as he above the rest\nHigh honoured sits? Go, therefore, mighty Powers,\nTerror of Heaven, though fallen; intend at home,\nWhile here shall be our home, what best may ease\nThe present misery, and render Hell\nMore tolerable; if there be cure or charm\nTo respite, or deceive, or slack the pain\nOf this ill mansion: intermit no watch\nAgainst a wakeful foe, while I abroad\nThrough all the coasts of dark destruction seek\nDeliverance for us all. This enterprise\nNone shall partake with me.\" Thus saying, rose\nThe Monarch, and prevented all reply;\nPrudent lest, from his resolution raised,\nOthers among the chief might offer now,\nCertain to be refused, what erst they feared,\nAnd, so refused, might in opinion stand\nHis rivals, winning cheap the high repute\nWhich he through hazard huge must earn. But they\nDreaded not more th' adventure than his voice\nForbidding; and at once with him they rose.\nTheir rising all at once was as the sound\nOf thunder heard remote. Towards him they bend\nWith awful reverence prone, and as a God\nExtol him equal to the Highest in Heaven.\nNor failed they to express how much they praised\nThat for the general safety he despised\nHis own: for neither do the Spirits damned\nLose all their virtue; lest bad men should boast\nTheir specious deeds on earth, which glory excites,\nOr close ambition varnished o'er with zeal.\n  Thus they their doubtful consultations dark\nEnded, rejoicing in their matchless Chief:\nAs, when from mountain-tops the dusky clouds\nAscending, while the north wind sleeps, o'erspread\nHeaven's cheerful face, the louring element\nScowls o'er the darkened landscape snow or shower,\nIf chance the radiant sun, with farewell sweet,\nExtend his evening beam, the fields revive,\nThe birds their notes renew, and bleating herds\nAttest their joy, that hill and valley rings.\nO shame to men! Devil with devil damned\nFirm concord holds; men only disagree\nOf creatures rational, though under hope\nOf heavenly grace, and, God proclaiming peace,\nYet live in hatred, enmity, and strife\nAmong themselves, and levy cruel wars\nWasting the earth, each other to destroy:\nAs if (which might induce us to accord)\nMan had not hellish foes enow besides,\nThat day and night for his destruction wait!\n  The Stygian council thus dissolved; and forth\nIn order came the grand infernal Peers:\nMidst came their mighty Paramount, and seemed\nAlone th' antagonist of Heaven, nor less\nThan Hell's dread Emperor, with pomp supreme,\nAnd god-like imitated state: him round\nA globe of fiery Seraphim enclosed\nWith bright emblazonry, and horrent arms.\nThen of their session ended they bid cry\nWith trumpet's regal sound the great result:\nToward the four winds four speedy Cherubim\nPut to their mouths the sounding alchemy,\nBy herald's voice explained; the hollow Abyss\nHeard far adn wide, and all the host of Hell\nWith deafening shout returned them loud acclaim.\nThence more at ease their minds, and somewhat raised\nBy false presumptuous hope, the ranged Powers\nDisband; and, wandering, each his several way\nPursues, as inclination or sad choice\nLeads him perplexed, where he may likeliest find\nTruce to his restless thoughts, and entertain\nThe irksome hours, till his great Chief return.\nPart on the plain, or in the air sublime,\nUpon the wing or in swift race contend,\nAs at th' Olympian games or Pythian fields;\nPart curb their fiery steeds, or shun the goal\nWith rapid wheels, or fronted brigades form:\nAs when, to warn proud cities, war appears\nWaged in the troubled sky, and armies rush\nTo battle in the clouds; before each van\nPrick forth the airy knights, and couch their spears,\nTill thickest legions close; with feats of arms\nFrom either end of heaven the welkin burns.\nOthers, with vast Typhoean rage, more fell,\nRend up both rocks and hills, and ride the air\nIn whirlwind; Hell scarce holds the wild uproar:--\nAs when Alcides, from Oechalia crowned\nWith conquest, felt th' envenomed robe, and tore\nThrough pain up by the roots Thessalian pines,\nAnd Lichas from the top of Oeta threw\nInto th' Euboic sea. Others, more mild,\nRetreated in a silent valley, sing\nWith notes angelical to many a harp\nTheir own heroic deeds, and hapless fall\nBy doom of battle, and complain that Fate\nFree Virtue should enthrall to Force or Chance.\nTheir song was partial; but the harmony\n(What could it less when Spirits immortal sing?)\nSuspended Hell, and took with ravishment\nThe thronging audience. In discourse more sweet\n(For Eloquence the Soul, Song charms the Sense)\nOthers apart sat on a hill retired,\nIn thoughts more elevate, and reasoned high\nOf Providence, Foreknowledge, Will, and Fate--\nFixed fate, free will, foreknowledge absolute,\nAnd found no end, in wandering mazes lost.\nOf good and evil much they argued then,\nOf happiness and final misery,\nPassion and apathy, and glory and shame:\nVain wisdom all, and false philosophy!--\nYet, with a pleasing sorcery, could charm\nPain for a while or anguish, and excite\nFallacious hope, or arm th' obdured breast\nWith stubborn patience as with triple steel.\nAnother part, in squadrons and gross bands,\nOn bold adventure to discover wide\nThat dismal world, if any clime perhaps\nMight yield them easier habitation, bend\nFour ways their flying march, along the banks\nOf four infernal rivers, that disgorge\nInto the burning lake their baleful streams--\nAbhorred Styx, the flood of deadly hate;\nSad Acheron of sorrow, black and deep;\nCocytus, named of lamentation loud\nHeard on the rueful stream; fierce Phlegeton,\nWhose waves of torrent fire inflame with rage.\nFar off from these, a slow and silent stream,\nLethe, the river of oblivion, rolls\nHer watery labyrinth, whereof who drinks\nForthwith his former state and being forgets--\nForgets both joy and grief, pleasure and pain.\nBeyond this flood a frozen continent\nLies dark and wild, beat with perpetual storms\nOf whirlwind and dire hail, which on firm land\nThaws not, but gathers heap, and ruin seems\nOf ancient pile; all else deep snow and ice,\nA gulf profound as that Serbonian bog\nBetwixt Damiata and Mount Casius old,\nWhere armies whole have sunk: the parching air\nBurns frore, and cold performs th' effect of fire.\nThither, by harpy-footed Furies haled,\nAt certain revolutions all the damned\nAre brought; and feel by turns the bitter change\nOf fierce extremes, extremes by change more fierce,\nFrom beds of raging fire to starve in ice\nTheir soft ethereal warmth, and there to pine\nImmovable, infixed, and frozen round\nPeriods of time,--thence hurried back to fire.\nThey ferry over this Lethean sound\nBoth to and fro, their sorrow to augment,\nAnd wish and struggle, as they pass, to reach\nThe tempting stream, with one small drop to lose\nIn sweet forgetfulness all pain and woe,\nAll in one moment, and so near the brink;\nBut Fate withstands, and, to oppose th' attempt,\nMedusa with Gorgonian terror guards\nThe ford, and of itself the water flies\nAll taste of living wight, as once it fled\nThe lip of Tantalus. Thus roving on\nIn confused march forlorn, th' adventurous bands,\nWith shuddering horror pale, and eyes aghast,\nViewed first their lamentable lot, and found\nNo rest. Through many a dark and dreary vale\nThey passed, and many a region dolorous,\nO'er many a frozen, many a fiery alp,\nRocks, caves, lakes, fens, bogs, dens, and shades of death--\nA universe of death, which God by curse\nCreated evil, for evil only good;\nWhere all life dies, death lives, and Nature breeds,\nPerverse, all monstrous, all prodigious things,\nObominable, inutterable, and worse\nThan fables yet have feigned or fear conceived,\nGorgons, and Hydras, and Chimeras dire.\n  Meanwhile the Adversary of God and Man,\nSatan, with thoughts inflamed of highest design,\nPuts on swift wings, and toward the gates of Hell\nExplores his solitary flight: sometimes\nHe scours the right hand coast, sometimes the left;\nNow shaves with level wing the deep, then soars\nUp to the fiery concave towering high.\nAs when far off at sea a fleet descried\nHangs in the clouds, by equinoctial winds\nClose sailing from Bengala, or the isles\nOf Ternate and Tidore, whence merchants bring\nTheir spicy drugs; they on the trading flood,\nThrough the wide Ethiopian to the Cape,\nPly stemming nightly toward the pole: so seemed\nFar off the flying Fiend. At last appear\nHell-bounds, high reaching to the horrid roof,\nAnd thrice threefold the gates; three folds were brass,\nThree iron, three of adamantine rock,\nImpenetrable, impaled with circling fire,\nYet unconsumed. Before the gates there sat\nOn either side a formidable Shape.\nThe one seemed woman to the waist, and fair,\nBut ended foul in many a scaly fold,\nVoluminous and vast--a serpent armed\nWith mortal sting. About her middle round\nA cry of Hell-hounds never-ceasing barked\nWith wide Cerberean mouths full loud, and rung\nA hideous peal; yet, when they list, would creep,\nIf aught disturbed their noise, into her womb,\nAnd kennel there; yet there still barked and howled\nWithin unseen. Far less abhorred than these\nVexed Scylla, bathing in the sea that parts\nCalabria from the hoarse Trinacrian shore;\nNor uglier follow the night-hag, when, called\nIn secret, riding through the air she comes,\nLured with the smell of infant blood, to dance\nWith Lapland witches, while the labouring moon\nEclipses at their charms. The other Shape--\nIf shape it might be called that shape had none\nDistinguishable in member, joint, or limb;\nOr substance might be called that shadow seemed,\nFor each seemed either--black it stood as Night,\nFierce as ten Furies, terrible as Hell,\nAnd shook a dreadful dart: what seemed his head\nThe likeness of a kingly crown had on.\nSatan was now at hand, and from his seat\nThe monster moving onward came as fast\nWith horrid strides; Hell trembled as he strode.\nTh' undaunted Fiend what this might be admired--\nAdmired, not feared (God and his Son except,\nCreated thing naught valued he nor shunned),\nAnd with disdainful look thus first began:--\n  \"Whence and what art thou, execrable Shape,\nThat dar'st, though grim and terrible, advance\nThy miscreated front athwart my way\nTo yonder gates? Through them I mean to pass,\nThat be assured, without leave asked of thee.\nRetire; or taste thy folly, and learn by proof,\nHell-born, not to contend with Spirits of Heaven.\"\n  To whom the Goblin, full of wrath, replied:--\n\"Art thou that traitor Angel? art thou he,\nWho first broke peace in Heaven and faith, till then\nUnbroken, and in proud rebellious arms\nDrew after him the third part of Heaven's sons,\nConjured against the Highest--for which both thou\nAnd they, outcast from God, are here condemned\nTo waste eternal days in woe and pain?\nAnd reckon'st thou thyself with Spirits of Heaven\nHell-doomed, and breath'st defiance here and scorn,\nWhere I reign king, and, to enrage thee more,\nThy king and lord? Back to thy punishment,\nFalse fugitive; and to thy speed add wings,\nLest with a whip of scorpions I pursue\nThy lingering, or with one stroke of this dart\nStrange horror seize thee, and pangs unfelt before.\"\n  So spake the grisly Terror, and in shape,\nSo speaking and so threatening, grew tenfold,\nMore dreadful and deform. On th' other side,\nIncensed with indignation, Satan stood\nUnterrified, and like a comet burned,\nThat fires the length of Ophiuchus huge\nIn th' arctic sky, and from his horrid hair\nShakes pestilence and war. Each at the head\nLevelled his deadly aim; their fatal hands\nNo second stroke intend; and such a frown\nEach cast at th' other as when two black clouds,\nWith heaven's artillery fraught, came rattling on\nOver the Caspian,--then stand front to front\nHovering a space, till winds the signal blow\nTo join their dark encounter in mid-air.\nSo frowned the mighty combatants that Hell\nGrew darker at their frown; so matched they stood;\nFor never but once more was wither like\nTo meet so great a foe. And now great deeds\nHad been achieved, whereof all Hell had rung,\nHad not the snaky Sorceress, that sat\nFast by Hell-gate and kept the fatal key,\nRisen, and with hideous outcry rushed between.\n  \"O father, what intends thy hand,\" she cried,\n\"Against thy only son? What fury, O son,\nPossesses thee to bend that mortal dart\nAgainst thy father's head? And know'st for whom?\nFor him who sits above, and laughs the while\nAt thee, ordained his drudge to execute\nWhate'er his wrath, which he calls justice, bids--\nHis wrath, which one day will destroy ye both!\"\n  She spake, and at her words the hellish Pest\nForbore: then these to her Satan returned:--\n  \"So strange thy outcry, and thy words so strange\nThou interposest, that my sudden hand,\nPrevented, spares to tell thee yet by deeds\nWhat it intends, till first I know of thee\nWhat thing thou art, thus double-formed, and why,\nIn this infernal vale first met, thou call'st\nMe father, and that phantasm call'st my son.\nI know thee not, nor ever saw till now\nSight more detestable than him and thee.\"\n  T' whom thus the Portress of Hell-gate replied:--\n\"Hast thou forgot me, then; and do I seem\nNow in thine eye so foul?--once deemed so fair\nIn Heaven, when at th' assembly, and in sight\nOf all the Seraphim with thee combined\nIn bold conspiracy against Heaven's King,\nAll on a sudden miserable pain\nSurprised thee, dim thine eyes and dizzy swum\nIn darkness, while thy head flames thick and fast\nThrew forth, till on the left side opening wide,\nLikest to thee in shape and countenance bright,\nThen shining heavenly fair, a goddess armed,\nOut of thy head I sprung. Amazement seized\nAll th' host of Heaven; back they recoiled afraid\nAt first, and called me Sin, and for a sign\nPortentous held me; but, familiar grown,\nI pleased, and with attractive graces won\nThe most averse--thee chiefly, who, full oft\nThyself in me thy perfect image viewing,\nBecam'st enamoured; and such joy thou took'st\nWith me in secret that my womb conceived\nA growing burden. Meanwhile war arose,\nAnd fields were fought in Heaven: wherein remained\n(For what could else?) to our Almighty Foe\nClear victory; to our part loss and rout\nThrough all the Empyrean. Down they fell,\nDriven headlong from the pitch of Heaven, down\nInto this Deep; and in the general fall\nI also: at which time this powerful key\nInto my hands was given, with charge to keep\nThese gates for ever shut, which none can pass\nWithout my opening. Pensive here I sat\nAlone; but long I sat not, till my womb,\nPregnant by thee, and now excessive grown,\nProdigious motion felt and rueful throes.\nAt last this odious offspring whom thou seest,\nThine own begotten, breaking violent way,\nTore through my entrails, that, with fear and pain\nDistorted, all my nether shape thus grew\nTransformed: but he my inbred enemy\nForth issued, brandishing his fatal dart,\nMade to destroy. I fled, and cried out Death!\nHell trembled at the hideous name, and sighed\nFrom all her caves, and back resounded Death!\nI fled; but he pursued (though more, it seems,\nInflamed with lust than rage), and, swifter far,\nMe overtook, his mother, all dismayed,\nAnd, in embraces forcible and foul\nEngendering with me, of that rape begot\nThese yelling monsters, that with ceaseless cry\nSurround me, as thou saw'st--hourly conceived\nAnd hourly born, with sorrow infinite\nTo me; for, when they list, into the womb\nThat bred them they return, and howl, and gnaw\nMy bowels, their repast; then, bursting forth\nAfresh, with conscious terrors vex me round,\nThat rest or intermission none I find.\nBefore mine eyes in opposition sits\nGrim Death, my son and foe, who set them on,\nAnd me, his parent, would full soon devour\nFor want of other prey, but that he knows\nHis end with mine involved, and knows that I\nShould prove a bitter morsel, and his bane,\nWhenever that shall be: so Fate pronounced.\nBut thou, O father, I forewarn thee, shun\nHis deadly arrow; neither vainly hope\nTo be invulnerable in those bright arms,\nThrough tempered heavenly; for that mortal dint,\nSave he who reigns above, none can resist.\"\n  She finished; and the subtle Fiend his lore\nSoon learned, now milder, and thus answered smooth:--\n  \"Dear daughter--since thou claim'st me for thy sire,\nAnd my fair son here show'st me, the dear pledge\nOf dalliance had with thee in Heaven, and joys\nThen sweet, now sad to mention, through dire change\nBefallen us unforeseen, unthought-of--know,\nI come no enemy, but to set free\nFrom out this dark and dismal house of pain\nBoth him and thee, and all the heavenly host\nOf Spirits that, in our just pretences armed,\nFell with us from on high. From them I go\nThis uncouth errand sole, and one for all\nMyself expose, with lonely steps to tread\nTh' unfounded Deep, and through the void immense\nTo search, with wandering quest, a place foretold\nShould be--and, by concurring signs, ere now\nCreated vast and round--a place of bliss\nIn the purlieus of Heaven; and therein placed\nA race of upstart creatures, to supply\nPerhaps our vacant room, though more removed,\nLest Heaven, surcharged with potent multitude,\nMight hap to move new broils. Be this, or aught\nThan this more secret, now designed, I haste\nTo know; and, this once known, shall soon return,\nAnd bring ye to the place where thou and Death\nShall dwell at ease, and up and down unseen\nWing silently the buxom air, embalmed\nWith odours. There ye shall be fed and filled\nImmeasurably; all things shall be your prey.\"\n  He ceased; for both seemed highly pleased, and Death\nGrinned horrible a ghastly smile, to hear\nHis famine should be filled, and blessed his maw\nDestined to that good hour. No less rejoiced\nHis mother bad, and thus bespake her sire:--\n  \"The key of this infernal Pit, by due\nAnd by command of Heaven's all-powerful King,\nI keep, by him forbidden to unlock\nThese adamantine gates; against all force\nDeath ready stands to interpose his dart,\nFearless to be o'ermatched by living might.\nBut what owe I to his commands above,\nWho hates me, and hath hither thrust me down\nInto this gloom of Tartarus profound,\nTo sit in hateful office here confined,\nInhabitant of Heaven and heavenly born--\nHere in perpetual agony and pain,\nWith terrors and with clamours compassed round\nOf mine own brood, that on my bowels feed?\nThou art my father, thou my author, thou\nMy being gav'st me; whom should I obey\nBut thee? whom follow? Thou wilt bring me soon\nTo that new world of light and bliss, among\nThe gods who live at ease, where I shall reign\nAt thy right hand voluptuous, as beseems\nThy daughter and thy darling, without end.\"\n  Thus saying, from her side the fatal key,\nSad instrument of all our woe, she took;\nAnd, towards the gate rolling her bestial train,\nForthwith the huge portcullis high up-drew,\nWhich, but herself, not all the Stygian Powers\nCould once have moved; then in the key-hole turns\nTh' intricate wards, and every bolt and bar\nOf massy iron or solid rock with ease\nUnfastens. On a sudden open fly,\nWith impetuous recoil and jarring sound,\nTh' infernal doors, and on their hinges grate\nHarsh thunder, that the lowest bottom shook\nOf Erebus. She opened; but to shut\nExcelled her power: the gates wide open stood,\nThat with extended wings a bannered host,\nUnder spread ensigns marching, mibht pass through\nWith horse and chariots ranked in loose array;\nSo wide they stood, and like a furnace-mouth\nCast forth redounding smoke and ruddy flame.\nBefore their eyes in sudden view appear\nThe secrets of the hoary Deep--a dark\nIllimitable ocean, without bound,\nWithout dimension; where length, breadth, and height,\nAnd time, and place, are lost; where eldest Night\nAnd Chaos, ancestors of Nature, hold\nEternal anarchy, amidst the noise\nOf endless wars, and by confusion stand.\nFor Hot, Cold, Moist, and Dry, four champions fierce,\nStrive here for mastery, and to battle bring\nTheir embryon atoms: they around the flag\nOf each his faction, in their several clans,\nLight-armed or heavy, sharp, smooth, swift, or slow,\nSwarm populous, unnumbered as the sands\nOf Barca or Cyrene's torrid soil,\nLevied to side with warring winds, and poise\nTheir lighter wings. To whom these most adhere\nHe rules a moment: Chaos umpire sits,\nAnd by decision more embroils the fray\nBy which he reigns: next him, high arbiter,\nChance governs all. Into this wild Abyss,\nThe womb of Nature, and perhaps her grave,\nOf neither sea, nor shore, nor air, nor fire,\nBut all these in their pregnant causes mixed\nConfusedly, and which thus must ever fight,\nUnless th' Almighty Maker them ordain\nHis dark materials to create more worlds--\nInto this wild Abyss the wary Fiend\nStood on the brink of Hell and looked a while,\nPondering his voyage; for no narrow frith\nHe had to cross. Nor was his ear less pealed\nWith noises loud and ruinous (to compare\nGreat things with small) than when Bellona storms\nWith all her battering engines, bent to rase\nSome capital city; or less than if this frame\nOf Heaven were falling, and these elements\nIn mutiny had from her axle torn\nThe steadfast Earth. At last his sail-broad vans\nHe spread for flight, and, in the surging smoke\nUplifted, spurns the ground; thence many a league,\nAs in a cloudy chair, ascending rides\nAudacious; but, that seat soon failing, meets\nA vast vacuity. All unawares,\nFluttering his pennons vain, plumb-down he drops\nTen thousand fathom deep, and to this hour\nDown had been falling, had not, by ill chance,\nThe strong rebuff of some tumultuous cloud,\nInstinct with fire and nitre, hurried him\nAs many miles aloft. That fury stayed--\nQuenched in a boggy Syrtis, neither sea,\nNor good dry land--nigh foundered, on he fares,\nTreading the crude consistence, half on foot,\nHalf flying; behoves him now both oar and sail.\nAs when a gryphon through the wilderness\nWith winged course, o'er hill or moory dale,\nPursues the Arimaspian, who by stealth\nHad from his wakeful custody purloined\nThe guarded gold; so eagerly the Fiend\nO'er bog or steep, through strait, rough, dense, or rare,\nWith head, hands, wings, or feet, pursues his way,\nAnd swims, or sinks, or wades, or creeps, or flies.\nAt length a universal hubbub wild\nOf stunning sounds, and voices all confused,\nBorne through the hollow dark, assaults his ear\nWith loudest vehemence. Thither he plies\nUndaunted, to meet there whatever Power\nOr Spirit of the nethermost Abyss\nMight in that noise reside, of whom to ask\nWhich way the nearest coast of darkness lies\nBordering on light; when straight behold the throne\nOf Chaos, and his dark pavilion spread\nWide on the wasteful Deep! With him enthroned\nSat sable-vested Night, eldest of things,\nThe consort of his reign; and by them stood\nOrcus and Ades, and the dreaded name\nOf Demogorgon; Rumour next, and Chance,\nAnd Tumult, and Confusion, all embroiled,\nAnd Discord with a thousand various mouths.\n  T' whom Satan, turning boldly, thus:--\"Ye Powers\nAnd Spirtis of this nethermost Abyss,\nChaos and ancient Night, I come no spy\nWith purpose to explore or to disturb\nThe secrets of your realm; but, by constraint\nWandering this darksome desert, as my way\nLies through your spacious empire up to light,\nAlone and without guide, half lost, I seek,\nWhat readiest path leads where your gloomy bounds\nConfine with Heaven; or, if some other place,\nFrom your dominion won, th' Ethereal King\nPossesses lately, thither to arrive\nI travel this profound. Direct my course:\nDirected, no mean recompense it brings\nTo your behoof, if I that region lost,\nAll usurpation thence expelled, reduce\nTo her original darkness and your sway\n(Which is my present journey), and once more\nErect the standard there of ancient Night.\nYours be th' advantage all, mine the revenge!\"\n  Thus Satan; and him thus the Anarch old,\nWith faltering speech and visage incomposed,\nAnswered:  \"I know thee, stranger, who thou art--  ***\nThat mighty leading Angel, who of late\nMade head against Heaven's King, though overthrown.\nI saw and heard; for such a numerous host\nFled not in silence through the frighted Deep,\nWith ruin upon ruin, rout on rout,\nConfusion worse confounded; and Heaven-gates\nPoured out by millions her victorious bands,\nPursuing. I upon my frontiers here\nKeep residence; if all I can will serve\nThat little which is left so to defend,\nEncroached on still through our intestine broils\nWeakening the sceptre of old Night: first, Hell,\nYour dungeon, stretching far and wide beneath;\nNow lately Heaven and Earth, another world\nHung o'er my realm, linked in a golden chain\nTo that side Heaven from whence your legions fell!\nIf that way be your walk, you have not far;\nSo much the nearer danger. Go, and speed;\nHavoc, and spoil, and ruin, are my gain.\"\n  He ceased; and Satan stayed not to reply,\nBut, glad that now his sea should find a shore,\nWith fresh alacrity and force renewed\nSprings upward, like a pyramid of fire,\nInto the wild expanse, and through the shock\nOf fighting elements, on all sides round\nEnvironed, wins his way; harder beset\nAnd more endangered than when Argo passed\nThrough Bosporus betwixt the justling rocks,\nOr when Ulysses on the larboard shunned\nCharybdis, and by th' other whirlpool steered.\nSo he with difficulty and labour hard\nMoved on, with difficulty and labour he;\nBut, he once passed, soon after, when Man fell,\nStrange alteration! Sin and Death amain,\nFollowing his track (such was the will of Heaven)\nPaved after him a broad and beaten way\nOver the dark Abyss, whose boiling gulf\nTamely endured a bridge of wondrous length,\nFrom Hell continued, reaching th' utmost orb\nOf this frail World; by which the Spirits perverse\nWith easy intercourse pass to and fro\nTo tempt or punish mortals, except whom\nGod and good Angels guard by special grace.\n  But now at last the sacred influence\nOf light appears, and from the walls of Heaven\nShoots far into the bosom of dim Night\nA glimmering dawn. Here Nature first begins\nHer farthest verge, and Chaos to retire,\nAs from her outmost works, a broken foe,\nWith tumult less and with less hostile din;\nThat Satan with less toil, and now with ease,\nWafts on the calmer wave by dubious light,\nAnd, like a weather-beaten vessel, holds\nGladly the port, though shrouds and tackle torn;\nOr in the emptier waste, resembling air,\nWeighs his spread wings, at leisure to behold\nFar off th' empyreal Heaven, extended wide\nIn circuit, undetermined square or round,\nWith opal towers and battlements adorned\nOf living sapphire, once his native seat;\nAnd, fast by, hanging in a golden chain,\nThis pendent World, in bigness as a star\nOf smallest magnitude close by the moon.\nThither, full fraught with mischievous revenge,\nAccursed, and in a cursed hour, he hies.",
+      "source": {
+        "name": "John Milton · PoetryDB",
+        "url": "https://poetrydb.org/title/Paradise%20Lost%3A%20Book%20II",
+        "trustTier": "community",
+        "author": "John Milton"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-02T15:12:45.964Z",
+      "hash": "023c4717f0eb9b16"
+    },
+    {
+      "id": "poetry:7d4f7faea8f63159",
+      "type": "poem",
+      "title": "Paradise Lost: Book III",
+      "summary": "Hail, holy Light, offspring of Heaven firstborn,\nOr of the Eternal coeternal beam\nMay I express thee unblam'd?  since God is light,\nAnd never but in unapproached light",
+      "body": "Hail, holy Light, offspring of Heaven firstborn,\nOr of the Eternal coeternal beam\nMay I express thee unblam'd?  since God is light,\nAnd never but in unapproached light\nDwelt from eternity, dwelt then in thee\nBright effluence of bright essence increate.\nOr hear\"st thou rather pure ethereal stream,\nWhose fountain who shall tell?  before the sun,\nBefore the Heavens thou wert, and at the voice\nOf God, as with a mantle, didst invest  ***\nThe rising world of waters dark and deep,\nWon from the void and formless infinite.\nThee I re-visit now with bolder wing,\nEscap'd the Stygian pool, though long detain'd\nIn that obscure sojourn, while in my flight\nThrough utter and through middle darkness borne,\nWith other notes than to the Orphean lyre\nI sung of Chaos and eternal Night;\nTaught by the heavenly Muse to venture down\nThe dark descent, and up to re-ascend,\nThough hard and rare:  Thee I revisit safe,\nAnd feel thy sovran vital lamp; but thou\nRevisit'st not these eyes, that roll in vain\nTo find thy piercing ray, and find no dawn;\nSo  thick a drop serene hath quench'd their orbs,\nOr dim suffusion veil'd.  Yet not the more\nCease I to wander, where the Muses haunt,\nClear spring, or shady grove, or sunny hill,\nSmit with the love of sacred song; but chief\nThee, Sion, and the flowery brooks beneath,\nThat wash thy hallow'd feet, and warbling flow,\nNightly I visit:  nor sometimes forget\nSo were I equall'd with them in renown,\nThy sovran command, that Man should find grace;\nBlind Thamyris, and blind Maeonides,\nAnd Tiresias, and Phineus, prophets old:\nThen feed on thoughts, that voluntary move\nHarmonious numbers; as the wakeful bird\nSings darkling, and in shadiest covert hid\nTunes her nocturnal note.  Thus with the year\nSeasons return; but not to me returns\nDay, or the sweet approach of even or morn,\nOr sight of vernal bloom, or summer's rose,\nOr flocks, or herds, or human face divine;\nBut cloud instead, and ever-during dark\nSurrounds me, from the cheerful ways of men\nCut off, and for the book of knowledge fair\nPresented with a universal blank\nOf nature's works to me expung'd and ras'd,\nAnd wisdom at one entrance quite shut out.\nSo much the rather thou, celestial Light,\nShine inward, and the mind through all her powers\nIrradiate; there plant eyes, all mist from thence\nPurge and disperse, that I may see and tell\nOf things invisible to mortal sight.\nNow had the Almighty Father from above,\nFrom the pure empyrean where he sits\nHigh thron'd above all highth, bent down his eye\nHis own works and their works at once to view:\nAbout him all the Sanctities of Heaven\nStood thick as stars, and from his sight receiv'd\nBeatitude past utterance; on his right\nThe radiant image of his glory sat,\nHis only son; on earth he first beheld\nOur two first parents, yet the only two\nOf mankind in the happy garden plac'd\nReaping immortal fruits of joy and love,\nUninterrupted joy, unrivall'd love,\nIn blissful solitude; he then survey'd\nHell and the gulf between, and Satan there\nCoasting the wall of Heaven on this side Night\nIn the dun air sublime, and ready now\nTo stoop with wearied wings, and willing feet,\nOn the bare outside of this world, that seem'd\nFirm land imbosom'd, without firmament,\nUncertain which, in ocean or in air.\nHim God beholding from his prospect high,\nWherein past, present, future, he beholds,\nThus to his only Son foreseeing spake.\nOnly begotten Son, seest thou what rage\nTransports our Adversary?  whom no bounds\nPrescrib'd no bars of Hell, nor all the chains\nHeap'd on him there, nor yet the main abyss\nWide interrupt, can hold; so bent he seems\nOn desperate revenge, that shall redound\nUpon his own rebellious head.  And now,\nThrough all restraint broke loose, he wings his way\nNot far off Heaven, in the precincts of light,\nDirectly towards the new created world,\nAnd man there plac'd, with purpose to assay\nIf him by force he can destroy, or, worse,\nBy some false guile pervert; and shall pervert;\nFor man will hearken to his glozing lies,\nAnd easily transgress the sole command,\nSole pledge of his obedience:  So will fall\nHe and his faithless progeny:  Whose fault?\nWhose but his own?  ingrate, he had of me\nAll he could have; I made him just and right,\nSufficient to have stood, though free to fall.\nSuch I created all the ethereal Powers\nAnd Spirits, both them who stood, and them who fail'd;\nFreely they stood who stood, and fell who fell.\nNot free, what proof could they have given sincere\nOf true allegiance, constant faith or love,\nWhere only what they needs must do appear'd,\nNot what they would?  what praise could they receive?\nWhat pleasure I from such obedience paid,\nWhen will and reason (reason also is choice)\nUseless and vain, of freedom both despoil'd,\nMade passive both, had serv'd necessity,\nNot me?  they therefore, as to right belong$ 'd,\nSo were created, nor can justly accuse\nTheir Maker, or their making, or their fate,\nAs if predestination over-rul'd\nTheir will dispos'd by absolute decree\nOr high foreknowledge they themselves decreed\nTheir own revolt, not I; if I foreknew,\nForeknowledge had no influence on their fault,\nWhich had no less proved certain unforeknown.\nSo without least impulse or shadow of fate,\nOr aught by me immutably foreseen,\nThey trespass, authors to themselves in all\nBoth what they judge, and what they choose; for so\nI form'd them free: and free they must remain,\nTill they enthrall themselves; I else must change\nTheir nature, and revoke the high decree\nUnchangeable, eternal, which ordain'd\n$THeir freedom: they themselves ordain'd their fall.\nThe first sort by their own suggestion fell,\nSelf-tempted, self-deprav'd:  Man falls, deceiv'd\nBy the other first:  Man therefore shall find grace,\nThe other none:  In mercy and justice both,\nThrough Heaven and Earth, so shall my glory excel;\nBut Mercy, first and last, shall brightest shine.\nThus while God spake, ambrosial fragrance fill'd\nAll Heaven, and in the blessed Spirits elect\nSense of new joy ineffable diffus'd.\nBeyond compare the Son of God was seen\nMost glorious; in him all his Father shone\nSubstantially express'd; and in his face\nDivine compassion visibly appear'd,\nLove without end, and without measure grace,\nWhich uttering, thus he to his Father spake.\nO Father, gracious was that word which clos'd\nThy sovran command, that Man should find grace;\n, that Man should find grace;\nFor which both Heaven and earth shall high extol\nThy praises, with the innumerable sound\nOf hymns and sacred songs, wherewith thy throne\nEncompass'd shall resound thee ever blest.\nFor should Man finally be lost, should Man,\nThy creature late so lov'd, thy youngest son,\nFall circumvented thus by fraud, though join'd\nWith his own folly?  that be from thee far,\nThat far be from thee, Father, who art judge\nOf all things made, and judgest only right.\nOr shall the Adversary thus obtain\nHis end, and frustrate thine?  shall he fulfill\nHis malice, and thy goodness bring to nought,\nOr proud return, though to his heavier doom,\nYet with revenge accomplish'd, and to Hell\nDraw after him the whole race of mankind,\nBy him corrupted?  or wilt thou thyself\nAbolish thy creation, and unmake\nFor him, what for thy glory thou hast made?\nSo should thy goodness and thy greatness both\nBe question'd and blasphem'd without defence.\nTo whom the great Creator thus replied.\nO son, in whom my soul hath chief delight,\nSon of my bosom, Son who art alone.\nMy word, my wisdom, and effectual might,\nAll hast thou spoken as my thoughts are, all\nAs my eternal purpose hath decreed;\nMan shall not quite be lost, but sav'd who will;\nYet not of will in him, but grace in me\nFreely vouchsaf'd; once more I will renew\nHis lapsed powers, though forfeit; and enthrall'd\nBy sin to foul exorbitant desires;\nUpheld by me, yet once more he shall stand\nOn even ground against his mortal foe;\nBy me upheld, that he may know how frail\nHis fallen condition is, and to me owe\nAll his deliverance, and to none but me.\nSome I have chosen of peculiar grace,\nElect above the rest; so is my will:\nThe rest shall hear me call, and oft be warn'd\nTheir sinful state, and to appease betimes\nThe incensed Deity, while offer'd grace\nInvites; for I will clear their senses dark,\nWhat may suffice, and soften stony hearts\nTo pray, repent, and bring obedience due.\nTo prayer, repentance, and obedience due,\nThough but endeavour'd with sincere intent,\nMine ear shall not be slow, mine eye not shut.\nAnd I will place within them as a guide,\nMy umpire Conscience; whom if they will hear,\nLight after light, well us'd, they shall attain,\nAnd to the end, persisting, safe arrive.\nThis my long sufferance, and my day of grace,\nThey who neglect and scorn, shall never taste;\nBut hard be harden'd, blind be blinded more,\nThat they may stumble on, and deeper fall;\nAnd none but such from mercy I exclude.\nBut yet all is not done; Man disobeying,\nDisloyal, breaks his fealty, and sins\nAgainst the high supremacy of Heaven,\nAffecting God-head, and, so losing all,\nTo expiate his treason hath nought left,\nBut to destruction sacred and devote,\nHe, with his whole posterity, must die,\nDie he or justice must; unless for him\nSome other able, and as willing, pay\nThe rigid satisfaction, death for death.\nSay, heavenly Powers, where shall we find such love?\nWhich of you will be mortal, to redeem\nMan's mortal crime, and just the unjust to save?\nDwells in all Heaven charity so dear?\nAnd silence was in Heaven: $ on Man's behalf\nHe ask'd, but all the heavenly quire stood mute,\nPatron or intercessour none appear'd,\nMuch less that durst upon his own head draw\nThe deadly forfeiture, and ransom set.\nAnd now without redemption all mankind\nMust have been lost, adjudg'd to Death and Hell\nBy doom severe, had not the Son of God,\nIn whom the fulness dwells of love divine,\nHis dearest mediation thus renew'd.\nFather, thy word is past, Man shall find grace;\nAnd shall grace not find means, that finds her way,\nThe speediest of thy winged messengers,\nTo visit all thy creatures, and to all\nComes unprevented, unimplor'd, unsought?\nHappy for Man, so coming; he her aid\nCan never seek, once dead in sins, and lost;\nAtonement for himself, or offering meet,\nIndebted and undone, hath none to bring;\nBehold me then:  me for him, life for life\nI offer: on me let thine anger fall;\nAccount me Man; I for his sake will leave\n Thy bosom, and this glory next to thee\n Freely put off, and for him lastly die\n Well pleased; on me let Death wreak all his rage.\n Under his gloomy power I shall not long\n Lie vanquished. Thou hast given me to possess\n Life in myself for ever; by thee I live;\n Though now to Death I yield, and am his due,\n All that of me can die, yet, that debt paid,\n $ thou wilt not leave me in the loathsome grave\n His prey, nor suffer my unspotted soul\n For ever with corruption there to dwell;\n But I shall rise victorious, and subdue\n My vanquisher, spoiled of his vaunted spoil.\n Death his death's wound shall then receive, and stoop\n Inglorious, of his mortal sting disarmed;\n I through the ample air in triumph high\n Shall lead Hell captive maugre Hell, and show\nThe powers of darkness bound. Thou, at the sight\n Pleased, out of Heaven shalt look down and smile,\n While, by thee raised, I ruin all my foes;\n Death last, and with his carcase glut the grave;\n Then, with the multitude of my redeemed,\n Shall enter Heaven, long absent, and return,\n Father, to see thy face, wherein no cloud\n Of anger shall remain, but peace assured\n And reconcilement: wrath shall be no more\n Thenceforth, but in thy presence joy entire.\n His words here ended; but his meek aspect\n Silent yet spake, and breathed immortal love\n To mortal men, above which only shone\n Filial obedience: as a sacrifice\n Glad to be offered, he attends the will\n Of his great Father. Admiration seized\n All Heaven, what this might mean, and whither tend,\n Wondering; but soon th' Almighty thus replied.\n O thou in Heaven and Earth the only peace\n Found out for mankind under wrath, O thou\n My sole complacence! Well thou know'st how dear\n To me are all my works; nor Man the least,\n Though last created, that for him I spare\n Thee from my bosom and right hand, to save,\n By losing thee a while, the whole race lost.\n\n Thou, therefore, whom thou only canst redeem,\n Their nature also to thy nature join;\n And be thyself Man among men on Earth,\n Made flesh, when time shall be, of virgin seed,\n By wondrous birth; be thou in Adam's room\nThe head of all mankind, though Adam's son.\nAs in him perish all men, so in thee,\nAs from a second root, shall be restored\nAs many as are restored, without thee none.\nHis crime makes guilty all his sons; thy merit,\nImputed, shall absolve them who renounce\nTheir own both righteous and unrighteous deeds,\nAnd live in thee transplanted, and from thee\nReceive new life.  So Man, as is most just,\nShall satisfy for Man, be judged and die,\nAnd dying rise, and rising with him raise\nHis brethren, ransomed with his own dear life.\nSo heavenly love shall outdo hellish hate,\nGiving to death, and dying to redeem,\nSo dearly to redeem what hellish hate\nSo easily destroyed, and still destroys\nIn those who, when they may, accept not grace.\nNor shalt thou, by descending to assume\nMan's nature, lessen or degrade thine own.\nBecause thou hast, though throned in highest bliss\nEqual to God, and equally enjoying\nGod-like fruition, quitted all, to save\nA world from utter loss, and hast been found\nBy merit more than birthright Son of God,\nFound worthiest to be so by being good,\nFar more than great or high; because in thee\nLove hath abounded more than glory abounds;\nTherefore thy humiliation shall exalt\nWith thee thy manhood also to this throne:\nHere shalt thou sit incarnate, here shalt reign\nBoth God and Man, Son both of God and Man,\nAnointed universal King; all power\nI give thee; reign for ever, and assume\nThy merits; under thee, as head supreme,\nThrones, Princedoms, Powers, Dominions, I reduce:\nAll knees to thee shall bow, of them that bide\nIn Heaven, or Earth, or under Earth in Hell.\nWhen thou, attended gloriously from Heaven,\nShalt in the sky appear, and from thee send\nThe summoning Arch-Angels to proclaim\nThy dread tribunal; forthwith from all winds,\nThe living, and forthwith the cited dead\nOf all past ages, to the general doom\nShall hasten; such a peal shall rouse their sleep.\nThen, all thy saints assembled, thou shalt judge\nBad Men and Angels; they, arraigned, shall sink\nBeneath thy sentence; Hell, her numbers full,\nThenceforth shall be for ever shut.  Mean while\nThe world shall burn, and from her ashes spring\nNew Heaven and Earth, wherein the just shall dwell,\nAnd, after all their tribulations long,\nSee golden days, fruitful of golden deeds,\nWith joy and peace triumphing, and fair truth.\nThen thou thy regal scepter shalt lay by,\nFor regal scepter then no more shall need,\nGod shall be all in all.  But, all ye Gods,\nAdore him, who to compass all this dies;\nAdore the Son, and honour him as me.\nNo sooner had the Almighty ceased, but all\nThe multitude of Angels, with a shout\nLoud as from numbers without number, sweet\nAs from blest voices, uttering joy, Heaven rung\nWith jubilee, and loud Hosannas filled\nThe eternal regions:  Lowly reverent\nTowards either throne they bow, and to the ground\nWith solemn adoration down they cast\nTheir crowns inwove with amarant and gold;\nImmortal amarant, a flower which once\nIn Paradise, fast by the tree of life,\nBegan to bloom; but soon for man's offence\nTo Heaven removed, where first it grew, there grows,\nAnd flowers aloft shading the fount of life,\nAnd where the river of bliss through midst of Heaven\nRolls o'er Elysian flowers her amber stream;\nWith these that never fade the Spirits elect\nBind their resplendent locks inwreathed with beams;\nNow in loose garlands thick thrown off, the bright\nPavement, that like a sea of jasper shone,\nImpurpled with celestial roses smiled.\nThen, crowned again, their golden harps they took,\nHarps ever tuned, that glittering by their side\nLike quivers hung, and with preamble sweet\nOf charming symphony they introduce\nTheir sacred song, and waken raptures high;\nNo voice exempt, no voice but well could join\nMelodious part, such concord is in Heaven.\nThee, Father, first they sung Omnipotent,\nImmutable, Immortal, Infinite,\nEternal King; the Author of all being,\nFonntain of light, thyself invisible\nAmidst the glorious brightness where thou sit'st\nThroned inaccessible, but when thou shadest\nThe full blaze of thy beams, and, through a cloud\nDrawn round about thee like a radiant shrine,\nDark with excessive bright thy skirts appear,\nYet dazzle Heaven, that brightest Seraphim\nApproach not, but with both wings veil their eyes.\nThee next they sang of all creation first,\nBegotten Son, Divine Similitude,\nIn whose conspicuous countenance, without cloud\nMade visible, the Almighty Father shines,\nWhom else no creature can behold; on thee\nImpressed the effulgence of his glory abides,\nTransfused on thee his ample Spirit rests.\nHe Heaven of Heavens and all the Powers therein\nBy thee created; and by thee threw down\nThe aspiring Dominations:  Thou that day\nThy Father's dreadful thunder didst not spare,\nNor stop thy flaming chariot-wheels, that shook\nHeaven's everlasting frame, while o'er the necks\nThou drovest of warring Angels disarrayed.\nBack from pursuit thy Powers with loud acclaim\nThee only extolled, Son of thy Father's might,\nTo execute fierce vengeance on his foes,\nNot so on Man:  Him through their malice fallen,\nFather of mercy and grace, thou didst not doom\nSo strictly, but much more to pity incline:\nNo sooner did thy dear and only Son\nPerceive thee purposed not to doom frail Man\nSo strictly, but much more to pity inclined,\nHe to appease thy wrath, and end the strife\nOf mercy and justice in thy face discerned,\nRegardless of the bliss wherein he sat\nSecond to thee, offered himself to die\nFor Man's offence.  O unexampled love,\nLove no where to be found less than Divine!\nHail, Son of God, Saviour of Men!  Thy name\nShall be the copious matter of my song\nHenceforth, and never shall my heart thy praise\nForget, nor from thy Father's praise disjoin.\nThus they in Heaven, above the starry sphere,\nTheir happy hours in joy and hymning spent.\nMean while upon the firm opacous globe\nOf this round world, whose first convex divides\nThe luminous inferiour orbs, enclosed\nFrom Chaos, and the inroad of Darkness old,\nSatan alighted walks:  A globe far off\nIt seemed, now seems a boundless continent\nDark, waste, and wild, under the frown of Night\nStarless exposed, and ever-threatening storms\nOf Chaos blustering round, inclement sky;\nSave on that side which from the wall of Heaven,\nThough distant far, some small reflection gains\nOf glimmering air less vexed with tempest loud:\nHere walked the Fiend at large in spacious field.\nAs when a vultur on Imaus bred,\nWhose snowy ridge the roving Tartar bounds,\nDislodging from a region scarce of prey\nTo gorge the flesh of lambs or yeanling kids,\nOn hills where flocks are fed, flies toward the springs\nOf Ganges or Hydaspes, Indian streams;\nBut in his way lights on the barren plains\nOf Sericana, where Chineses drive\nWith sails and wind their cany waggons light:\nSo, on this windy sea of land, the Fiend\nWalked up and down alone, bent on his prey;\nAlone, for other creature in this place,\nLiving or lifeless, to be found was none;\nNone yet, but store hereafter from the earth\nUp hither like aereal vapours flew\nOf all things transitory and vain, when sin\nWith vanity had filled the works of men:\nBoth all things vain, and all who in vain things\nBuilt their fond hopes of glory or lasting fame,\nOr happiness in this or the other life;\nAll who have their reward on earth, the fruits\nOf painful superstition and blind zeal,\nNought seeking but the praise of men, here find\nFit retribution, empty as their deeds;\nAll the unaccomplished works of Nature's hand,\nAbortive, monstrous, or unkindly mixed,\nDissolved on earth, fleet hither, and in vain,\nTill final dissolution, wander here;\nNot in the neighbouring moon as some have dreamed;\nThose argent fields more likely habitants,\nTranslated Saints, or middle Spirits hold\nBetwixt the angelical and human kind.\nHither of ill-joined sons and daughters born\nFirst from the ancient world those giants came\nWith many a vain exploit, though then renowned:\nThe builders next of Babel on the plain\nOf Sennaar, and still with vain design,\nNew Babels, had they wherewithal, would build:\nOthers came single; he, who, to be deemed\nA God, leaped fondly into Aetna flames,\nEmpedocles; and he, who, to enjoy\nPlato's Elysium, leaped into the sea,\nCleombrotus; and many more too long,\nEmbryos, and idiots, eremites, and friars\nWhite, black, and gray, with all their trumpery.\nHere pilgrims roam, that strayed so far to seek\nIn Golgotha him dead, who lives in Heaven;\nAnd they, who to be sure of Paradise,\nDying, put on the weeds of Dominick,\nOr in Franciscan think to pass disguised;\nThey pass the planets seven, and pass the fixed,\nAnd that crystalling sphere whose balance weighs\nThe trepidation talked, and that first moved;\nAnd now Saint Peter at Heaven's wicket seems\nTo wait them with his keys, and now at foot\nOf Heaven's ascent they lift their feet, when lo\nA violent cross wind from either coast\nBlows them transverse, ten thousand leagues awry\nInto the devious air:  Then might ye see\nCowls, hoods, and habits, with their wearers, tost\nAnd fluttered into rags; then reliques, beads,\nIndulgences, dispenses, pardons, bulls,\nThe sport of winds:  All these, upwhirled aloft,\nFly o'er the backside of the world far off\nInto a Limbo large and broad, since called\nThe Paradise of Fools, to few unknown\nLong after; now unpeopled, and untrod.\nAll this dark globe the Fiend found as he passed,\nAnd long he wandered, till at last a gleam\nOf dawning light turned thither-ward in haste\nHis travelled steps: far distant he descries\nAscending by degrees magnificent\nUp to the wall of Heaven a structure high;\nAt top whereof, but far more rich, appeared\nThe work as of a kingly palace-gate,\nWith frontispiece of diamond and gold\nEmbellished; thick with sparkling orient gems\nThe portal shone, inimitable on earth\nBy model, or by shading pencil, drawn.\nThese stairs were such as whereon Jacob saw\nAngels ascending and descending, bands\nOf guardians bright, when he from Esau fled\nTo Padan-Aram, in the field of Luz\nDreaming by night under the open sky\nAnd waking cried,  This is the gate of Heaven.\nEach stair mysteriously was meant, nor stood\nThere always, but drawn up to Heaven sometimes\nViewless; and underneath a bright sea flowed\nOf jasper, or of liquid pearl, whereon\nWho after came from earth, failing arrived\nWafted by Angels, or flew o'er the lake\nRapt in a chariot drawn by fiery steeds.\nThe stairs were then let down, whether to dare\nThe Fiend by easy ascent, or aggravate\nHis sad exclusion from the doors of bliss:\nDirect against which opened from beneath,\nJust o'er the blissful seat of Paradise,\nA passage down to the Earth, a passage wide,\nWider by far than that of after-times\nOver mount Sion, and, though that were large,\nOver the Promised Land to God so dear;\nBy which, to visit oft those happy tribes,\nOn high behests his angels to and fro\nPassed frequent, and his eye with choice regard\nFrom Paneas, the fount of Jordan's flood,\nTo Beersaba, where the Holy Land\nBorders on Egypt and the Arabian shore;\nSo wide the opening seemed, where bounds were set\nTo darkness, such as bound the ocean wave.\nSatan from hence, now on the lower stair,\nThat scaled by steps of gold to Heaven-gate,\nLooks down with wonder at the sudden view\nOf all this world at once.  As when a scout,\nThrough dark?;nd desart ways with?oeril gone\nAll?might,?;t?kast by break of cheerful dawn\nObtains the brow of some high-climbing hill,\nWhich to his eye discovers unaware\nThe goodly prospect of some foreign land\nFirst seen, or some renowned metropolis\nWith glistering spires and pinnacles adorned,\nWhich now the rising sun gilds with his beams:\nSuch wonder seised, though after Heaven seen,\nThe Spirit malign, but much more envy seised,\nAt sight of all this world beheld so fair.\nRound he surveys (and well might, where he stood\nSo high above the circling canopy\nOf night's extended shade,) from eastern point\nOf Libra to the fleecy star that bears\nAndromeda far off Atlantick seas\nBeyond the horizon; then from pole to pole\nHe views in breadth, and without longer pause\nDown right into the world's first region throws\nHis flight precipitant, and winds with ease\nThrough the pure marble air his oblique way\nAmongst innumerable stars, that shone\nStars distant, but nigh hand seemed other worlds;\nOr other worlds they seemed, or happy isles,\nLike those Hesperian gardens famed of old,\nFortunate fields, and groves, and flowery vales,\nThrice happy isles; but who dwelt happy there\nHe staid not to inquire:  Above them all\nThe golden sun, in splendour likest Heaven,\nAllured his eye; thither his course he bends\nThrough the calm firmament, (but up or down,\nBy center, or eccentrick, hard to tell,\nOr longitude,) where the great luminary\nAloof the vulgar constellations thick,\nThat from his lordly eye keep distance due,\nDispenses light from far; they, as they move\nTheir starry dance in numbers that compute\nDays, months, and years, towards his all-cheering lamp\nTurn swift their various motions, or are turned\nBy his magnetick beam, that gently warms\nThe universe, and to each inward part\nWith gentle penetration, though unseen,\nShoots invisible virtue even to the deep;\nSo wonderously was set his station bright.\nThere lands the Fiend, a spot like which perhaps\nAstronomer in the sun's lucent orb\nThrough his glazed optick tube yet never saw.\nThe place he found beyond expression bright,\nCompared with aught on earth, metal or stone;\nNot all parts like, but all alike informed\nWith radiant light, as glowing iron with fire;\nIf metal, part seemed gold, part silver clear;\nIf stone, carbuncle most or chrysolite,\nRuby or topaz, to the twelve that shone\nIn Aaron's breast-plate, and a stone besides\nImagined rather oft than elsewhere seen,\nThat stone, or like to that which here below\nPhilosophers in vain so long have sought,\nIn vain, though by their powerful art they bind\nVolatile Hermes, and call up unbound\nIn various shapes old Proteus from the sea,\nDrained through a limbeck to his native form.\nWhat wonder then if fields and regions here\nBreathe forth Elixir pure, and rivers run\nPotable gold, when with one virtuous touch\nThe arch-chemick sun, so far from us remote,\nProduces, with terrestrial humour mixed,\nHere in the dark so many precious things\nOf colour glorious, and effect so rare?\nHere matter new to gaze the Devil met\nUndazzled; far and wide his eye commands;\nFor sight no obstacle found here, nor shade,\nBut all sun-shine, as when his beams at noon\nCulminate from the equator, as they now\nShot upward still direct, whence no way round\nShadow from body opaque can fall; and the air,\nNo where so clear, sharpened his visual ray\nTo objects distant far, whereby he soon\nSaw within ken a glorious Angel stand,\nThe same whom John saw also in the sun:\nHis back was turned, but not his brightness hid;\nOf beaming sunny rays a golden tiar\nCircled his head, nor less his locks behind\nIllustrious on his shoulders fledge with wings\nLay waving round; on some great charge employed\nHe seemed, or fixed in cogitation deep.\nGlad was the Spirit impure, as now in hope\nTo find who might direct his wandering flight\nTo Paradise, the happy seat of Man,\nHis journey's end and our beginning woe.\nBut first he casts to change his proper shape,\nWhich else might work him danger or delay:\nAnd now a stripling Cherub he appears,\nNot of the prime, yet such as in his face\nYouth smiled celestial, and to every limb\nSuitable grace diffused, so well he feigned:\nUnder a coronet his flowing hair\nIn curls on either cheek played; wings he wore\nOf many a coloured plume, sprinkled with gold;\nHis habit fit for speed succinct, and held\nBefore his decent steps a silver wand.\nHe drew not nigh unheard; the Angel bright,\nEre he drew nigh, his radiant visage turned,\nAdmonished by his ear, and straight was known\nThe Arch-Angel Uriel, one of the seven\nWho in God's presence, nearest to his throne,\nStand ready at command, and are his eyes\nThat run through all the Heavens, or down to the Earth\nBear his swift errands over moist and dry,\nO'er sea and land: him Satan thus accosts.\nUriel, for thou of those seven Spirits that stand\nIn sight of God's high throne, gloriously bright,\nThe first art wont his great authentick will\nInterpreter through highest Heaven to bring,\nWhere all his sons thy embassy attend;\nAnd here art likeliest by supreme decree\nLike honour to obtain, and as his eye\nTo visit oft this new creation round;\nUnspeakable desire to see, and know\nAll these his wonderous works, but chiefly Man,\nHis chief delight and favour, him for whom\nAll these his works so wonderous he ordained,\nHath brought me from the quires of Cherubim\nAlone thus wandering.  Brightest Seraph, tell\nIn which of all these shining orbs hath Man\nHis fixed seat, or fixed seat hath none,\nBut all these shining orbs his choice to dwell;\nThat I may find him, and with secret gaze\nOr open admiration him behold,\nOn whom the great Creator hath bestowed\nWorlds, and on whom hath all these graces poured;\nThat both in him and all things, as is meet,\nThe universal Maker we may praise;\nWho justly hath driven out his rebel foes\nTo deepest Hell, and, to repair that loss,\nCreated this new happy race of Men\nTo serve him better:  Wise are all his ways.\nSo spake the false dissembler unperceived;\nFor neither Man nor Angel can discern\nHypocrisy, the only evil that walks\nInvisible, except to God alone,\nBy his permissive will, through Heaven and Earth:\nAnd oft, though wisdom wake, suspicion sleeps\nAt wisdom's gate, and to simplicity\nResigns her charge, while goodness thinks no ill\nWhere no ill seems:  Which now for once beguiled\nUriel, though regent of the sun, and held\nThe sharpest-sighted Spirit of all in Heaven;\nWho to the fraudulent impostor foul,\nIn his uprightness, answer thus returned.\nFair Angel, thy desire, which tends to know\nThe works of God, thereby to glorify\nThe great Work-master, leads to no excess\nThat reaches blame, but rather merits praise\nThe more it seems excess, that led thee hither\nFrom thy empyreal mansion thus alone,\nTo witness with thine eyes what some perhaps,\nContented with report, hear only in Heaven:\nFor wonderful indeed are all his works,\nPleasant to know, and worthiest to be all\nHad in remembrance always with delight;\nBut what created mind can comprehend\nTheir number, or the wisdom infinite\nThat brought them forth, but hid their causes deep?\nI saw when at his word the formless mass,\nThis world's material mould, came to a heap:\nConfusion heard his voice, and wild uproar\nStood ruled, stood vast infinitude confined;\nTill at his second bidding Darkness fled,\nLight shone, and order from disorder sprung:\nSwift to their several quarters hasted then\nThe cumbrous elements, earth, flood, air, fire;\nAnd this ethereal quintessence of Heaven\nFlew upward, spirited with various forms,\nThat rolled orbicular, and turned to stars\nNumberless, as thou seest, and how they move;\nEach had his place appointed, each his course;\nThe rest in circuit walls this universe.\nLook downward on that globe, whose hither side\nWith light from hence, though but reflected, shines;\nThat place is Earth, the seat of Man; that light\nHis day, which else, as the other hemisphere,\nNight would invade; but there the neighbouring moon\nSo call that opposite fair star) her aid\nTimely interposes, and her monthly round\nStill ending, still renewing, through mid Heaven,\nWith borrowed light her countenance triform\nHence fills and empties to enlighten the Earth,\nAnd in her pale dominion checks the night.\nThat spot, to which I point, is Paradise,\nAdam's abode; those lofty shades, his bower.\nThy way thou canst not miss, me mine requires.\nThus said, he turned; and Satan, bowing low,\nAs to superiour Spirits is wont in Heaven,\nWhere honour due and reverence none neglects,\nTook leave, and toward the coast of earth beneath,\nDown from the ecliptick, sped with hoped success,\nThrows his steep flight in many an aery wheel;\nNor staid, till on Niphates' top he lights.",
+      "source": {
+        "name": "John Milton · PoetryDB",
+        "url": "https://poetrydb.org/title/Paradise%20Lost%3A%20Book%20III",
+        "trustTier": "community",
+        "author": "John Milton"
+      },
+      "tags": [
+        "poem",
+        "poetry",
+        "public domain"
+      ],
+      "lang": "en",
+      "difficulty": 3,
+      "fetchedAt": "2027-01-02T15:12:45.964Z",
+      "hash": "7d4f7faea8f63159"
+    },
+    {
+      "id": "onthisday:01-02:1941:3ea127d56a62072b",
+      "type": "history",
+      "title": "1941: World War II",
+      "summary": "Second World War: Llandaff Cathedral (pictured) in Cardiff, Wales, was severely damaged by German bombing during the Cardiff Blitz.",
+      "body": "Second World War: Llandaff Cathedral (pictured) in Cardiff, Wales, was severely damaged by German bombing during the Cardiff Blitz.",
+      "image": {
+        "src": "data/images/70964c7afc601aa9.jpg",
+        "alt": "World War II",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/World_War_II",
+        "trustTier": "encyclopedic",
+        "date": "01-02"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:12:19.889Z",
+      "hash": "52ad7b68264bfda4",
+      "expires": "2027-01-05T15:12:19.889Z"
+    },
+    {
+      "id": "onthisday:01-02:1777:6cb6808c07e32ed5",
+      "type": "history",
+      "title": "1777: American Revolutionary War",
+      "summary": "American Revolutionary War: American forces under the command of George Washington repulsed a British attack at the Battle of the Assunpink Creek near Trenton, New Jersey.",
+      "body": "American Revolutionary War: American forces under the command of George Washington repulsed a British attack at the Battle of the Assunpink Creek near Trenton, New Jersey.",
+      "image": {
+        "src": "data/images/146ef95bb33880b9.jpg",
+        "alt": "American Revolutionary War",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+        "trustTier": "encyclopedic",
+        "date": "01-02"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:12:19.889Z",
+      "hash": "9428c850135d9335",
+      "expires": "2027-01-05T15:12:19.889Z"
+    },
+    {
+      "id": "onthisday:01-02:1680:d5f431dbe8693d20",
+      "type": "history",
+      "title": "1680: Trunajaya rebellion",
+      "summary": "Trunajaya rebellion: Amangkurat II of Mataram of Java and his courtiers stabbed Trunajaya to death a week after the rebel leader surrendered to VOC forces.",
+      "body": "Trunajaya rebellion: Amangkurat II of Mataram of Java and his courtiers stabbed Trunajaya to death a week after the rebel leader surrendered to VOC forces.",
+      "image": {
+        "src": "data/images/1c02a8c0e64b8df0.png",
+        "alt": "Trunajaya rebellion",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia · On this day",
+        "url": "https://en.wikipedia.org/wiki/Trunajaya_rebellion",
+        "trustTier": "encyclopedic",
+        "date": "01-02"
+      },
+      "tags": [
+        "history",
+        "on this day",
+        "anniversary"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:12:19.889Z",
+      "hash": "91b909cd59030e1c",
+      "expires": "2027-01-05T15:12:19.889Z"
+    },
+    {
+      "id": "wikipedia:41302312",
+      "type": "wiki",
+      "title": "Baby Come On",
+      "summary": "\"Baby Come On\" is a song by American rock band +44, released in February 2007 as the third single from the group's debut studio album, When Your Heart Stops Beating (2006). The song impacted radio on February 20, 2007.",
+      "body": "\"Baby Come On\" is a song by American rock band +44, released in February 2007 as the third single from the group's debut studio album, When Your Heart Stops Beating (2006). The song impacted radio on February 20, 2007.",
+      "image": {
+        "src": "data/images/0bd57cd282990d61.jpg",
+        "alt": "Baby Come On",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Baby_Come_On",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:12:19.848Z",
+      "hash": "bc82260e17257bb0"
+    },
+    {
+      "id": "wikipedia:39576340",
+      "type": "wiki",
+      "title": "Wong Wai",
+      "summary": "Wong Wai is a Hong Kong professional footballer who currently plays as a midfielder for China League One club Nanjing City and the Hong Kong national team.",
+      "body": "Wong Wai is a Hong Kong professional footballer who currently plays as a midfielder for China League One club Nanjing City and the Hong Kong national team.",
+      "image": {
+        "src": "data/images/9ce656c0d25f830d.png",
+        "alt": "Wong Wai",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wong_Wai",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:12:19.642Z",
+      "hash": "66aa2fbb14ed3517"
+    },
+    {
+      "id": "wikipedia:20541115",
+      "type": "wiki",
+      "title": "Boris Herrmann",
+      "summary": "Boris Herrmann is a German yachtsman and author competing mostly in offshore races in the IMOCA 60 class.",
+      "body": "Boris Herrmann is a German yachtsman and author competing mostly in offshore races in the IMOCA 60 class.",
+      "image": {
+        "src": "data/images/017bc2950098818d.jpg",
+        "alt": "Boris Herrmann",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Boris_Herrmann",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:12:19.443Z",
+      "hash": "4dfb2e4d093645e1"
+    },
+    {
+      "id": "wikipedia:27946200",
+      "type": "wiki",
+      "title": "Broughton Cross",
+      "summary": "Broughton Cross is a hamlet in the county of Cumbria, England. Nearby settlements include the villages of Brigham and Great Broughton. It was on the A66 road until it was by-passed. It had a railway station called Broughton Cross railway station which opened on 28 April 1847 and closed on 2 March 1942.",
+      "body": "Broughton Cross is a hamlet in the county of Cumbria, England. Nearby settlements include the villages of Brigham and Great Broughton. It was on the A66 road until it was by-passed. It had a railway station called Broughton Cross railway station which opened on 28 April 1847 and closed on 2 March 1942.",
+      "image": {
+        "src": "data/images/4d8afe027034eb2c.jpg",
+        "alt": "Broughton Cross",
+        "credit": "Wikipedia"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Broughton_Cross",
+        "trustTier": "encyclopedic"
+      },
+      "tags": [
+        "encyclopedia",
+        "wikipedia",
+        "random"
+      ],
+      "lang": "en",
+      "difficulty": 2,
+      "fetchedAt": "2027-01-02T15:12:19.244Z",
+      "hash": "5ba64aab93e949df"
+    },
     {
       "id": "chess:XNDYY",
       "type": "chess",
@@ -11649,701 +12308,6 @@
       "difficulty": 3,
       "fetchedAt": "2026-12-19T13:57:02.550Z",
       "hash": "200621df003ad10b"
-    },
-    {
-      "id": "article:6f4eeefac6257840",
-      "type": "article",
-      "title": "If everyday life provides us with the norms and practices we need to break with social injustice and capitalist ideology, why do we need critical theory?",
-      "summary": "If everyday life provides us with the norms and practices we need to break with social injustice and capitalist ideology, why do we need critical theory?",
-      "body": "If everyday life provides us with the norms and practices we need to break with social injustice and capitalist ideology, why do we need critical theory?",
-      "source": {
-        "name": "Arts & Letters Daily",
-        "url": "https://www.chronicle.com/article/is-an-everyday-humanities-enough",
-        "trustTier": "publication"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "criticism"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-19T13:57:02.233Z",
-      "hash": "6f4eeefac6257840"
-    },
-    {
-      "id": "article:1ab0066ee1b7f7a1",
-      "type": "article",
-      "title": "One big reason why crime rates are falling",
-      "summary": "I asked one of the authors of that criminological review, the Stanford psychologist Keith Humphreys, why this is happening. For him, the story is not mostly about policing practices, bail reform, new crime-fighting technology, the size of police departments, the end of lead pollution or the rise…",
-      "body": "I asked one of the authors of that criminological review, the Stanford psychologist Keith Humphreys, why this is happening. For him, the story is not mostly about policing practices, bail reform, new crime-fighting technology, the size of police departments, the end of lead pollution or the rise of abortion. It’s not really about anything we’ve […] The post One big reason why crime rates are falling appeared first on Marginal REVOLUTION.",
-      "source": {
-        "name": "Marginal Revolution",
-        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling",
-        "trustTier": "community",
-        "author": "Tyler Cowen",
-        "date": "Sat, 19 Dec 2026 05:41:1"
-      },
-      "tags": [
-        "economics",
-        "ideas",
-        "blog",
-        "current affairs",
-        "data source",
-        "law"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-19T13:57:01.607Z",
-      "hash": "1ab0066ee1b7f7a1"
-    },
-    {
-      "id": "article:b72f37edf5552596",
-      "type": "article",
-      "title": "The Great Recession and fertility",
-      "summary": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019,…",
-      "body": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019, almost exclusively through its effects on the fertility rates […] The post The Great Recession and fertility appeared first on Marginal REVOLUTION.",
-      "source": {
-        "name": "Marginal Revolution",
-        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
-        "trustTier": "community",
-        "author": "Tyler Cowen",
-        "date": "Sat, 19 Dec 2026 07:40:0"
-      },
-      "tags": [
-        "economics",
-        "ideas",
-        "blog",
-        "data source"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-19T13:57:01.606Z",
-      "hash": "b72f37edf5552596"
-    },
-    {
-      "id": "article:d0bc4df52a9218e3",
-      "type": "article",
-      "title": "Doulas at the threshold",
-      "summary": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk- by Sunni HartRead on Aeon",
-      "body": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk- by Sunni HartRead on Aeon",
-      "image": {
-        "src": "data/images/2fe309354bda8cdc.jpg",
-        "alt": "Doulas at the threshold",
-        "credit": "Aeon"
-      },
-      "source": {
-        "name": "Aeon",
-        "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
-        "trustTier": "publication",
-        "author": "Sunni Hart",
-        "date": "Fri, 18 Dec 2026 11:00:0"
-      },
-      "tags": [
-        "essay",
-        "ideas",
-        "philosophy"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-19T13:57:00.514Z",
-      "hash": "d0bc4df52a9218e3"
-    },
-    {
-      "id": "greek:ec392a324cacf7b1",
-      "type": "greek",
-      "title": "καί",
-      "summary": "καί — “and, also” · conjunction",
-      "body": "Note: can also mean \"even\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%CE%BA%CE%B1%CE%AF#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "conjunction",
-        "function_word"
-      ],
-      "lang": "grc",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-19T13:57:00.327Z",
-      "hash": "ec392a324cacf7b1"
-    },
-    {
-      "id": "greek:dd29813e8594af34",
-      "type": "greek",
-      "title": "ἄνθρωπος",
-      "summary": "ἄνθρωπος — “human, man” · noun",
-      "body": "Note: ὁ ἄνθρωπος; generic \"person\"\nFrom your Logos Ch.1 vocabulary. Open the source to see the full Wiktionary entry.",
-      "source": {
-        "name": "Logos Ch.1 · Wiktionary",
-        "url": "https://en.wiktionary.org/wiki/%E1%BC%84%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82#Ancient_Greek",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "ancient greek",
-        "koine",
-        "vocabulary",
-        "noun",
-        "noun_masc_2nd"
-      ],
-      "lang": "grc",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-19T13:57:00.327Z",
-      "hash": "dd29813e8594af34"
-    },
-    {
-      "id": "poetry:1de2c42c40c3a97f",
-      "type": "poem",
-      "title": "The Princess (Part IV)",
-      "summary": "'There sinks the nebulous star we call the Sun,\nIf that hypothesis of theirs be sound'\nSaid Ida; 'let us down and rest;' and we\nDown from the lean and wrinkled precipices,",
-      "body": "'There sinks the nebulous star we call the Sun,\nIf that hypothesis of theirs be sound'\nSaid Ida; 'let us down and rest;' and we\nDown from the lean and wrinkled precipices,\nBy every coppice-feathered chasm and cleft,\nDropt through the ambrosial gloom to where below\nNo bigger than a glow-worm shone the tent\nLamp-lit from the inner. Once she leaned on me,\nDescending; once or twice she lent her hand,\nAnd blissful palpitations in the blood,\nStirring a sudden transport rose and fell.\n\nBut when we planted level feet, and dipt\nBeneath the satin dome and entered in,\nThere leaning deep in broidered down we sank\nOur elbows: on a tripod in the midst\nA fragrant flame rose, and before us glowed\nFruit, blossom, viand, amber wine, and gold.\n\nThen she, 'Let some one sing to us: lightlier move\nThe minutes fledged with music:' and a maid,\nOf those beside her, smote her harp, and sang.\n\n\n'Tears, idle tears, I know not what they mean,\nTears from the depth of some divine despair\nRise in the heart, and gather to the eyes,\nIn looking on the happy Autumn-fields,\nAnd thinking of the days that are no more.\n\n'Fresh as the first beam glittering on a sail,\nThat brings our friends up from the underworld,\nSad as the last which reddens over one\nThat sinks with all we love below the verge;\nSo sad, so fresh, the days that are no more.\n\n'Ah, sad and strange as in dark summer dawns\nThe earliest pipe of half-awakened birds\nTo dying ears, when unto dying eyes\nThe casement slowly grows a glimmering square;\nSo sad, so strange, the days that are no more.\n\n'Dear as remembered kisses after death,\nAnd sweet as those by hopeless fancy feigned\nOn lips that are for others; deep as love,\nDeep as first love, and wild with all regret;\nO Death in Life, the days that are no more.'\n\n\nShe ended with such passion that the tear,\nShe sang of, shook and fell, an erring pearl\nLost in her bosom: but with some disdain\nAnswered the Princess, 'If indeed there haunt\nAbout the mouldered lodges of the Past\nSo sweet a voice and vague, fatal to men,\nWell needs it we should cram our ears with wool\nAnd so pace by: but thine are fancies hatched\nIn silken-folded idleness; nor is it\nWiser to weep a true occasion lost,\nBut trim our sails, and let old bygones be,\nWhile down the streams that float us each and all\nTo the issue, goes, like glittering bergs of ice,\nThrone after throne, and molten on the waste\nBecomes a cloud: for all things serve their time\nToward that great year of equal mights and rights,\nNor would I fight with iron laws, in the end\nFound golden: let the past be past; let be\nTheir cancelled Babels: though the rough kex break\nThe starred mosaic, and the beard-blown goat\nHang on the shaft, and the wild figtree split\nTheir monstrous idols, care not while we hear\nA trumpet in the distance pealing news\nOf better, and Hope, a poising eagle, burns\nAbove the unrisen morrow:' then to me;\n'Know you no song of your own land,' she said,\n'Not such as moans about the retrospect,\nBut deals with the other distance and the hues\nOf promise; not a death's-head at the wine.'\n\nThen I remembered one myself had made,\nWhat time I watched the swallow winging south\nFrom mine own land, part made long since, and part\nNow while I sang, and maidenlike as far\nAs I could ape their treble, did I sing.\n\n\n'O Swallow, Swallow, flying, flying South,\nFly to her, and fall upon her gilded eaves,\nAnd tell her, tell her, what I tell to thee.\n\n'O tell her, Swallow, thou that knowest each,\nThat bright and fierce and fickle is the South,\nAnd dark and true and tender is the North.\n\n'O Swallow, Swallow, if I could follow, and light\nUpon her lattice, I would pipe and trill,\nAnd cheep and twitter twenty million loves.\n\n'O were I thou that she might take me in,\nAnd lay me on her bosom, and her heart\nWould rock the snowy cradle till I died.\n\n'Why lingereth she to clothe her heart with love,\nDelaying as the tender ash delays\nTo clothe herself, when all the woods are green?\n\n'O tell her, Swallow, that thy brood is flown:\nSay to her, I do but wanton in the South,\nBut in the North long since my nest is made.\n\n'O tell her, brief is life but love is long,\nAnd brief the sun of summer in the North,\nAnd brief the moon of beauty in the South.\n\n'O Swallow, flying from the golden woods,\nFly to her, and pipe and woo her, and make her mine,\nAnd tell her, tell her, that I follow thee.'\n\n\nI ceased, and all the ladies, each at each,\nLike the Ithacensian suitors in old time,\nStared with great eyes, and laughed with alien lips,\nAnd knew not what they meant; for still my voice\nRang false: but smiling 'Not for thee,' she said,\nO Bulbul, any rose of Gulistan\nShall burst her veil: marsh-divers, rather, maid,\nShall croak thee sister, or the meadow-crake\nGrate her harsh kindred in the grass: and this\nA mere love-poem! O for such, my friend,\nWe hold them slight: they mind us of the time\nWhen we made bricks in Egypt. Knaves are men,\nThat lute and flute fantastic tenderness,\nAnd dress the victim to the offering up,\nAnd paint the gates of Hell with Paradise,\nAnd play the slave to gain the tyranny.\nPoor soul! I had a maid of honour once;\nShe wept her true eyes blind for such a one,\nA rogue of canzonets and serenades.\nI loved her. Peace be with her. She is dead.\nSo they blaspheme the muse! But great is song\nUsed to great ends: ourself have often tried\nValkyrian hymns, or into rhythm have dashed\nThe passion of the prophetess; for song\nIs duer unto freedom, force and growth\nOf spirit than to junketing and love.\nLove is it? Would this same mock-love, and this\nMock-Hymen were laid up like winter bats,\nTill all men grew to rate us at our worth,\nNot vassals to be beat, nor pretty babes\nTo be dandled, no, but living wills, and sphered\nWhole in ourselves and owed to none. Enough!\nBut now to leaven play with profit, you,\nKnow you no song, the true growth of your soil,\nThat gives the manners of your country-women?'\n\nShe spoke and turned her sumptuous head with eyes\nOf shining expectation fixt on mine.\nThen while I dragged my brains for such a song,\nCyril, with whom the bell-mouthed glass had wrought,\nOr mastered by the sense of sport, began\nTo troll a careless, careless tavern-catch\nOf Moll and Meg, and strange experiences\nUnmeet for ladies. Florian nodded at him,\nI frowning; Psyche flushed and wanned and shook;\nThe lilylike Melissa drooped her brows;\n'Forbear,' the Princess cried; 'Forbear, Sir' I;\nAnd heated through and through with wrath and love,\nI smote him on the breast; he started up;\nThere rose a shriek as of a city sacked;\nMelissa clamoured 'Flee the death;' 'To horse'\nSaid Ida; 'home! to horse!' and fled, as flies\nA troop of snowy doves athwart the dusk,\nWhen some one batters at the dovecote-doors,\nDisorderly the women. Alone I stood\nWith Florian, cursing Cyril, vext at heart,\nIn the pavilion: there like parting hopes\nI heard them passing from me: hoof by hoof,\nAnd every hoof a knell to my desires,\nClanged on the bridge; and then another shriek,\n'The Head, the Head, the Princess, O the Head!'\nFor blind with rage she missed the plank, and rolled\nIn the river. Out I sprang from glow to gloom:\nThere whirled her white robe like a blossomed branch\nRapt to the horrible fall: a glance I gave,\nNo more; but woman-vested as I was\nPlunged; and the flood drew; yet I caught her; then\nOaring one arm, and bearing in my left\nThe weight of all the hopes of half the world,\nStrove to buffet to land in vain. A tree\nWas half-disrooted from his place and stooped\nTo wrench his dark locks in the gurgling wave\nMid-channel. Right on this we drove and caught,\nAnd grasping down the boughs I gained the shore.\n\nThere stood her maidens glimmeringly grouped\nIn the hollow bank. One reaching forward drew\nMy burthen from mine arms; they cried 'she lives:'\nThey bore her back into the tent: but I,\nSo much a kind of shame within me wrought,\nNot yet endured to meet her opening eyes,\nNor found my friends; but pushed alone on foot\n(For since her horse was lost I left her mine)\nAcross the woods, and less from Indian craft\nThan beelike instinct hiveward, found at length\nThe garden portals. Two great statues, Art\nAnd Science, Caryatids, lifted up\nA weight of emblem, and betwixt were valves\nOf open-work in which the hunter rued\nHis rash intrusion, manlike, but his brows\nHad sprouted, and the branches thereupon\nSpread out at top, and grimly spiked the gates.\n\nA little space was left between the horns,\nThrough which I clambered o'er at top with pain,\nDropt on the sward, and up the linden walks,\nAnd, tost on thoughts that changed from hue to hue,\nNow poring on the glowworm, now the star,\nI paced the terrace, till the Bear had wheeled\nThrough a great arc his seven slow suns.\nA step\nOf lightest echo, then a loftier form\nThan female, moving through the uncertain gloom,\nDisturbed me with the doubt 'if this were she,'\nBut it was Florian. 'Hist O Hist,' he said,\n'They seek us: out so late is out of rules.\nMoreover \"seize the strangers\" is the cry.\nHow came you here?' I told him: 'I' said he,\n'Last of the train, a moral leper, I,\nTo whom none spake, half-sick at heart, returned.\nArriving all confused among the rest\nWith hooded brows I crept into the hall,\nAnd, couched behind a Judith, underneath\nThe head of Holofernes peeped and saw.\nGirl after girl was called to trial: each\nDisclaimed all knowledge of us: last of all,\nMelissa: trust me, Sir, I pitied her.\nShe, questioned if she knew us men, at first\nWas silent; closer prest, denied it not:\nAnd then, demanded if her mother knew,\nOr Psyche, she affirmed not, or denied:\nFrom whence the Royal mind, familiar with her,\nEasily gathered either guilt. She sent\nFor Psyche, but she was not there; she called\nFor Psyche's child to cast it from the doors;\nShe sent for Blanche to accuse her face to face;\nAnd I slipt out: but whither will you now?\nAnd where are Psyche, Cyril? both are fled:\nWhat, if together? that were not so well.\nWould rather we had never come! I dread\nHis wildness, and the chances of the dark.'\n\n'And yet,' I said, 'you wrong him more than I\nThat struck him: this is proper to the clown,\nThough smocked, or furred and purpled, still the clown,\nTo harm the thing that trusts him, and to shame\nThat which he says he loves: for Cyril, howe'er\nHe deal in frolic, as tonight--the song\nMight have been worse and sinned in grosser lips\nBeyond all pardon--as it is, I hold\nThese flashes on the surface are not he.\nHe has a solid base of temperament:\nBut as the waterlily starts and slides\nUpon the level in little puffs of wind,\nThough anchored to the bottom, such is he.'\n\nScarce had I ceased when from a tamarisk near\nTwo Proctors leapt upon us, crying, 'Names:'\nHe, standing still, was clutched; but I began\nTo thrid the musky-circled mazes, wind\nAnd double in and out the boles, and race\nBy all the fountains: fleet I was of foot:\nBefore me showered the rose in flakes; behind\nI heard the puffed pursuer; at mine ear\nBubbled the nightingale and heeded not,\nAnd secret laughter tickled all my soul.\nAt last I hooked my ankle in a vine,\nThat claspt the feet of a Mnemosyne,\nAnd falling on my face was caught and known.\n\nThey haled us to the Princess where she sat\nHigh in the hall: above her drooped a lamp,\nAnd made the single jewel on her brow\nBurn like the mystic fire on a mast-head,\nProphet of storm: a handmaid on each side\nBowed toward her, combing out her long black hair\nDamp from the river; and close behind her stood\nEight daughters of the plough, stronger than men,\nHuge women blowzed with health, and wind, and rain,\nAnd labour. Each was like a Druid rock;\nOr like a spire of land that stands apart\nCleft from the main, and wailed about with mews.\n\nThen, as we came, the crowd dividing clove\nAn advent to the throne: and therebeside,\nHalf-naked as if caught at once from bed\nAnd tumbled on the purple footcloth, lay\nThe lily-shining child; and on the left,\nBowed on her palms and folded up from wrong,\nHer round white shoulder shaken with her sobs,\nMelissa knelt; but Lady Blanche erect\nStood up and spake, an affluent orator.\n\n'It was not thus, O Princess, in old days:\nYou prized my counsel, lived upon my lips:\nI led you then to all the Castalies;\nI fed you with the milk of every Muse;\nI loved you like this kneeler, and you me\nYour second mother: those were gracious times.\nThen came your new friend: you began to change--\nI saw it and grieved--to slacken and to cool;\nTill taken with her seeming openness\nYou turned your warmer currents all to her,\nTo me you froze: this was my meed for all.\nYet I bore up in part from ancient love,\nAnd partly that I hoped to win you back,\nAnd partly conscious of my own deserts,\nAnd partly that you were my civil head,\nAnd chiefly you were born for something great,\nIn which I might your fellow-worker be,\nWhen time should serve; and thus a noble scheme\nGrew up from seed we two long since had sown;\nIn us true growth, in her a Jonah's gourd,\nUp in one night and due to sudden sun:\nWe took this palace; but even from the first\nYou stood in your own light and darkened mine.\nWhat student came but that you planed her path\nTo Lady Psyche, younger, not so wise,\nA foreigner, and I your countrywoman,\nI your old friend and tried, she new in all?\nBut still her lists were swelled and mine were lean;\nYet I bore up in hope she would be known:\nThen came these wolves: ~they~ knew her: ~they~ endured,\nLong-closeted with her the yestermorn,\nTo tell her what they were, and she to hear:\nAnd me none told: not less to an eye like mine\nA lidless watcher of the public weal,\nLast night, their mask was patent, and my foot\nWas to you: but I thought again: I feared\nTo meet a cold \"We thank you, we shall hear of it\nFrom Lady Psyche:\" you had gone to her,\nShe told, perforce; and winning easy grace\nNo doubt, for slight delay, remained among us\nIn our young nursery still unknown, the stem\nLess grain than touchwood, while my honest heat\nWere all miscounted as malignant haste\nTo push my rival out of place and power.\nBut public use required she should be known;\nAnd since my oath was ta'en for public use,\nI broke the letter of it to keep the sense.\nI spoke not then at first, but watched them well,\nSaw that they kept apart, no mischief done;\nAnd yet this day (though you should hate me for it)\nI came to tell you; found that you had gone,\nRidden to the hills, she likewise: now, I thought,\nThat surely she will speak; if not, then I:\nDid she? These monsters blazoned what they were,\nAccording to the coarseness of their kind,\nFor thus I hear; and known at last (my work)\nAnd full of cowardice and guilty shame,\nI grant in her some sense of shame, she flies;\nAnd I remain on whom to wreak your rage,\nI, that have lent my life to build up yours,\nI that have wasted here health, wealth, and time,\nAnd talent, I--you know it--I will not boast:\nDismiss me, and I prophesy your plan,\nDivorced from my experience, will be chaff\nFor every gust of chance, and men will say\nWe did not know the real light, but chased\nThe wisp that flickers where no foot can tread.'\n\nShe ceased: the Princess answered coldly, 'Good:\nYour oath is broken: we dismiss you: go.\nFor this lost lamb (she pointed to the child)\nOur mind is changed: we take it to ourself.'\n\nThereat the Lady stretched a vulture throat,\nAnd shot from crooked lips a haggard smile.\n'The plan was mine. I built the nest' she said\n'To hatch the cuckoo. Rise!' and stooped to updrag\nMelissa: she, half on her mother propt,\nHalf-drooping from her, turned her face, and cast\nA liquid look on Ida, full of prayer,\nWhich melted Florian's fancy as she hung,\nA Niobëan daughter, one arm out,\nAppealing to the bolts of Heaven; and while\nWe gazed upon her came a little stir\nAbout the doors, and on a sudden rushed\nAmong us, out of breath as one pursued,\nA woman-post in flying raiment. Fear\nStared in her eyes, and chalked her face, and winged\nHer transit to the throne, whereby she fell\nDelivering sealed dispatches which the Head\nTook half-amazed, and in her lion's mood\nTore open, silent we with blind surmise\nRegarding, while she read, till over brow\nAnd cheek and bosom brake the wrathful bloom\nAs of some fire against a stormy cloud,\nWhen the wild peasant rights himself, the rick\nFlames, and his anger reddens in the heavens;\nFor anger most it seemed, while now her breast,\nBeaten with some great passion at her heart,\nPalpitated, her hand shook, and we heard\nIn the dead hush the papers that she held\nRustle: at once the lost lamb at her feet\nSent out a bitter bleating for its dam;\nThe plaintive cry jarred on her ire; she crushed\nThe scrolls together, made a sudden turn\nAs if to speak, but, utterance failing her,\nShe whirled them on to me, as who should say\n'Read,' and I read--two letters--one her sire's.\n\n'Fair daughter, when we sent the Prince your way,\nWe knew not your ungracious laws, which learnt,\nWe, conscious of what temper you are built,\nCame all in haste to hinder wrong, but fell\nInto his father's hands, who has this night,\nYou lying close upon his territory,\nSlipt round and in the dark invested you,\nAnd here he keeps me hostage for his son.'\n\nThe second was my father's running thus:\n'You have our son: touch not a hair of his head:\nRender him up unscathed: give him your hand:\nCleave to your contract: though indeed we hear\nYou hold the woman is the better man;\nA rampant heresy, such as if it spread\nWould make all women kick against their Lords\nThrough all the world, and which might well deserve\nThat we this night should pluck your palace down;\nAnd we will do it, unless you send us back\nOur son, on the instant, whole.'\nSo far I read;\nAnd then stood up and spoke impetuously.\n\n'O not to pry and peer on your reserve,\nBut led by golden wishes, and a hope\nThe child of regal compact, did I break\nYour precinct; not a scorner of your sex\nBut venerator, zealous it should be\nAll that it might be: hear me, for I bear,\nThough man, yet human, whatsoe'er your wrongs,\nFrom the flaxen curl to the gray lock a life\nLess mine than yours: my nurse would tell me of you;\nI babbled for you, as babies for the moon,\nVague brightness; when a boy, you stooped to me\nFrom all high places, lived in all fair lights,\nCame in long breezes rapt from inmost south\nAnd blown to inmost north; at eve and dawn\nWith Ida, Ida, Ida, rang the woods;\nThe leader wildswan in among the stars\nWould clang it, and lapt in wreaths of glowworm light\nThe mellow breaker murmured Ida. Now,\nBecause I would have reached you, had you been\nSphered up with Cassiopëia, or the enthroned\nPersephonè in Hades, now at length,\nThose winters of abeyance all worn out,\nA man I came to see you: but indeed,\nNot in this frequence can I lend full tongue,\nO noble Ida, to those thoughts that wait\nOn you, their centre: let me say but this,\nThat many a famous man and woman, town\nAnd landskip, have I heard of, after seen\nThe dwarfs of presage: though when known, there grew\nAnother kind of beauty in detail\nMade them worth knowing; but in your I found\nMy boyish dream involved and dazzled down\nAnd mastered, while that after-beauty makes\nSuch head from act to act, from hour to hour,\nWithin me, that except you slay me here,\nAccording to your bitter statute-book,\nI cannot cease to follow you, as they say\nThe seal does music; who desire you more\nThan growing boys their manhood; dying lips,\nWith many thousand matters left to do,\nThe breath of life; O more than poor men wealth,\nThan sick men health--yours, yours, not mine--but half\nWithout you; with you, whole; and of those halves\nYou worthiest; and howe'er you block and bar\nYour heart with system out from mine, I hold\nThat it becomes no man to nurse despair,\nBut in the teeth of clenched antagonisms\nTo follow up the worthiest till he die:\nYet that I came not all unauthorized\nBehold your father's letter.'\nOn one knee\nKneeling, I gave it, which she caught, and dashed\nUnopened at her feet: a tide of fierce\nInvective seemed to wait behind her lips,\nAs waits a river level with the dam\nReady to burst and flood the world with foam:\nAnd so she would have spoken, but there rose\nA hubbub in the court of half the maids\nGathered together: from the illumined hall\nLong lanes of splendour slanted o'er a press\nOf snowy shoulders, thick as herded ewes,\nAnd rainbow robes, and gems and gemlike eyes,\nAnd gold and golden heads; they to and fro\nFluctuated, as flowers in storm, some red, some pale,\nAll open-mouthed, all gazing to the light,\nSome crying there was an army in the land,\nAnd some that men were in the very walls,\nAnd some they cared not; till a clamour grew\nAs of a new-world Babel, woman-built,\nAnd worse-confounded: high above them stood\nThe placid marble Muses, looking peace.\n\nNot peace she looked, the Head: but rising up\nRobed in the long night of her deep hair, so\nTo the open window moved, remaining there\nFixt like a beacon-tower above the waves\nOf tempest, when the crimson-rolling eye\nGlares ruin, and the wild birds on the light\nDash themselves dead. She stretched her arms and called\nAcross the tumult and the tumult fell.\n\n'What fear ye, brawlers? am not I your Head?\nOn me, me, me, the storm first breaks: ~I~ dare\nAll these male thunderbolts: what is it ye fear?\nPeace! there are those to avenge us and they come:\nIf not,--myself were like enough, O girls,\nTo unfurl the maiden banner of our rights,\nAnd clad in iron burst the ranks of war,\nOr, falling, promartyr of our cause,\nDie: yet I blame you not so much for fear:\nSix thousand years of fear have made you that\nFrom which I would redeem you: but for those\nThat stir this hubbub--you and you--I know\nYour faces there in the crowd--tomorrow morn\nWe hold a great convention: then shall they\nThat love their voices more than duty, learn\nWith whom they deal, dismissed in shame to live\nNo wiser than their mothers, household stuff,\nLive chattels, mincers of each other's fame,\nFull of weak poison, turnspits for the clown,\nThe drunkard's football, laughing-stocks of Time,\nWhose brains are in their hands and in their heels\nBut fit to flaunt, to dress, to dance, to thrum,\nTo tramp, to scream, to burnish, and to scour,\nFor ever slaves at home and fools abroad.'\n\nShe, ending, waved her hands: thereat the crowd\nMuttering, dissolved: then with a smile, that looked\nA stroke of cruel sunshine on the cliff,\nWhen all the glens are drowned in azure gloom\nOf thunder-shower, she floated to us and said:\n\n'You have done well and like a gentleman,\nAnd like a prince: you have our thanks for all:\nAnd you look well too in your woman's dress:\nWell have you done and like a gentleman.\nYou saved our life: we owe you bitter thanks:\nBetter have died and spilt our bones in the flood--\nThen men had said--but now--What hinders me\nTo take such bloody vengeance on you both?--\nYet since our father--Wasps in our good hive,\nYou would-be quenchers of the light to be,\nBarbarians, grosser than your native bears--\nO would I had his sceptre for one hour!\nYou that have dared to break our bound, and gulled\nOur servants, wronged and lied and thwarted us--\n~I~ wed with thee! ~I~ bound by precontract\nYour bride, our bondslave! not though all the gold\nThat veins the world were packed to make your crown,\nAnd every spoken tongue should lord you. Sir,\nYour falsehood and yourself are hateful to us:\nI trample on your offers and on you:\nBegone: we will not look upon you more.\nHere, push them out at gates.'\nIn wrath she spake.\nThen those eight mighty daughters of the plough\nBent their broad faces toward us and addressed\nTheir motion: twice I sought to plead my cause,\nBut on my shoulder hung their heavy hands,\nThe weight of destiny: so from her face\nThey pushed us, down the steps, and through the court,\nAnd with grim laughter thrust us out at gates.\n\nWe crossed the street and gained a petty mound\nBeyond it, whence we saw the lights and heard the voices murmuring.\nWhile I listened, came\nOn a sudden the weird seizure and the doubt:\nI seemed to move among a world of ghosts;\nThe Princess with her monstrous woman-guard,\nThe jest and earnest working side by side,\nThe cataract and the tumult and the kings\nWere shadows; and the long fantastic night\nWith all its doings had and had not been,\nAnd all things were and were not.\nThis went by\nAs strangely as it came, and on my spirits\nSettled a gentle cloud of melancholy;\nNot long; I shook it off; for spite of doubts\nAnd sudden ghostly shadowings I was one\nTo whom the touch of all mischance but came\nAs night to him that sitting on a hill\nSees the midsummer, midnight, Norway sun\nSet into sunrise; then we moved away.\n\n\nThy voice is heard through rolling drums,\nThat beat to battle where he stands;\nThy face across his fancy comes,\nAnd gives the battle to his hands:\nA moment, while the trumpets blow,\nHe sees his brood about thy knee;\nThe next, like fire he meets the foe,\nAnd strikes him dead for thine and thee.\n\n\nSo Lilia sang: we thought her half-possessed,\nShe struck such warbling fury through the words;\nAnd, after, feigning pique at what she called\nThe raillery, or grotesque, or false sublime--\nLike one that wishes at a dance to change\nThe music--clapt her hands and cried for war,\nOr some grand fight to kill and make an end:\nAnd he that next inherited the tale\nHalf turning to the broken statue, said,\n'Sir Ralph has got your colours: if I prove\nYour knight, and fight your battle, what for me?'\nIt chanced, her empty glove upon the tomb\nLay by her like a model of her hand.\nShe took it and she flung it. 'Fight' she said,\n'And make us all we would be, great and good.'\nHe knightlike in his cap instead of casque,\nA cap of Tyrol borrowed from the hall,\nArranged the favour, and assumed the Prince.",
-      "source": {
-        "name": "Lord Alfred Tennyson · PoetryDB",
-        "url": "https://poetrydb.org/title/The%20Princess%20(Part%20IV)",
-        "trustTier": "community",
-        "author": "Lord Alfred Tennyson"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-19T13:57:00.326Z",
-      "hash": "1de2c42c40c3a97f"
-    },
-    {
-      "id": "poetry:609baaf03bdb7c6f",
-      "type": "poem",
-      "title": "Monna Innominata: A Sonnet of Sonnets",
-      "summary": "1\nLo dм che han detto a' dolci amici addio. - Dante\nAmor, con quanto sforzo oggi mi vinci! - Petrarca\nCome back to me, who wait and watch for you:--",
-      "body": "1\n\nLo dм che han detto a' dolci amici addio. - Dante\nAmor, con quanto sforzo oggi mi vinci! - Petrarca\n\nCome back to me, who wait and watch for you:--\nOr come not yet, for it is over then,\nAnd long it is before you come again,\nSo far between my pleasures are and few.\nWhile, when you come not, what I do I do\nThinking \"Now when he comes,\" my sweetest when:\"\nFor one man is my world of all the men\nThis wide world holds; O love, my world is you.\nHowbeit, to meet you grows almost a pang\nBecause the pang of parting comes so soon;\nMy hope hangs waning, waxing, like a moon\nBetween the heavenly days on which we meet:\nAh me, but where are now the songs I sang\nWhen life was sweet because you call'd them sweet?\n\n2\n\nEra giа 1'ora che volge il desio. - Dante\nRicorro al tempo ch' io vi vidi prima. - Petrarca\n\nI wish I could remember that first day,\nFirst hour, first moment of your meeting me,\nIf bright or dim the season, it might be\nSummer or winter for aught I can say;\nSo unrecorded did it slip away,\nSo blind was I to see and to foresee,\nSo dull to mark the budding of my tree\nThat would not blossom yet for many a May.\nIf only I could recollect it, such\nA day of days! I let it come and go\nAs traceless as a thaw of bygone snow;\nIt seem'd to mean so little, meant so much;\nIf only now I could recall that touch,\nFirst touch of hand in hand--Did one but know!\n\n\n3\n\nO ombre vane, fuor che ne l'aspetto! - Dante\nImmaginata guida la conduce. - Petrarca\n\nI dream of you to wake: would that I might\nDream of you and not wake but slumber on;\nNor find with dreams the dear companion gone,\nAs summer ended summer birds take flight.\nIn happy dreams I hold you full in sight,\nI blush again who waking look so wan;\nBrighter than sunniest day that ever shone,\nIn happy dreams your smile makes day of night.\nThus only in a dream we are at one,\nThus only in a dream we give and take\nThe faith that maketh rich who take or give;\nIf thus to sleep is sweeter than to wake,\nTo die were surely sweeter than to live,\nThough there be nothing new beneath the sun.\n\n\n4\n\nPoca favilla gran fliamma seconda. - Dante\nOgni altra cosa, ogni pensier va fore,\nE sol ivi con voi rimansi amore. - Petrarca\n\nI lov'd you first: but afterwards your love\nOutsoaring mine, sang such a loftier song\nAs drown'd the friendly cooings of my dove.\nWhich owes the other most? my love was long,\nAnd yours one moment seem'd to wax more strong;\nI lov'd and guess'd at you, you construed me--\nAnd lov'd me for what might or might not be\nNay, weights and measures do us both a wrong.\nFor verily love knows not \"mine\" or \"thine;\"\nWith separate \"I\" and \"thou\" free love has done,\nFor one is both and both are one in love:\nRich love knows nought of \"thine that is not mine;\"\nBoth have the strength and both the length thereof,\nBoth of us, of the love which makes us one.\n\n\n5\n\nAmor che a nullo amato amar perdona. - Dante\nAmor m'addusse in sм gioiosa spene. - Petrarca\n\nO my heart's heart, and you who are to me\nMore than myself myself, God be with you,\nKeep you in strong obedience leal and true\nTo Him whose noble service setteth free,\nGive you all good we see or can foresee,\nMake your joys many and your sorrows few,\nBless you in what you bear and what you do,\nYea, perfect you as He would have you be.\nSo much for you; but what for me, dear friend?\nTo love you without stint and all I can\nToday, tomorrow, world without an end;\nTo love you much and yet to love you more,\nAs Jordan at his flood sweeps either shore;\nSince woman is the helpmeet made for man.\n\n\n6\n\nOr puoi la quantitate\nComprender de l'amor che a te mi scalda. - Dante\nNon vo' che da tal nodo mi scioglia. - Petrarca\n\nTrust me, I have not earn'd your dear rebuke,\nI love, as you would have me, God the most;\nWould lose not Him, but you, must one be lost,\nNor with Lot's wife cast back a faithless look\nUnready to forego what I forsook;\nThis say I, having counted up the cost,\nThis, though I be the feeblest of God's host,\nThe sorriest sheep Christ shepherds with His crook.\nYet while I love my God the most, I deem\nThat I can never love you overmuch;\nI love Him more, so let me love you too;\nYea, as I apprehend it, love is such\nI cannot love you if I love not Him,\nI cannot love Him if I love not you.\n\n\n7\n\nQui primavera sempre ed ogni frutto. - Dante\nRagionando con meco ed io con lui. - Petrarca\n\n\"Love me, for I love you\"--and answer me,\n\"Love me, for I love you\"--so shall we stand\nAs happy equals in the flowering land\nOf love, that knows not a dividing sea.\nLove builds the house on rock and not on sand,\nLove laughs what while the winds rave desperately;\nAnd who hath found love's citadel unmann'd?\nAnd who hath held in bonds love's liberty?\nMy heart's a coward though my words are brave\nWe meet so seldom, yet we surely part\nSo often; there's a problem for your art!\nStill I find comfort in his Book, who saith,\nThough jealousy be cruel as the grave,\nAnd death be strong, yet love is strong as death.\n\n\n8\n\nCome dicesse a Dio: D'altro non calme. - Dante\nSpero trovar pietа non che perdono. - Petrarca\n\n\"I, if I perish, perish\"--Esther spake:\nAnd bride of life or death she made her fair\nIn all the lustre of her perfum'd hair\nAnd smiles that kindle longing but to slake.\nShe put on pomp of loveliness, to take\nHer husband through his eyes at unaware;\nShe spread abroad her beauty for a snare,\nHarmless as doves and subtle as a snake.\nShe trapp'd him with one mesh of silken hair,\nShe vanquish'd him by wisdom of her wit,\nAnd built her people's house that it should stand:--\nIf I might take my life so in my hand,\nAnd for my love to Love put up my prayer,\nAnd for love's sake by Love be granted it!\n\n\n9\n\nO dignitosa coscienza e netta! - Dante\nSpirto piщ acceso di virtuti ardenti. - Petrarca\n\nThinking of you, and all that was, and all\nThat might have been and now can never be,\nI feel your honour'd excellence, and see\nMyself unworthy of the happier call:\nFor woe is me who walk so apt to fall,\nSo apt to shrink afraid, so apt to flee,\nApt to lie down and die (ah, woe is me!)\nFaithless and hopeless turning to the wall.\nAnd yet not hopeless quite nor faithless quite,\nBecause not loveless; love may toil all night,\nBut take at morning; wrestle till the break\nOf day, but then wield power with God and man:--\nSo take I heart of grace as best I can,\nReady to spend and be spent for your sake.\n\n\n10\n\nCon miglior corso e con migliore stella. - Dante\nLa vita fugge e non s'arresta un' ora. - Petrarca\n\nTime flies, hope flags, life plies a wearied wing;\nDeath following hard on life gains ground apace;\nFaith runs with each and rears an eager face,\nOutruns the rest, makes light of everything,\nSpurns earth, and still finds breath to pray and sing;\nWhile love ahead of all uplifts his praise,\nStill asks for grace and still gives thanks for grace,\nContent with all day brings and night will bring.\nLife wanes; and when love folds his wings above\nTired hope, and less we feel his conscious pulse,\nLet us go fall asleep, dear friend, in peace:\nA little while, and age and sorrow cease;\nA little while, and life reborn annuls\nLoss and decay and death, and all is love.\n\n\n11\n\nVien dietro a me e lascia dir le genti. - Dante\nContando i casi della vita nostra. - Petrarca\n\nMany in aftertimes will say of you\n\"He lov'd her\"--while of me what will they say?\nNot that I lov'd you more than just in play,\nFor fashion's sake as idle women do.\nEven let them prate; who know not what we knew\nOf love and parting in exceeding pain,\nOf parting hopeless here to meet again,\nHopeless on earth, and heaven is out of view.\nBut by my heart of love laid bare to you,\nMy love that you can make not void nor vain,\nLove that foregoes you but to claim anew\nBeyond this passage of the gate of death,\nI charge you at the Judgment make it plain\nMy love of you was life and not a breath.\n\n\n12\n\nAmor, che ne la mente mi ragiona. - Dante\nAmor vien nel bel viso di costei. - Petrarca\n\nIf there be any one can take my place\nAnd make you happy whom I grieve to grieve,\nThink not that I can grudge it, but believe\nI do commend you to that nobler grace,\nThat readier wit than mine, that sweeter face;\nYea, since your riches make me rich, conceive\nI too am crown'd, while bridal crowns I weave,\nAnd thread the bridal dance with jocund pace.\nFor if I did not love you, it might be\nThat I should grudge you some one dear delight;\nBut since the heart is yours that was mine own,\nYour pleasure is my pleasure, right my right,\nYour honourable freedom makes me free,\nAnd you companion'd I am not alone.\n\n\n13\n\nE drizzeremo gli occhi al Primo Amore. - Dante\nMa trovo peso non da le mie braccia. - Petrarca\n\nIf I could trust mine own self with your fate,\nShall I not rather trust it in God's hand?\nWithout Whose Will one lily doth not stand,\nNor sparrow fall at his appointed date;\nWho numbereth the innumerable sand,\nWho weighs the wind and water with a weight,\nTo Whom the world is neither small nor great,\nWhose knowledge foreknew every plan we plann'd.\nSearching my heart for all that touches you,\nI find there only love and love's goodwill\nHelpless to help and impotent to do,\nOf understanding dull, of sight most dim;\nAnd therefore I commend you back to Him\nWhose love your love's capacity can fill.\n\n\n14\n\nE la Sua Volontade и nostra pace. - Dante\nSol con questi pensier, con altre chiome. - Petrarca\n\nYouth gone, and beauty gone if ever there\nDwelt beauty in so poor a face as this;\nYouth gone and beauty, what remains of bliss?\nI will not bind fresh roses in my hair,\nTo shame a cheek at best but little fair,--\nLeave youth his roses, who can bear a thorn,--\nI will not seek for blossoms anywhere,\nExcept such common flowers as blow with corn.\nYouth gone and beauty gone, what doth remain?\nThe longing of a heart pent up forlorn,\nA silent heart whose silence loves and longs;\nThe silence of a heart which sang its songs\nWhile youth and beauty made a summer morn,\nSilence of love that cannot sing again.",
-      "source": {
-        "name": "Christina Rossetti · PoetryDB",
-        "url": "https://poetrydb.org/title/Monna%20Innominata%3A%20A%20Sonnet%20of%20Sonnets",
-        "trustTier": "community",
-        "author": "Christina Rossetti"
-      },
-      "tags": [
-        "poem",
-        "poetry",
-        "public domain"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-19T13:57:00.326Z",
-      "hash": "609baaf03bdb7c6f"
-    },
-    {
-      "id": "onthisday:12-19:1964:63f6db744600fcb5",
-      "type": "history",
-      "title": "1964: South Vietnam",
-      "summary": "The ruling junta of South Vietnam, led by Nguyễn Khánh, initiated a coup, dissolving the High National Council, a civilian advisory body.",
-      "body": "The ruling junta of South Vietnam, led by Nguyễn Khánh, initiated a coup, dissolving the High National Council, a civilian advisory body.",
-      "image": {
-        "src": "data/images/825e5fef5cbd9275.png",
-        "alt": "South Vietnam",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/South_Vietnam",
-        "trustTier": "encyclopedic",
-        "date": "12-19"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-19T13:56:10.013Z",
-      "hash": "ffcb8df39a4778a9",
-      "expires": "2026-12-22T13:56:10.013Z"
-    },
-    {
-      "id": "onthisday:12-19:1997:2e26cf29c185a30e",
-      "type": "history",
-      "title": "1997: Titanic (1997 film)",
-      "summary": "Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.",
-      "body": "Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.",
-      "image": {
-        "src": "data/images/494cdf6347baedd2.png",
-        "alt": "Titanic (1997 film)",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
-        "trustTier": "encyclopedic",
-        "date": "12-19"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-19T13:56:10.013Z",
-      "hash": "f0a088004539d292",
-      "expires": "2026-12-22T13:56:10.013Z"
-    },
-    {
-      "id": "onthisday:12-19:2016:4fd0cad22aab6c3e",
-      "type": "history",
-      "title": "2016: Andrei Karlov",
-      "summary": "Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.",
-      "body": "Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.",
-      "image": {
-        "src": "data/images/0526d78940da423c.jpg",
-        "alt": "Andrei Karlov",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia · On this day",
-        "url": "https://en.wikipedia.org/wiki/Andrei_Karlov",
-        "trustTier": "encyclopedic",
-        "date": "12-19"
-      },
-      "tags": [
-        "history",
-        "on this day",
-        "anniversary"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-19T13:56:10.013Z",
-      "hash": "03406e96a1ee9d76",
-      "expires": "2026-12-22T13:56:10.013Z"
-    },
-    {
-      "id": "wikipedia:1145357",
-      "type": "wiki",
-      "title": "So What (Joe Walsh album)",
-      "summary": "So What is the third studio album by the American singer-songwriter and multi-instrumentalist Joe Walsh. It was released in late 1974 on ABC-Dunhill Records.",
-      "body": "So What is the third studio album by the American singer-songwriter and multi-instrumentalist Joe Walsh. It was released in late 1974 on ABC-Dunhill Records.",
-      "image": {
-        "src": "data/images/ef5edf5cd2283142.jpg",
-        "alt": "So What (Joe Walsh album)",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/So_What_(Joe_Walsh_album)",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-19T13:56:09.985Z",
-      "hash": "6e2b1c13203dc6ef"
-    },
-    {
-      "id": "wikipedia:4866073",
-      "type": "wiki",
-      "title": "Tevya (film)",
-      "summary": "Tevya is a 1939 American Yiddish film, based on author Sholem Aleichem's stock character Tevye the Dairyman, also the subject of the 1964 musical Fiddler on the Roof. It was the first non-English language picture selected for preservation by the National Film Registry.",
-      "body": "Tevya is a 1939 American Yiddish film, based on author Sholem Aleichem's stock character Tevye the Dairyman, also the subject of the 1964 musical Fiddler on the Roof. It was the first non-English language picture selected for preservation by the National Film Registry.",
-      "image": {
-        "src": "data/images/e37bc43d616de877.jpg",
-        "alt": "Tevya (film)",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Tevya_(film)",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-19T13:56:09.844Z",
-      "hash": "cfb91684b35183d9"
-    },
-    {
-      "id": "wikipedia:6726744",
-      "type": "wiki",
-      "title": "Earl \"Chinna\" Smith",
-      "summary": "Earl \"Chinna\" Smith, a.k.a. Earl Flute-Melchizedek the High Priest, is a Jamaican guitarist active since the late 1960s. He is well known for his work with the Soul Syndicate band and as guitarist for Bob Marley & the Wailers, amongst others, and has recorded with many reggae artists, appearing on more than 500…",
-      "body": "Earl \"Chinna\" Smith, a.k.a. Earl Flute-Melchizedek the High Priest, is a Jamaican guitarist active since the late 1960s. He is well known for his work with the Soul Syndicate band and as guitarist for Bob Marley & the Wailers, amongst others, and has recorded with many reggae artists, appearing on more than 500 albums, as well as playing on thousands of exclusive sound system dubplates, 45 singles and discomixes. He has played on releases from Augustus Pablo's Rockers All Stars, Niney the Observer's All Stars, Joe Gibbs (producer) & The Professionals, Errol Thompson and Clive Chin's Impact All Stars, Bunny Lee's The Aggrovators, Lee \"Scratch\" Perry's band The Upsetters, and many more.",
-      "image": {
-        "src": "data/images/b4018bc111e037a9.jpg",
-        "alt": "Earl \"Chinna\" Smith",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Earl_%22Chinna%22_Smith",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-19T13:56:09.747Z",
-      "hash": "ebcfd276df972fde"
-    },
-    {
-      "id": "wikipedia:707980",
-      "type": "wiki",
-      "title": "Adiponectin",
-      "summary": "Adiponectin is a protein hormone and adipokine, which is involved in regulating glucose levels and fatty acid breakdown. In humans, it is encoded by the ADIPOQ gene and is produced primarily in adipose tissue, but also in muscle and even in the brain.",
-      "body": "Adiponectin is a protein hormone and adipokine, which is involved in regulating glucose levels and fatty acid breakdown. In humans, it is encoded by the ADIPOQ gene and is produced primarily in adipose tissue, but also in muscle and even in the brain.",
-      "image": {
-        "src": "data/images/7611f7347ff33300.jpg",
-        "alt": "Adiponectin",
-        "credit": "Wikipedia"
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Adiponectin",
-        "trustTier": "encyclopedic"
-      },
-      "tags": [
-        "encyclopedia",
-        "wikipedia",
-        "random"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-19T13:56:09.647Z",
-      "hash": "95b20fc486c144ef"
-    },
-    {
-      "id": "chess:m2UGt",
-      "type": "chess",
-      "title": "White to move",
-      "summary": "Today’s puzzle from Lichess — rating ≈ 2002. Find the best line for white.",
-      "body": "Solution, from → to: d3→d7, d8→d7, h7→h8, d7→d8, d1→d8. Play it out move by move at the source link.",
-      "chess": {
-        "fen": "2kr3r/ppp4R/1q2p3/8/8/1P1Q2p1/P1P3P1/3R3K w - - 1 1",
-        "lastMove": "g8d8"
-      },
-      "source": {
-        "name": "Lichess",
-        "url": "https://lichess.org/training/m2UGt",
-        "trustTier": "community",
-        "date": "Fri, 18 Dec 2026"
-      },
-      "tags": [
-        "chess",
-        "puzzle",
-        "deflection",
-        "endgame",
-        "collinearmove",
-        "long"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-12-18T14:49:30.731Z",
-      "hash": "8a07d1e2ffa644f4"
-    },
-    {
-      "id": "game:4bf9ac11b53a8c9a",
-      "type": "game",
-      "title": "Report: Head of Halo Studios Pierre Hintze is departing the company",
-      "summary": "Hintze is reportedly being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession.",
-      "body": "Hintze is reportedly being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession.",
-      "image": {
-        "src": "data/images/2c58d7eb46f514f4.jpg",
-        "alt": "Report: Head of Halo Studios Pierre Hintze is departing the company",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
-        "trustTier": "publication",
-        "author": "Bryant Francis",
-        "date": "Thu, 17 Dec 2026 19:45:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:30.273Z",
-      "hash": "4bf9ac11b53a8c9a",
-      "expires": "2027-03-18T14:49:30.273Z"
-    },
-    {
-      "id": "game:32eb321f509a1677",
-      "type": "game",
-      "title": "GameMaker restructures, lays off undisclosed number of staff",
-      "summary": "The company behind the long-running engine is laying off workers as a \"necessary step\" in changing its business model.",
-      "body": "The company behind the long-running engine is laying off workers as a \"necessary step\" in changing its business model.",
-      "image": {
-        "src": "data/images/1605d068ff7ef095.jpg",
-        "alt": "GameMaker restructures, lays off undisclosed number of staff",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Thu, 17 Dec 2026 17:31:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:30.273Z",
-      "hash": "32eb321f509a1677",
-      "expires": "2027-03-18T14:49:30.273Z"
-    },
-    {
-      "id": "game:11eec76e44051573",
-      "type": "game",
-      "title": "Myst creator Rand Miller retires, Cyan Worlds taps new CEO",
-      "summary": "Rand co-founded the company in 1987 and has been its CEO ever since.",
-      "body": "Rand co-founded the company in 1987 and has been its CEO ever since.",
-      "image": {
-        "src": "data/images/f56f84b94811a0c1.jpg",
-        "alt": "Myst creator Rand Miller retires, Cyan Worlds taps new CEO",
-        "credit": "Game Developer"
-      },
-      "source": {
-        "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
-        "trustTier": "publication",
-        "author": "Imran Khan",
-        "date": "Thu, 17 Dec 2026 19:01:0"
-      },
-      "tags": [
-        "game design",
-        "games",
-        "industry"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:30.273Z",
-      "hash": "11eec76e44051573",
-      "expires": "2027-03-18T14:49:30.273Z"
-    },
-    {
-      "id": "trivia:bdf47835b2c5b724",
-      "type": "trivia",
-      "title": "Which river was dammed to create Gatun Lake and the Panama Canal?",
-      "summary": "Is it: Tuira River · Chepo River  · Chagres River · Chucunaque River?",
-      "body": "Answer: Chagres River.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "geography"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-12-18T14:49:27.916Z",
-      "hash": "bdf47835b2c5b724"
-    },
-    {
-      "id": "trivia:90c224f4089c4aa8",
-      "type": "trivia",
-      "title": "What do sailors call the front of a boat?",
-      "summary": "Is it: Port · Bow · Stern · Starboard?",
-      "body": "Answer: Bow.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "general knowledge"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:49:27.916Z",
-      "hash": "90c224f4089c4aa8"
-    },
-    {
-      "id": "trivia:aeb1522c73726b3f",
-      "type": "trivia",
-      "title": "Who was the original author of Frankenstein?",
-      "summary": "Is it: Bram Stoker · Edgar Allan Poe · H. P. Lovecraft · Mary Shelley?",
-      "body": "Answer: Mary Shelley.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "books"
-      ],
-      "lang": "en",
-      "difficulty": 2,
-      "fetchedAt": "2026-12-18T14:49:27.915Z",
-      "hash": "aeb1522c73726b3f"
-    },
-    {
-      "id": "trivia:3126fe08075aa338",
-      "type": "trivia",
-      "title": "In the \"Star Wars\" universe, what species is Grand Admiral Thrawn?",
-      "summary": "Is it: Twi'lek · Chiss · Pantorans · Gungans?",
-      "body": "Answer: Chiss.",
-      "source": {
-        "name": "Open Trivia Database",
-        "url": "https://opentdb.com/",
-        "trustTier": "community"
-      },
-      "tags": [
-        "trivia",
-        "cartoon & animations"
-      ],
-      "lang": "en",
-      "difficulty": 4,
-      "fetchedAt": "2026-12-18T14:49:27.915Z",
-      "hash": "3126fe08075aa338"
-    },
-    {
-      "id": "comic:smbc:873576aaa66ed475",
-      "type": "comic",
-      "title": "Blush",
-      "summary": "Wonder what the instagram algorithm will do about the viscera.",
-      "image": {
-        "src": "data/images/6965a5c2f388677e.webp",
-        "alt": "Wonder what the instagram algorithm will do about the viscera.",
-        "credit": "SMBC · Zach Weinersmith"
-      },
-      "source": {
-        "name": "Saturday Morning Breakfast Cereal",
-        "url": "https://www.smbc-comics.com/comic/blush",
-        "trustTier": "community",
-        "author": "Zach Weinersmith",
-        "date": "Thu, 17 Dec 2026"
-      },
-      "tags": [
-        "comic",
-        "smbc",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-18T14:49:26.672Z",
-      "hash": "873576aaa66ed475"
-    },
-    {
-      "id": "comic:xkcd:1528",
-      "type": "comic",
-      "title": "Vodka",
-      "summary": "Or whatever's handy! I'm pretty much pure alcohol and water, so it doesn't really matter!",
-      "body": "[[Two figures sit at a table. One is IMBIBING from a large BOTTLE. The other is cradling what could be a cup of coffee, or a squarish bomb, or even a boxy of custom size condoms. IMBIBER: Maybe this is the vodka talking, but: HI! I'M MADE FROM POTATOES! {{Title text: Or whatever's handy! I'm pretty much pure alcohol and water, so it doesn't really matter!}}",
-      "image": {
-        "src": "data/images/0d7e25f301ba59e3.png",
-        "alt": "Or whatever's handy! I'm pretty much pure alcohol and water, so it doesn't really matter!",
-        "credit": "xkcd #1528 · Randall Munroe (CC BY-NC 2.5)"
-      },
-      "source": {
-        "name": "xkcd",
-        "url": "https://xkcd.com/1528/",
-        "trustTier": "community",
-        "author": "Randall Munroe",
-        "date": "2015-05-22"
-      },
-      "tags": [
-        "comic",
-        "xkcd",
-        "humor"
-      ],
-      "lang": "en",
-      "difficulty": 1,
-      "fetchedAt": "2026-12-18T14:49:26.570Z",
-      "hash": "0d5639171c2834c1"
-    },
-    {
-      "id": "food:b00d13c7845e37d2",
-      "type": "food",
-      "title": "Panettone Waffles",
-      "summary": "If you love the festive flavors of Italian panettone, you’ll love these golden, crisp-edged waffles. They’re flecked with candied cherries, lemon zest, golden raisins, and chopped pistachios, scented with Fiori di Sicilia, and dusted with a blizzard of powdered sugar. Continue reading Panettone…",
-      "body": "If you love the festive flavors of Italian panettone, you’ll love these golden, crisp-edged waffles. They’re flecked with candied cherries, lemon zest, golden raisins, and chopped pistachios, scented with Fiori di Sicilia, and dusted with a blizzard of powdered sugar. Continue reading Panettone Waffles on 101 Cookbooks",
-      "image": {
-        "src": "data/images/2948a0a2c3a41fbc.jpg",
-        "alt": "Panettone Waffles",
-        "credit": "101 Cookbooks"
-      },
-      "source": {
-        "name": "101 Cookbooks",
-        "url": "https://www.101cookbooks.com/panettone-waffles/",
-        "trustTier": "community",
-        "author": "Heidi Swanson",
-        "date": "Thu, 17 Dec 2026 00:04:0"
-      },
-      "tags": [
-        "cooking",
-        "recipe",
-        "food",
-        "breakfast recipes",
-        "heidi's favorites",
-        "holiday recipes",
-        "winter"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:26.209Z",
-      "hash": "b00d13c7845e37d2"
-    },
-    {
-      "id": "craft:f37f738abb1aa5b1",
-      "type": "craft",
-      "title": "Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing",
-      "summary": "In Synod Hall at the Cathedral of St. John the Divine, an illuminated installation sprawls across the Gothic church, the largest in North America.",
-      "body": "In Synod Hall at the Cathedral of St. John the Divine, an illuminated installation sprawls across the Gothic church, the largest in North America.",
-      "image": {
-        "src": "data/images/48c49ab2d7e742db.jpg",
-        "alt": "Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing",
-        "credit": "Colossal"
-      },
-      "source": {
-        "name": "Colossal",
-        "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
-        "trustTier": "publication",
-        "author": "Grace Ebert",
-        "date": "Thu, 17 Dec 2026 20:09:1"
-      },
-      "tags": [
-        "art",
-        "design",
-        "craft",
-        "social issues",
-        "disease",
-        "found objects",
-        "guadalupe maravilla",
-        "installation",
-        "light",
-        "metal"
-      ],
-      "lang": "en",
-      "difficulty": 3,
-      "fetchedAt": "2026-12-18T14:49:26.144Z",
-      "hash": "f37f738abb1aa5b1"
     },
     {
       "id": "curated:handwriting-beats-typing",
